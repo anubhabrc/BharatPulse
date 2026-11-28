@@ -1,8 +1,72 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T08:01:52.629Z",
+  "updated_at": "2026-11-28T20:18:03.606Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "f35c2080139409a1fb868b0c",
+      "title": "Tesco appoints Andy Henley as CEO of Tesco Business Solutions, succeeding Sumit Mitra",
+      "url": "https://yourstory.com/2026/11/andy-henley-ceo-tesco-business-solutions-succeeding-sumit-mitra",
+      "published_at": "2026-11-28T13:56:25.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "mitra"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f4101c7b74749e2ae30f6cf4",
+      "title": "PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most",
+      "url": "https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/",
+      "published_at": "2026-11-28T13:27:01.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "07e38b488747f006cf75e73c",
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+      "published_at": "2026-11-28T11:21:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "7e7a0ea85f168df751995286",
+      "title": "Fintech Startups To Watch: Startups That Caught Our Eye In November",
+      "url": "https://inc42.com/startups/fintech-startups-to-watch-startups-that-caught-our-eye-in-november/",
+      "published_at": "2026-11-28T09:37:11.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "09fa4bb59300bd267be6d831",
+      "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
+      "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
+      "published_at": "2026-11-28T07:46:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2842538fb43847efd51b9ddf",
+      "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
+      "url": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
+      "published_at": "2026-11-28T07:45:38.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
     {
       "id": "5ff4132c88938edc0b371a39",
       "title": "How Kapiva Is Gearing Up On Its Growth Strategy As It Targets ₹1,000 Cr In Revenue",
@@ -1006,7 +1070,9 @@
       "published_at": "2026-11-25T02:30:08.000Z",
       "source_id": "inc42",
       "source_name": "Inc42",
-      "company_slugs": [],
+      "company_slugs": [
+        "aidenai"
+      ],
       "tags": [
         "workforce"
       ]
@@ -1082,7 +1148,9 @@
       "published_at": "2026-11-24T11:41:49.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "bloom"
+      ],
       "tags": [
         "funding"
       ]
@@ -1106,7 +1174,9 @@
       "published_at": "2026-11-24T11:25:50.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "lawvek"
+      ],
       "tags": [
         "funding"
       ]
@@ -1118,7 +1188,9 @@
       "published_at": "2026-11-24T10:23:27.000Z",
       "source_id": "inc42",
       "source_name": "Inc42",
-      "company_slugs": [],
+      "company_slugs": [
+        "aidenai"
+      ],
       "tags": []
     },
     {
@@ -1238,7 +1310,9 @@
       "published_at": "2026-11-24T04:43:00.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "cosine-robots"
+      ],
       "tags": [
         "funding"
       ]
@@ -1338,7 +1412,9 @@
       "published_at": "2026-11-23T07:31:46.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "zavya"
+      ],
       "tags": [
         "funding"
       ]
@@ -1376,7 +1452,9 @@
       "published_at": "2026-11-23T06:07:57.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "matters-ai"
+      ],
       "tags": [
         "funding"
       ]
@@ -1919,9 +1997,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-28T08:01:52.629Z",
-      "last_success_at": "2026-11-28T08:01:52.629Z",
-      "latest_entry_at": "2026-11-28T06:30:29.000Z",
+      "checked_at": "2026-11-28T20:18:03.606Z",
+      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "latest_entry_at": "2026-11-28T14:40:58.000Z",
       "item_count": 24,
       "error": null
     },
@@ -1930,8 +2008,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-11-28T08:01:52.629Z",
-      "last_success_at": "2026-11-28T08:01:52.629Z",
+      "checked_at": "2026-11-28T20:18:03.606Z",
+      "last_success_at": "2026-11-28T20:18:03.606Z",
       "latest_entry_at": "2026-11-28T05:47:39.000Z",
       "item_count": 50,
       "error": null
@@ -1941,9 +2019,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-11-28T08:01:52.629Z",
-      "last_success_at": "2026-11-28T08:01:52.629Z",
-      "latest_entry_at": "2026-11-28T05:49:01.000Z",
+      "checked_at": "2026-11-28T20:18:03.606Z",
+      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "latest_entry_at": "2026-11-28T16:18:20.000Z",
       "item_count": 20,
       "error": null
     },
@@ -1952,8 +2030,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-28T08:01:52.629Z",
-      "last_success_at": "2026-11-28T08:01:52.629Z",
+      "checked_at": "2026-11-28T20:18:03.606Z",
+      "last_success_at": "2026-11-28T20:18:03.606Z",
       "latest_entry_at": "2026-11-27T02:30:32.000Z",
       "item_count": 10,
       "error": null
@@ -1963,8 +2041,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-11-28T08:01:52.629Z",
-      "last_success_at": "2026-11-28T08:01:52.629Z",
+      "checked_at": "2026-11-28T20:18:03.606Z",
+      "last_success_at": "2026-11-28T20:18:03.606Z",
       "latest_entry_at": "2026-11-27T14:11:00.000Z",
       "item_count": 50,
       "error": null
