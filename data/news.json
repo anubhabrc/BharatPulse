@@ -1,8 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:40:40.003Z",
+  "updated_at": "2026-11-29T20:41:28.401Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "0cc13758bb5b628f891380cf",
+      "title": "AI app builder Rocket.new to shut down on December 31",
+      "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+      "published_at": "2026-11-29T12:05:29.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "rocket"
+      ],
+      "tags": []
+    },
+    {
+      "id": "7f55be82075811fae5c34db8",
+      "title": "What’s next for Flipkart’s Kalyan Krishnamurthy? Swiggy Instamart, Masters’ Union cut jobs",
+      "url": "https://yourstory.com/2026/11/whats-next-for-flipkart-kalyan-krishnamurthy-instamart-masters-union-cut-jobs",
+      "published_at": "2026-11-29T10:51:38.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "4ca70a08d541a53c25503324",
+      "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+      "published_at": "2026-11-29T09:26:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "86ccf8f2fb35c0030daea92e",
+      "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+      "url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+      "published_at": "2026-11-29T08:10:57.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": []
+    },
     {
       "id": "a96034e3b308d93a13b36912",
       "title": "Indian Startup IPO Tracker 2026",
@@ -2009,8 +2055,8 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-29T07:40:40.003Z",
-      "last_success_at": "2026-11-29T07:40:40.003Z",
+      "checked_at": "2026-11-29T20:41:28.401Z",
+      "last_success_at": "2026-11-29T20:41:28.401Z",
       "latest_entry_at": "2026-11-29T05:30:38.000Z",
       "item_count": 24,
       "error": null
@@ -2020,9 +2066,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-11-29T07:40:40.003Z",
-      "last_success_at": "2026-11-29T07:40:40.003Z",
-      "latest_entry_at": "2026-11-28T05:47:39.000Z",
+      "checked_at": "2026-11-29T20:41:28.401Z",
+      "last_success_at": "2026-11-29T20:41:28.401Z",
+      "latest_entry_at": "2026-11-29T08:10:57.000Z",
       "item_count": 50,
       "error": null
     },
@@ -2031,9 +2077,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-11-29T07:40:40.003Z",
-      "last_success_at": "2026-11-29T07:40:40.003Z",
-      "latest_entry_at": "2026-11-28T16:18:20.000Z",
+      "checked_at": "2026-11-29T20:41:28.401Z",
+      "last_success_at": "2026-11-29T20:41:28.401Z",
+      "latest_entry_at": "2026-11-29T14:07:51.000Z",
       "item_count": 20,
       "error": null
     },
@@ -2042,8 +2088,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-29T07:40:40.003Z",
-      "last_success_at": "2026-11-29T07:40:40.003Z",
+      "checked_at": "2026-11-29T20:41:28.401Z",
+      "last_success_at": "2026-11-29T20:41:28.401Z",
       "latest_entry_at": "2026-11-27T02:30:32.000Z",
       "item_count": 10,
       "error": null
@@ -2053,8 +2099,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-11-29T07:40:40.003Z",
-      "last_success_at": "2026-11-29T07:40:40.003Z",
+      "checked_at": "2026-11-29T20:41:28.401Z",
+      "last_success_at": "2026-11-29T20:41:28.401Z",
       "latest_entry_at": "2026-11-27T14:11:00.000Z",
       "item_count": 50,
       "error": null
