@@ -1,8 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T20:18:03.606Z",
+  "updated_at": "2026-11-29T07:40:40.003Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "a96034e3b308d93a13b36912",
+      "title": "Indian Startup IPO Tracker 2026",
+      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "published_at": "2026-11-29T00:22:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
     {
       "id": "f35c2080139409a1fb868b0c",
       "title": "Tesco appoints Andy Henley as CEO of Tesco Business Solutions, succeeding Sumit Mitra",
@@ -1997,9 +2009,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-28T20:18:03.606Z",
-      "last_success_at": "2026-11-28T20:18:03.606Z",
-      "latest_entry_at": "2026-11-28T14:40:58.000Z",
+      "checked_at": "2026-11-29T07:40:40.003Z",
+      "last_success_at": "2026-11-29T07:40:40.003Z",
+      "latest_entry_at": "2026-11-29T05:30:38.000Z",
       "item_count": 24,
       "error": null
     },
@@ -2008,8 +2020,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-11-28T20:18:03.606Z",
-      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "checked_at": "2026-11-29T07:40:40.003Z",
+      "last_success_at": "2026-11-29T07:40:40.003Z",
       "latest_entry_at": "2026-11-28T05:47:39.000Z",
       "item_count": 50,
       "error": null
@@ -2019,8 +2031,8 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-11-28T20:18:03.606Z",
-      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "checked_at": "2026-11-29T07:40:40.003Z",
+      "last_success_at": "2026-11-29T07:40:40.003Z",
       "latest_entry_at": "2026-11-28T16:18:20.000Z",
       "item_count": 20,
       "error": null
@@ -2030,8 +2042,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-28T20:18:03.606Z",
-      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "checked_at": "2026-11-29T07:40:40.003Z",
+      "last_success_at": "2026-11-29T07:40:40.003Z",
       "latest_entry_at": "2026-11-27T02:30:32.000Z",
       "item_count": 10,
       "error": null
@@ -2041,8 +2053,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-11-28T20:18:03.606Z",
-      "last_success_at": "2026-11-28T20:18:03.606Z",
+      "checked_at": "2026-11-29T07:40:40.003Z",
+      "last_success_at": "2026-11-29T07:40:40.003Z",
       "latest_entry_at": "2026-11-27T14:11:00.000Z",
       "item_count": 50,
       "error": null
