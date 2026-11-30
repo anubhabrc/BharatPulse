@@ -1,0 +1,24 @@
+# Temporary UI fix checklist — 30 November 2026
+
+Recovery baseline: clean `3ff3945`, safely fast-forwarded through nine automated data updates to `7fa85ee`. No source snapshot or accepted coordinate changes are planned. Update this file after each task; commit/push every 2–3 substantial changes. Broader directory admissions and unresolved offices remain pending.
+
+- [x] 0 Sticky main navbar.
+- [x] 1 Bengaluru listed branding and Bengaluru landscape tagline.
+- [x] 2 Text-only navigation: Explore (home), Directory, VCs, Jobs, Newsroom, Sources. Map remains default home; future destinations disclose scope.
+- [x] 3 Reduce surrounding UI one notch while preserving readable responsive controls.
+- [ ] 4 Compact appearance dropdown with subtle animated eye.
+- [ ] 5 Remove city dropdown; Bengaluru label above neighbourhood selector, including mobile.
+- [ ] 6 Boxy animated pen/lasso draw icon, with reduced-motion support.
+- [ ] 7 Repair metric scale and compact legal attribution, together bottom right.
+- [ ] 8 Combine field-guide identity and live coverage counts in small bottom-right banner.
+- [x] 9 Remove yellow ecosystem strip.
+- [x] 10 Search-only sidebar header; filters at right of search open accessible popup with existing filters, office/all view and sort.
+- [x] 11 Remove public-offices/awaiting-locations footer line.
+- [x] 12 Footer headlines open publisher directly in a new tab.
+- [ ] 13 Inspect Bangalore Startup Map; improve direct zoom/cluster expansion so nearby offices separate promptly.
+- [ ] 14 Separate company bubbles; overlapping/shared-coordinate offices expand visually into a cluster without editing coordinates.
+- [ ] 15 Preserve mounted map, tiles and camera across internal page navigation.
+- [ ] 16 Bengaluru minimum zoom and padded navigation bounds (UI extent, not an official city boundary).
+- [~] 17 Click sounds skipped at user's request (30 November).
+
+Checkpoint 1: shell/sidebar/ticker implementation complete; TypeScript passed. Browser QA and final build pending. Directory/VCs are explicit future destinations; Jobs uses only the existing two-board pilot. Required Next.js layout/client guides and existing ledgers read. Next: compact shell, sidebar and ticker, then map controls, clustering and persistence. Original data/refresh ownership preserved.

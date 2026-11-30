@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import {PulseMark,Icon} from './icons';
-export default function SiteHeader({active='explore'}:{active?:'explore'|'news'|'sources'|'company'}){
-  return <header className="site-header"><Link href="/" className="brand" aria-label="BharatPulse home"><span className="brand-mark"><PulseMark/></span><span>BharatPulse<span className="brand-geo">GEO</span></span></Link><nav aria-label="Main navigation"><Link href="/" aria-current={(active==='explore'||active==='company')?'page':undefined}><Icon name="globe" size={17}/>Explore</Link><Link href="/news" aria-current={active==='news'?'page':undefined}><Icon name="news" size={17}/>Newsroom</Link><Link href="/sources" aria-current={active==='sources'?'page':undefined}>Sources</Link></nav><div className="header-note"><span className="tiny-pulse"/>INDIA’S STARTUP LANDSCAPE</div></header>;
+import {PulseMark} from './icons';
+export default function SiteHeader({active='explore'}:{active?:'explore'|'directory'|'vcs'|'jobs'|'news'|'sources'|'company'}){
+  const links=[['explore','/','Explore'],['directory','/directory','Directory'],['vcs','/vcs','VCs'],['jobs','/jobs','Jobs'],['news','/news','Newsroom'],['sources','/sources','Sources']];
+  return <header className="site-header"><Link href="/" className="brand" aria-label="Bengaluru listed home"><span className="brand-mark"><PulseMark/></span><span>Bengaluru<span className="brand-geo">listed</span></span></Link><nav aria-label="Main navigation">{links.map(([id,href,label])=><Link key={id} href={href} aria-current={(active===id||id==='explore'&&active==='company')?'page':undefined}>{label}</Link>)}</nav><div className="header-note">BENGALURU’S STARTUP LANDSCAPE</div></header>;
 }
