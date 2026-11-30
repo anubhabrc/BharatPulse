@@ -1,0 +1,21 @@
+'use client';
+import {useEffect,useRef} from 'react';
+import Link from 'next/link';
+
+/** Keep the compact counts visible; explain their different scopes on demand. */
+export default function MapCoverage({inView,offices,records,visible,onFit}:{inView:number;offices:number;records:number;visible:boolean;onFit:()=>void}){
+  const root=useRef<HTMLDetailsElement>(null);
+  useEffect(()=>{
+    const outside=(event:PointerEvent)=>{if(root.current&&event.target instanceof Node&&!root.current.contains(event.target))root.current.open=false;};
+    document.addEventListener('pointerdown',outside);
+    return()=>document.removeEventListener('pointerdown',outside);
+  },[]);
+  useEffect(()=>{if(!visible&&root.current)root.current.open=false;},[visible]);
+  const open=()=>{if(root.current)root.current.open=true;};
+  const leave=()=>{if(root.current&&!root.current.contains(document.activeElement))root.current.open=false;};
+  const number=(value:number)=>value.toLocaleString('en-IN');
+  return <details ref={root} className="atlas-status map-coverage" onMouseEnter={open} onMouseLeave={leave} onFocus={open} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))event.currentTarget.open=false;}} onKeyDown={event=>{if(event.key==='Escape'&&root.current){event.stopPropagation();root.current.querySelector('summary')?.focus();root.current.open=false;}}}>
+    <summary aria-label={`${number(inView)} offices in view, ${number(records)} records. About map coverage`} onClick={event=>{event.preventDefault();open();}}><span>{number(inView)} in view</span><span className="footer-count-divider" aria-hidden="true"> · </span><span>{number(records)} records</span></summary>
+    <div className="map-coverage-panel"><strong>What’s on the map?</strong><p><b>{number(offices)} sourced offices</b> match your filters; {number(inView)} are inside this view. Numbered circles group nearby offices. Click a circle or zoom in to reveal the companies.</p><p>{number(Math.max(0,records-offices))} records have no accepted office point yet. They’re searchable in the Directory; city labels alone don’t establish an office.</p><div><button onClick={()=>{if(root.current)root.current.open=false;onFit();}}>Fit offices</button><Link href="/directory">Open Directory</Link></div></div>
+  </details>;
+}

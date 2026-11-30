@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-26",
+  "checked_on": "2026-12-01",
   "candidates": [
     {
       "company_slug": "5c-network",
@@ -494,6 +494,40 @@
       "reason": "Official policy updated 1 July 2026 publishes this business correspondence address. Rechecked policy on 26 November 2026. Bounded Photon query for The Retail Street Campus 31 Bengaluru returned no features. No exact commercial-building/campus match accepted; the wider Ecoworld area is not an adequate point.",
       "geocode_query": "The Retail Street Campus 31 Bengaluru",
       "checked_on": "2026-11-26"
+    },
+    {
+      "company_slug": "amagi",
+      "entity_name": "Amagi Media Labs Limited",
+      "kind": "corporate_office",
+      "address": "4th Floor, Raj Alkaa Park, Kalena Agrahara, Bannerghatta Road, Bengaluru, Karnataka 560076",
+      "place_name": "Raj Alkaa Park",
+      "address_source_url": "https://www.amagi.com/contact",
+      "geocode_query": "Raj Alkaa Park Bengaluru",
+      "review_note": "Official contact labels this Global HQ; company recruitment privacy policy corroborates the legal entity and Raj Alkaa Park address. No explicit company-published coordinate destination found.",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Named-place and company refinements return unrelated parks, another media company or no results. No independently matched Raj Alkaa Park commercial building/campus; locality/road centres rejected.",
+      "source_urls": [
+        "https://www.amagi.com/contact",
+        "https://www.amagi.com/recruitment-privacy-policy"
+      ]
+    },
+    {
+      "company_slug": "healthplix",
+      "entity_name": "HealthPlix Technologies Private Limited",
+      "kind": "corporate_office",
+      "address": "AWFIS, Vajram Esteva, 2nd floor, No.57/4, Devarabisanahalli, Outer Ring Road, Bellandur, Bengaluru, Karnataka 560103",
+      "place_name": "AWFIS Vajram Esteva",
+      "address_source_url": "https://www.healthplix.com/contact-us",
+      "geocode_query": "Awfis Vajram Esteva Bengaluru",
+      "review_note": "Official company contact explicitly publishes the corporate office; operator listing corroborates an Awfis centre but does not resolve its precise commercial building. No explicit company-published coordinate destination found.",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Photon matches Vajram Esteva OSM way1124597756 as landuse=residential, not the named Awfis commercial office. Residential polygon/centroid rejected; precise commercial building or first-party map destination still required.",
+      "source_urls": [
+        "https://www.healthplix.com/contact-us",
+        "https://vendor.awfis.com/office-space/bengaluru"
+      ]
     }
   ]
 }

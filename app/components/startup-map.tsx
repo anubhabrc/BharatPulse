@@ -17,6 +17,7 @@ import {localBasemapRequest} from '@/domain/basemap';
 import {automaticBasemap,streetRoadColor} from '@/domain/map-palette';
 import {Icon} from './icons';
 import ViewEye from './view-eye';
+import MapCoverage from './map-coverage';
 import AreaExplorer from './area-explorer';
 import type {CompanyFilters} from '@/domain/archive-queries';
 import type {AreaSummary} from '@/domain/area-summary';
@@ -33,7 +34,7 @@ const duration=(value=650)=>reduced()?0:value;
 function fitOffices(instance:GLMap,companies:MapCompany[],animate=true){
   const points=companies.flatMap(c=>c.office?[[c.office.longitude,c.office.latitude]]:[]);if(!points.length)return;
   const short=instance.getContainer().clientHeight<450;
-  instance.fitBounds([Math.min(...points.map(p=>p[0]))-.006,Math.min(...points.map(p=>p[1]))-.006,Math.max(...points.map(p=>p[0]))+.006,Math.max(...points.map(p=>p[1]))+.006],{padding:{top:short?105:95,bottom:short?110:115,left:45,right:65},maxZoom:14,bearing:0,pitch:0,duration:animate?duration():0});
+  instance.fitBounds([Math.min(...points.map(p=>p[0]))-.006,Math.min(...points.map(p=>p[1]))-.006,Math.max(...points.map(p=>p[0]))+.006,Math.max(...points.map(p=>p[1]))+.006],{absolutePadding:true,padding:{top:short?105:95,bottom:short?110:115,left:45,right:65},maxZoom:14,bearing:0,pitch:0,duration:animate?duration():0});
 }
 function startView(instance:GLMap,payload:StartupMapPayload,animate=false){
   if(payload.hubs.length===1&&payload.offices.length){
@@ -42,7 +43,7 @@ function startView(instance:GLMap,payload:StartupMapPayload,animate=false){
   }
   if(payload.hubs.length===1){const h=payload.hubs[0];instance.easeTo({center:[h.longitude,h.latitude],zoom:10,padding:{top:0,bottom:0,left:0,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}
   const hubs=payload.hubs;
-  instance.fitBounds(hubs.length?[Math.min(...hubs.map(h=>h.longitude))-1,Math.min(...hubs.map(h=>h.latitude))-.7,Math.max(...hubs.map(h=>h.longitude))+1,Math.max(...hubs.map(h=>h.latitude))+.7]:[68,7,97,35],{padding:{top:80,bottom:110,left:35,right:60},maxZoom:5,bearing:0,pitch:0,duration:animate?duration():0});
+  instance.fitBounds(hubs.length?[Math.min(...hubs.map(h=>h.longitude))-1,Math.min(...hubs.map(h=>h.latitude))-.7,Math.max(...hubs.map(h=>h.longitude))+1,Math.max(...hubs.map(h=>h.latitude))+.7]:[68,7,97,35],{absolutePadding:true,padding:{top:80,bottom:110,left:35,right:60},maxZoom:5,bearing:0,pitch:0,duration:animate?duration():0});
 }
 function unselectedFeatures(payload:StartupMapPayload,selected:MapCompany|null){
   const shown=new Set(selectedOfficeGroup(payload.offices,selected).map(company=>company.slug));
@@ -210,7 +211,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     {basemap==='satellite'&&<div className="satellite-vintage"><Link href="/sources#satellite-imagery">2016 imagery · Not live</Link>{view.zoom>=SATELLITE_MAX_ZOOM-.1&&<button onClick={()=>{changeStyle('streets');map.current?.easeTo({zoom:15,duration:duration(400)});}}>Detail limit · Open Streets</button>}</div>}
     <AreaExplorer launcherTarget={launcherTarget} active={visible} resetToken={areaReset} instance={ready&&loaded?map.current:null} filters={filters} obscured={Boolean(spotlight)} onOpen={()=>{dismiss();setHelp(false);if(appearance.current)appearance.current.open=false;}} onDrawing={value=>{drawing.current=value;}} onSummary={onAreaSummary}/>
     <div className="map-footer-actions"><details ref={appearance} className="map-appearance"><summary aria-label="Map appearance"><ViewEye active={visible}/><span>{STYLES[basemap].name}</span><Icon name="chevron" size={13}/></summary><div className="appearance-options" role="group" aria-label="Map appearance">{(Object.keys(STYLES) as Basemap[]).map(style=><button key={style} className={basemap===style?'is-active':''} aria-pressed={basemap===style} onClick={()=>{changeStyle(style);if(appearance.current)appearance.current.open=false;}}><i className={`style-swatch ${style}`} aria-hidden="true"/>{STYLES[style].name}{basemap===style&&<Icon name="check" size={14}/>}</button>)}</div></details><div className="area-launch-slot" ref={setLauncherTarget}/></div>
-    <div className="atlas-status" aria-label="Map coverage"><span>{view.offices} in view</span><span className="footer-count-divider" aria-hidden="true"> · </span><span>{data.matched_companies.toLocaleString('en-IN')} records</span></div>
+    <MapCoverage inView={view.offices} offices={data.offices.length} records={data.matched_companies} visible={visible} onFit={()=>{dismiss();setArea('');if(map.current&&data.offices.length)fitOffices(map.current,data.offices);}}/>
     <div id="map-keyboard-help" className={help?'map-keyboard-panel':'sr-only'}><strong>Make yourself at home.</strong><p>Click the map to focus it, then use:</p><dl><div><dt><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></dt><dd>Pan</dd></div><div><dt><kbd>+</kbd><kbd>−</kbd></dt><dd>Zoom</dd></div><div><dt><kbd>Shift</kbd> + arrows</dt><dd>Rotate / tilt</dd></div><div><dt><kbd>Home</kbd></dt><dd>City view</dd></div><div><dt><kbd>0</kbd></dt><dd>North up, flat</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Close details</dd></div></dl>{help&&<button onClick={()=>{setHelp(false);map.current?.getCanvas().focus();}}>Explore the map</button>}</div>
   </div>;
 }

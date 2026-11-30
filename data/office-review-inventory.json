@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-26",
+  "checked_on": "2026-12-01",
   "scope": "Historical funding-archive Bengaluru cohort plus separately sourced Bengaluru offices and reviewed directory companies with a documented Bengaluru footprint. Original reported HQ labels remain separate; discovery leads are not accepted office coordinates.",
   "companies": [
     {
@@ -373,6 +373,20 @@
       ]
     },
     {
+      "company_slug": "amagi",
+      "brand_name": "Amagi",
+      "website_url": null,
+      "reported_city": null,
+      "status": "needs_review",
+      "accepted_office_id": null,
+      "address_source_url": "https://www.amagi.com/contact",
+      "review_reason": "Named-place and company refinements return unrelated parks, another media company or no results. No independently matched Raj Alkaa Park commercial building/campus; locality/road centres rejected.",
+      "discovery_sources": [
+        "https://www.amagi.com/contact",
+        "https://www.amagi.com/recruitment-privacy-policy"
+      ]
+    },
+    {
       "company_slug": "ambitio",
       "brand_name": "Ambitio",
       "website_url": "https://ambitio.club/",
@@ -436,6 +450,17 @@
       "brand_name": "ApClub",
       "website_url": "https://www.apclub.co.in/",
       "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
+      "company_slug": "apna",
+      "brand_name": "Apna",
+      "website_url": null,
+      "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
       "address_source_url": null,
@@ -1457,6 +1482,17 @@
       "discovery_sources": []
     },
     {
+      "company_slug": "cleartax",
+      "brand_name": "Clear (ClearTax)",
+      "website_url": null,
+      "reported_city": null,
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
       "company_slug": "cleartrust",
       "brand_name": "ClearTrust",
       "website_url": "https://cleartrust.cc/",
@@ -1658,6 +1694,17 @@
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
+    },
+    {
+      "company_slug": "cosine-robots",
+      "brand_name": "Cosine Robots",
+      "website_url": null,
+      "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
     },
     {
       "company_slug": "craftifai",
@@ -2463,6 +2510,17 @@
       "discovery_sources": []
     },
     {
+      "company_slug": "exotel",
+      "brand_name": "Exotel",
+      "website_url": null,
+      "reported_city": null,
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
       "company_slug": "expertia-ai",
       "brand_name": "Expertia AI",
       "website_url": "https://www.expertia.ai/",
@@ -3039,6 +3097,17 @@
       "discovery_sources": []
     },
     {
+      "company_slug": "groww",
+      "brand_name": "Groww",
+      "website_url": null,
+      "reported_city": null,
+      "status": "accepted",
+      "accepted_office_id": "groww-bengaluru-2026-12-01",
+      "address_source_url": "https://groww.in/help/my-account/searchable/customer-care-and-grievance-escalation-matrix-14",
+      "review_reason": "Groww publishes this registered office for broker entity Groww Invest Tech Private Limited. Fresh Photon query matches named commercial Vaishnavi Tech Park campus OSM way1084971895, independently of the company address. Reuses the exact accepted campus centre; no inference of South Tower, floor or entrance. Billionbrains Garage Ventures Limited is a separate parent entity; its identity and a separate correspondence office are not conflated with this registered-office record.",
+      "discovery_sources": []
+    },
+    {
       "company_slug": "gubbachhi",
       "brand_name": "Gubbachhi",
       "website_url": "https://gubbachhi.com/",
@@ -3124,6 +3193,20 @@
       ]
     },
     {
+      "company_slug": "healthplix",
+      "brand_name": "HealthPlix",
+      "website_url": null,
+      "reported_city": null,
+      "status": "needs_review",
+      "accepted_office_id": null,
+      "address_source_url": "https://www.healthplix.com/contact-us",
+      "review_reason": "Photon matches Vajram Esteva OSM way1124597756 as landuse=residential, not the named Awfis commercial office. Residential polygon/centroid rejected; precise commercial building or first-party map destination still required.",
+      "discovery_sources": [
+        "https://www.healthplix.com/contact-us",
+        "https://vendor.awfis.com/office-space/bengaluru"
+      ]
+    },
+    {
       "company_slug": "helium",
       "brand_name": "Helium",
       "website_url": "https://helium.in/",
@@ -3135,6 +3218,17 @@
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
+    },
+    {
+      "company_slug": "hevo-data",
+      "brand_name": "Hevo Data",
+      "website_url": null,
+      "reported_city": null,
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
     },
     {
       "company_slug": "high-time-foods",
@@ -3465,6 +3559,17 @@
       "brand_name": "InSolare Energy",
       "website_url": "https://insolare.com/",
       "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
+      "company_slug": "instamojo",
+      "brand_name": "Instamojo",
+      "website_url": null,
+      "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
       "address_source_url": null,
@@ -3939,6 +4044,17 @@
       "discovery_sources": []
     },
     {
+      "company_slug": "licious",
+      "brand_name": "Licious",
+      "website_url": null,
+      "reported_city": null,
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
       "company_slug": "lifetime-health",
       "brand_name": "Lifetime Health",
       "website_url": "https://lifetimehealth.in/",
@@ -4195,6 +4311,17 @@
       ]
     },
     {
+      "company_slug": "matters-ai",
+      "brand_name": "Matters.AI",
+      "website_url": null,
+      "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
       "company_slug": "mave-health",
       "brand_name": "Mave Health",
       "website_url": "https://www.mavehealth.com/",
@@ -4342,6 +4469,17 @@
       "brand_name": "Mitigata",
       "website_url": "https://mitigata.com/",
       "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
+      "company_slug": "moengage",
+      "brand_name": "MoEngage",
+      "website_url": null,
+      "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
       "address_source_url": null,
@@ -5791,6 +5929,17 @@
       ]
     },
     {
+      "company_slug": "rippling",
+      "brand_name": "Rippling",
+      "website_url": null,
+      "reported_city": null,
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
       "company_slug": "ripplr",
       "brand_name": "RIPPLR",
       "website_url": "https://ripplr.in/",
@@ -6834,6 +6983,17 @@
       "brand_name": "Toystack.ai",
       "website_url": "https://toystack.ai/",
       "reported_city": "Bengaluru",
+      "status": "not_yet_researched",
+      "accepted_office_id": null,
+      "address_source_url": null,
+      "review_reason": null,
+      "discovery_sources": []
+    },
+    {
+      "company_slug": "tracxn",
+      "brand_name": "Tracxn",
+      "website_url": null,
+      "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
       "address_source_url": null,

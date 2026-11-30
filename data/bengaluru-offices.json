@@ -1605,7 +1605,25 @@
       "coordinate_method": "osm_feature",
       "checked_on": "2026-11-26",
       "review_status": "accepted"
+    },
+    {
+      "id": "groww-bengaluru-2026-12-01",
+      "company_slug": "groww",
+      "city": "Bengaluru",
+      "entity_name": "Groww Invest Tech Private Limited",
+      "kind": "registered_office",
+      "address": "Vaishnavi Tech Park, South Tower, 3rd floor, Sarjapur Main Road, Bellandur, Bengaluru, Karnataka 560103",
+      "place_name": "Vaishnavi Tech Park",
+      "precision": "campus",
+      "longitude": 77.6718745,
+      "latitude": 12.9201902,
+      "address_source_url": "https://groww.in/help/my-account/searchable/customer-care-and-grievance-escalation-matrix-14",
+      "coordinate_source_url": "https://www.openstreetmap.org/way/1084971895",
+      "coordinate_method": "osm_feature",
+      "checked_on": "2026-12-01",
+      "review_status": "accepted",
+      "review_note": "Groww publishes this registered office for broker entity Groww Invest Tech Private Limited. Fresh Photon query matches named commercial Vaishnavi Tech Park campus OSM way1084971895, independently of the company address. Reuses the exact accepted campus centre; no inference of South Tower, floor or entrance. Billionbrains Garage Ventures Limited is a separate parent entity; its identity and a separate correspondence office are not conflated with this registered-office record."
     }
   ],
-  "checked_on": "2026-11-26"
+  "checked_on": "2026-12-01"
 }

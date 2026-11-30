@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {parseOffices} from '../src/domain/offices';
 import {buildStartupMap,type CompanyInfo} from '../src/domain/startup-map';
-import {companyFiltersSchema,queryArchive} from '../src/domain/archive-queries';
+import {companyFiltersSchema,queryArchive,filterArchiveRows} from '../src/domain/archive-queries';
 import type {ArchiveSnapshot} from '../src/domain/notion-archive';
 import data from '../data/bengaluru-offices.json';
 import review from '../data/office-review.json';
@@ -82,4 +82,23 @@ test('map card summaries reconstruct company facts without repeating identity or
     assert.ok(!('review_note' in company.office!));assert.ok(!('slug' in company.directory_row!));assert.ok(!('description' in company.directory_row!));
     assert.ok(!map.featured.some(c=>c.slug===company.slug));
   }
+});
+
+
+test('office inventory covers the current Bengaluru cohort and keeps rejected place matches off the map',()=>{
+  const map=build({city:'Bengaluru'});
+  const rows=filterArchiveRows(snapshot,companyFiltersSchema.parse({city:'Bengaluru'}),offices);
+  assert.equal(inventory.companies.length,map.matched_companies);
+  assert.deepEqual(new Set(inventory.companies.map(c=>c.company_slug)),new Set(rows.map(c=>c.slug)));
+  assert.equal(new Set(inventory.companies.map(c=>c.company_slug)).size,inventory.companies.length);
+  for(const slug of ['amagi','healthplix']){
+    assert.equal(inventory.companies.find(c=>c.company_slug===slug)?.status,'needs_review');
+    assert.ok(review.candidates.find(c=>c.company_slug===slug)?.reason);
+    assert.ok(!map.offices.some(c=>c.slug===slug));
+  }
+  const groww=offices.find(o=>o.company_slug==='groww')!;
+  assert.equal(groww.kind,'registered_office');assert.equal(groww.entity_name,'Groww Invest Tech Private Limited');
+  assert.equal(groww.precision,'campus');
+  const aerchain=offices.find(o=>o.company_slug==='aerchain')!;
+  assert.deepEqual([groww.longitude,groww.latitude],[aerchain.longitude,aerchain.latitude]);
 });

@@ -1,6 +1,6 @@
 # Directory expansion — work ledger
 
-Updated 27 November 2026. See D10 for the current implementation checkpoint. Earlier release descriptions are historical. **D10 focused drawing is deployed as `a384aa6`; D09 area statistics and D05 data/research remain included. See the final section for validation; earlier release details are historical.** Released: implementation `a3f1c0a` and cloud-refreshed jobs snapshot `aac0713` both received successful Vercel deployments. Earlier baseline `530d7ca` remains in Git history. Automated source updates `c7bc7f9` and `cd465c8` were preserved during rebase.
+Updated 1 December 2026. The latest live Directory/admission release is e30955b (recovery c040a93). K01 now adds a coverage explanation, Groww campus point and reconciled office inventory; deployment verification follows. The current continuation queue is `docs/completion-queue.md`; earlier sections and counts below are historical checkpoints, not current coverage.
 
 ## Current state
 
@@ -146,3 +146,9 @@ The23 total reviewed admissions now join1,911 historical archive records for1,93
 The audit tool uses this reviewed identity layer and reports both raw and reconciled composition probes. A schema-valid supplier entry still requires admission review. Next broader work remains the held cases, remaining new candidates, taxonomy and sourced precise-office research; no producer schedules were enabled. Local86 tests pass, including invariance of funding observations/totals and guarded identity corrections. Final production build/TypeScript passed. e30955b deployed successfully; independent live1280/390px checks verified new profiles, filters/counts, qualified HQs/unknown funding,89 unchanged office points and retained map state. All23 deployed logo hashes match the manifest. Full verification is recorded under J01–J07 in docs/ui-fix-checklist.md.
 
 The post-import bulk-composition probe also exposes further historical archive alias collisions beyond the initial16 reviewed cases: Eloelo Group/Eloelo, Emversity/Beyond Odds Technologies, Recove Ventures/Recove and Ultraviolette Automotive/Ultraviolette. The audit now surfaces shared-domain matches even when the incoming slug already exists or its old website is missing. These are held for broader entity/funding-event review; they do not affect the13 new admissions or permit deleting/merging legacy records. “Company records” remains a record count, not a claim of complete legal-entity deduplication.
+
+## K01 — office coverage continuation, 1 December 2026
+
+Three cases reviewed: Groww registered office accepted at Vaishnavi Tech Park commercial campus; Amagi held without an exact building/campus match; HealthPlix held because the only matched polygon is residential landuse. Evidence/reasons are in the accepted/review datasets. Inventory reconciled to655 Bengaluru records:90 accepted,50 need review,515 awaiting research; all prior89 accepted/48 review/641 inventory rows remain identical. Original archive/funding/jobs snapshots untouched.
+
+Map count badge now explains numbered clusters and precise-office coverage via hover/focus/tap and links to Fit offices and Directory, without a permanent information strip. Explicit absolute camera padding fixes Fit after inspector selection/resizing. Sources dates derive from current datasets.87 tests and production build/TypeScript pass; browser/deployment verification tracked in queue/checklist. Broader directory admission, exact office and identity/logo review remain pending.
