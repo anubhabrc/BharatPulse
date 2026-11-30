@@ -2471,3 +2471,7 @@ body:has(.startup-atlas[data-drawing-active="true"]) :is(.site-header,.ecosystem
 .atlas-v2 .maplibregl-ctrl-attrib[open]:is(:hover,:focus-within) .maplibregl-ctrl-attrib-inner{display:block}
 .atlas-status{height:34px}
 @media(max-width:440px){.atlas-status{line-height:13px}}
+/* Override MapLibre compact-state sizing regardless of stylesheet load order. */
+.atlas-v2 .maplibregl-ctrl.maplibregl-ctrl-attrib{position:static;box-sizing:border-box;min-height:24px;height:24px;width:24px;padding:0;border:0;border-radius:0;background:transparent}
+.atlas-v2 .maplibregl-ctrl-bottom-right{height:34px;box-sizing:border-box}
+@media(max-width:760px){.atlas-v2 .maplibregl-ctrl.maplibregl-ctrl-attrib{width:22px}}

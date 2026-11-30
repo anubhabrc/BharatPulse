@@ -143,3 +143,5 @@ D10 implementation `f40016f` received a [successful Vercel deployment](https://v
 - 30 November 2026 R54 F01–F08 implementation checkpoint: Select area/Map labels, uniform wordmark, count-only centred footer, fixed measured distance ruler, hover/focus credits, shared map-control feedback and centred ticker glyph. All79 tests, TypeScript and production webpack build passed. Browser/deployment checks pending.
 
 - 30 November 2026 R54 F01–F08 final local validation: all79 tests and TypeScript/production webpack build passed.1280/390px browser confirms aligned34px footer controls, a fixed66px scale with58px ground-distance ruler and changing1.4km/688m labels, hover/keyboard/tap credits, renamed Map/Select area, uniform wordmark and centred ticker glyph. Credits retain navigable licence/source links and Escape/outside dismissal; selection/cancel works. No horizontal overflow. Final deployment check pending; datasets and schedules untouched.
+
+- R54 follow-up live resize correction: explicit attribution compact-state sizing overrides provider CSS load order;34px right-hand row remains stable after appearance and viewport transitions. Final release check follows.
