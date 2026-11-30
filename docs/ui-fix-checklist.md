@@ -93,3 +93,7 @@ H01–H04 released: `0655f3e` (includes81942b5), successful Vercel deployment ht
 Palette-only rollback; no data or behavioural files changed.
 
 Palette rollback verified:2d6808b successfully deployed at https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/2caLzZLqd3cd3dmmVthNBvtoJhzi. Production build/TypeScript passed. Live colours match pre-beige mint/blue/peach/violet controls; count remains bold, ViewEye remains, and Aerchain/shared-office names still render correctly. Functional H02–H04 repairs and mobile layout/scroll remain. No behavioural/data files changed by rollback.
+
+## Supplied data intake — follow-on task
+
+UI palette rollback remains complete. Data intake work and its per-task recovery checklist are tracked separately in `docs/data-intake-status.md` (I01–I07 complete; actual-data audit, source protection and coverage checks passed). No new UI or production data changes are part of the intake review.
