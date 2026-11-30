@@ -32,3 +32,18 @@ Final browser QA (production build, 1280×720/800 and 390×844): rendered Street
 Final polish: suppress cluster hover cards behind fanned-out bubbles, align Directory/VCs headers with other pages, and close temporary dialogs on route departure. All79 tests, TypeScript and final webpack production build pass. Checkpoints pushed: `5f13eba`, `f7ec73f`, `2095497`; Vercel reports success for `2095497`. Final polish deployment verification remains pending. Data snapshots, actual office coordinates, refresh schedules and pending research are unchanged. Click sounds remain skipped.
 
 Release verified: final implementation `704babc`, Vercel success https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/2DSuA1gSLTpPERoDWR8EZMgtPHoo. Live https://bharatpulse-kappa.vercel.app/ independently browser-checked at1280/390px: actual basemap, brand/navigation, popup, appearance switching, closed credits and single scale, no overflow, direct HTTPS publisher/new-tab links, and unchanged canvas UUID/ready/camera across Newsroom→Explore with no boot screen. Items0–16 complete for this UI pass;17 explicitly skipped. Directory/VC content remains future work, Jobs remains the existing limited pilot, and broader research remains pending. Screenshots saved in the30 November chat outputs. Owned QA server3001 is stopped at teardown; no other server is stopped.
+
+## Follow-up UI polish — 30 November 2026
+
+Clean baseline `8ab0d62`; fetched origin/main unchanged. Same data/research boundaries apply.
+
+- [x] F01 Rename Draw area to Select area.
+- [x] F02 Keep only dynamic in-view and matching-record counts.
+- [x] F03 Fixed-width distance scale with truthful changing distance label; credits on hover with keyboard/touch fallback.
+- [x] F04 Align appearance left with selection control, counts centred and info/scale right on one footer baseline; responsive narrow layouts.
+- [x] F05 Match native fullscreen/zoom/compass hover/press styles to other map tools.
+- [x] F06 Rename Explore navigation to Map.
+- [x] F07 Give Bengaluru listed one consistent wordmark type style.
+- [x] F08 Centre pause/play glyph inside the ticker circle.
+
+Follow-up implementation checkpoint: F01–F08 implemented. TypeScript, all79 tests and webpack production build passed. Fixed ruler measures its58px line at map centre; no forced width is applied to a variable-length scale. Browser layout/hover verification and deployment remain pending. No data/evidence changes.

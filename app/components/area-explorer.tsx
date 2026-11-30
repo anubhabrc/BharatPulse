@@ -55,7 +55,7 @@ export default function AreaExplorer({resetToken,instance,filters,obscured,onOpe
   function clear(){cancel();setSelection(null);setSummary(null);callbacks.current.onSummary(null);}
   function viewport(){if(!instance)return;cancel();const b=instance.getBounds(),parsed=selectionSchema.safeParse(boxSelection([b.getWest(),b.getSouth()],[b.getEast(),b.getNorth()]));if(parsed.success)setSelection(parsed.data);else setError('Zoom in to select a smaller map area.');}
   return <>
-    <button className={`area-launch${selection?' is-active':''}`} aria-label={selection?'Area stats':'Draw area'} aria-haspopup={!selection?'dialog':undefined} aria-expanded={Boolean(mode)||open&&!obscured} onClick={()=>{if(!selection){begin('freehand');return;}callbacks.current.onOpen();setOpen(!open||obscured);}} disabled={!instance}>{selection?<Icon name="circle" size={16}/>:<AnimatedDraw/>}<span>{selection?'Area stats':'Draw area'}</span></button>
+    <button className={`area-launch${selection?' is-active':''}`} aria-label={selection?'Area stats':'Select area'} aria-haspopup={!selection?'dialog':undefined} aria-expanded={Boolean(mode)||open&&!obscured} onClick={()=>{if(!selection){begin('freehand');return;}callbacks.current.onOpen();setOpen(!open||obscured);}} disabled={!instance}>{selection?<Icon name="circle" size={16}/>:<AnimatedDraw/>}<span>{selection?'Area stats':'Select area'}</span></button>
     {mode&&instance&&<MapDrawing instance={instance} tool={mode} onTool={setMode} onCancel={cancel} onApply={apply}/>}
     {open&&!obscured&&!mode&&<section className="area-panel" aria-label="Selected area statistics">
       <div className="area-panel-heading"><h2>Explore an area</h2><button aria-label="Close area stats" onClick={()=>{cancel();setOpen(false);}}>×</button></div>

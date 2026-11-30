@@ -11,6 +11,7 @@ import {officeKindLabel,officeAccuracyLabel} from '@/domain/office-labels';
 import {sectorStyle} from '@/domain/map-presentation';
 import {formatUsd} from '@/domain/money';
 import {loadMapLibrary} from './map-resources';
+import {FixedDistanceScale,hoverMapCredits} from './map-controls';
 import {localBasemapRequest} from '@/domain/basemap';
 import {automaticBasemap,streetRoadColor} from '@/domain/map-palette';
 import {Icon,AnimatedEye} from './icons';
@@ -58,7 +59,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
   const selectedSlug=selectedCompany?.slug;
   const drawing=useRef(false);
   useEffect(()=>{
-    let disposed=false,instance:GLMap|undefined,observer:ResizeObserver|undefined,removeKeys:(()=>void)|undefined,removeClock:(()=>void)|undefined;
+    let disposed=false,instance:GLMap|undefined,observer:ResizeObserver|undefined,removeKeys:(()=>void)|undefined,removeClock:(()=>void)|undefined,removeCredits:(()=>void)|undefined;
     let clockStyle=automaticBasemap();styleRef.current=clockStyle;setBasemap(clockStyle);
     loadMapLibrary().then(gl=>{
       if(disposed||!container.current)return;
@@ -67,7 +68,8 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
       map.current=instance;instance.scrollZoom.setWheelZoomRate(1/450);instance.scrollZoom.setZoomRate(1/85);
       instance.addControl(new gl.NavigationControl({showCompass:true,visualizePitch:true}),'top-right');
       if(outer.current)instance.addControl(new gl.FullscreenControl({container:outer.current}),'top-right');
-      instance.addControl(new gl.ScaleControl({maxWidth:100,unit:'metric'}),'bottom-right');
+      instance.addControl(new FixedDistanceScale(),'bottom-right');
+      const credits=container.current.querySelector<HTMLDetailsElement>('.maplibregl-ctrl-attrib');if(credits)removeCredits=hoverMapCredits(credits);
       const canvas=instance.getCanvas();canvas.dataset.mapInstance=crypto.randomUUID();canvas.setAttribute('aria-label','Startup map. Arrow keys pan; plus and minus zoom. Press question mark for all controls.');canvas.setAttribute('aria-describedby','map-keyboard-help');
       const keys=(event:KeyboardEvent)=>{if(drawing.current)return;if(event.key==='Home'){event.preventDefault();startView(instance!,latest.current,true);}else if(event.key==='0'){event.preventDefault();instance!.easeTo({bearing:0,pitch:0,duration:duration(350)});}else if(event.key==='?'){event.preventDefault();setHelp(value=>!value);}};
       canvas.addEventListener('keydown',keys);removeKeys=()=>canvas.removeEventListener('keydown',keys);
@@ -143,7 +145,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
       const timer=setInterval(syncClock,60000);document.addEventListener('visibilitychange',syncClock);window.addEventListener('focus',syncClock);
       removeClock=()=>{clearInterval(timer);document.removeEventListener('visibilitychange',syncClock);window.removeEventListener('focus',syncClock);};
     }).catch(()=>{if(!disposed)setError('The interactive map could not start. Company profiles remain available in the directory.');});
-    return()=>{disposed=true;removeClock?.();removeKeys?.();observer?.disconnect();map.current=null;instance?.remove();};
+    return()=>{disposed=true;removeClock?.();removeCredits?.();removeKeys?.();observer?.disconnect();map.current=null;instance?.remove();};
   },[]);
   useEffect(()=>{
     const instance=map.current;if(!ready||!instance)return;
@@ -168,7 +170,6 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
   function areaView(name:string){dismiss();setArea(name);if(!map.current)return;const chosen=areas.find(a=>a.name===name);if(chosen)fitOffices(map.current,data.offices.filter(c=>c.office&&chosen.match.test(c.office.address)));else startView(map.current,data,true);}
   const officeMode=view.street&&data.offices.length>0;
   const availableAreas=areas.filter(a=>data.offices.some(c=>c.office&&a.match.test(c.office.address)));
-  const title=data.hubs.length===1?data.hubs[0].name:officeMode?'Bengaluru':'India';
   const spotlight=selectedCompany||hub||place.length>0;
   return <div ref={outer} className="startup-atlas atlas-v2" data-map-ready={loaded} data-map-zoom={view.zoom} data-office-view={officeMode} data-basemap={basemap}>
     <div ref={container} className="map-canvas"/>
@@ -184,7 +185,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     {basemap==='satellite'&&<div className="satellite-vintage"><Link href="/sources#satellite-imagery">2016 imagery · Not live</Link>{view.zoom>=SATELLITE_MAX_ZOOM-.1&&<button onClick={()=>{changeStyle('streets');map.current?.easeTo({zoom:15,duration:duration(400)});}}>Detail limit · Open Streets</button>}</div>}
     <AreaExplorer active={visible} resetToken={areaReset} instance={ready&&loaded?map.current:null} filters={filters} obscured={Boolean(spotlight)} onOpen={()=>{dismiss();setHelp(false);if(appearance.current)appearance.current.open=false;}} onDrawing={value=>{drawing.current=value;}} onSummary={onAreaSummary}/>
     <details ref={appearance} className="map-appearance"><summary aria-label="Map appearance"><AnimatedEye/><span>{STYLES[basemap].name}</span><Icon name="chevron" size={13}/></summary><div className="appearance-options" role="group" aria-label="Map appearance">{(Object.keys(STYLES) as Basemap[]).map(style=><button key={style} className={basemap===style?'is-active':''} aria-pressed={basemap===style} onClick={()=>{changeStyle(style);if(appearance.current)appearance.current.open=false;}}><i className={`style-swatch ${style}`} aria-hidden="true"/>{STYLES[style].name}{basemap===style&&<Icon name="check" size={14}/>}</button>)}</div></details>
-    <div className="atlas-status"><strong>{title}<span> / THE STARTUP FIELD GUIDE</span></strong><small>{data.offices.length} sourced offices · {view.offices} in view · {data.matched_companies.toLocaleString('en-IN')} records <Link href="/sources" aria-label="Coverage and sources">Sources</Link></small></div>
+    <div className="atlas-status" aria-label="Map coverage"><span>{view.offices} in view</span><span className="footer-count-divider" aria-hidden="true"> · </span><span>{data.matched_companies.toLocaleString('en-IN')} records</span></div>
     <div id="map-keyboard-help" className={help?'map-keyboard-panel':'sr-only'}><strong>Make yourself at home.</strong><p>Click the map to focus it, then use:</p><dl><div><dt><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></dt><dd>Pan</dd></div><div><dt><kbd>+</kbd><kbd>−</kbd></dt><dd>Zoom</dd></div><div><dt><kbd>Shift</kbd> + arrows</dt><dd>Rotate / tilt</dd></div><div><dt><kbd>Home</kbd></dt><dd>City view</dd></div><div><dt><kbd>0</kbd></dt><dd>North up, flat</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Close details</dd></div></dl>{help&&<button onClick={()=>{setHelp(false);map.current?.getCanvas().focus();}}>Explore the map</button>}</div>
   </div>;
 }
