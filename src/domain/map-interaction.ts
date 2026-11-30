@@ -1,0 +1,14 @@
+// A bounded viewing extent, not an administrative boundary or office evidence.
+// Approximate Bengaluru workspace [77.40,12.75,77.88,13.19], padded 1.25x.
+export const BENGALURU_VIEW_BOUNDS:[number,number,number,number]=[77.34,12.695,77.94,13.245];
+export const BENGALURU_MIN_ZOOM=10.2;
+export const OFFICE_CLUSTER_OPTIONS={cluster:true,clusterRadius:36,clusterMaxZoom:22,maxzoom:24} as const;
+export interface ScreenPoint{x:number;y:number}
+// Only screen positions are spread. Source GeoJSON and accepted coordinates stay intact.
+export function spreadCompanyBubbles(anchor:ScreenPoint,count:number,width:number,height:number):ScreenPoint[]{
+  if(!count)return [];
+  const radius=Math.max(50,Math.min(92,count*13));
+  const cx=Math.max(radius+48,Math.min(anchor.x,width-radius-48));
+  const cy=Math.max(radius+75,Math.min(anchor.y,height-radius-92));
+  return Array.from({length:count},(_,i)=>{const angle=-Math.PI/2+i*2*Math.PI/count;return {x:cx+Math.cos(angle)*radius,y:cy+Math.sin(angle)*radius};});
+}

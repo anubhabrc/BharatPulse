@@ -15,12 +15,14 @@ Recovery baseline: clean `3ff3945`, safely fast-forwarded through nine automated
 - [x] 10 Search-only sidebar header; filters at right of search open accessible popup with existing filters, office/all view and sort.
 - [x] 11 Remove public-offices/awaiting-locations footer line.
 - [x] 12 Footer headlines open publisher directly in a new tab.
-- [ ] 13 Inspect Bangalore Startup Map; improve direct zoom/cluster expansion so nearby offices separate promptly.
-- [ ] 14 Separate company bubbles; overlapping/shared-coordinate offices expand visually into a cluster without editing coordinates.
-- [ ] 15 Preserve mounted map, tiles and camera across internal page navigation.
-- [ ] 16 Bengaluru minimum zoom and padded navigation bounds (UI extent, not an official city boundary).
+- [x] 13 Inspect Bangalore Startup Map; improve direct zoom/cluster expansion so nearby offices separate promptly.
+- [x] 14 Separate company bubbles; overlapping/shared-coordinate offices expand visually into a cluster without editing coordinates.
+- [x] 15 Preserve mounted map, tiles and camera across internal page navigation.
+- [x] 16 Bengaluru minimum zoom and padded navigation bounds (UI extent, not an official city boundary).
 - [~] 17 Click sounds skipped at user's request (30 November).
 
 Checkpoint 1: shell/sidebar/ticker implementation complete; TypeScript passed. Browser QA and final build pending. Directory/VCs are explicit future destinations; Jobs uses only the existing two-board pilot. Required Next.js layout/client guides and existing ledgers read. Next: compact shell, sidebar and ticker, then map controls, clustering and persistence. Original data/refresh ownership preserved.
 
 Checkpoint 2: compact appearance dropdown, hover eye/pen-lasso icons, Bengaluru neighbourhood control and merged coverage banner implemented. Scale/attribution CSS reset to one bottom-right row with expandable legal credits. TypeScript passed; browser verification pending.
+
+Checkpoint 3: reference inspected in browser; small groups now fit their leaves directly, larger groups jump beyond expansion zoom. Shared/collision points stay clustered through max camera zoom and fan out into independent screen-space buttons. Original coordinates are untouched. Root-layout workspace remains mounted/hidden across internal navigation. Camera uses a padded 1.25x approximate Bengaluru viewing box (not an official boundary). All 79 tests and webpack production build/TypeScript passed. Initial desktop browser checks confirm rendered basemap, single canvas, popup filters and matching bootstrapped cohort. Found and correcting native attribution summary positioning/default-open behavior before final QA. Turbopack dev fails on sandbox FSEvent streams; production webpack build works.
