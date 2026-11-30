@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T08:05:02.232Z",
+  "updated_at": "2026-11-30T09:06:54.739Z",
   "stale_after_hours": 72,
   "sources": [
     {
@@ -13,9 +13,9 @@
       "listing_url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-11-29T08:05:02.232Z",
-      "last_success_at": "2026-11-29T08:05:02.232Z",
-      "job_count": 23,
+      "checked_at": "2026-11-30T09:06:54.739Z",
+      "last_success_at": "2026-11-30T09:06:54.739Z",
+      "job_count": 21,
       "error": null
     },
     {
@@ -28,8 +28,8 @@
       "listing_url": "https://api.smartrecruiters.com/v1/companies/PHONEPELIMITED/postings",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-11-29T08:05:02.232Z",
-      "last_success_at": "2026-11-29T08:05:02.232Z",
+      "checked_at": "2026-11-30T09:06:54.739Z",
+      "last_success_at": "2026-11-30T09:06:54.739Z",
       "job_count": 163,
       "error": null
     }
@@ -49,21 +49,6 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741226005",
       "published_at": "2026-10-08T13:10:53.000Z",
       "updated_at": "2026-10-09T08:59:36.000Z"
-    },
-    {
-      "id": "4757678005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Associate, Business Operations",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005",
-      "published_at": "2026-11-26T06:04:36.000Z",
-      "updated_at": "2026-11-26T06:04:36.000Z"
     },
     {
       "id": "4753866005",
@@ -152,21 +137,6 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746944005",
       "published_at": "2026-11-05T10:48:45.000Z",
       "updated_at": "2026-11-05T10:48:45.000Z"
-    },
-    {
-      "id": "4731054005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Frontend Engineer",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4731054005",
-      "published_at": "2026-09-22T06:24:09.000Z",
-      "updated_at": "2026-11-26T07:46:25.000Z"
     },
     {
       "id": "4740737005",
@@ -332,6 +302,21 @@
       "updated_at": "2026-10-28T09:16:57.000Z"
     },
     {
+      "id": "4757682005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Associate, New Initiatives Sales",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757682005",
+      "published_at": "2026-11-30T08:31:05.000Z",
+      "updated_at": "2026-11-30T08:31:05.000Z"
+    },
+    {
       "id": "4742859005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
@@ -343,22 +328,6 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4742859005",
       "published_at": "2026-10-14T02:42:41.000Z",
       "updated_at": "2026-10-14T02:42:41.000Z"
-    },
-    {
-      "id": "4754975005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Senior Manager, Banking Alliances",
-      "location": "Bengaluru; Mumbai",
-      "cities": [
-        "Bengaluru",
-        "Mumbai"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754975005",
-      "published_at": "2026-11-18T09:31:33.000Z",
-      "updated_at": "2026-11-18T09:31:33.000Z"
     },
     {
       "id": "4721391005",
