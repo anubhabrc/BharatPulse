@@ -67,3 +67,16 @@ G01–G03 implemented: shared footer action group uses the existing area launche
 G01–G03 validation: all79 tests and TypeScript/webpack production build passed. Production-mode browser1280×800,390×844 and360×800: pastel/coloured controls, explicit Bengaluru neighbourhoods prompt, adjacent appearance/selection buttons and no footer collisions/overflow, including Satellite at360px (17px gap before fixed info/scale row). Portal selection still opens full viewport; Circle drag/review/apply returned11 companies with matching area results. Clear/close/cancel restore controls, focus to Select area and body scrolling. Newsroom→Map retained exact canvas UUID with ready=true and one canvas. Deployment check pending.
 
 G01–G03 release verified: implementation `6e77094` successfully deployed at https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/6Hwy5NDMgjv7J1nEeNivCNJMtL2s. Independent live1280/390px checks confirm8px desktop adjacency, coloured native zoom/compass/fullscreen glyphs/fills, grouped action placement, exact Bengaluru neighbourhoods prompt, no overflow and mobile select/cancel.79 tests and production build/TypeScript passed. Screenshots `bengaluru-listed-colour-controls.png` and `bengaluru-listed-colour-controls-mobile.png` saved in current chat outputs. Data, coordinate evidence and schedules unchanged. Owned preview3001 stopped at teardown; live tab retained.
+
+## Beige controls and selection repair — 30 November 2026
+
+Clean baseline `655f21f`; fetched remote unchanged. Supplied screenshots are visual references only and stay outside the repository.
+
+- [x] H01 Unify controls and a prominent matching count badge in old-computer beige, with readable common typography.
+- [x] H02 Replace protruding purple search/neighbourhood/card focus outlines with contained warm focus cues.
+- [x] H03 Selecting a company must show its own named bubble, automatically separating same-coordinate office companions in screen space.
+- [x] H04 Natural occasional idle/hover double and triple eye blinks; respect reduced motion, hidden tabs and cleanup.
+
+H01–H04 implemented. Controls/count typography share an opaque warm beige surface; search/dropdown focus remains inside their complete frames. Selection temporarily removes the selected same-coordinate group from the normal cluster rendering and shows named screen-space bubbles at a connector to the original sourced point. Exact-coordinate grouping only; no nearby-point inference. Eye blinks use sparse randomized1–3 blink bursts,2–3 on hover, with hidden/reduced-motion cleanup. Validation pending.
+
+H01–H04 checkpoint:80 tests pass (new exact-office selection regression for Aerchain3/Ace Turtle2), TypeScript and production build pass. Desktop browser confirms uniform beige controls, bold13px count badge, contained inset warm search/dropdown focus, Aerchain/Kapiva/ShareChat and Ace Turtle/Innoviti named bubbles. Closing selection restores the normal cluster layer; original coordinates remain unchanged. Idle single blink and hover double blink observed. Small-screen inspector moved below the selected bubble, with responsive camera framing and directory selection returning the viewport to the map; final mobile verification pending.

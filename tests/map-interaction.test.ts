@@ -18,3 +18,21 @@ test('Bengaluru viewing bounds contain every accepted office; shared points stay
   assert.ok(OFFICE_CLUSTER_OPTIONS.clusterMaxZoom>19);
   assert.ok(OFFICE_CLUSTER_OPTIONS.clusterRadius>=32);
 });
+
+test('sidebar selection exposes Aerchain and Ace Turtle individually while preserving shared office evidence',async()=>{
+  const {selectedOfficeGroup}=await import('../src/domain/map-interaction');
+  const companies=offices.offices.map(office=>({slug:office.company_slug,office}));
+  const original=JSON.stringify(companies);
+  for(const [slug,count] of [['aerchain',3],['ace-turtle',2]] as const){
+    const selected=companies.find(company=>company.slug===slug)!;
+    const group=selectedOfficeGroup(companies,selected);
+    assert.equal(group.length,count);assert.equal(group[0].slug,slug);
+    const ids=new Set(group.map(company=>company.slug));
+    assert.equal(companies.filter(company=>!ids.has(company.slug)).length+group.length,companies.length);
+    assert.ok(group.every(company=>company.office.longitude===selected.office.longitude&&company.office.latitude===selected.office.latitude));
+  }
+  assert.equal(JSON.stringify(companies),original);
+  assert.deepEqual(selectedOfficeGroup(companies,null),[]);
+  const first=companies[0],nearby={slug:'nearby-distinct-point',office:{...first.office,longitude:first.office.longitude+.0000001}};
+  assert.ok(!selectedOfficeGroup([...companies,nearby],first).some(company=>company.slug===nearby.slug));
+});
