@@ -12,13 +12,14 @@ import {compactUsd,displayDate} from '@/domain/presentation';
 import {formatUsd} from '@/domain/money';
 import {newsStoryHref} from '@/domain/news-navigation';
 
-interface Props {resetToken:number;instance:GLMap|null;filters:CompanyFilters;obscured:boolean;onOpen:()=>void;onDrawing:(drawing:boolean)=>void;onSummary:(summary:AreaSummary|null)=>void}
-export default function AreaExplorer({resetToken,instance,filters,obscured,onOpen,onDrawing,onSummary}:Props){
+interface Props {active?:boolean;resetToken:number;instance:GLMap|null;filters:CompanyFilters;obscured:boolean;onOpen:()=>void;onDrawing:(drawing:boolean)=>void;onSummary:(summary:AreaSummary|null)=>void}
+export default function AreaExplorer({resetToken,instance,filters,obscured,onOpen,onDrawing,onSummary,active=true}:Props){
   const [open,setOpen]=useState(false),[mode,setMode]=useState<DrawTool|null>(null);
   const [selection,setSelection]=useState<AreaSelection|null>(null),[summary,setSummary]=useState<AreaSummary|null>(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const selectionRef=useRef(selection);selectionRef.current=selection;
   const callbacks=useRef({onOpen,onDrawing,onSummary});callbacks.current={onOpen,onDrawing,onSummary};
   const filterKey=JSON.stringify(filters);
+  useEffect(()=>{if(!active){setMode(null);setOpen(false);}},[active]);
   function paint(shape:AreaSelection|null,map=instance){
     (map?.getSource('area-selection') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:shape?[{type:'Feature',geometry:selectionPolygon(shape),properties:{}}]:[]});
   }

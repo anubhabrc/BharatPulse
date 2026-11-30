@@ -9,7 +9,7 @@ const HomeDataContext=createContext<Dispatch<SetStateAction<ExplorerProps>>|null
 export default function HomeWorkspace({initialData,children}:{initialData:ExplorerProps;children:ReactNode}){
   const pathname=usePathname(),[data,setData]=useState(initialData),[visited,setVisited]=useState(pathname==='/');
   useEffect(()=>{if(pathname==='/')setVisited(true);},[pathname]);
-  return <HomeDataContext.Provider value={setData}>{(visited||pathname==='/')&&<div className="home-workspace" hidden={pathname!=='/'} inert={pathname!=='/'}><div className="app-shell"><link rel="preload" href="/api/basemap/styles/liberty" as="fetch" crossOrigin="anonymous"/><SiteHeader/><CompanyExplorer {...data}/></div></div>}{children}</HomeDataContext.Provider>;
+  return <HomeDataContext.Provider value={setData}>{(visited||pathname==='/')&&<div className="home-workspace" hidden={pathname!=='/'} inert={pathname!=='/'}><div className="app-shell"><link rel="preload" href="/api/basemap/styles/liberty" as="fetch" crossOrigin="anonymous"/><SiteHeader/><CompanyExplorer {...data} active={pathname==='/'}/></div></div>}{children}</HomeDataContext.Provider>;
 }
 export function SyncHomeData({data}:{data:ExplorerProps}){
   const update=useContext(HomeDataContext);

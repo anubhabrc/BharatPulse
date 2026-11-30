@@ -16,7 +16,7 @@ import {Icon} from './icons';
 import type {AreaSummary} from '@/domain/area-summary';
 
 export interface ExplorerProps {companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[]};mapData:StartupMapPayload|null;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
-export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error}:ExplorerProps) {
+export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,active=true}:ExplorerProps & {active?:boolean}) {
   const filterDialog=useRef<HTMLDialogElement>(null);
   const router=useRouter(),[pending,startTransition]=useTransition();
   const [selected,setSelected]=useState<MapCompany|null>(null);
@@ -29,6 +29,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
   const visibleCompanies=areaSlugs?officeRows.filter(c=>areaSlugs.has(c.slug)):locatedOnly&&mapData?officeRows:companies,visibleTotal=areaSummary?areaSummary.companies.length:locatedOnly&&mapData?officeRows.length:total;
   const list=useRef<HTMLDivElement>(null),form=useRef<HTMLFormElement>(null);
   const filterKey=JSON.stringify(filters);
+  useEffect(()=>{if(!active)filterDialog.current?.close();},[active]);
   useEffect(()=>{setSelected(null);setAreaSummary(null);if(filters.q||filters.tag)setLocatedOnly(false);if(list.current)list.current.scrollTop=0;},[filterKey]);
   const params=(patch:Partial<CompanyFilters>)=>{const query=new URLSearchParams();for(const [key,value] of Object.entries({...filters,...patch}))if(value!==''||key==='city')query.set(key,String(value));return `/?${query}`;};
   function search(form:HTMLFormElement,name?:string){const query=new URLSearchParams();for(const [key,value] of new FormData(form))if(String(value).trim()||key==='city')query.set(key,String(value).trim());if(name!==undefined){if(name)query.set('q',name);else query.delete('q');}startTransition(()=>router.push(`/?${query}`,{scroll:false}));}
@@ -74,7 +75,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
         {!areaSummary&&!locatedOnly&&total>0&&<nav className="directory-pagination" aria-label="Company pages"><span>{Math.min(filters.offset+1,total)}–{Math.min(filters.offset+filters.limit,total)} of {total.toLocaleString('en-IN')}</span><div>{filters.offset>0&&<Link href={params({offset:Math.max(0,filters.offset-filters.limit)})} scroll={false}>Previous</Link>}{filters.offset+filters.limit<total&&<Link href={params({offset:filters.offset+filters.limit})} scroll={false}>Next</Link>}</div></nav>}
       </div>
     </section>
-    <section className="atlas-panel" aria-label="Bengaluru startup map">{mapData?<StartupMap areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>setSelected(mapData.offices.find(c=>c.slug===company.slug)??company)} onCloseCompany={()=>setSelected(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
+    <section className="atlas-panel" aria-label="Bengaluru startup map">{mapData?<StartupMap visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>setSelected(mapData.offices.find(c=>c.slug===company.slug)??company)} onCloseCompany={()=>setSelected(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
   </main>
   <NewsTicker items={headlines}/>
   </>;
