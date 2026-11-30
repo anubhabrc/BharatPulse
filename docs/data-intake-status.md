@@ -1,5 +1,9 @@
 # Supplied directory and logo intake
 
+## Implementation follow-on — 1 December2026
+
+The initial intake results below are dated audit baselines. The user subsequently authorized the Directory/logo release and first reviewed batch. Current implementation:23 reviewed local brand assets, standalone Directory,13 newly accepted companies (23 total reviewed admissions), ten identity corrections and explicit holds. See `docs/directory-status.md`, the J01–J07 checklist and the new batch/identity review JSON ledgers. Historical funding snapshots and89 office points remain unchanged; no bulk315 import.
+
 ## Latest revision — 1 December 2026
 
 The updated producer `output/final/` folder and `assets/logos/` replace the earlier supplied copies as the intake source. The Downloads ready-file copy matches the updated final ready file. Every entity, ready entry, supplied CSV and indexed logo was rechecked; previous results remain a dated baseline, not the current result. No production company/office/profile/job/funding/news data or displayed logos changed.

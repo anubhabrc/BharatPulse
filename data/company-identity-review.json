@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-01",
+  "records": [
+    {
+      "incoming_slug": "allo-health",
+      "canonical_slug": "allo-health",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://allohealth.care",
+      "canonical_website_url": "https://www.allohealth.com/",
+      "alias_names": [],
+      "evidence_url": "https://allohealth.care",
+      "observed_destination": "https://www.allohealth.com/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "armatrix",
+      "canonical_slug": "armatrix",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://armatrix.in",
+      "canonical_website_url": "https://armatrix.com/",
+      "alias_names": [],
+      "evidence_url": "https://armatrix.in",
+      "observed_destination": "https://armatrix.com/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "ati-motors",
+      "canonical_slug": "ati-motors",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://atimotors.com",
+      "canonical_website_url": "https://www.atirobotics.ai/",
+      "alias_names": [],
+      "evidence_url": "https://atimotors.com",
+      "observed_destination": "https://www.atirobotics.ai/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "bidso",
+      "canonical_slug": "bidso",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://new.bidso.com",
+      "canonical_website_url": "https://www.bidso.com/",
+      "alias_names": [],
+      "evidence_url": "https://new.bidso.com",
+      "observed_destination": "https://www.bidso.com/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "cloudphysician",
+      "canonical_slug": "cloudphysician",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://cloudphysician.net",
+      "canonical_website_url": "https://cloudphysician.ai/",
+      "alias_names": [],
+      "evidence_url": "https://cloudphysician.net",
+      "observed_destination": "https://www.cloudphysician.ai/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "convin-ai",
+      "canonical_slug": "convin",
+      "status": "accepted",
+      "proof": "same_domain",
+      "previous_website_url": "https://convin.ai",
+      "canonical_website_url": "https://convin.ai/",
+      "alias_names": [
+        "Convin.ai"
+      ],
+      "evidence_url": "https://convin.ai",
+      "observed_destination": "https://convin.ai/",
+      "checked_on": "2026-12-01",
+      "note": "Existing identity retained; exact-domain match confirms the supplied alternate slug is an alias, not a new company."
+    },
+    {
+      "incoming_slug": "healthifyme",
+      "canonical_slug": "healthify",
+      "status": "accepted",
+      "proof": "same_domain",
+      "previous_website_url": "https://healthifyme.com",
+      "canonical_website_url": "https://www.healthifyme.com:443/in/",
+      "alias_names": [
+        "HealthifyMe"
+      ],
+      "evidence_url": "https://healthifyme.com",
+      "observed_destination": "https://www.healthifyme.com:443/in/",
+      "checked_on": "2026-12-01",
+      "note": "Existing identity retained; exact-domain match confirms the supplied alternate slug is an alias, not a new company."
+    },
+    {
+      "incoming_slug": "social-hardware",
+      "canonical_slug": "social-hardware",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://socialhardware.in",
+      "canonical_website_url": "https://www.integrarobotics.in/",
+      "alias_names": [],
+      "evidence_url": "https://socialhardware.in",
+      "observed_destination": "https://www.integrarobotics.in/",
+      "checked_on": "2026-12-01",
+      "note": "HTTPS redirect is confirmed, but the destination domain is already present on another historical identity (integra-robotics). Hold this correction for explicit entity/funding-history deduplication; do not merge or overwrite either record."
+    },
+    {
+      "incoming_slug": "krutrim",
+      "canonical_slug": "krutrim-ai",
+      "status": "accepted",
+      "proof": "same_domain",
+      "previous_website_url": "https://olakrutrim.com",
+      "canonical_website_url": "https://www.olakrutrim.com/",
+      "alias_names": [
+        "Krutrim"
+      ],
+      "evidence_url": "https://olakrutrim.com",
+      "observed_destination": "https://www.olakrutrim.com/",
+      "checked_on": "2026-12-01",
+      "note": "Existing identity retained; exact-domain match confirms the supplied alternate slug is an alias, not a new company."
+    },
+    {
+      "incoming_slug": "palette-brands",
+      "canonical_slug": "palette-brands",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://palettebrands.in",
+      "canonical_website_url": null,
+      "alias_names": [],
+      "evidence_url": "https://palettebrands.in",
+      "observed_destination": "https://palettebrands.in/",
+      "checked_on": "2026-12-01",
+      "note": "The historical endpoint did not establish a successful redirect bridge (DNS/TLS/HTTP failure). Keep the proposed domain change on hold; no identity overwrite."
+    },
+    {
+      "incoming_slug": "peeko",
+      "canonical_slug": "peeko",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://peeko.shop",
+      "canonical_website_url": null,
+      "alias_names": [],
+      "evidence_url": "https://peeko.shop",
+      "observed_destination": "https://peeko.shop/",
+      "checked_on": "2026-12-01",
+      "note": "The historical endpoint did not establish a successful redirect bridge (DNS/TLS/HTTP failure). Keep the proposed domain change on hold; no identity overwrite."
+    },
+    {
+      "incoming_slug": "playblue",
+      "canonical_slug": "playblue",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://playblue.in",
+      "canonical_website_url": null,
+      "alias_names": [],
+      "evidence_url": "https://playblue.in",
+      "observed_destination": "https://playblue.in/",
+      "checked_on": "2026-12-01",
+      "note": "The historical endpoint did not establish a successful redirect bridge (DNS/TLS/HTTP failure). Keep the proposed domain change on hold; no identity overwrite."
+    },
+    {
+      "incoming_slug": "redacto",
+      "canonical_slug": "redacto",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://redacto.io",
+      "canonical_website_url": null,
+      "alias_names": [],
+      "evidence_url": "https://redacto.io",
+      "observed_destination": "https://redacto.io/",
+      "checked_on": "2026-12-01",
+      "note": "The historical endpoint did not establish a successful redirect bridge (DNS/TLS/HTTP failure). Keep the proposed domain change on hold; no identity overwrite."
+    },
+    {
+      "incoming_slug": "sarvam-ai",
+      "canonical_slug": "sarvam",
+      "status": "accepted",
+      "proof": "same_domain",
+      "previous_website_url": "https://sarvam.ai",
+      "canonical_website_url": "https://www.sarvam.ai/",
+      "alias_names": [
+        "Sarvam AI"
+      ],
+      "evidence_url": "https://sarvam.ai",
+      "observed_destination": "https://www.sarvam.ai/",
+      "checked_on": "2026-12-01",
+      "note": "Existing identity retained; exact-domain match confirms the supplied alternate slug is an alias, not a new company."
+    },
+    {
+      "incoming_slug": "turno",
+      "canonical_slug": "turno",
+      "status": "accepted",
+      "proof": "redirect",
+      "previous_website_url": "https://turno.club",
+      "canonical_website_url": "https://www.turnoev.com/",
+      "alias_names": [],
+      "evidence_url": "https://turno.club",
+      "observed_destination": "https://www.turnoev.com/",
+      "checked_on": "2026-12-01",
+      "note": "Existing HTTPS domain and proposed domain both resolve successfully to the same company destination; retain the stable historical company ID."
+    },
+    {
+      "incoming_slug": "vahan",
+      "canonical_slug": "vahan",
+      "status": "needs_review",
+      "proof": "redirect",
+      "previous_website_url": "https://vahan.co",
+      "canonical_website_url": "https://www.vahan.ai:443/",
+      "alias_names": [],
+      "evidence_url": "https://vahan.co",
+      "observed_destination": "https://www.vahan.ai:443/",
+      "checked_on": "2026-12-01",
+      "note": "HTTPS redirect is confirmed, but the destination domain is already present on another historical identity (vahan-ai). Hold this correction for explicit entity/funding-history deduplication; do not merge or overwrite either record."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-26",
+  "checked_on": "2026-12-01",
   "companies": [
     {
       "slug": "razorpay",
@@ -598,6 +598,819 @@
         "basis": "curated_and_established",
         "reason": "Whatfix is an established product/platform business with source-supported Indian operations. Official privacy policy identifies Whatfix Private Limited in HSR Layout. Published customer cases demonstrate deployed enterprise products; founder names do not imply current executive roles.",
         "checked_on": "2026-11-26"
+      }
+    },
+    {
+      "slug": "amagi",
+      "brand_name": "Amagi",
+      "aliases": [],
+      "website_url": "https://www.amagi.com/",
+      "description": {
+        "text": "Builds cloud software for video playout, streaming distribution and advertising.",
+        "source_url": "https://www.amagi.com/about"
+      },
+      "sector": {
+        "text": "Cloud broadcast software",
+        "source_url": "https://www.amagi.com/about"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.amagi.com/contact",
+        "note": "The official contact page labels Bengaluru its global headquarters. This establishes a city footprint, not a new accepted office pin."
+      },
+      "headquarters": {
+        "city": "Bengaluru",
+        "country": "India",
+        "source_url": "https://www.amagi.com/contact"
+      },
+      "founders": [
+        {
+          "name": "Baskar Subramanian",
+          "source_url": "https://www.accel.com/companies/amagi"
+        },
+        {
+          "name": "KA Srinivasan",
+          "source_url": "https://www.accel.com/companies/amagi"
+        },
+        {
+          "name": "Srividhya Srinivasan",
+          "source_url": "https://www.accel.com/companies/amagi"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Accel portfolio",
+          "source_url": "https://www.accel.com/companies/amagi",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.accel.com/companies/amagi",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.amagi.com/newsroom/nbc-olympics-selects-amagi-to-provide-uhd-cloud-playout-for-tokyo-olympics-coverage-on-olympic-channel",
+          "note": "Company-published NBC Olympics deployment documents a commercial broadcast use beyond website liveness."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.amagi.com/contact",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "cleartax",
+      "brand_name": "Clear (ClearTax)",
+      "aliases": [
+        "ClearTax",
+        "Clear"
+      ],
+      "website_url": "https://cleartax.in/",
+      "description": {
+        "text": "Provides online tax-filing and business-compliance software under the Clear and ClearTax brands.",
+        "source_url": "https://cleartax.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://cleartax.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.ycombinator.com/companies/cleartax",
+        "note": "YC identifies the Clear/ClearTax business in Bengaluru; its official product site serves Indian tax filers. No building coordinate is inferred."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Archit Gupta",
+          "source_url": "https://www.ycombinator.com/companies/cleartax"
+        },
+        {
+          "name": "Srivatsan Chari",
+          "source_url": "https://www.ycombinator.com/companies/cleartax"
+        },
+        {
+          "name": "Ankit Solanki",
+          "source_url": "https://www.ycombinator.com/companies/cleartax"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "YC S14",
+          "source_url": "https://www.ycombinator.com/companies/cleartax",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.ycombinator.com/companies/cleartax",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://cleartax.in/",
+          "note": "Official product page reports millions of users of its Indian tax-filing service; this is a company claim, not audited performance."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "clevertap",
+      "brand_name": "CleverTap",
+      "aliases": [],
+      "website_url": "https://clevertap.com/",
+      "description": {
+        "text": "Builds customer analytics, personalization and campaign-management software for businesses.",
+        "source_url": "https://clevertap.com/about-us/"
+      },
+      "sector": {
+        "text": "Customer engagement software",
+        "source_url": "https://clevertap.com/about-us/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://clevertap.com/contact-us/",
+        "note": "The official contact page lists a Mumbai office. The supplied Bengaluru claim is not carried over without separate evidence."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Peak XV portfolio",
+          "source_url": "https://www.peakxv.com/companies/clevertap",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/companies/clevertap",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://clevertap.com/customers/",
+          "note": "Company-published customer accounts, including Picsart, document commercial product adoption; outcomes remain attributed customer/company claims."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://clevertap.com/contact-us/",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "groww",
+      "brand_name": "Groww",
+      "aliases": [],
+      "website_url": "https://groww.in/",
+      "description": {
+        "text": "Offers investing and trading tools for Indian stocks, mutual funds and related financial products.",
+        "source_url": "https://groww.in/about-us"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://groww.in/about-us"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://groww.in/about-us",
+        "note": "The official about page publishes a Bengaluru business address; this is city-level presence and not an accepted building point."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Lalit Keshre",
+          "source_url": "https://www.ycombinator.com/companies/groww"
+        },
+        {
+          "name": "Ishan Bansal",
+          "source_url": "https://www.ycombinator.com/companies/groww"
+        },
+        {
+          "name": "Harsh Jain",
+          "source_url": "https://www.ycombinator.com/companies/groww"
+        },
+        {
+          "name": "Neeraj Singh",
+          "source_url": "https://www.ycombinator.com/companies/groww"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "YC W18",
+          "source_url": "https://www.ycombinator.com/companies/groww",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.ycombinator.com/companies/groww",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://groww.in/about-us",
+          "note": "The company reports a substantial customer base on its official about page, corroborating an established operating product beyond accelerator membership."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "moengage",
+      "brand_name": "MoEngage",
+      "aliases": [],
+      "website_url": "https://www.moengage.com/",
+      "description": {
+        "text": "Provides customer data, analytics and cross-channel messaging tools for consumer-facing businesses.",
+        "source_url": "https://www.moengage.com/about-us/"
+      },
+      "sector": {
+        "text": "Customer engagement software",
+        "source_url": "https://www.moengage.com/about-us/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru",
+          "New Delhi"
+        ],
+        "source_url": "https://www.moengage.com/about-us/",
+        "note": "The company lists Bengaluru and New Delhi offices separately from its global locations. No global headquarters or exact office pin is inferred."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Ravi Dodda",
+          "source_url": "https://www.z47.com/portfolio/moengage"
+        },
+        {
+          "name": "Yashwant Kumar",
+          "source_url": "https://www.z47.com/portfolio/moengage"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Z47 portfolio",
+          "source_url": "https://www.z47.com/portfolio/moengage",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.z47.com/portfolio/moengage",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.z47.com/news/moengage-raises-100m-to-scale-ai-led-customer-engagement-globally",
+          "note": "The investor's dated November 2025 account describes established global customer engagement operations, beyond merely announcing a seed investment."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.moengage.com/about-us/",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "healthplix",
+      "brand_name": "HealthPlix",
+      "aliases": [],
+      "website_url": "https://www.healthplix.com/",
+      "description": {
+        "text": "Develops electronic medical record and clinic-management software for doctors and hospitals.",
+        "source_url": "https://www.healthplix.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.healthplix.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.healthplix.com/contact-us",
+        "note": "The official contact page identifies HealthPlix Technologies and its Bengaluru corporate office. The address does not establish a global HQ or building coordinate."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Sandeep Gudibanda",
+          "source_url": "https://kalaari.com/portfolio/healthplix"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Kalaari portfolio",
+          "source_url": "https://kalaari.com/portfolio/healthplix",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://kalaari.com/portfolio/healthplix",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthplix.com/",
+          "note": "The company reports adoption by thousands of doctors across multiple cities; this supports product establishment, not medical efficacy or audited customer counts."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthplix.com/contact-us",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "hevo-data",
+      "brand_name": "Hevo Data",
+      "aliases": [],
+      "website_url": "https://hevodata.com/",
+      "description": {
+        "text": "Builds data-ingestion and integration tools that move business data into analytical warehouses.",
+        "source_url": "https://hevodata.com/"
+      },
+      "sector": {
+        "text": "Data infrastructure software",
+        "source_url": "https://hevodata.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://hevodata.com/contact/",
+        "note": "The official contact page lists a Bangalore office alongside San Francisco. Office listings are not converted into a global HQ or precise map pin."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Sourabh Agarwal",
+          "source_url": "https://www.peakxv.com/companies/hevo-data"
+        },
+        {
+          "name": "Manish Jethani",
+          "source_url": "https://www.peakxv.com/companies/hevo-data"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Peak XV portfolio",
+          "source_url": "https://www.peakxv.com/companies/hevo-data",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/companies/hevo-data",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hevodata.com/",
+          "note": "The official site identifies deployed business customers including Postman and ThoughtSpot, supporting commercial adoption beyond funding membership."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hevodata.com/contact/",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "tracxn",
+      "brand_name": "Tracxn",
+      "aliases": [],
+      "website_url": "https://tracxn.com/",
+      "description": {
+        "text": "Provides private-company discovery, research and market-intelligence software for investors and businesses.",
+        "source_url": "https://tracxn.com/"
+      },
+      "sector": {
+        "text": "Private-market data software",
+        "source_url": "https://tracxn.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://tracxn.com/",
+        "note": "The official website footer identifies Tracxn Technologies Limited and a Bengaluru registered office. Registered location is kept separate from global headquarters."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Abhishek Goyal",
+          "source_url": "https://www.peakxv.com/companies/tracxn"
+        },
+        {
+          "name": "Neha Singh",
+          "source_url": "https://www.peakxv.com/companies/tracxn"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Peak XV portfolio",
+          "source_url": "https://www.peakxv.com/companies/tracxn",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/companies/tracxn",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tracxn.com/",
+          "note": "The official site reports over one thousand customers and names institutional users; these are attributed business-adoption claims, not verified coverage of its underlying dataset."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "rippling",
+      "brand_name": "Rippling",
+      "aliases": [],
+      "website_url": "https://www.rippling.com/",
+      "description": {
+        "text": "Builds software for employee management, payroll, IT administration and business spending.",
+        "source_url": "https://www.rippling.com/en-IN"
+      },
+      "sector": {
+        "text": "Workforce software",
+        "source_url": "https://www.rippling.com/en-IN"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.rippling.com/blog/rippling-expands-india-office",
+        "note": "A May 2025 company announcement describes a second Bengaluru office and local engineering, product and support teams; it separately identifies San Francisco headquarters."
+      },
+      "headquarters": {
+        "city": "San Francisco",
+        "country": "United States",
+        "source_url": "https://www.rippling.com/blog/rippling-expands-india-office"
+      },
+      "founders": [
+        {
+          "name": "Parker Conrad",
+          "source_url": "https://www.ycombinator.com/companies/rippling"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "YC W17",
+          "source_url": "https://www.ycombinator.com/companies/rippling",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.ycombinator.com/companies/rippling",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.rippling.com/en-IN",
+          "note": "The India product site publishes named customer deployments of workforce software; these provide company-published establishment evidence without importing job counts."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.rippling.com/blog/rippling-expands-india-office",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "licious",
+      "brand_name": "Licious",
+      "aliases": [],
+      "website_url": "https://www.licious.in/",
+      "description": {
+        "text": "Operates an online meat and seafood commerce platform under Delightful Gourmet Private Limited.",
+        "source_url": "https://www.licious.in/terms"
+      },
+      "sector": {
+        "text": "Food commerce",
+        "source_url": "https://www.licious.in/terms"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru",
+          "Mumbai",
+          "Chennai"
+        ],
+        "source_url": "https://www.licious.in/terms",
+        "note": "Published terms identify the operating company and delivery coverage including Bengaluru, Mumbai and Chennai. Service coverage is not an office location."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Abhay Hanjura",
+          "source_url": "https://www.3one4capital.com/portfolio-companies/licious"
+        },
+        {
+          "name": "Vivek Gupta",
+          "source_url": "https://www.3one4capital.com/portfolio-companies/licious"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "3one4 portfolio · historical",
+          "source_url": "https://www.3one4capital.com/portfolio-companies/licious",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.3one4capital.com/portfolio-companies/licious",
+          "note": "Investor profile identifies Licious and its established multi-city consumer commerce operations; investor exit is not company closure."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.licious.in/terms",
+          "note": "Company-published terms identify Delightful Gourmet and an operating meat-commerce service across named Indian cities; this is commercial footprint, not website liveness or office coordinates."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "instamojo",
+      "brand_name": "Instamojo",
+      "aliases": [],
+      "website_url": "https://www.instamojo.com/",
+      "description": {
+        "text": "Provides online storefront, payment and shipping tools for small businesses and independent sellers.",
+        "source_url": "https://www.instamojo.com/"
+      },
+      "sector": {
+        "text": "Commerce software",
+        "source_url": "https://www.instamojo.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.instamojo.com/company/contact/",
+        "note": "The official contact page publishes an India office in Bengaluru separately from a US address. Neither establishes an accepted map coordinate."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Sampad Swain",
+          "source_url": "https://blume.vc/instamojo"
+        },
+        {
+          "name": "Akash Gehani",
+          "source_url": "https://blume.vc/instamojo"
+        },
+        {
+          "name": "Aditya Sengupta",
+          "source_url": "https://blume.vc/instamojo"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Blume portfolio · historical",
+          "source_url": "https://blume.vc/instamojo",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://blume.vc/instamojo",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.instamojo.com/",
+          "note": "The official site presents named live seller/store deployments, supporting established commerce-software adoption. Investor exit status is not treated as operational closure."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.instamojo.com/company/contact/",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "exotel",
+      "brand_name": "Exotel",
+      "aliases": [],
+      "website_url": "https://exotel.com/",
+      "description": {
+        "text": "Builds business calling, contact-centre and customer-communication infrastructure.",
+        "source_url": "https://exotel.com/"
+      },
+      "sector": {
+        "text": "Business communications software",
+        "source_url": "https://exotel.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru",
+          "Gurugram",
+          "Mumbai"
+        ],
+        "source_url": "https://exotel.com/contact/",
+        "note": "The official contact page lists Bengaluru, Gurugram and Mumbai offices. These city observations do not create new precise office points."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Blume portfolio · historical",
+          "source_url": "https://blume.vc/commentaries/indian-enterprise-solutions-startups-begin-global-conquests",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://blume.vc/commentaries/indian-enterprise-solutions-startups-begin-global-conquests",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://exotel.com/contact/",
+          "note": "The official site identifies business deployments including Zerodha, Flipkart and HDFC Bank; the historical investor account independently identifies Exotel as a portfolio company."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "slug": "apna",
+      "brand_name": "Apna",
+      "aliases": [],
+      "website_url": "https://apna.co/",
+      "description": {
+        "text": "Operates a job-discovery and hiring platform connecting workers with employers in India.",
+        "source_url": "https://apna.co/"
+      },
+      "sector": {
+        "text": "Recruitment software",
+        "source_url": "https://apna.co/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://apna.co/privacy",
+        "note": "The official privacy notice identifies Apnatime Tech Private Limited and its Bengaluru corporate office; marketplace job locations are not used as company offices."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Nirmit Parikh",
+          "source_url": "https://www.peakxv.com/companies/apna"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [
+        {
+          "label": "Peak XV portfolio",
+          "source_url": "https://www.peakxv.com/companies/apna",
+          "observed_on": "2026-12-01"
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/companies/apna",
+          "note": "Company identity and historical investor/accelerator membership checked in this primary source."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://apna.co/",
+          "note": "The official site identifies enterprise customers and broad employer adoption, supporting an established hiring marketplace. Its advertised vacancies are not imported into the employer-jobs layer."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://apna.co/privacy",
+          "note": "Company-published India operating footprint, with office/service labels preserved; no new accepted coordinate."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+        "checked_on": "2026-12-01"
       }
     }
   ]

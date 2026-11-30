@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-01",
+  "batch_size": 20,
+  "accepted": 13,
+  "held": 7,
+  "new_offices": 0,
+  "records": [
+    {
+      "slug": "amagi",
+      "brand_name": "Amagi",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.amagi.com/about",
+        "https://www.accel.com/companies/amagi",
+        "https://www.amagi.com/contact",
+        "https://www.amagi.com/newsroom/nbc-olympics-selects-amagi-to-provide-uhd-cloud-playout-for-tokyo-olympics-coverage-on-olympic-channel"
+      ]
+    },
+    {
+      "slug": "cleartax",
+      "brand_name": "Clear (ClearTax)",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://cleartax.in/",
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    {
+      "slug": "clevertap",
+      "brand_name": "CleverTap",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://clevertap.com/about-us/",
+        "https://www.peakxv.com/companies/clevertap",
+        "https://clevertap.com/contact-us/",
+        "https://clevertap.com/customers/"
+      ]
+    },
+    {
+      "slug": "groww",
+      "brand_name": "Groww",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://groww.in/about-us",
+        "https://www.ycombinator.com/companies/groww"
+      ]
+    },
+    {
+      "slug": "moengage",
+      "brand_name": "MoEngage",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.moengage.com/about-us/",
+        "https://www.z47.com/portfolio/moengage",
+        "https://www.z47.com/news/moengage-raises-100m-to-scale-ai-led-customer-engagement-globally"
+      ]
+    },
+    {
+      "slug": "healthplix",
+      "brand_name": "HealthPlix",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.healthplix.com/",
+        "https://kalaari.com/portfolio/healthplix",
+        "https://www.healthplix.com/contact-us"
+      ]
+    },
+    {
+      "slug": "hevo-data",
+      "brand_name": "Hevo Data",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://hevodata.com/",
+        "https://www.peakxv.com/companies/hevo-data",
+        "https://hevodata.com/contact/"
+      ]
+    },
+    {
+      "slug": "tracxn",
+      "brand_name": "Tracxn",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://tracxn.com/",
+        "https://www.peakxv.com/companies/tracxn"
+      ]
+    },
+    {
+      "slug": "rippling",
+      "brand_name": "Rippling",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.rippling.com/en-IN",
+        "https://www.ycombinator.com/companies/rippling",
+        "https://www.rippling.com/blog/rippling-expands-india-office"
+      ]
+    },
+    {
+      "slug": "licious",
+      "brand_name": "Licious",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.licious.in/terms",
+        "https://www.3one4capital.com/portfolio-companies/licious"
+      ]
+    },
+    {
+      "slug": "instamojo",
+      "brand_name": "Instamojo",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://www.instamojo.com/",
+        "https://blume.vc/instamojo",
+        "https://www.instamojo.com/company/contact/"
+      ]
+    },
+    {
+      "slug": "exotel",
+      "brand_name": "Exotel",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://exotel.com/",
+        "https://blume.vc/commentaries/indian-enterprise-solutions-startups-begin-global-conquests",
+        "https://exotel.com/contact/"
+      ]
+    },
+    {
+      "slug": "apna",
+      "brand_name": "Apna",
+      "decision": "accepted",
+      "checked_on": "2026-12-01",
+      "reason": "Reviewed investor/accelerator identity plus specific commercial product/deployment evidence and sourced India operations. Customer-scale claims remain company-reported; missing funding, jobs and exact office coordinates remain unknown.",
+      "sources": [
+        "https://apna.co/",
+        "https://www.peakxv.com/companies/apna",
+        "https://apna.co/privacy"
+      ]
+    },
+    {
+      "slug": "chargebee",
+      "brand_name": "Chargebee",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Readable official company material and Peak XV establish the product, but current city-level India office evidence was not readable in the checked contact/careers pages. Retain for footprint verification; do not adopt the supplied Bengaluru HQ.",
+      "sources": [
+        "https://www.chargebee.com/company/",
+        "https://www.chargebee.com/company/contact/",
+        "https://www.chargebee.com/company/careers/",
+        "https://www.peakxv.com/companies/chargebee"
+      ]
+    },
+    {
+      "slug": "nobroker",
+      "brand_name": "NoBroker",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Elevation identifies the company and operations, but the official site timed out in this check. Keep its first-party operating/identity footprint check pending rather than using the investor footer as its office.",
+      "sources": [
+        "https://www.elevationcapital.com/portfolio/nobroker",
+        "https://www.nobroker.in/"
+      ]
+    },
+    {
+      "slug": "practo",
+      "brand_name": "Practo",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Peak XV identity is readable, but checked official about/contact routes returned403. First-party footprint and establishment refresh remain pending; no source-outage conclusion about company operations.",
+      "sources": [
+        "https://www.peakxv.com/companies/practo",
+        "https://www.practo.com/company/about",
+        "https://www.practo.com/company/contact"
+      ]
+    },
+    {
+      "slug": "khatabook",
+      "brand_name": "Khatabook",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "YC identifies a Bengaluru product business, but its founding-year/batch chronology differs and the official site had no readable content in this check. Retain for separate establishment and chronology review.",
+      "sources": [
+        "https://www.ycombinator.com/companies/khatabook",
+        "https://khatabook.com/"
+      ]
+    },
+    {
+      "slug": "cuemath",
+      "brand_name": "Cuemath",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Peak XV and the India product page establish a tutoring business. The checked legal route was unavailable and a customer testimonial about Bengaluru does not prove a company office. Review its operating entity/city before admission.",
+      "sources": [
+        "https://www.peakxv.com/companies/cuemath",
+        "https://www.cuemath.com/en-in/",
+        "https://www.cuemath.com/terms-and-conditions/"
+      ]
+    },
+    {
+      "slug": "ola",
+      "brand_name": "Ola",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Z47 describes Ola Group while official ride-hailing pages returned403. Resolve group versus ride-hailing operating-entity scope, keeping Ola Electric and Krutrim separate, before importing a company profile.",
+      "sources": [
+        "https://www.z47.com/portfolio/ola",
+        "https://www.olacabs.com/",
+        "https://www.olacabs.com/contact"
+      ]
+    },
+    {
+      "slug": "mu-sigma",
+      "brand_name": "Mu Sigma",
+      "decision": "needs_review",
+      "checked_on": "2026-12-01",
+      "reason": "Identity and a substantial analytics business are supported by primary material; product-led directory scope versus analytics/consulting services needs an explicit editorial decision before admission.",
+      "sources": [
+        "https://www.mu-sigma.com/",
+        "https://www.peakxv.com/companies/mu-sigma"
+      ]
+    }
+  ]
+}

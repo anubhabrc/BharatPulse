@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import {directoryEntrySchema,parseDirectoryEntries} from '../src/domain/directory-profile.ts';
 import {composeCatalog} from '../src/domain/catalog.ts';
+import {applyIdentityReviews} from '../src/domain/company-identity.ts';
 const args=Object.fromEntries(Array.from({length:Math.floor((process.argv.length-2)/2)},(_,i)=>[process.argv[2+i*2].replace(/^--/,''),process.argv[3+i*2]]));
 for(const key of ['bundle','ready','index','logos','output'])if(!args[key])throw new Error(`Missing --${key}`);
 const outputPath=path.resolve(args.output);
@@ -30,7 +31,9 @@ const readyCopyMatches=sha(bundledReadyBytes)===manifest.find(row=>row.file===pa
 manifest.push({file:'bundle/bharatpulse_ready_directory.json',bytes:bundledReadyBytes.length,sha256:sha(bundledReadyBytes)});
 const archive=JSON.parse(await readFile(path.join(repo,'data/bwm-archive.json')));
 const acceptedFile=JSON.parse(await readFile(path.join(repo,'data/company-directory.json')));
-const accepted=parseDirectoryEntries(acceptedFile.companies),catalog=composeCatalog(archive,accepted).companies;
+const identityFile=JSON.parse(await readFile(path.join(repo,'data/company-identity-review.json')));
+const reviewedArchive=applyIdentityReviews(archive,identityFile.records);
+const accepted=parseDirectoryEntries(acceptedFile.companies),catalog=composeCatalog(reviewedArchive,accepted).companies;
 const offices=JSON.parse(await readFile(path.join(repo,'data/bengaluru-offices.json'))).offices;
 const profiles=JSON.parse(await readFile(path.join(repo,'data/company-info.json'))).companies;
 const catalogBySlug=new Map(catalog.map(row=>[row.slug,row]));
@@ -39,8 +42,10 @@ const domainMap=new Map();for(const row of catalog){const host=domain(row.websit
 const all=poolNames.flatMap(pool=>pools[pool].map(row=>({...row,_pool:pool})));
 const startups=all.filter(row=>row._pool!=='vc_directory');
 function identity(row){const host=domain(site(row)),existing=catalogBySlug.get(row.slug),matches=domainMap.get(host)??[];
+ const alias=identityFile.records.find(review=>review.status==='accepted'&&review.incoming_slug===row.slug&&review.incoming_slug!==review.canonical_slug);
+ if(alias&&domain(alias.canonical_website_url)===host)return {kind:'reviewed_alias',matches:[alias.canonical_slug]};
  if(acceptedBySlug.has(row.slug))return {kind:domain(acceptedBySlug.get(row.slug).website_url)===host?'existing_reviewed_identity':'reviewed_slug_domain_conflict',matches:[row.slug]};
- if(existing){const old=domain(existing.website_url);return {kind:!old?'existing_slug_missing_current_domain':!host?'existing_slug_missing_incoming_domain':old===host?'existing_slug_same_domain':'existing_slug_domain_conflict',matches:[row.slug]};}
+ if(existing){if(matches.some(slug=>slug!==row.slug))return {kind:'existing_slug_shared_domain',matches:[...new Set([row.slug,...matches])]};const old=domain(existing.website_url);return {kind:!old?'existing_slug_missing_current_domain':!host?'existing_slug_missing_incoming_domain':old===host?'existing_slug_same_domain':'existing_slug_domain_conflict',matches:[row.slug]};}
  if(matches.length)return {kind:'different_slug_same_domain',matches};
  return {kind:'new_catalog_candidate',matches:[]};
 }
@@ -69,7 +74,7 @@ function rowsAudit(row){const flags=[],verification=row.verification??{},evidenc
  return {pool:row._pool,slug:row.slug,name:row.brand_name??row.name,identity:identity(row),flags,supplier_status:verification.status??null,source_issues:verification.issues??[]};
 }
 const records=all.map(row=>{const entry=rowsAudit(row);entry.incoming_domain=domain(site(row));entry.current_domains=entry.identity.matches.map(slug=>({slug,domain:domain(catalogBySlug.get(slug)?.website_url)}));entry.ready_format_available=ready.some(candidate=>candidate.slug===row.slug);
- entry.planned_action=row._pool==='vc_directory'?'vc_discovery_review':row._pool==='quarantine'?'quarantine':row._pool==='closed_or_acquired_archive'?'archive_status_review':row._pool==='flagged_for_review'?'hold_for_research':entry.identity.kind.includes('conflict')||entry.identity.kind==='different_slug_same_domain'?'resolve_identity':entry.identity.kind==='existing_reviewed_identity'?'preserve_reviewed_entry':entry.identity.kind==='new_catalog_candidate'?'new_admission_review':'enrichment_review';return entry;});
+ entry.planned_action=row._pool==='vc_directory'?'vc_discovery_review':row._pool==='quarantine'?'quarantine':row._pool==='closed_or_acquired_archive'?'archive_status_review':row._pool==='flagged_for_review'?'hold_for_research':entry.identity.kind.includes('conflict')||entry.identity.kind==='existing_slug_shared_domain'||entry.identity.kind==='different_slug_same_domain'?'resolve_identity':entry.identity.kind==='reviewed_alias'?'preserve_existing_identity':entry.identity.kind==='existing_reviewed_identity'?'preserve_reviewed_entry':entry.identity.kind==='new_catalog_candidate'?'new_admission_review':'enrichment_review';return entry;});
 const readyAudit=ready.map(row=>{const result=directoryEntrySchema.safeParse(row),flags=[];const group=records.find(item=>item.slug===row.slug&&item.pool==='active_directory');
  if(group)flags.push(...group.flags);
  if(row.evidence.filter(item=>item.kind==='establishment').every(item=>/^HTTP\s+\d+\s+live official site\.?$/i.test(item.note??''))&&row.evidence.some(item=>item.kind==='establishment'))flags.push('admission_policy_needs_establishment_beyond_live_website');
@@ -79,6 +84,9 @@ const readyAudit=ready.map(row=>{const result=directoryEntrySchema.safeParse(row
 });
 let schemaBatch;try{parseDirectoryEntries(ready);schemaBatch={valid:true};}catch(error){schemaBatch={valid:false,message:error.message};}
 let naiveComposition;try{composeCatalog(archive,[...accepted,...ready.filter(row=>!acceptedBySlug.has(row.slug))]);naiveComposition={succeeds:true};}catch(error){naiveComposition={succeeds:false,first_error:error.message};}
+// Probe identity reconciliation separately; none of these supplier entries is admitted by the audit.
+const canonicalReady=ready.map(row=>{const review=identityFile.records.find(review=>review.status==='accepted'&&review.incoming_slug===row.slug);return review?{...row,slug:review.canonical_slug}:row;});
+let reconciledComposition;try{composeCatalog(reviewedArchive,[...accepted,...canonicalReady.filter(row=>!acceptedBySlug.has(row.slug))]);reconciledComposition={succeeds:true};}catch(error){reconciledComposition={succeeds:false,first_error:error.message};}
 const coordinates=startups.flatMap(row=>(row.india_presence?.offices??[]).map(office=>({slug:row.slug,pool:row._pool,...office})));
 const precise=coordinates.filter(item=>Number.isFinite(item.lat)&&Number.isFinite(item.lng));
 const omittedRawPins=pools.active_directory.filter(row=>!(row.india_presence?.offices??[]).some(office=>Number.isFinite(office.lat)&&Number.isFinite(office.lng))&&Number.isFinite(row.location?.map_location_lead?.lat)&&Number.isFinite(row.location?.map_location_lead?.lng)).map(row=>({slug:row.slug,geo_mismatch_flagged:row.location.map_location_lead.geo_mismatch_flagged}));
@@ -112,13 +120,13 @@ const logoAudit=[];for(const row of logoRows){const flags=[],local=row.local_pat
 const sharedHashes=duplicateGroups(logoAudit,row=>row.sha256);
 for(const group of sharedHashes)for(const slug of group.members){const entry=logoAudit.find(row=>row.slug===slug);entry.flags.push('shared_logo_hash_brand_review');entry.file_state='review';}
 const versionComparison=[];if(args.workspace){for(const name of [...poolNames.map(pool=>pool+'.json'),'bharatpulse_ready_directory.json','logos_index.json']){const file=path.join(args.workspace,name);try{const newer=JSON.parse(await readFile(file));const older=name==='logos_index.json'?index:name==='bharatpulse_ready_directory.json'?readyFile:pools[name.replace('.json','')];const strip=value=>JSON.parse(JSON.stringify(value,(key,item)=>key==='logo'?undefined:item));versionComparison.push({file:name,identical:JSON.stringify(older)===JSON.stringify(newer),equal_excluding_embedded_logo:JSON.stringify(strip(older))===JSON.stringify(strip(newer))});}catch{versionComparison.push({file:name,workspace_copy_unavailable:true});}}}
-const result={audit_version:2,audited_at:new Date().toISOString(),scope:'Every supplied record and indexed local asset scanned; source claims and brand identity are not independently recertified.',input_files:manifest,provided_summary:suppliedSummary,workspace_version_comparison:versionComparison,
- current:{archive_companies:archive.companies.length,reviewed_entries:accepted.length,catalog_records:catalog.length,accepted_offices:offices.length,profile_enrichments:profiles.length,combined_profiles:new Set([...profiles.map(row=>row.slug),...accepted.map(row=>row.slug)]).size,archive_retrieved_at:archive.retrieved_at},
+const result={audit_version:3,audited_at:new Date().toISOString(),scope:'Every supplied record and indexed local asset scanned; source claims and brand identity are not independently recertified.',input_files:manifest,provided_summary:suppliedSummary,workspace_version_comparison:versionComparison,
+ current:{archive_companies:archive.companies.length,reviewed_entries:accepted.length,catalog_records:catalog.length,accepted_offices:offices.length,identity_reviews:count(identityFile.records.map(row=>row.status)),profile_enrichments:profiles.length,combined_profiles:new Set([...profiles.map(row=>row.slug),...accepted.map(row=>row.slug)]).size,archive_retrieved_at:archive.retrieved_at},
  counts:Object.fromEntries(poolNames.map(name=>[name,pools[name].length])),startups:startups.length,all_entities:all.length,
- structural:{duplicate_ready_copy_matches:readyCopyMatches,cross_pool_duplicate_slugs:duplicateGroups(all,row=>row.slug),active_domain_duplicates:duplicateGroups(pools.active_directory,row=>domain(site(row))),csv:csvAudit},
- ready:{count:ready.length,valid_records:readyAudit.filter(row=>row.schema_valid).length,batch_schema:schemaBatch,naive_composition:naiveComposition,identity_counts:count(readyAudit.map(row=>row.identity.kind)),policy_flags:count(readyAudit.flatMap(row=>row.flags)),records:readyAudit},
+ structural:{duplicate_ready_copy_matches:readyCopyMatches,current_catalog_domain_collisions:duplicateGroups(catalog,row=>domain(row.website_url)),cross_pool_duplicate_slugs:duplicateGroups(all,row=>row.slug),active_domain_duplicates:duplicateGroups(pools.active_directory,row=>domain(site(row))),csv:csvAudit},
+ ready:{count:ready.length,valid_records:readyAudit.filter(row=>row.schema_valid).length,batch_schema:schemaBatch,naive_composition:naiveComposition,reconciled_composition:reconciledComposition,identity_counts:count(readyAudit.map(row=>row.identity.kind)),policy_flags:count(readyAudit.flatMap(row=>row.flags)),records:readyAudit},
  pools:Object.fromEntries(poolNames.map(pool=>[pool,{identity_counts:count(records.filter(row=>row.pool===pool).map(row=>row.identity.kind)),flags:count(records.filter(row=>row.pool===pool).flatMap(row=>row.flags)),supplier_issues:count(records.filter(row=>row.pool===pool).flatMap(row=>row.source_issues))}])),records,
  coordinates:{all_office_rows:coordinates.length,with_coordinates:precise.length,active_with_coordinates:precise.filter(row=>row.pool==='active_directory').length,active_raw_pins_omitted_from_normalized_offices:omittedRawPins,by_pool_precision:count(coordinateAudit.map(row=>`${row.pool}:${row.precision}:${row.source}`)),exact_reuses:coordinateAudit.filter(row=>row.exact_existing_office_match).length,new_office_pins_approved:0,records:coordinateAudit},
  logos:{indexed_entities:logoRows.length,local_files:diskFiles.filter(file=>!file.startsWith('.')).length,bytes:logoAudit.reduce((sum,row)=>sum+(row.bytes??0),0),metadata_decoder:sharp?`sharp ${sharp.versions.sharp}`:null,index_states:count(logoRows.map(row=>row.status)),file_states:count(logoAudit.map(row=>row.file_state??'review')),flags:count(logoAudit.flatMap(row=>row.flags)),formats:count(logoAudit.filter(row=>row.detected_format).map(row=>row.detected_format)),sources:count(logoRows.filter(row=>row.local_path).map(row=>row.source)),duplicate_file_hashes:sharedHashes,unindexed_files:diskFiles.filter(name=>!name.startsWith('.')&&!indexed.has(name)),records:logoAudit}};
 await mkdir(path.dirname(args.output),{recursive:true});await writeFile(args.output,JSON.stringify(result,null,2)+'\n');
-console.log(JSON.stringify({output:args.output,entities:result.all_entities,ready_records:ready.length,schema_valid:result.ready.valid_records,batch_schema_valid:schemaBatch.valid,composition:naiveComposition,logo_files:result.logos.local_files,logo_states:result.logos.file_states,logo_flags:result.logos.flags},null,2));
+console.log(JSON.stringify({output:args.output,entities:result.all_entities,ready_records:ready.length,schema_valid:result.ready.valid_records,batch_schema_valid:schemaBatch.valid,raw_composition:naiveComposition,reconciled_composition:reconciledComposition,logo_files:result.logos.local_files,logo_states:result.logos.file_states,logo_flags:result.logos.flags},null,2));
