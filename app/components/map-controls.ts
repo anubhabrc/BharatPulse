@@ -35,11 +35,19 @@ export class FixedDistanceScale implements IControl {
   }
 }
 
-/** Preserve MapLibre's click behaviour for touch while adding hover and focus access. */
+/** Hover/focus on desktop; tapping the info button also opens the credits. */
 export function hoverMapCredits(credits:HTMLDetailsElement){
+  const summary=credits.querySelector('summary');
   const open=()=>{credits.open=true;credits.classList.add('maplibregl-compact-show');};
-  const close=()=>{if(credits.contains(document.activeElement)||credits.matches(':hover'))return;credits.open=false;credits.classList.remove('maplibregl-compact-show');};
+  const hide=()=>{credits.open=false;credits.classList.remove('maplibregl-compact-show');};
+  const close=()=>{if(!credits.contains(document.activeElement)&&!credits.matches(':hover'))hide();};
+  // MapLibre's native click toggle conflicts with focus/hover opening first.
+  const click=(event:Event)=>{event.preventDefault();event.stopImmediatePropagation();open();};
+  const outside=(event:Event)=>{if(event.target instanceof Node&&!credits.contains(event.target))hide();};
+  const blur=(event:FocusEvent)=>{if(event.relatedTarget instanceof Node&&credits.contains(event.relatedTarget))return;close();};
+  const keys=(event:KeyboardEvent)=>{if(event.key==='Escape'){event.preventDefault();event.stopPropagation();(summary as HTMLElement|null)?.focus();hide();}};
   credits.addEventListener('mouseenter',open);credits.addEventListener('mouseleave',close);
-  credits.addEventListener('focusin',open);credits.addEventListener('focusout',close);
-  return()=>{credits.removeEventListener('mouseenter',open);credits.removeEventListener('mouseleave',close);credits.removeEventListener('focusin',open);credits.removeEventListener('focusout',close);};
+  credits.addEventListener('focusin',open);credits.addEventListener('focusout',blur);credits.addEventListener('keydown',keys);
+  summary?.addEventListener('click',click,true);document.addEventListener('pointerdown',outside);
+  return()=>{credits.removeEventListener('mouseenter',open);credits.removeEventListener('mouseleave',close);credits.removeEventListener('focusin',open);credits.removeEventListener('focusout',blur);credits.removeEventListener('keydown',keys);summary?.removeEventListener('click',click,true);document.removeEventListener('pointerdown',outside);};
 }

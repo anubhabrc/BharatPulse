@@ -2467,3 +2467,7 @@ body:has(.startup-atlas[data-drawing-active="true"]) :is(.site-header,.ecosystem
 @media(max-width:440px){.atlas-status{flex-direction:column;gap:0;width:94px}.atlas-status .footer-count-divider{display:none}}
 @media(max-width:340px){.atlas-status{bottom:54px;flex-direction:row;width:auto;gap:3px}.atlas-status .footer-count-divider{display:inline}}
 @media(prefers-reduced-motion:reduce){.atlas-v2 .maplibregl-ctrl-group button{transition:none}}
+.map-appearance>summary{height:34px;line-height:18px;box-sizing:border-box}
+.atlas-v2 .maplibregl-ctrl-attrib[open]:is(:hover,:focus-within) .maplibregl-ctrl-attrib-inner{display:block}
+.atlas-status{height:34px}
+@media(max-width:440px){.atlas-status{line-height:13px}}
