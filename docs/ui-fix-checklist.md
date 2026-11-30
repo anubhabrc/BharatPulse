@@ -72,7 +72,7 @@ G01–G03 release verified: implementation `6e77094` successfully deployed at ht
 
 Clean baseline `655f21f`; fetched remote unchanged. Supplied screenshots are visual references only and stay outside the repository.
 
-- [x] H01 Unify controls and a prominent matching count badge in old-computer beige, with readable common typography.
+- [~] H01 Beige trial reverted at user request; prominent count typography retained.
 - [x] H02 Replace protruding purple search/neighbourhood/card focus outlines with contained warm focus cues.
 - [x] H03 Selecting a company must show its own named bubble, automatically separating same-coordinate office companions in screen space.
 - [x] H04 Natural occasional idle/hover double and triple eye blinks; respect reduced motion, hidden tabs and cleanup.
@@ -88,6 +88,8 @@ H01–H04 released: `0655f3e` (includes81942b5), successful Vercel deployment ht
 ## Palette rollback — requested after H01–H04
 
 - [x] Restore the pre-beige colourful control palette from655f21f. Keep named selection/shared-office repair, contained focus, prominent counts, mobile framing/scroll and randomized eye blinks.
-- [ ] Production build and live palette verification.
+- [x] Production build and live palette verification.
 
 Palette-only rollback; no data or behavioural files changed.
+
+Palette rollback verified:2d6808b successfully deployed at https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/2caLzZLqd3cd3dmmVthNBvtoJhzi. Production build/TypeScript passed. Live colours match pre-beige mint/blue/peach/violet controls; count remains bold, ViewEye remains, and Aerchain/shared-office names still render correctly. Functional H02–H04 repairs and mobile layout/scroll remain. No behavioural/data files changed by rollback.
