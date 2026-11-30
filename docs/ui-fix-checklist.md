@@ -53,3 +53,15 @@ Follow-up browser QA:1280×800 and390×844 production build. Fixed scale remains
 Live resize follow-up: provider CSS compact-state rules could add padding after a style/viewport transition. Increased specificity for attribution sizing and fixed the shared row height so load order cannot change it. Final live resize verification pending this correction.
 
 Follow-up release verified: `bec19f0` (includes `160bc49` and `3a3be08`) deployed successfully at https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8GoipwRS9HJCAtpAvCikVU51swJK. Live desktop1280×800/mobile390×844 checks confirm Map/Select area labels, uniform Bengaluru listed wordmark, count-only centred footer, fixed66px distance control/58px ruler, hover and keyboard-accessible attribution, centred ticker glyph and no overflow. After Streets/Night and viewport changes, all three footer groups remain34px high and attribution padding stays0. All79 tests and final TypeScript/webpack production build passed. Temporary preview3001 stopped; live tab left open. Data snapshots, coordinate evidence and scheduled updates were not edited. F01–F08 complete.
+
+## Footer grouping and colour trial — 30 November 2026
+
+- [x] G01 Place Select area immediately beside the appearance selector as one footer action group.
+- [x] G02 Add coordinated pastel fills and colourful icons across map controls, retaining contrast, hover/press and reduced motion.
+- [x] G03 Use the explicit correctly spelled “Bengaluru neighbourhoods” dropdown prompt.
+
+Clean baseline `f88998b`; fetched remote unchanged. Preserve snapshots and coordinate evidence.
+
+G01–G03 implemented: shared footer action group uses the existing area launcher via a client-side portal, preserving drawing/panel state. Pastel mint/blue/violet/peach fills and coloured SVG glyphs keep existing silhouettes, rotation and feedback. Dropdown explicitly reads Bengaluru neighbourhoods. TypeScript passed; production build and responsive/drawing checks pending.
+
+G01–G03 validation: all79 tests and TypeScript/webpack production build passed. Production-mode browser1280×800,390×844 and360×800: pastel/coloured controls, explicit Bengaluru neighbourhoods prompt, adjacent appearance/selection buttons and no footer collisions/overflow, including Satellite at360px (17px gap before fixed info/scale row). Portal selection still opens full viewport; Circle drag/review/apply returned11 companies with matching area results. Clear/close/cancel restore controls, focus to Select area and body scrolling. Newsroom→Map retained exact canvas UUID with ready=true and one canvas. Deployment check pending.

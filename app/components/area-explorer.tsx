@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import Link from 'next/link';
+import {createPortal} from 'react-dom';
 import type {Map as GLMap,GeoJSONSource} from 'maplibre-gl';
 import type {CompanyFilters} from '@/domain/archive-queries';
 import type {AreaSummary} from '@/domain/area-summary';
@@ -12,8 +13,8 @@ import {compactUsd,displayDate} from '@/domain/presentation';
 import {formatUsd} from '@/domain/money';
 import {newsStoryHref} from '@/domain/news-navigation';
 
-interface Props {active?:boolean;resetToken:number;instance:GLMap|null;filters:CompanyFilters;obscured:boolean;onOpen:()=>void;onDrawing:(drawing:boolean)=>void;onSummary:(summary:AreaSummary|null)=>void}
-export default function AreaExplorer({resetToken,instance,filters,obscured,onOpen,onDrawing,onSummary,active=true}:Props){
+interface Props {launcherTarget?:HTMLElement|null;active?:boolean;resetToken:number;instance:GLMap|null;filters:CompanyFilters;obscured:boolean;onOpen:()=>void;onDrawing:(drawing:boolean)=>void;onSummary:(summary:AreaSummary|null)=>void}
+export default function AreaExplorer({resetToken,instance,filters,obscured,onOpen,onDrawing,onSummary,active=true,launcherTarget=null}:Props){
   const [open,setOpen]=useState(false),[mode,setMode]=useState<DrawTool|null>(null);
   const [selection,setSelection]=useState<AreaSelection|null>(null),[summary,setSummary]=useState<AreaSummary|null>(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const selectionRef=useRef(selection);selectionRef.current=selection;
@@ -54,8 +55,9 @@ export default function AreaExplorer({resetToken,instance,filters,obscured,onOpe
   }
   function clear(){cancel();setSelection(null);setSummary(null);callbacks.current.onSummary(null);}
   function viewport(){if(!instance)return;cancel();const b=instance.getBounds(),parsed=selectionSchema.safeParse(boxSelection([b.getWest(),b.getSouth()],[b.getEast(),b.getNorth()]));if(parsed.success)setSelection(parsed.data);else setError('Zoom in to select a smaller map area.');}
+  const launcher=<button className={`area-launch${selection?' is-active':''}`} aria-label={selection?'Area stats':'Select area'} aria-haspopup={!selection?'dialog':undefined} aria-expanded={Boolean(mode)||open&&!obscured} onClick={()=>{if(!selection){begin('freehand');return;}callbacks.current.onOpen();setOpen(!open||obscured);}} disabled={!instance}>{selection?<Icon name="circle" size={16}/>:<AnimatedDraw/>}<span>{selection?'Area stats':'Select area'}</span></button>;
   return <>
-    <button className={`area-launch${selection?' is-active':''}`} aria-label={selection?'Area stats':'Select area'} aria-haspopup={!selection?'dialog':undefined} aria-expanded={Boolean(mode)||open&&!obscured} onClick={()=>{if(!selection){begin('freehand');return;}callbacks.current.onOpen();setOpen(!open||obscured);}} disabled={!instance}>{selection?<Icon name="circle" size={16}/>:<AnimatedDraw/>}<span>{selection?'Area stats':'Select area'}</span></button>
+    {launcherTarget?createPortal(launcher,launcherTarget):launcher}
     {mode&&instance&&<MapDrawing instance={instance} tool={mode} onTool={setMode} onCancel={cancel} onApply={apply}/>}
     {open&&!obscured&&!mode&&<section className="area-panel" aria-label="Selected area statistics">
       <div className="area-panel-heading"><h2>Explore an area</h2><button aria-label="Close area stats" onClick={()=>{cancel();setOpen(false);}}>×</button></div>
