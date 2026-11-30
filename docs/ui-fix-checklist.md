@@ -126,4 +126,6 @@ User requested completion in turns and queried the low visible pin count. The ac
 
 - [x] K01a Compact count disclosure explains numbered clusters, sourced office coverage and unmapped records; Fit offices and Directory shortcuts. Existing count wording/pastel palette retained.
 - [x] K01b Three office cases reviewed: Groww accepted at a sourced campus; Amagi/HealthPlix held with explicit reasons. Inventory refreshed641→655; prior records unchanged.
-- [ ] K01c Tests/build, desktop/mobile interaction and deployment verification; save recovery checkpoint.
+- [x] K01c Tests/build, desktop/mobile interaction and deployment verification; save recovery checkpoint.
+
+K01 released d716057: Vercel success https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8jMoU7e6HS3Mj8tP23UVqsxtN6iV.87 tests, final build/TypeScript, live1280/390px coverage and four named campus companions pass. Deployed map API90 offices/655 records; desktop Fit shows90. Original89 offices/48 holds/641 inventory rows identical, source snapshots unchanged. K02 office priorities and remaining work saved in docs/completion-queue.md.

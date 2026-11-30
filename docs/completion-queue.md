@@ -8,7 +8,7 @@ User requested completion in turns on 1 December 2026. Each turn saves source-li
 - [x] Explain coverage/clusters through a compact hover/focus/tap disclosure without restoring the removed permanent info strip.
 - [x] Review at most three office cases: Groww, Amagi, HealthPlix. Published address plus independently matched building/campus feature or explicit first-party map destination required.
 - [x] Refresh the dated office inventory to the current catalog/cohort, preserving prior reviews and source ownership.
-- [ ] Validate counts, original points/funding, clustering/selection, desktop/mobile and deployment; push and save the next handoff.
+- [x] Validate counts, original points/funding, clustering/selection, desktop/mobile and deployment; push and save the next handoff.
 
 ## Following turns
 
@@ -21,4 +21,8 @@ User requested completion in turns on 1 December 2026. Each turn saves source-li
 
 Base release: c040a93 (implementation e30955b).1,934 catalog records,23 reviewed admissions,105 profiles,655 Bengaluru records,89 accepted offices,23 reviewed static marks. These are dated counts, not constants. New outcomes follow below.
 
-K01 implementation: Groww accepted as a registered office for Groww Invest Tech Private Limited at the independently matched Vaishnavi Tech Park commercial campus (campus centre only). Amagi and HealthPlix remain needs_review: no exact Amagi feature; HealthPlix match is residential landuse, rejected.90 accepted offices;655 current Bengaluru inventory rows:90 accepted,50 needs_review,515 not_yet_researched. All89 prior accepted records and48 prior review cases preserved unchanged. Hover/focus/tap count explanation adds no permanent strip. Tests/build/browser/deployment pending.
+K01 implementation: Groww accepted as a registered office for Groww Invest Tech Private Limited at the independently matched Vaishnavi Tech Park commercial campus (campus centre only). Amagi and HealthPlix remain needs_review: no exact Amagi feature; HealthPlix match is residential landuse, rejected.90 accepted offices;655 current Bengaluru inventory rows:90 accepted,50 needs_review,515 not_yet_researched. All89 prior accepted records and48 prior review cases preserved unchanged. Hover/focus/tap count explanation adds no permanent strip. 87 tests, production webpack build and TypeScript passed. Live desktop/mobile coverage, selected shared-campus bubbles and deployed API checked.
+
+K01 released as d716057; Vercel success: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8jMoU7e6HS3Mj8tP23UVqsxtN6iV. Desktop Fit returns90 in view; mobile remains subject to the existing Bengaluru zoom/area lock, so in-view can be lower. Fit no longer accumulates inspector padding. Hover/focus/tap explanation closes on Escape/outside/route departure. One ready map canvas and camera retained across Directory navigation.
+
+Next turn K02: research **Exotel, MoEngage and Hevo Data** exact offices from their primary contact/legal pages, then independently resolve named building/campus features. Keep any unresolved cases in office-review.json. Update inventory and sources dates only for actual decisions, verify unchanged original coordinates/funding and map shared-point behavior, push and save the handoff. Other admission/logo/identity queues above remain open.
