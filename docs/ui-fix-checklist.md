@@ -99,3 +99,17 @@ Palette rollback verified:2d6808b successfully deployed at https://vercel.com/an
 UI palette rollback remains complete. Data intake work and its per-task recovery checklist are tracked separately in `docs/data-intake-status.md` (I01–I07 complete; actual-data audit, source protection and coverage checks passed). No new UI or production data changes are part of the intake review.
 
 - 1 December2026 supplied data revision: I11–I14 re-audit complete in `docs/data-intake-status.md`;315/315 schema pass, social-host mismatches resolved and logo hygiene improved. Updated audit/import plan preserves outstanding identity/admission/office/brand review. UI palette and production data remain unchanged.
+
+## Directory and reviewed-logo release — 1 December 2026
+
+- [x] J01 Review a bounded set of existing-company logo identities and retain source/check/hash provenance; static local files and fallbacks.
+- [x] J02 Share logos across map listings, selected-company details, standalone directory and profiles without changing accepted coordinates.
+- [x] J03 Replace the Directory placeholder with a responsive searchable/filterable/paginated catalog and clear historical/reviewed coverage.
+- [x] J04 Verify desktop/mobile, keyboard/filter/empty states, profile navigation and retained map canvas; tests/build and first checkpoint push.
+- [ ] J05 Resolve ready-subset identity conflicts/aliases with sources before any affected admission.
+- [ ] J06 Review first20 new candidate companies against primary establishment/India evidence; accept only supported records, retain decisions for holds.
+- [ ] J07 Recheck counts/funding/office boundaries, production deployment and final recovery handoff/checkpoint.
+
+J01–J03 implementation checkpoint:23 reviewed existing-company marks published as static256px PNGs with original asset/source hashes and explicit light/dark surfaces. smallcase's supplied illustration is excluded. Shared cards/inspector/profiles use image-error/unknown fallbacks; Directory includes names/founders/descriptions/source aliases, location/sector/coverage/funding filters and pagination. Next Form preserves root-layout map state during searches. TypeScript passed; tests/build/browser QA follow.
+
+J01–J04 local release checks:83 tests pass (three added for full-text/coverage/pagination and logo provenance/hash boundaries), TypeScript and production webpack build pass. Browser1280/390px verified founder search, reviewed and mapped coverage, empty state, reset/remounted form values, pagination25–48/89, profile navigation and loaded logos, no overflow/new console errors. Map stayed ready atzoom12.7 with one canvas across Directory filtering/navigation. Static23-logo set excludes the misleading smallcase illustration; other companies retain letter fallbacks. First checkpoint push follows; identity/admission work remains in progress.

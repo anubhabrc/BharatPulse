@@ -5,12 +5,13 @@ import Link from 'next/link';
 import StartupMap from './startup-map';
 import NewsTicker from './news-ticker';
 import CompanySearch from './company-search';
+import CompanyMark from './company-mark';
 import type {SearchCompany} from '@/domain/company-search';
 import type {CompanyFilters,CompanyRow} from '@/domain/archive-queries';
 import type {MapCompany,StartupMapPayload} from '@/domain/startup-map';
 import type {NewsItem} from '@/domain/news';
 import {mapCompanyRow} from '@/domain/map-directory';
-import {compactUsd,displayDate,companyInitials,companyColor} from '@/domain/presentation';
+import {compactUsd,displayDate} from '@/domain/presentation';
 import {formatUsd} from '@/domain/money';
 import {Icon} from './icons';
 import type {AreaSummary} from '@/domain/area-summary';
@@ -69,7 +70,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
         {error&&<div role="alert" className="inline-notice">{error}</div>}{mode==='demo'&&<div className="inline-notice">Synthetic test mode · fictional companies</div>}
         {visibleCompanies.map(company=><article key={company.slug} className={`directory-card${selected?.slug===company.slug?' is-selected':''}`}>
           <button className="company-card-select" type="button" aria-label={`Explore ${company.brand_name}`} aria-pressed={selected?.slug===company.slug} onClick={()=>explore(company)}>
-            <div className="company-card-top"><span className="company-monogram" style={{background:companyColor(company.brand_name)}}>{companyInitials(company.brand_name)}</span><div><h2>{company.brand_name}</h2><p>{company.sector??'Sector not reported'}</p></div><span className="card-locate"><Icon name="pin" size={17}/></span></div>
+            <div className="company-card-top"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h2>{company.brand_name}</h2><p>{company.sector??'Sector not reported'}</p></div><span className="card-locate"><Icon name="pin" size={17}/></span></div>
             {company.description&&<p className="directory-description">{company.description}</p>}
             {!!company.founders?.length&&<p className="directory-founders"><span>Founded by</span> {company.founders.slice(0,2).join(' · ')}{company.founders.length>2?` +${company.founders.length-2}`:''}</p>}
             {!!company.tags?.length&&<div className="company-tags">{company.tags.map(tag=><span key={tag}>{tag}</span>)}</div>}
