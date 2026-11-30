@@ -97,3 +97,5 @@ Palette rollback verified:2d6808b successfully deployed at https://vercel.com/an
 ## Supplied data intake — follow-on task
 
 UI palette rollback remains complete. Data intake work and its per-task recovery checklist are tracked separately in `docs/data-intake-status.md` (I01–I07 complete; actual-data audit, source protection and coverage checks passed). No new UI or production data changes are part of the intake review.
+
+- 1 December2026 supplied data revision: I11–I14 re-audit complete in `docs/data-intake-status.md`;315/315 schema pass, social-host mismatches resolved and logo hygiene improved. Updated audit/import plan preserves outstanding identity/admission/office/brand review. UI palette and production data remain unchanged.

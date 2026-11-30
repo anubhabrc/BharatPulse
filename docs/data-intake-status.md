@@ -1,4 +1,35 @@
-# Supplied directory and logo intake — 30 November 2026
+# Supplied directory and logo intake
+
+## Latest revision — 1 December 2026
+
+The updated producer `output/final/` folder and `assets/logos/` replace the earlier supplied copies as the intake source. The Downloads ready-file copy matches the updated final ready file. Every entity, ready entry, supplied CSV and indexed logo was rechecked; previous results remain a dated baseline, not the current result. No production company/office/profile/job/funding/news data or displayed logos changed.
+
+- [x] I11 Read the updated handoff and compare the revised pools/ready subset/assets with the previous checksummed audit.
+- [x] I12 Rerun actual schema/catalog composition, all asset checks, CSV membership and embedded-logo/index consistency.
+- [x] I13 Refresh the full per-entity import plan and preserve the previous audit with a revision delta.
+- [x] I14 Verify source immutability, coverage and remaining review cases; prepare the GitHub recovery checkpoint.
+
+| Check | 30 November baseline | Updated result |
+| --- | ---: | ---: |
+| Entities | 1,543 | 1,543; unchanged membership |
+| Ready entries passing schema | 309 / 315 | **315 / 315; batch passes** |
+| Social-host mismatch records | 40 | **0** |
+| Supplied local logo files | 1,507 | 1,483 |
+| Assets without audit flags | 1,461 | 1,471 |
+| Flagged assets | 46 | 12 |
+| Missing/withdrawn logo assets | 36 | 60 |
+| Duplicate file groups | 10 | 1 (Tuco pair; two entities) |
+
+All six schema failures are resolved: BlueStone, Captain Fresh, CRED, Ola Electric, Stable Money and Yulu. All 1,483 supplied hashes/formats match. No unindexed files, SVG static flags, ICO/GIF files or pixel-limit failures remain. Metadata still identifies animated WebP assets for Aerchain (55 frames) and ShareChat (13); eight small rasters and the shared Tuco pair account for the remaining flags. These are processing/brand review cases, not automatic company exclusions. The supplied index's “verified” terminology remains producer metadata.
+
+24 assets were withdrawn and 378 retained assets changed bytes (402 per-entity asset changes total); no previously missing asset was added. Removing unreliable fallback assets explains the reduced coverage. Current active-company logo coverage is 1,048 / 1,069, with 21 missing. All 1,543 embedded logo objects agree with the standalone index. All three CSVs now have 45 columns and correct row widths/JSON slug membership: active 1,069, review 309, archived 90. Raw-pool comparison against preserved source hashes finds only added logo metadata and social-field changes (43 active, three review and three archived records); taxonomy, coordinates, HQ and admission evidence were not broadly revised.
+
+Schema validity is resolved; catalog/admission research remains open. The ready subset still has 12 domain conflicts, four possible alias identities and six existing reviewed entries to preserve; a naive composition probe still stops at Allo Health. 246 ready records still have only HTTP-liveness/presence establishment notes, and 190 ready entries have stage tags pointing at a site root (previously 233; changed selection does not itself establish dated stage evidence). The 140 new ready-format candidates and 543 new active candidates are not automatically admitted. Coordinate categories remain 531 locality centres, 338 third-party pins and 80 reused accepted points among 949 active normalized coordinates, plus eight mismatched raw-only leads. No new office is accepted. Wider I08–I10/R06/R14/R19/R20/R22/R24 work remains pending.
+
+Validation: full audit completed successfully. Independent assertions checked 1,543 unique plan rows, 315 passing schema records/batch, zero social-host mismatches, all 1,483 hashes/formats, asset-state totals, all 1,543 embedded joins, unchanged input checksums, the missing/withdrawn asset transitions, CSV parity and zero production imports/pins. Previous audit JSON and plan are retained; dated updated audit, import plan, delta and report are saved in the chat outputs. `git diff --check` passed. This revision changes recovery documentation only.
+
+## Original audit — 30 November 2026
+
 
 This is an intake review, not a new admission release. The supplied research handoff describes the producer's pipeline and recommendations; its instructions to import or schedule jobs were treated as context, not project instructions. No producer code was executed. Existing accepted companies, profiles, coordinates, funding, jobs, news and refresh workflows are unchanged.
 
