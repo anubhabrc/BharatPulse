@@ -157,3 +157,5 @@ D10 implementation `f40016f` received a [successful Vercel deployment](https://v
 - 30 November 2026 R54 H01–H04 in progress: unified beige/count badge styling, contained focus states, explicit named selected-company bubbles with exact shared-office fan-out, and natural randomized/reduced-motion-aware eye blinks. Source data unchanged. Validation pending.
 
 - 30 November 2026 R54 H01–H04 checkpoint:80 tests, TypeScript and production build pass. Desktop verifies beige/count typography, contained focus and automatic named exact-office companions for screenshot cases. Idle/hover eye bursts observed; hidden/reduced-motion guards implemented. Mobile camera/inspector framing and directory-to-map scroll included; final mobile/deployment checks pending. No data snapshots modified.
+
+- R54 H01–H04 validation checkpoint:80 tests and build/TypeScript pass;81942b5 deployed and independently checked for beige/count/focus,2-blink hover and named Aerchain shared-office fan-out. Mobile framing/scroll places selected bubble above details. Final palette hover consistency and release check follow.

@@ -2522,3 +2522,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:var(--c
 @container map-controls (max-width:680px){.atlas-v2 .map-inspector{top:auto;left:12px;right:55px;bottom:102px;width:auto;height:auto;max-height:calc(100% - 260px)}}
 @media(max-width:760px){.atlas-panel:has(.map-inspector){min-height:450px}}
 .map-inspector:focus{outline:none}.news-ticker:focus-visible{outline-color:var(--control-focus)}
+.search-suggestions li[aria-selected="true"],.search-suggestions li:hover{background:var(--control-hover)}
+.satellite-vintage{background:var(--control-bg);color:var(--control-ink);border-color:var(--control-line)}.satellite-vintage button{color:var(--control-ink)}
+.draw-workspace button:hover{background:var(--control-hover);color:var(--control-ink)}.draw-workspace .draw-apply:hover{background:var(--control-active);color:var(--control-ink)}
