@@ -84,3 +84,10 @@ H01–H04 checkpoint:80 tests pass (new exact-office selection regression for Ae
 H01–H04 local/live validation:80 tests and production build/TypeScript pass. Live81942b5 confirms uniform beige controls and opaque bold13px count badge; search focus is a contained warm inset and dropdown native outline is removed. Live hover/focus produced a2-blink burst; local idle single blink also observed (triple bursts are configured probabilistically, not claimed captured). Aerchain is labelled separately with Kapiva/ShareChat; Ace Turtle with Innoviti. Mobile selection now scrolls to map, focuses details and places the named bubble14px above the inspector; no overflow/runtime errors. Completing small beige hover/archived-imagery surface consistency before final release.
 
 H01–H04 released: `0655f3e` (includes81942b5), successful Vercel deployment https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/C61Bh2w8Yfs5ftLjXnTVwpo3qkXy. Live1280/390px confirms the common beige surface, opaque bold count badge, contained warm focus, named Aerchain/Kapiva/ShareChat bubbles atzoom17 instead of the3 cluster; Ace Turtle/Innoviti also checked. On mobile, selected label ends at228px and inspector starts at242px, leaving14px separation; selecting from directory scrolls/focuses the map details. Eye idle/hover bursts observed; reduced-motion/hidden-tab guards implemented.80 tests and final production build/TypeScript passed. No source data, accepted coordinates or schedules changed. User screenshots were not copied/published. Owned QA3001 stopped; production tab retained. Final evidence: bengaluru-listed-beige-selected.png and bengaluru-listed-beige-mobile.png in current chat outputs.
+
+## Palette rollback — requested after H01–H04
+
+- [x] Restore the pre-beige colourful control palette from655f21f. Keep named selection/shared-office repair, contained focus, prominent counts, mobile framing/scroll and randomized eye blinks.
+- [ ] Production build and live palette verification.
+
+Palette-only rollback; no data or behavioural files changed.
