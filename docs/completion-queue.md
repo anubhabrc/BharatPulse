@@ -4,8 +4,8 @@
 
 - [x] Fetch/check clean6ff87f2; validate all G01–G24:240 unique companies,102 proposed,134 needs_review,four no_public_office. Preserve all active packets and incoming files.
 - [x] Independently check the102 proposed address/coordinate pairs;99 supported points prepared, three specific holds retained.206 accepted points locally; deployment check follows.
-- [ ] Build and exercise a resumable Google-rendered address scraper for remaining companies. Capture unverified addresses/sources only; no automatic coordinate acceptance or assignment changes.
-- [ ] Check original107-office/source preservation, tests/build, deployed map and updated remaining queue; push checkpoints and recovery.
+- [x] Build and exercise a resumable Google-rendered address scraper for remaining companies. Capture unverified addresses/sources only; no automatic coordinate acceptance or assignment changes.
+- [x] Check original107-office/source preservation, tests/build, deployed map and updated remaining queue; push implementation checkpoint. Final recovery recorded below.
 
 N01 in progress. Address pages and independent OSM features are being checked in bounded cached requests; no supplier label alone authorizes acceptance. The initial supplementary discovery queue contains446 companies, excluding the102 existing proposed points.
 
@@ -14,6 +14,10 @@ N01 implementation:99 accepted/three held, with complete per-field source checks
 Holds: Ethereal Exploration Guild duplicates already mapped EtherealX; Peeko needs the historical peeko.shop-to-peekonow.com identity bridge; Maasi needs431/A resolved separately from the cited431 map feature. Do not merge historical funding or guess the subdivision. All original Gemini files/53 assignments/23 Codex reservations stay intact. Inventory206 accepted/49 review/400 not yet researched; inventory status is a dated internal queue, not a claim that newer external returns were all imported.
 
 Google discovery implemented as a resumable rendered-browser adapter with staging-only output, source/query/date/hash, website-mismatch suppression, null coordinates, challenge/error stops and retryable incomplete captures. Initial live captures saved leads for3EV Industries and Aadyah Aerospace; Google can return an unrelated business panel, so every result remains unverified. Run bounded awaited batches; no detached browser worker or recurring job is claimed.109 tests, TypeScript and webpack build pass for the combined local change. Browser/deployment checks follow.
+
+N01 released83e4c77; Vercel success https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/97ozZnqtgHbMx5xGencpJb8kv4up. Live API206offices/655records, desktop coverage206sourced/203in-view after Fit, and390px Apna/AceTurtle/Innoviti separate shared-campus bubbles verified without overflow or runtime errors. Three offices may be outside a particular view because the existing minimum zoom/view lock remains; all206 are in the API and individually navigable. Varadanahalli/Fibroheal's new northern point was individually selected and visually checked. No original coordinate changed.109 tests and final production build/TypeScript pass; scraper extraction/privacy checks repeated after final hardening.
+
+Final Google pilot:12 distinct companies processed from the446 supplementary queue, with attributed address leads saved in ignored work/address-discovery/pilot-final.json and exported in the current chat outputs. AppsForBharat's CPR Origin building address is captured. The remaining434 searches are queued, not running unattended. Earlier pilot/failed detached-capture logs are retained separately; only the awaited final pilot counts as successful capture. Original G01–G24 hashes still match; inbox remains24files. Continue the scraper with bounded awaited batches and resolve the three N01specific holds without overwriting active assignments.
 
 User requested completion in turns on 1 December 2026. Each turn saves source-linked decisions, updates this queue and the roadmap, and pushes checkpoints every two or three substantial changes. Completion means each bounded case has a defensible accepted/held/out-of-scope decision; source failures never justify fabricated facts. A held case remains visibly unresolved. Broader directory and exact-office coverage must not be described as complete.
 

@@ -8,11 +8,13 @@
 - [x] Include sourced Bengaluru Rural facility inside navigable UI extent; preserve sourced coordinates and exact shared-building groups.
 - [x] Implement and exercise staging-only Google-rendered address discovery, with resumable bounded batches and identity/coordinate boundaries.
 - [x]109 tests, TypeScript and production webpack build.
-- [ ] Desktop/mobile/local and deployed map verification; push/checkpoint/recovery.
+- [x] Desktop/mobile/local and deployed map verification; push/checkpoint/recovery.
 
 Current local counts206 offices/655Bengaluru/1,934catalog/216profiles. No Gemini assignment or return file changed. Final browser/deployment evidence follows.
 
 N01 local validation:109 tests, TypeScript and production webpack build pass. Map API206features/206offices/655records; all three held cases remain unpinned. Desktop Ripplr selected inspector exposes exact company-published destination/address/source dates and one ready canvas.390px mobile Apna selection shows separate Apna/AceTurtle/Innoviti bubbles at their unchanged shared campus, with no horizontal overflow. Map viewing extent includes sourced Varadanahalli facility; no office was moved. Existing feed/source hashes and original107 office objects checked. Final production release verification follows.
+
+N01 released83e4c77 with successful Vercel deployment97ozZnqtgHbMx5xGencpJb8kv4up. Independently checked live API206offices/655records, desktop206sourced/203in-view coverage disclosure and390px Apna/AceTurtle/Innoviti selection with no overflow/runtime errors. Individual Fibroheal rural facility selection is reachable inside the enlarged viewing extent. Screenshots saved in this chat outputs. Google discovery final pilot12companies; further434searches queued, not running. All12pilot records are unverified address leads, not new pins.109 tests/build/TypeScript pass; final scraper-specific checks repeated. Original107offices, source snapshots and all incoming return hashes preserved.
 
 Recovery baseline: clean `3ff3945`, safely fast-forwarded through nine automated data updates to `7fa85ee`. No source snapshot or accepted coordinate changes are planned. Update this file after each task; commit/push every 2–3 substantial changes. Broader directory admissions and unresolved offices remain pending.
 

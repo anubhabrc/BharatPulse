@@ -34,10 +34,11 @@ export function extractAddressLeads(capture){
   for(const c of candidates){
     const address=clean(c.address).replace(/^address\s*:\s*/i,'');
     // Personal contacts and generic neighbourhood-only results are not address leads.
-    if(address.length<15||address.length>550||/@|\b(?:phone|mobile|call|email)\s*:/i.test(address)||/\+91[\s-]*\d/.test(address)||!/[0-9]/.test(address))continue;
+    if(address.length<15||address.length>550||/@|\b(?:phone|mobile|call|email)\s*:/i.test(address)||/\+91[\s-]*\d|\b[6-9]\d{9}\b/.test(address)||!/[0-9]/.test(address))continue;
+    if(c.kind==='search_result_snippet'&&!/\b[56]\d{5}\b|(?:\b\d+(?:st|nd|rd|th)?\s*(?:floor|main|cross)\b)|(?:\b(?:no\.?|plot|building)\s*[-#:]?\s*\d)/i.test(address))continue;
     const source_url=publicUrl(c.source_url);if(!source_url)continue;
     const key=address.toLowerCase();if(seen.has(key))continue;seen.add(key);
-    addresses.push({...c,address,source_url,verification_status:'unverified',identity_status:capture.panel_identity_status??'not_checked',panel_name:capture.panel_name??null,coordinates:null});
+    addresses.push({...c,address,source_url,verification_status:'unverified',identity_status:c.kind==='google_business_panel'?(capture.panel_identity_status??'not_checked'):'not_checked',panel_name:c.kind==='google_business_panel'?(capture.panel_name??null):null,coordinates:null});
   }
   const links=(capture.results??[]).map(r=>({title:clean(r.title).slice(0,180),url:publicUrl(r.url)})).filter(r=>r.url).slice(0,6);
   return {status:addresses.length?'leads_found':!links.length?'capture_incomplete':'no_address_found',addresses:addresses.slice(0,8),result_links:links,
@@ -70,7 +71,7 @@ export async function runAddressDiscovery({queue,captureSearch,output='work/addr
           capture.addresses=[];capture.panel_identity_status='website_mismatch';
         }
       }
-      result={...c,observed_at,search_url:publicUrl(capture.url),capture_sha256:createHash('sha256').update(JSON.stringify(capture)).digest('hex'),...extractAddressLeads(capture)};
+      result={...c,observed_at,search_url:publicUrl(capture.url),capture_sha256:createHash('sha256').update(JSON.stringify(capture)).digest('hex'),panel_identity:{name:capture.panel_name??null,website:publicUrl(capture.panel_website),status:capture.panel_identity_status??'not_checked'},...extractAddressLeads(capture)};
     }catch(e){result={...c,observed_at,status:'fetch_failed',addresses:[],reason:String(e.message).slice(0,300)};}
     records.set(c.company_slug,result);
     await save(output,{version:1,purpose:'Unverified address discovery; never automatic map acceptance',updated_at:observed_at,queue_size:queue.length,records:[...records.values()]});

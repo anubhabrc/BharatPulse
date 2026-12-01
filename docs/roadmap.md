@@ -85,6 +85,8 @@ N01 in progress,1December2026: review all102 proposed office returns in G01–G2
 
 N01 local checkpoint:102 proposed cases reviewed,99 accepted/three specific holds;206 total offices and98 additional neutral product descriptions (216 profiles).1,934 catalog/655Bengaluru records unchanged. Source decisions and original-return hashes retained per case; existing107-office objects/prior profiles/feed snapshots preserved. Supplementary Google address scraper writes attributed unverified leads only and leaves assignments untouched. Viewing extent extends north to include the sourced Bengaluru Rural facility; no coordinate was moved.109 tests, TypeScript and production webpack build pass; final browser/deployment verification pending. Broader R19/R20/R22 remains open.
 
+N01 released83e4c77 (Vercel97ozZnqtgHbMx5xGencpJb8kv4up): live206offices/655records and desktop/mobile source/coverage/shared-campus checks pass. Google-rendered discovery pilot12companies; remaining434searches of the446queue are pending, with no unattended schedule claimed. Original107office objects, previous profile records, owned snapshots and G01–G24return hashes preserved.109 tests and build/TypeScript pass; scraper-specific final hardening checks pass. R19/R20/R22 remain open for449unmapped catalog records, wider profiles/identity review and source-qualified follow-ups.
+
 Every feature change updates the relevant IDs above. Mark an automated refresh shipped only after its GitHub workflow is enabled and a real run is checked. Record validation and material limitations in the change log below; keep future work unchecked. Never promote old model claims into verified source facts.
 
 ### Change log
