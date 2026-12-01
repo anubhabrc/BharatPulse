@@ -35,16 +35,16 @@
       "geocode_query": "ANSCER Robotics Bommasandra Bengaluru",
       "review_note": "The official page explicitly lists this India office in a commercial industrial area. The terms also restrict automated access, so this factual address research does not imply permission for a recurring scraping adapter.",
       "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "No named ANSCER feature or exact28B/4thMain/Bommasandra industrial building returned; numeric query produced unrelated overseas roads."
+      "checked_on": "2026-12-01",
+      "reason": "Google panel shows IKPEDEN, but supplied primary research identifies28B/4thMain/Bommasandra. Exact current site requires a fresh bridge; do not use the incubator pin solely from the search panel."
     },
     {
       "company_slug": "appsforbharat",
       "status": "needs_review",
       "source_url": "https://www.appsforbharat.com/en/careers",
-      "reason": "Official address UrbanVault29/1 27thMain Somasundarapalya; named OSM company node11248247739 on17thCross is stale/different office. No acceptedpoint.",
+      "reason": "CPR Origin address is corroborated by the company/store legal pages, but targeted independent named-building search did not resolve CPR Origin. Preserve the address; do not substitute Fortius Origin, CPR Arcade or opposite VELS school coordinates.",
       "geocode_query": "appsforbharat Bengaluru",
-      "checked_on": "2026-11-25"
+      "checked_on": "2026-12-01"
     },
     {
       "company_slug": "arzooo",
@@ -514,6 +514,89 @@
       "address_source_url": "https://mymaasi.com/legal/privacy/",
       "reason": "First-party registered address is 431/A. The cited independent OSM node is only 431, with no separately resolved 431/A building/subdivision. Preserve the sourced address and proposed coordinate as a lead; do not silently treat 431 and 431/A as identical.",
       "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
+    },
+    {
+      "company_slug": "chk",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://www.gochk.com/",
+        "https://gochk.co/pages/about-us",
+        "https://gochk.co/pages/contact"
+      ],
+      "reason": "Company-published link resolves a BlueStone office. Both mention1512/19thMain, but exact co-location/building continuity is not independently resolved in this pass; retain point as a lead rather than silently relabel the other tenant."
+    },
+    {
+      "company_slug": "deepmatrix",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://deepmatrix.io/",
+        "https://deepmatrix.io/privacy-policy",
+        "https://deepmatrix.io/contact-us"
+      ],
+      "reason": "Google lead names Collab24/RegentGateway and the commercial feature is mapped, but current company home/contact/privacy text checked in this pass does not publish that address. A mapped building alone is insufficient to attach the company."
+    },
+    {
+      "company_slug": "belong",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://getbelong.com/",
+        "https://getbelong.com/about-us/",
+        "https://getbelong.com/contact-us/"
+      ],
+      "reason": "Google lead names IndiQube Omega, whereas the current company footer publishes IndiQube at ITPLMainRoad/Thubarahalli. Preserve current address and resolve site/identity history; do not substitute a different IndiQube branch."
+    },
+    {
+      "company_slug": "craftifai",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://craftifai.com/"
+      ],
+      "reason": "Primary contact confirms H206Hustlehub, but targeted geocoder results are other unqualified Hustlehub branches. Do not reuse H207/36/5 or H208 coordinates without a specific building match."
+    },
+    {
+      "company_slug": "beyond-odds-technologies",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://www.emversity.com/",
+        "https://emversity.com:443/contact",
+        "https://emversity.com:443/privacy-policy"
+      ],
+      "reason": "Same website domain as already mapped emversity; resolve catalog identity before adding a duplicate office or merging funding history."
+    },
+    {
+      "company_slug": "bigendian-semiconductors",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://bigendiansemi.com/",
+        "https://bigendiansemi.com/about-us/",
+        "https://bigendiansemi.com/contact-us/"
+      ],
+      "reason": "Same website domain as already mapped bigendian; resolve catalog identity before adding a duplicate office or merging funding history."
+    },
+    {
+      "company_slug": "bobba-bhai",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://www.bobabhai.com/",
+        "https://www.bobabhai.com/contact"
+      ],
+      "reason": "Same website domain as already mapped boba-bhai; resolve catalog identity before adding a duplicate office or merging funding history."
+    },
+    {
+      "company_slug": "curefit",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "source_urls": [
+        "https://www.cult.fit/"
+      ],
+      "reason": "Same website domain as already mapped cult-fit; resolve catalog identity before adding a duplicate office or merging funding history."
     }
   ]
 }

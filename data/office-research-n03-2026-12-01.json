@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "batch_id": "N03",
+  "checked_on": "2026-12-01",
+  "scope": "Publication of supported candidates from112 collected Google-address cases. Primary pages screened; only explicit decisions below are adjudicated. Other leads remain pending, not rejected.",
+  "summary": {
+    "lead_cases_screened": 112,
+    "accepted": 9,
+    "specific_holds": 10,
+    "other_cases_pending": 93,
+    "previous_offices": 206,
+    "current_offices": 215,
+    "new_profiles": 9
+  },
+  "baseline_file_sha256": {
+    "bengaluru-offices.json": "4f2c98edbb2d9fd42b27d6725fd3dc3240f9f36599c2b129516fbff3e89f8fee",
+    "company-info.json": "96bc5831ce9f2edf37c6a9a162a5a87fc09edaa6152774941b8019e5465ffb0b",
+    "office-review.json": "fdefae9e6c643512438b800c751b2ca204d121c7dd2b9811b4b79f33fe3ea769",
+    "office-review-inventory.json": "c802c99248cf8739d39763325df820c3467d5af356ee581421b9cead9f211867",
+    "bwm-archive.json": "0b1e2991c4b8e06a2d3e778cfa1b2494a8a676a3523ab6be3c4f54193b42bec2",
+    "company-directory.json": "90644d741f8a9a2e9fc0807040890b92039ffdb34ea959623cf3a33dbc7b6023",
+    "company-identity-review.json": "f995fbf7c5411df727d991c9d55059670517f074467fd5580ff22b6ad705ec0e",
+    "company-logos.json": "33cdc78fa07278c406d886487749882231ecb6182b733e03c6a31cc8be37dd22",
+    "jobs.json": "3f5bdfb102ce9c1289a9fa848186273d4157a242fe40e05d44449bee982090bd",
+    "news.json": "b15a4fb646a2b86b2582a62e3ba948760937aebeec6952e27594cc4e44a3f295",
+    "research-intake.json": "92240f2345f6c625f4ae08a5722f36b959b860cac6326373c1d31a1f0cb7917d",
+    "office-research-reserved.json": "b2575d5346dc0bd7c0ba4e77fbb9c8461e54641c94447878a6e3de126bc6534e"
+  },
+  "original_office_objects_sha256": "7165d97fcd2737245a4548bd49aa9b469b86a688c0fda175d1765b36428345d0",
+  "records": [
+    {
+      "company_slug": "aadyah-aerospace",
+      "status": "accepted",
+      "office": {
+        "id": "aadyah-aerospace-bengaluru-2026-12-01",
+        "company_slug": "aadyah-aerospace",
+        "city": "Bengaluru",
+        "entity_name": "AADYAH Aerospace Pvt. Ltd.",
+        "kind": "business_office",
+        "address": "B-1115, Brigade Signature Towers, Old Madras Road, Katammanallur Gate, Bengaluru, Karnataka 560049",
+        "place_name": "Brigade Signature Towers",
+        "precision": "building",
+        "longitude": 77.7616936,
+        "latitude": 13.0541619,
+        "address_source_url": "https://www.aadyah.com/contact",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1087704249",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Official contact identifies the Indian company and public office at B-1115. Exact named commercial building independently matched to OSM and existing Zoho/iGowise building coordinates. Unit B-1115 and entrance remain unresolved. The direct HTML response was client-rendered; readable-web source confirmed address and product scope."
+      },
+      "profile": {
+        "slug": "aadyah-aerospace",
+        "description": {
+          "text": "Develops aerospace and space systems, including satellite, motion-control and propulsion-related technologies.",
+          "source_url": "https://www.aadyah.com/space-mission"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.aadyah.com/contact",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1087704249",
+          "note": "Independently matched exact named/numbered OSM feature."
+        },
+        {
+          "kind": "product",
+          "url": "https://www.aadyah.com/space-mission",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://www.aadyah.com/contact",
+          "method": "readable_web_primary_page_fallback",
+          "checked_on": "2026-12-01",
+          "note": "Direct response was client-rendered; official contact and space-mission text independently read with web fetch."
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.openstreetmap.org/way/1087704249",
+          "method": "osm_feature",
+          "checked_on": "2026-12-01",
+          "feature_tags": {
+            "building": "commercial",
+            "name": "Brigade Signature Towers"
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "agilitas-sports",
+      "status": "accepted",
+      "office": {
+        "id": "agilitas-sports-bengaluru-2026-12-01",
+        "company_slug": "agilitas-sports",
+        "city": "Bengaluru",
+        "entity_name": "Agilitas Sports Private Limited",
+        "kind": "business_office",
+        "address": "2B 107, WeWork Roshni Tech Hub, Marathahalli Main Road, Lakshminarayana Pura, EPIP Zone, Chinnapanna Halli, Marathahalli Colony, Bengaluru, Karnataka 560037",
+        "place_name": "WeWork, Kalyani Roshni Tech Hub",
+        "precision": "building",
+        "longitude": 77.7024054,
+        "latitude": 12.9635809,
+        "address_source_url": "https://agilitas.com/policies/privacy-policy",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1065216816",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Current privacy policy publishes the Bengaluru grievance/correspondence office at WeWork Roshni Tech Hub. This is not the separately published Mumbai registered or correspondence office. Exact WeWork building matches the independently fetched office feature and existing ArthAlpha point; suite and visitor entrance unresolved. Original agilitas.in redirects to agilitas.com."
+      },
+      "profile": {
+        "slug": "agilitas-sports",
+        "description": {
+          "text": "Sportswear business operating manufacturing, consumer brands and retail channels.",
+          "source_url": "https://agilitas.com/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://agilitas.com/policies/privacy-policy",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1065216816",
+          "note": "Independently matched exact named/numbered OSM feature."
+        },
+        {
+          "kind": "product",
+          "url": "https://agilitas.com/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://agilitas.com/policies/privacy-policy",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.openstreetmap.org/way/1065216816",
+          "method": "osm_feature",
+          "checked_on": "2026-12-01",
+          "feature_tags": {
+            "building": "office",
+            "name": "WeWork",
+            "office": "coworking"
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "asaya",
+      "status": "accepted",
+      "office": {
+        "id": "asaya-bengaluru-2026-12-01",
+        "company_slug": "asaya",
+        "city": "Bengaluru",
+        "entity_name": "Wellspring Consumer Private Limited",
+        "kind": "business_office",
+        "address": "D-03, Ground Floor, Delta Block, Sigma Soft Tech Park, Whitefield, Bengaluru, Karnataka 560066",
+        "place_name": "Sigma Soft Tech Park",
+        "precision": "campus",
+        "longitude": 77.7442422,
+        "latitude": 12.9576526,
+        "address_source_url": "https://worldofasaya.com/pages/contact",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/360342802",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Company contact/footer publishes Wellspring Consumer P. Ltd. (formerly Kay Consumer Products) at Delta Block D-03. The privacy policy identifies the full entity and a separate registered office; Bengaluru is a public business/contact office. Google lead references an Alpha block/second-floor address, retained in research but not selected over current company text. Exact named commercial Sigma campus independently fetched; Delta block/floor/entrance not inferred."
+      },
+      "profile": {
+        "slug": "asaya",
+        "description": {
+          "text": "Skincare brand selling cosmetic skincare products.",
+          "source_url": "https://worldofasaya.com/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://worldofasaya.com/pages/contact",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/360342802",
+          "note": "Independently matched exact named/numbered OSM feature."
+        },
+        {
+          "kind": "product",
+          "url": "https://worldofasaya.com/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://worldofasaya.com/pages/contact",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.openstreetmap.org/way/360342802",
+          "method": "osm_feature",
+          "checked_on": "2026-12-01",
+          "feature_tags": {
+            "landuse": "commercial",
+            "name": "Sigma Soft Tech Park"
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "boldfit",
+      "status": "accepted",
+      "office": {
+        "id": "boldfit-bengaluru-2026-12-01",
+        "company_slug": "boldfit",
+        "city": "Bengaluru",
+        "entity_name": "Bling Brands Private Limited",
+        "kind": "business_office",
+        "address": "4th Floor, Gopalan Innovation Mall, 22 Bannerghatta Main Road, JP Nagar 3rd Phase, Bengaluru, Karnataka 560076",
+        "place_name": "Gopalan Innovation Mall",
+        "precision": "building",
+        "longitude": 77.5994538,
+        "latitude": 12.9143393,
+        "address_source_url": "https://www.boldfit.com/pages/privacy-policy",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/118923756",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Official policy identifies Bling Brands Private Limited and the fourth-floor Boldfit address. Independent named retail building on Bannerghatta Road matches Gopalan Innovation Mall. Company postcode560076 and OSM560078 discrepancy retained; named building/street agree. Fourth floor and visitor entrance are unresolved. Legacy boldfit.in redirects to the current boldfit.com storefront."
+      },
+      "profile": {
+        "slug": "boldfit",
+        "description": {
+          "text": "Sells fitness equipment, sports accessories and activewear.",
+          "source_url": "https://www.boldfit.com/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.boldfit.com/pages/privacy-policy",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/118923756",
+          "note": "Independently matched exact named/numbered OSM feature."
+        },
+        {
+          "kind": "product",
+          "url": "https://www.boldfit.com/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://www.boldfit.com/pages/privacy-policy",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.openstreetmap.org/way/118923756",
+          "method": "osm_feature",
+          "checked_on": "2026-12-01",
+          "feature_tags": {
+            "building": "retail",
+            "name": "Gopalan Innovation Mall",
+            "shop": "mall"
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "brainsight-ai",
+      "status": "accepted",
+      "office": {
+        "id": "brainsight-ai-bengaluru-2026-12-01",
+        "company_slug": "brainsight-ai",
+        "city": "Bengaluru",
+        "entity_name": "Brainsight Technology Private Limited",
+        "kind": "business_office",
+        "address": "No. 677, 1st Floor, 27th Main, 13th Cross, Sector 1, HSR Layout, Bengaluru, Karnataka 560102",
+        "place_name": "677, 13th Cross Road, Sector 1, HSR Layout",
+        "precision": "building",
+        "longitude": 77.6502333,
+        "latitude": 12.9159374,
+        "address_source_url": "https://www.brainsightai.com/contact-us",
+        "coordinate_source_url": "https://www.openstreetmap.org/node/11478653871",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Current contact publishes No677/13thCross/27thMain/HSRSector1; privacy policy identifies Brainsight Technology Private Limited. Independently rechecked exact house-number node at the already reviewed677building shared with Beatoven/OnFinance. Google listing has conflicting locality/postcode wording; current company560102 address is retained. First floor and entrance unresolved."
+      },
+      "profile": {
+        "slug": "brainsight-ai",
+        "description": {
+          "text": "Develops brain-imaging analysis software and related neuroscience tools.",
+          "source_url": "https://www.brainsightai.com/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.brainsightai.com/contact-us",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/node/11478653871",
+          "note": "Independently matched exact named/numbered OSM feature."
+        },
+        {
+          "kind": "product",
+          "url": "https://www.brainsightai.com/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://www.brainsightai.com/contact-us",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.openstreetmap.org/node/11478653871",
+          "method": "osm_feature",
+          "checked_on": "2026-12-01",
+          "feature_tags": {
+            "addr:housenumber": "677"
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "arctus-aerospace",
+      "status": "accepted",
+      "office": {
+        "id": "arctus-aerospace-bengaluru-2026-12-01",
+        "company_slug": "arctus-aerospace",
+        "city": "Bengaluru",
+        "entity_name": "Arctus Aerospace",
+        "kind": "business_office",
+        "address": "Arctus Aerospace, Kada Agrahara, Bengaluru, Karnataka 560077",
+        "place_name": "Arctus Aerospace, Kada Agrahara",
+        "precision": "building",
+        "longitude": 77.6888384,
+        "latitude": 13.0777611,
+        "address_source_url": "https://arctus.space/contact",
+        "coordinate_source_url": "https://arctus.space/contact",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Company contact labels its Bengaluru office and publishes this named map link. Initial HTTP resolution showed only a Plus Code/place CID; rendering that exact published link resolved Arctus Aerospace with matching arctus.space website and explicit destination !3d13.0777611!4d77.6888384. This clears the former URL-syntax limitation; no camera centre or decoded locality centroid used. Publisher name retained without inventing a legal suffix; street number/floor/visitor entrance not published or inferred."
+      },
+      "profile": {
+        "slug": "arctus-aerospace",
+        "description": {
+          "text": "Develops high-altitude unmanned aircraft for earth-observation applications.",
+          "source_url": "https://arctus.space/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://arctus.space/contact",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://arctus.space/contact",
+          "note": "Company-published named destination resolved; explicit destination coordinates used, not camera centre."
+        },
+        {
+          "kind": "product",
+          "url": "https://arctus.space/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://arctus.space/contact",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://arctus.space/contact",
+          "method": "company_published_map_link",
+          "checked_on": "2026-12-01",
+          "published_map_link": "https://maps.app.goo.gl/SKttL47SEZrCUYQD9?g_st=aw",
+          "point": {
+            "longitude": 77.6888384,
+            "latitude": 13.0777611
+          },
+          "resolved_url": "https://www.google.com/maps/place/Arctus+Aerospace/@13.0777611,77.6888384,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae1b0070cad9d1:0x6a5b40aef28b04a2!8m2!3d13.0777611!4d77.6888384!16s%2Fg%2F11yft_mn_1?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "arva-health",
+      "status": "accepted",
+      "office": {
+        "id": "arva-health-bengaluru-2026-12-01",
+        "company_slug": "arva-health",
+        "city": "Bengaluru",
+        "entity_name": "Arva Health Pvt. Ltd.",
+        "kind": "business_office",
+        "address": "No. 3053/1, 80 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038",
+        "place_name": "Arva Indiranagar clinic",
+        "precision": "building",
+        "longitude": 77.6470168,
+        "latitude": 12.9710269,
+        "address_source_url": "https://book.arva.health/locations/bangalore/indiranagar",
+        "coordinate_source_url": "https://book.arva.health/locations/bangalore/indiranagar",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Official clinic page gives3053/1/80FeetRoad and publishes Open in Google Maps; footer identifies Arva Health Pvt. Ltd. Booking-page map resolves place CID0x3bae1734c0866dc1:0xc86e642a2b9e273a, identical to the parent company homepage map destination !3d12.9710269!4d77.6470168. This is a public clinic facility, not a claimed corporate/registered HQ. Entrance/floor unresolved; no clinical efficacy or staff information imported."
+      },
+      "profile": {
+        "slug": "arva-health",
+        "description": {
+          "text": "Offers fertility testing, consultations and clinic-based care.",
+          "source_url": "https://www.arva.health/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://book.arva.health/locations/bangalore/indiranagar",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://book.arva.health/locations/bangalore/indiranagar",
+          "note": "Company-published named destination resolved; explicit destination coordinates used, not camera centre."
+        },
+        {
+          "kind": "product",
+          "url": "https://www.arva.health/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://book.arva.health/locations/bangalore/indiranagar",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://book.arva.health/locations/bangalore/indiranagar",
+          "method": "company_published_map_link",
+          "checked_on": "2026-12-01",
+          "published_map_link": "https://maps.app.goo.gl/JdHTuG2BHHr6DMLC7?g_st=ic",
+          "point": {
+            "longitude": 77.6470168,
+            "latitude": 12.9710269
+          },
+          "place_cid": "0x3bae1734c0866dc1:0xc86e642a2b9e273a",
+          "matching_parent_homepage_map_link": "https://maps.app.goo.gl/Ug5VtLWZzcLTm6DT8"
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "banana-club",
+      "status": "accepted",
+      "office": {
+        "id": "banana-club-bengaluru-2026-12-01",
+        "company_slug": "banana-club",
+        "city": "Bengaluru",
+        "entity_name": "Banana Club In Vogue Pvt Ltd",
+        "kind": "corporate_office",
+        "address": "17, 3rd Cross Road, Gavipuram Extension, Kempegowda Nagar, Bengaluru, Karnataka 560004",
+        "place_name": "Banana Club corporate office",
+        "precision": "building",
+        "longitude": 77.5672795,
+        "latitude": 12.9461085,
+        "address_source_url": "https://bananaclub.co.in/pages/contact-us",
+        "coordinate_source_url": "https://bananaclub.co.in/pages/contact-us",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Current company contact explicitly labels Corporate Office at17/3rdCross/Gavipuram. Published map link resolves Banana Club - Corporate Office with destination !3d12.9461085!4d77.5672795. Company storefront/about identify Banana Club In Vogue. No retail branch, floor or entrance substituted."
+      },
+      "profile": {
+        "slug": "banana-club",
+        "description": {
+          "text": "Menswear brand selling clothing and accessories online and through stores.",
+          "source_url": "https://bananaclub.co.in/"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://bananaclub.co.in/pages/contact-us",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://bananaclub.co.in/pages/contact-us",
+          "note": "Company-published named destination resolved; explicit destination coordinates used, not camera centre."
+        },
+        {
+          "kind": "product",
+          "url": "https://bananaclub.co.in/",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://bananaclub.co.in/pages/contact-us",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://bananaclub.co.in/pages/contact-us",
+          "method": "company_published_map_link",
+          "checked_on": "2026-12-01",
+          "published_map_link": "https://maps.app.goo.gl/aWUPiawk86XGpnSF6",
+          "point": {
+            "longitude": 77.5672795,
+            "latitude": 12.9461085
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "dezy",
+      "status": "accepted",
+      "office": {
+        "id": "dezy-bengaluru-2026-12-01",
+        "company_slug": "dezy",
+        "city": "Bengaluru",
+        "entity_name": "Abita Innovations Private Limited",
+        "kind": "business_office",
+        "address": "2628, 1st Floor, Juice Junction building, 27th Main, Sector 1, HSR Layout, Bengaluru, Karnataka 560102",
+        "place_name": "Dezy Dental Clinic, HSR Layout",
+        "precision": "building",
+        "longitude": 77.6516399,
+        "latitude": 12.9150981,
+        "address_source_url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+        "coordinate_source_url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_status": "accepted",
+        "review_note": "Official HSR clinic page publishes2628/firstfloor/JuiceJunctionBuilding and links Get Directions to this explicit destination. Destination coordinates differ from the camera coordinates in the same URL; only !3d12.9150981!4d77.6516399 used. Privacy policy identifies Abita Innovations Private Limited and a separate fourth-floor registered address. This accepted public clinic facility is not claimed as corporate/registered HQ. Floor/visitor entrance not inferred; no medical outcomes or testimonials copied."
+      },
+      "profile": {
+        "slug": "dezy",
+        "description": {
+          "text": "Operates dental clinics and provides dental-care and aligner services.",
+          "source_url": "https://www.dezy.com/in"
+        },
+        "founders": [],
+        "founded_year": null,
+        "checked_on": "2026-12-01"
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+          "note": "Current company-published public business/facility address and office-type context checked."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+          "note": "Company-published named destination resolved; explicit destination coordinates used, not camera centre."
+        },
+        {
+          "kind": "product",
+          "url": "https://www.dezy.com/in",
+          "note": "Neutral company product/service description; founders/year not promoted."
+        }
+      ],
+      "source_checks": [
+        {
+          "field": "address",
+          "url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+          "method": "primary_company_page",
+          "checked_on": "2026-12-01"
+        },
+        {
+          "field": "coordinates",
+          "url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+          "method": "company_published_map_link",
+          "checked_on": "2026-12-01",
+          "published_map_link": "https://www.google.com/maps/place/Dezy+Dental+Clinic+-+HSR+Layout/@12.9156337,77.6490287,17z/data=!4m6!3m5!1s0x3bae158e33cc62d9:0x5d266c5a70de43d4!8m2!3d12.9150981!4d77.6516399!16s%2Fg%2F11l6bjzmpv?entry=ttu",
+          "point": {
+            "longitude": 77.6516399,
+            "latitude": 12.9150981
+          }
+        }
+      ],
+      "previous_review": null
+    },
+    {
+      "company_slug": "appsforbharat",
+      "status": "needs_review",
+      "reason": "CPR Origin address is corroborated by the company/store legal pages, but targeted independent named-building search did not resolve CPR Origin. Preserve the address; do not substitute Fortius Origin, CPR Arcade or opposite VELS school coordinates.",
+      "previous_review": {
+        "company_slug": "appsforbharat",
+        "status": "needs_review",
+        "source_url": "https://www.appsforbharat.com/en/careers",
+        "reason": "Official address UrbanVault29/1 27thMain Somasundarapalya; named OSM company node11248247739 on17thCross is stale/different office. No acceptedpoint.",
+        "geocode_query": "appsforbharat Bengaluru",
+        "checked_on": "2026-11-25"
+      }
+    },
+    {
+      "company_slug": "chk",
+      "status": "needs_review",
+      "reason": "Company-published link resolves a BlueStone office. Both mention1512/19thMain, but exact co-location/building continuity is not independently resolved in this pass; retain point as a lead rather than silently relabel the other tenant.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "deepmatrix",
+      "status": "needs_review",
+      "reason": "Google lead names Collab24/RegentGateway and the commercial feature is mapped, but current company home/contact/privacy text checked in this pass does not publish that address. A mapped building alone is insufficient to attach the company.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "belong",
+      "status": "needs_review",
+      "reason": "Google lead names IndiQube Omega, whereas the current company footer publishes IndiQube at ITPLMainRoad/Thubarahalli. Preserve current address and resolve site/identity history; do not substitute a different IndiQube branch.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "anscer-robotics",
+      "status": "needs_review",
+      "reason": "Google panel shows IKPEDEN, but supplied primary research identifies28B/4thMain/Bommasandra. Exact current site requires a fresh bridge; do not use the incubator pin solely from the search panel.",
+      "previous_review": {
+        "company_slug": "anscer-robotics",
+        "entity_name": "ANSCER Robotics Pvt Ltd",
+        "kind": "business_office",
+        "address": "Plot 28B, 4th Main, Industrial Area, Bommasandra, Bengaluru, Karnataka 560099",
+        "place_name": "ANSCER Robotics",
+        "address_source_url": "https://www.anscer.com/terms-and-conditions",
+        "geocode_query": "ANSCER Robotics Bommasandra Bengaluru",
+        "review_note": "The official page explicitly lists this India office in a commercial industrial area. The terms also restrict automated access, so this factual address research does not imply permission for a recurring scraping adapter.",
+        "status": "needs_review",
+        "checked_on": "2026-11-26",
+        "reason": "No named ANSCER feature or exact28B/4thMain/Bommasandra industrial building returned; numeric query produced unrelated overseas roads."
+      }
+    },
+    {
+      "company_slug": "craftifai",
+      "status": "needs_review",
+      "reason": "Primary contact confirms H206Hustlehub, but targeted geocoder results are other unqualified Hustlehub branches. Do not reuse H207/36/5 or H208 coordinates without a specific building match.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "beyond-odds-technologies",
+      "status": "needs_review",
+      "reason": "Same website domain as already mapped emversity; resolve catalog identity before adding a duplicate office or merging funding history.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "bigendian-semiconductors",
+      "status": "needs_review",
+      "reason": "Same website domain as already mapped bigendian; resolve catalog identity before adding a duplicate office or merging funding history.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "bobba-bhai",
+      "status": "needs_review",
+      "reason": "Same website domain as already mapped boba-bhai; resolve catalog identity before adding a duplicate office or merging funding history.",
+      "previous_review": null
+    },
+    {
+      "company_slug": "curefit",
+      "status": "needs_review",
+      "reason": "Same website domain as already mapped cult-fit; resolve catalog identity before adding a duplicate office or merging funding history.",
+      "previous_review": null
+    }
+  ],
+  "input_discovery_sha256": {
+    "work/address-discovery/leads.json": "9d7cd1a66cc60cc627ec98819e3dbcb207ee21670008d5540fbde6f467299850",
+    "work/address-discovery/n02-next100.json": "440fe78d11bd100d3bc69bc0a631bc62cad68913d2032e31398b0b48399099b1",
+    "work/address-discovery/pilot-final.json": "1b9b802edb88ed38071bfe0f7b31a9859c21a94336da7927a8fdce6b569f67f4"
+  }
+}

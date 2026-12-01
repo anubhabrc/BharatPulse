@@ -2734,6 +2734,96 @@
       "founders": [],
       "founded_year": null,
       "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "aadyah-aerospace",
+      "description": {
+        "text": "Develops aerospace and space systems, including satellite, motion-control and propulsion-related technologies.",
+        "source_url": "https://www.aadyah.com/space-mission"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "agilitas-sports",
+      "description": {
+        "text": "Sportswear business operating manufacturing, consumer brands and retail channels.",
+        "source_url": "https://agilitas.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "asaya",
+      "description": {
+        "text": "Skincare brand selling cosmetic skincare products.",
+        "source_url": "https://worldofasaya.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "boldfit",
+      "description": {
+        "text": "Sells fitness equipment, sports accessories and activewear.",
+        "source_url": "https://www.boldfit.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "brainsight-ai",
+      "description": {
+        "text": "Develops brain-imaging analysis software and related neuroscience tools.",
+        "source_url": "https://www.brainsightai.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "arctus-aerospace",
+      "description": {
+        "text": "Develops high-altitude unmanned aircraft for earth-observation applications.",
+        "source_url": "https://arctus.space/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "arva-health",
+      "description": {
+        "text": "Offers fertility testing, consultations and clinic-based care.",
+        "source_url": "https://www.arva.health/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "banana-club",
+      "description": {
+        "text": "Menswear brand selling clothing and accessories online and through stores.",
+        "source_url": "https://bananaclub.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "dezy",
+      "description": {
+        "text": "Operates dental clinics and provides dental-care and aligner services.",
+        "source_url": "https://www.dezy.com/in"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
     }
   ],
   "checked_on": "2026-12-01"

@@ -64,10 +64,10 @@
       "brand_name": "Aadyah Aerospace",
       "website_url": "http://www.aadyah.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "aadyah-aerospace-bengaluru-2026-12-01",
+      "address_source_url": "https://www.aadyah.com/contact",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -180,10 +180,10 @@
       "brand_name": "Agilitas Sports",
       "website_url": "https://agilitas.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "agilitas-sports-bengaluru-2026-12-01",
+      "address_source_url": "https://agilitas.com/policies/privacy-policy",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -429,7 +429,7 @@
       "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": "No named ANSCER feature or exact28B/4thMain/Bommasandra industrial building returned; numeric query produced unrelated overseas roads.",
+      "review_reason": "Google panel shows IKPEDEN, but supplied primary research identifies28B/4thMain/Bommasandra. Exact current site requires a fresh bridge; do not use the incubator pin solely from the search panel.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -475,7 +475,7 @@
       "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": "https://www.appsforbharat.com/en/careers",
-      "review_reason": "Official address UrbanVault29/1 27thMain Somasundarapalya; named OSM company node11248247739 on17thCross is stale/different office. No acceptedpoint.",
+      "review_reason": "CPR Origin address is corroborated by the company/store legal pages, but targeted independent named-building search did not resolve CPR Origin. Preserve the address; do not substitute Fortius Origin, CPR Arcade or opposite VELS school coordinates.",
       "discovery_sources": [
         "https://wherewework.co.in/",
         "https://www.bangalorestartupmap.com/"
@@ -497,10 +497,10 @@
       "brand_name": "Arctus Aerospace",
       "website_url": "https://arctus.space/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "arctus-aerospace-bengaluru-2026-12-01",
+      "address_source_url": "https://arctus.space/contact",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -569,10 +569,10 @@
       "brand_name": "Arva Health",
       "website_url": "https://www.arva.health/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "arva-health-bengaluru-2026-12-01",
+      "address_source_url": "https://book.arva.health/locations/bangalore/indiranagar",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -593,10 +593,10 @@
       "brand_name": "Asaya",
       "website_url": "https://worldofasaya.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "asaya-bengaluru-2026-12-01",
+      "address_source_url": "https://worldofasaya.com/pages/contact",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -827,10 +827,10 @@
       "brand_name": "Banana Club",
       "website_url": "https://bananaclub.co.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "banana-club-bengaluru-2026-12-01",
+      "address_source_url": "https://bananaclub.co.in/pages/contact-us",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -919,10 +919,10 @@
       "brand_name": "Belong",
       "website_url": "https://getbelong.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Google lead names IndiQube Omega, whereas the current company footer publishes IndiQube at ITPLMainRoad/Thubarahalli. Preserve current address and resolve site/identity history; do not substitute a different IndiQube branch.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -956,10 +956,10 @@
       "brand_name": "Beyond Odds Technologies",
       "website_url": "https://www.emversity.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Same website domain as already mapped emversity; resolve catalog identity before adding a duplicate office or merging funding history.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1006,10 +1006,10 @@
       "brand_name": "BigEndian Semiconductors",
       "website_url": "https://bigendiansemi.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Same website domain as already mapped bigendian; resolve catalog identity before adding a duplicate office or merging funding history.",
       "discovery_sources": []
     },
     {
@@ -1153,10 +1153,10 @@
       "brand_name": "Bobba Bhai",
       "website_url": "https://www.bobabhai.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Same website domain as already mapped boba-bhai; resolve catalog identity before adding a duplicate office or merging funding history.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1166,10 +1166,10 @@
       "brand_name": "Boldfit",
       "website_url": "https://boldfit.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "boldfit-bengaluru-2026-12-01",
+      "address_source_url": "https://www.boldfit.com/pages/privacy-policy",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {
@@ -1201,10 +1201,10 @@
       "brand_name": "BrainSight AI",
       "website_url": "https://www.brainsightai.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "brainsight-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.brainsightai.com/contact-us",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1396,10 +1396,10 @@
       "brand_name": "CHK",
       "website_url": "https://www.gochk.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Company-published link resolves a BlueStone office. Both mention1512/19thMain, but exact co-location/building continuity is not independently resolved in this pass; retain point as a lead rather than silently relabel the other tenant.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1711,10 +1711,10 @@
       "brand_name": "CraftifAI",
       "website_url": "https://craftifai.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Primary contact confirms H206Hustlehub, but targeted geocoder results are other unqualified Hustlehub branches. Do not reuse H207/36/5 or H208 coordinates without a specific building match.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1808,10 +1808,10 @@
       "brand_name": "CureFit",
       "website_url": "https://www.cult.fit/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Same website domain as already mapped cult-fit; resolve catalog identity before adding a duplicate office or merging funding history.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1982,10 +1982,10 @@
       "brand_name": "DeepMatrix",
       "website_url": "https://deepmatrix.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
       "address_source_url": null,
-      "review_reason": null,
+      "review_reason": "Google lead names Collab24/RegentGateway and the commercial feature is mapped, but current company home/contact/privacy text checked in this pass does not publish that address. A mapped building alone is insufficient to attach the company.",
       "discovery_sources": []
     },
     {
@@ -2004,10 +2004,10 @@
       "brand_name": "Dezy",
       "website_url": "https://www.dezy.com/in",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "dezy-bengaluru-2026-12-01",
+      "address_source_url": "https://www.dezy.com/clinics/bangalore/best-dental-clinic-bangalore-hsr-layout-sector-1",
+      "review_reason": "N03: matched company-published facility/address to an exact OSM feature or explicit published destination; see dated source/decision ledger.",
       "discovery_sources": []
     },
     {

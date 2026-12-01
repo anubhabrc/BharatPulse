@@ -1,5 +1,13 @@
 # Source access and open-source choices
 
+## N03 office publication — 1 December2026
+
+Nine locations from the112collected address cases are supported for publication: Aadyah Aerospace, Agilitas Sports, Asaya, Boldfit, BrainSightAI, Arctus Aerospace, Arva Health, Banana Club and Dezy. Current215accepted points/225profiles retain1,934catalog/655Bengaluru records. Primary addresses are matched to exact commercial building/campus/numbered OSM features or explicit company-published destinations. Google search snippets alone are never accepted coordinates. The dated N03ledger records publication decisions, source checks, previous reviews and specific unresolved cases; other leads remain pending.
+
+Arctus's original company-published short link initially exposed only a PlusCode/CID. Rendering the same link resolved the named corporate-place page with matching company website and explicit destination coordinates; no camera centre or locality centroid was used. Arva's clinic booking-page map and parent homepage resolve the same place CID; Dezy's clinic page gives a specific street address and destination distinct from its registered-office label. Arva/Dezy are public clinic facilities, not a claim that a clinic is the corporate headquarters. No medical outcomes, testimonials, staff contacts or private data were imported. Agilitas's Mumbai registered offices remain separate from its published Bengaluru correspondence location. Asaya's current DeltaBlock address and the GoogleAlphaBlock lead are preserved as different source observations at campus precision.
+
+The original206accepted office objects and previous profiles remain unchanged. No funding/news/jobs snapshot, research assignment or original incoming file is overwritten. Missing/contradictory exact-location evidence remains a case-specific hold; no provider confidence score or extracted postcode substitutes for an office match.
+
 ## N01 office-return publication — 1 December2026
 
 G01–G24 supplies240 existing-company research outcomes, of which102 propose points. Independently reviewed all102 proposed address/coordinate pairs:99 accepted,three held,206 total offices. The public-facts catalog remains1,934 records/655Bengaluru records. Added98 primary-sourced neutral descriptions;216 profiles total, with unknown new founder/year fields left unknown. Supplier return fields and input hashes remain in the dated publication ledger; no source article bodies, personal contacts or OSM editor identities are published.

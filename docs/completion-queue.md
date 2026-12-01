@@ -1,5 +1,19 @@
 # Remaining directory work — batched continuation
 
+## N03 — publish confident locations from address leads, 1 December 2026
+
+User authorized mapping locations supported by the collected evidence. Primary home/contact/legal sources were screened across 112 collected cases; only explicit case decisions below are adjudicated.
+
+- [x] Check/fetch clean d09bf76 and preserve automated snapshots/active research files.
+- [x] Reopen primary company sources, resolve published map destinations and recheck exact OSM features for supported candidates.
+- [x] Prepare nine accepted points with field-level sources and nine neutral product descriptions; preserve original 206 office objects and prior profiles.
+- [x] TypeScript, all 109 tests and production webpack build pass; local API confirms 215 offices/655 records. Desktop shared-building companions and 390px Arctus selection/source links checked with one ready canvas, no overflow or runtime errors.
+- [ ] Push, live verification and final recovery.
+
+Prepared nine additions: Aadyah Aerospace, Agilitas Sports, Asaya, Boldfit, BrainSight AI, Arctus Aerospace, Arva Health, Banana Club and Dezy. 215 offices/225 profiles locally; 1,934 catalog/655 Bengaluru records unchanged. Existing building/campus points are reused only after the new company address matches that exact named place. Boldfit uses independently mapped Gopalan Innovation Mall. Arctus's published short link was rendered to resolve its named place and explicit destination, clearing the earlier PlusCode/URL-syntax hold. Arva and Dezy are clinic facilities, not corporate/registered headquarters; Agilitas's Bengaluru policy address is correspondence/grievance context, with Mumbai offices separate.
+
+data/office-research-n03-2026-12-01.json retains nine accepted decisions and ten specific holds; 93 other screened cases remain pending, not rejected. Holds include AppsForBharat's unresolved CPR Origin building point, CHK's other-tenant map destination, DeepMatrix's missing current primary street-address confirmation, Belong's different IndiQube branches, ANSCER's incubator/current-address conflict, CraftifAI's unresolved H206 branch and the four same-domain catalog identities identified in N02. Original source claims and previous review reasons remain retained. Inventory: 215 accepted / 57 review / 383 not_yet_researched. No assignment or incoming return changed.
+
 ## N02 — next100 address leads only, 1 December2026
 
 User explicitly selected address collection only; no verification/publication or accepted-data update in this round.
