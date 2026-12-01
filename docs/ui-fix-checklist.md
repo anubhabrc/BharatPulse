@@ -156,3 +156,18 @@ L01 mobile QA found an older overflow:visible rule underneath the70dvh list cap,
 L01 final local checks:95 tests, production webpack build/TypeScript and diff checks pass. Desktop1280/mobile390 verify visible field-guide heading, aligned search and15px card gaps with2px borders/3px shadows. Fixed mobile overflow rule: list590.8px with internal scrolling; ticker remains at814–844px. Saved mute persists across reload/Directory navigation; one ready canvas survives the route round-trip. Search suggestion selection, filter open/close and drawing/cancel work; no runtime errors/horizontal overflow. Audio unit checks cover lazy creation, trusted/motion/visibility/disabled/mute gates, repeat suppression, stopping old/pending sounds and unsupported/blocked audio. Final deployed verification pending.
 
 L01 released60b7c64: successful Vercel deployment https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/EDy3WtP9KPtNZn2SKQo4ru7miz5p. Live1280/390px independently confirms heading/tagline/BLR plate,15px card gaps/2px borders, saved sound toggle across reload and a properly contained mobile list/ticker.95 tests and final build/TypeScript pass; no runtime errors/overflow. Portfolio source blob67cec7c and both MIT notices retained. Code synthesizes short feedback only after trusted interaction; no autoplay/hover/typing/scroll/drag audio. Physical speaker loudness was not measured. Data and active research assignments unchanged.
+
+## M01 — unified data and research discovery
+
+User requests one labelled data source, decisions for all supplied fields, richer combinable filters, constant browser title, simpler Sources/methodology, glossary, full-card profile navigation plus modal previews, and best ideas from Crunchbase/Startup Arena/Tracxn.
+
+- [x] Check repository/remote and inspect public competitor references/guides.
+- [x] M01a Stable browser title across routes; simple Sources and populated linked glossary.
+- [x] M01b Whole-card Directory links and accessible lazy previews.
+- [ ] M01c Preserve/classify all supplier pools/fields/assets with source hashes, useful/held/fixed decisions and linked observations; one calculated public-facts view.
+- [ ] M01d Detailed all/any/exclude filter groups backed by available facts; share/save searches, compare and CSV export.
+- [ ] M01e Use extra research/investor data with explicit source/status; avoid counting observations as new companies or reported funding as accepted totals.
+- [ ] M01f Startup Arena-inspired shareable selected company, dependable cluster framing and always-available city reset; preserve accurate coordinates.
+- [ ] M01g Tests/build, desktop/mobile/keyboard/deployed verification and recovery checkpoints every2–3 significant changes.
+
+M01a/b checkpoint: constant Bengaluru listed browser title, five-source-family methodology page,39-term searchable glossary and whole-card Directory profile links with a separate native-dialog preview. Preview fetches only on demand and retains office/source precision and unknown values.97 tests, TypeScript and webpack production build pass. Browser checks confirm mobile preview/close, full-card profile navigation, constant title and Sources/glossary navigation. Richer filters/data dispositions remain in progress.

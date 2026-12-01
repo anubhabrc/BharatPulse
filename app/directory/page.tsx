@@ -1,8 +1,9 @@
 import Link from 'next/link';
 import Form from 'next/form';
+import {SITE_TITLE} from '@/domain/site';
 import type {Metadata} from 'next';
 import SiteHeader from '../components/site-header';
-import CompanyMark from '../components/company-mark';
+import DirectoryCards from '../components/directory-cards';
 import {Icon} from '../components/icons';
 import {catalog,directoryEntries} from '@/lib/catalog';
 import {offices} from '@/lib/offices';
@@ -11,7 +12,7 @@ import {archiveOptions,companyFiltersSchema,filterArchiveRows} from '@/domain/ar
 import {directoryResults,type DirectoryView} from '@/domain/directory-query';
 import {compactUsd,displayDate} from '@/domain/presentation';
 export const dynamic='force-dynamic';
-export const metadata:Metadata={title:'Company Directory · Bengaluru listed',description:'Search companies, sourced profiles and funding history, with or without a mapped office.'};
+export const metadata:Metadata={title:SITE_TITLE,description:'Search companies, sourced profiles and funding history, with or without a mapped office.'};
 export default async function DirectoryPage({searchParams}:{searchParams:Promise<Record<string,string|string[]|undefined>>}){
   const raw=await searchParams;
   const input=Object.fromEntries(Object.entries(raw).map(([key,value])=>[key,Array.isArray(value)?value[0]:value]));
@@ -42,14 +43,7 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
     </Form>
     <div className="catalog-results-heading"><h2>{results.total.toLocaleString('en-IN')} {results.total===1?'company':'companies'}{filters.city?` · ${filters.city}`:''}</h2><p>Historical funding records + separately reviewed directory admissions. Coverage is partial.</p></div>
     {!parsed.success&&<p className="inline-notice" role="alert">Some filters were invalid. Showing the Bengaluru directory.</p>}
-    <section className="catalog-grid" aria-label="Company results">{results.companies.map(company=><article className="catalog-card" key={company.slug}>
-      <div className="catalog-card-heading"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h3><Link href={`/company/${company.slug}`}>{company.brand_name}</Link></h3><p>{company.sector??'Sector not reported'}</p></div></div>
-      <p className={`catalog-description${company.description?'':' is-unknown'}`}>{company.description??'A sourced company description has not been reviewed yet. Open the profile for available records.'}</p>
-      {!!company.founders?.length&&<p className="catalog-founders"><span>Founders</span> {company.founders.slice(0,3).join(' · ')}{company.founders.length>3?' · more in profile':''}</p>}
-      <div className="catalog-card-location"><span><Icon name="pin" size={14}/>{company.city??'Location not reported'}</span>{mapped.has(company.slug)&&<span>Office mapped</span>}</div>
-      <div className="company-tags catalog-tags"><span>{company.coverage==='reviewed_directory'?'Reviewed admission':'Funding archive'}</span>{company.tags?.slice(0,2).map(tag=><span key={tag}>{tag}</span>)}</div>
-      <div className="catalog-card-bottom"><p>{company.tracked_event_count?<><strong>{compactUsd(company.tracked_amount_usd)}</strong> tracked · {company.tracked_event_count} {company.tracked_event_count===1?'event':'events'}<small>Latest · {displayDate(company.latest_announced_on)}</small></>:<>Funding history not tracked<small>Unknown funding total</small></>}</p><Link href={`/company/${company.slug}`}>View profile</Link></div>
-    </article>)}</section>
+    <DirectoryCards companies={results.companies} mappedSlugs={[...mapped]}/>
     {!results.total&&<section className="catalog-empty"><Icon name="search" size={32}/><h2>No companies match these filters.</h2><p>Try another search or include a wider location and coverage.</p><Link className="button-link" href="/directory?city=">Browse all locations</Link></section>}
     {!!results.total&&<nav className="catalog-pagination" aria-label="Directory pages"><span>{results.offset+1}–{Math.min(results.offset+filters.limit,results.total)} of {results.total.toLocaleString('en-IN')}</span><div>{results.offset>0&&<Link href={pageUrl(Math.max(0,results.offset-filters.limit))}>Previous</Link>}{results.offset+filters.limit<results.total&&<Link href={pageUrl(results.offset+filters.limit)}>Next</Link>}</div></nav>}
   </main></>;

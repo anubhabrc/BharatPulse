@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import type {CompanyFacts} from './company-facts';
 import type {DirectoryEntry} from './directory-profile';
 
 export const BWM_ROOT_ID='56051167-de46-4258-a6c5-8c144f30fdac';
@@ -21,6 +22,7 @@ export interface ArchiveCompany {
   rounds:ArchiveRound[]; tracked_amount_usd:string|null; unpriced_event_count:number;
   latest_announced_on:string|null;
   directory_profile?:DirectoryEntry;
+  facts?:CompanyFacts;
 }
 export interface ArchiveSnapshot {
   schema_version:1; source_name:string; source_url:string; retrieved_at:string;
