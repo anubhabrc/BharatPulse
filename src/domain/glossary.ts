@@ -11,7 +11,7 @@ export const glossary=[
  ['checked-date','Checked date','Research','When we last read a particular source. It is not the date an event happened, an on-site visit or a promise that every field was rechecked that day.'],
  ['last-good-snapshot','Last successful update','Research','The latest usable data returned by a source. A failed update keeps the last successful snapshot rather than replacing it with empty results.'],
  ['research-claim','Source claim','Research','Information reported by an incoming source and kept for investigation. Claims such as team size, investor names or lifetime funding are not mixed into published totals without a matching review.'],
- ['all-any-exclude','All, any and exclude','Filters','All requires every condition to match. Any requires at least one. Exclude removes records that match its group. Groups can be combined to make a precise search.'],
+ ['all-any-exclude','All, any and exclude','Filters','All requires every condition to match. Any requires at least one. Exclude removes records that match every condition inside that group. Groups can be combined to make a precise search.'],
  ['missing-filter','Missing values in filters','Filters','An unknown value does not satisfy a value or range comparison, including “is not”. Use “is unknown” when missing data should be included.'],
  ['saved-search','Saved search','Filters','A named set of filters kept on this device. The URL can also be shared. Saving does not start an email alert or background monitoring.'],
  ['sector-group','Sector group','Filters','A broad group derived from a company’s original sector label. A company can match several groups; its original label remains available. This is not a separate business-model verification.'],

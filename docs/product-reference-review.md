@@ -1,0 +1,35 @@
+# Discovery and research interface review — 1 December 2026
+
+Public interfaces and official help were inspected. No competitor records, source code, account access or protected content were imported. This is a feature/reference review, not a claim of exhaustive paid-product parity.
+
+| Reference | Useful pattern | BharatPulse implementation |
+| --- | --- | --- |
+| [Crunchbase discovery](https://www.crunchbase.com/discover/organization.companies), [official filter guide](https://support.crunchbase.com/hc/en-us/articles/115010629528-Use-filters-to-build-a-search-with-Crunchbase-Pro), [field definitions](https://support.crunchbase.com/hc/en-us/articles/30493799544211-Companies-Filters-Definitions) | Categorized detailed fields, reusable searches, definitions and export | Thirty published-fact fields, condition groups, device-local named searches, shareable URLs, glossary and filtered CSV. Public discovery shell inspected; login-only advanced screens were not accessed. |
+| [Tracxn advanced filters](https://help.tracxn.com/en/articles/6635060-what-are-advanced-filters), [shortlisting guide](https://help.tracxn.com/en/articles/6655238-how-to-apply-filters-to-shortlist-companies) | All/any/exclude logic, grouped fields, company/funding/location/team/job views | Nested AND/OR/NOT with bounded query validation; multi-value choices with catalog counts, numerical/date ranges, explicit known/unknown operators. Map, Directory, export and spatial summary use the same enriched published catalog. |
+| [Tracxn company overview](https://help.tracxn.com/en/articles/6635051-companies-overview), [competitor discovery](https://help.tracxn.com/en/articles/14801718-explore-competitors-of-a-company) | Shortlist, compare, preview and related-company navigation | Whole-card profile links, separate accessible preview dialogs, up-to-three-company comparison and sector-based related-company searches. Sector similarity is not advertised as verified competition. |
+| [Startup Arena Mumbai map](https://startuparena.gg/mumbai/map) | Single-click small cluster expansion, bounded city scope, whole-city reset, selected-company URL and compact detail cards; synchronized search/list scope | Existing cluster/fan-out and city bounds retained; cluster framing explicitly clears previous inspector padding; mobile Fit restored; selected company encoded in URL, restored on reload/Back/Forward, and share link in inspector. Existing persistent canvas, polygon selection, source-linked office preview and keyboard controls preserved. |
+
+Do not imitate a score, valuation, revenue, complete cap table, live vacancy coverage, investor relationship or closure status without a corresponding accepted data source. No email alerts, saved-search monitoring or account sync are implied by saving to this device. No licensing/access bypass was attempted.
+
+## Shared filter semantics
+
+- Basic city/sector/coverage/signal filters combine with detailed groups using AND.
+- All requires every condition; any requires at least one; exclude rejects a record matching all its inner conditions. Nest an any group within exclude to exclude either of several alternatives. Empty groups impose no restriction.
+- Unknown does not match value/range comparisons, including “is not” or “is none of”. Explicitly select “is unknown”. NOT groups invert a complete match, so a record with missing values can survive an exclusion; use a known condition if that is undesirable.
+- Detailed funding fields describe the company's complete captured history. Basic stage/date controls narrow which captured events contribute to displayed sums. Comparison and CSV use the selected search rows, not a lifetime-funding estimate.
+- Option counts cover the published catalog before the current query, not a cascading estimate of the resulting search. Multi-label sector groups overlap. Original source labels remain available.
+- Jobs are known only for fresh connected employer boards. Module access recalculates freshness rather than freezing counts at server start. No jobs connection is unknown, not zero.
+- Map always uses the Bengaluru city scope. A Directory query for another location cannot create an office point in Bengaluru. The map list, office features and record count apply one query before pagination. Area summaries additionally require accepted geometry.
+- Saved searches are local to this browser/device, max8; CSV exports all matching rows before pagination, quotes multiline fields, preserves blank unknowns and neutralizes spreadsheet formula text.
+
+## Source ownership and the single read model
+
+`src/lib/universe.ts` is the public company-facts/query entry point, joining stable archive/directory identities with sourced profiles, accepted offices and fresh jobs/headline signals. Original feed snapshots retain their separate owners and refresh schedules.
+
+`data/research-intake.json` is the labelled research observation/asset register, reproducible with `research:ingest` after `directory:audit`. It preserves all supplied JSON pools, the315 ready-format projections, evidence, relationships, team/hiring leads, source URLs and all indexed assets. Repeated archive rounds are references to their existing owner; no copied round or supplier lifetime estimate is added to totals. Eleven input files including CSV projections are hashed;213 incoming field paths receive dispositions. The source files stay untouched.
+
+1,543 observations =1,469 startup observations +74 investor leads. Of the startup observations,582 are safely linked to stable published IDs and887 remain identity/admission leads. These are observations, not1,543 new companies. Published catalog remains1,934 records,655 associated with Bengaluru,107 accepted office points and23 reviewed marks. Quarantine and historical/acquired labels are retained for research rather than silently deleting or proving closure.
+
+Safe corrections include URL normalization/tracking removal and retaining explicit Pre-Series funding labels rather than promoting a stage. The APNA jobs identifier560294 is excluded as postcode evidence. Timeline conflicts, B2B/consumer classification conflicts, generic founder-role extraction, disputed domain identities and coarse coordinates are explicitly held. Supplier zero-vacancy claims and source confidence scores never become accepted live metrics. Private contact/credential fields and full article content are excluded from the public derivative with a decision trail and source-row hash. Wrong-brand smallcase illustration is retained as an excluded asset decision; other unreviewed marks remain reserved, not discarded or published.
+
+The research UI exposes pool/status/issue filters, full source-claim search, individual evidence/decisions, field ledger and asset state. Linked public profiles point to their incoming evidence; VCs uses all74 extra investor records explicitly as leads. This is a complete consistency/intake classification pass over the supplied files, not an independent primary-source verification of every claim. Admission, legal-entity collision and office research queues remain active.

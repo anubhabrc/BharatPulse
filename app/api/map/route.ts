@@ -1,5 +1,5 @@
 import {NextRequest,NextResponse} from 'next/server';
-import {catalog} from '@/lib/catalog';
+import {catalog} from '@/lib/universe';
 import {dataMode} from '@/lib/db';
 import {companyInfo} from '@/lib/company-info';
 import {offices} from '@/lib/offices';

@@ -1,10 +1,13 @@
 import {z} from 'zod';
+import {matchesRules,parseFilterRules} from './discovery-filters';
 import {date} from './import-schema';
 import {sumUsd,type ArchiveCompany,type ArchiveSnapshot} from './notion-archive';
 
 export const companyFiltersSchema=z.object({
   q:z.string().max(200).default(''),city:z.string().max(150).default(''),sector:z.string().max(300).default(''),
   stage:z.string().max(150).default(''),from:z.union([date,z.literal('')]).default(''),to:z.union([date,z.literal('')]).default(''),
+  view:z.enum(['all','mapped','reviewed']).default('all'),
+  rules:z.string().max(12000).default('').refine(value=>!parseFilterRules(value).error,{message:'Invalid detailed filters'}),
   tag:z.enum(['','profile','bootstrapped','careers']).default(''),
   sort:z.enum(['recent','funding','name']).default('name'),
   limit:z.coerce.number().int().min(1).max(100).default(50),offset:z.coerce.number().int().min(0).max(100000).default(0)
@@ -30,9 +33,13 @@ export function archiveOptions(snapshot:ArchiveSnapshot) {
 export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:{company_slug:string;city:string}[]=[]):CompanyRow[] {
   const query=filters.q.trim().toLocaleLowerCase('en');
   const rows:CompanyRow[]=[];
+  const rules=parseFilterRules(filters.rules??'').tree;
   for(const company of snapshot.companies) {
     const profile=company.directory_profile;
-    if(query&&!company.reported_names.some(n=>n.toLocaleLowerCase('en').includes(query)))continue;
+    if(filters.view==='reviewed'&&!profile||filters.view==='mapped'&&!offices.some(o=>o.company_slug===company.slug))continue;
+    const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,company.facts?.description,...company.facts?.founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
+    if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
+    if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
     if(filters.city&&company.city!==filters.city&&!profile?.india_presence.cities.includes(filters.city)&&!offices.some(office=>office.company_slug===company.slug&&office.city===filters.city))continue;
     if(filters.sector&&company.sector!==filters.sector)continue;
     if(filters.tag==='profile'&&!profile||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
@@ -45,6 +52,7 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       latest_announced_on:rounds.map(r=>r.announced_on).filter((v):v is string=>!!v&&v<=snapshot.retrieved_at.slice(0,10)).sort().at(-1)??null,
       flagged_event_count:rounds.filter(r=>r.quality_flags.length>0).length,
       coverage:profile?'reviewed_directory':'funding_archive',
+      ...(company.facts?{description:company.facts.description??undefined,founders:company.facts.founders}:{}),
       ...(profile?{description:profile.description.text,founders:profile.founders.map(f=>f.name),tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
     });
   }

@@ -1,0 +1,2 @@
+export function selectedCompanySlug(hash:string):string|null {const slug=new URLSearchParams(hash.replace(/^#/, '')).get('company');return slug&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)&&slug.length<=160?slug:null;}
+export function companySelectionUrl(input:string,slug:string|null):string {const url=new URL(input,'https://local.invalid'),hash=new URLSearchParams(url.hash.slice(1));if(slug)hash.set('company',slug);else hash.delete('company');return url.pathname+url.search+(hash.size?'#'+hash.toString():'');}

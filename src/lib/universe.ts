@@ -7,7 +7,7 @@ import {news} from './news';
 import {buildCompanyFacts,summarizeRows} from '@/domain/company-facts';
 import {companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
 const info=new Map(companyInfo.map(c=>[c.slug,c])),officeLookup=new Map(offices.map(o=>[o.company_slug,o]));
-export const catalog={...identities,companies:identities.companies.map(company=>({...company,facts:buildCompanyFacts(company,info.get(company.slug),officeLookup.get(company.slug),{jobs:companyJobs(company.slug),newsCount:news.items.filter(item=>item.company_slugs.includes(company.slug)).length})}))};
+export const catalog={...identities,get companies(){return identities.companies.map(company=>({...company,facts:buildCompanyFacts(company,info.get(company.slug),officeLookup.get(company.slug),{jobs:companyJobs(company.slug),newsCount:news.items.filter(item=>item.company_slugs.includes(company.slug)).length})}));}};
 export const factsForCompany=(slug:string)=>catalog.companies.find(c=>c.slug===slug)?.facts;
 export const allRows=()=>filterArchiveRows(catalog,companyFiltersSchema.parse({}),offices);
 export const universeSummary={...summarizeRows(allRows(),offices),bengaluru:summarizeRows(filterArchiveRows(catalog,companyFiltersSchema.parse({city:'Bengaluru'}),offices),offices),profiles:companyInfo.length,reviewed_admissions:directoryEntries.length};

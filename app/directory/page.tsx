@@ -5,7 +5,11 @@ import type {Metadata} from 'next';
 import SiteHeader from '../components/site-header';
 import DirectoryCards from '../components/directory-cards';
 import {Icon} from '../components/icons';
-import {catalog,directoryEntries} from '@/lib/catalog';
+import {catalog,universeSummary} from '@/lib/universe';
+import {factOptions} from '@/domain/discovery-filters';
+import {summarizeRows} from '@/domain/company-facts';
+import AdvancedFilters from '../components/advanced-filters';
+import SearchTools from '../components/search-tools';
 import {offices} from '@/lib/offices';
 import {enrichDirectoryRows} from '@/lib/directory-signals';
 import {archiveOptions,companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
@@ -21,11 +25,13 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
   const view:DirectoryView=input.view==='mapped'||input.view==='reviewed'?input.view:'all';
   const options=archiveOptions(catalog),mapped=new Set(offices.map(office=>office.company_slug));
   const aliases=new Map(catalog.companies.map(company=>[company.slug,company.reported_names.join(' ')]));
-  const rows=enrichDirectoryRows(filterArchiveRows(catalog,{...filters,q:''},offices));
-  const results=directoryResults(rows,filters.q,view,mapped,filters.offset,filters.limit,aliases);
+  const rows=enrichDirectoryRows(filterArchiveRows(catalog,filters,offices));
+  const summary=summarizeRows(rows,offices);
+  const query=new URLSearchParams(Object.entries({...filters,offset:0}).filter(([key,value])=>value!==''||key==='city').map(([key,value])=>[key,String(value)])).toString();
+  const results=directoryResults(rows,'',view,mapped,filters.offset,filters.limit,aliases);
   const pageUrl=(offset:number)=>{const params=new URLSearchParams();for(const [key,value] of Object.entries({...filters,view,offset}))if(value!==''||key==='city')params.set(key,String(value));return `/directory?${params}`;};
   return <><SiteHeader active="directory"/><main className="catalog-page">
-    <section className="catalog-intro"><div><p className="eyebrow">THE COMPANY FIELD GUIDE</p><h1>Companies, in detail.</h1><p>Search names, founders and what companies do. Explore the records beyond their place on the map.</p></div><div className="catalog-tally"><strong>{catalog.companies.length.toLocaleString('en-IN')}</strong><span>company records</span><small>{directoryEntries.length} reviewed directory admissions</small></div></section>
+    <section className="catalog-intro"><div><p className="eyebrow">THE COMPANY FIELD GUIDE</p><h1>Companies, in detail.</h1><p>Search names, founders and what companies do. Explore the records beyond their place on the map.</p></div><div className="catalog-tally"><strong>{results.total.toLocaleString('en-IN')}</strong><span>matching company records</span><small>{universeSummary.companies.toLocaleString('en-IN')} across all locations</small></div></section>
     <Form key={JSON.stringify({...filters,view})} className="catalog-filters" action="/directory" role="search">
       <div className="catalog-search"><label htmlFor="catalog-query">Search companies</label><div><Icon name="search" size={20}/><input id="catalog-query" name="q" type="search" placeholder="Name, founder or product…" defaultValue={filters.q}/><button type="submit">Search</button></div></div>
       <div className="catalog-filter-grid">
@@ -39,9 +45,9 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
         <label>Funding stage<select name="stage" defaultValue={filters.stage}><option value="">Any tracked stage</option>{options.stages.map(stage=><option key={stage}>{stage}</option>)}</select></label>
         <label>Announced from<input type="date" name="from" defaultValue={filters.from}/></label><label>Announced until<input type="date" name="to" defaultValue={filters.to}/></label>
       </div><p>Funding filters select tracked events. Missing history remains unknown.</p></details>
-      <div className="catalog-filter-actions"><Link href="/directory">Reset filters</Link><button type="submit">Apply filters</button></div>
+      <AdvancedFilters initial={filters.rules} options={factOptions(catalog.companies.map(c=>c.facts))}/><div className="catalog-filter-actions"><Link href="/directory">Reset filters</Link><button type="submit">Apply filters</button></div>
     </Form>
-    <div className="catalog-results-heading"><h2>{results.total.toLocaleString('en-IN')} {results.total===1?'company':'companies'}{filters.city?` · ${filters.city}`:''}</h2><p>Historical funding records + separately reviewed directory admissions. Coverage is partial.</p></div>
+    <SearchTools query={query}/><div className="catalog-results-heading"><h2>{results.total.toLocaleString('en-IN')} {results.total===1?'company':'companies'}{filters.city?` · ${filters.city}`:''}</h2><p>{summary.offices} accepted offices · {summary.events.toLocaleString('en-IN')} captured events · {compactUsd(summary.funding_usd)} tracked. Coverage is partial.</p></div>
     {!parsed.success&&<p className="inline-notice" role="alert">Some filters were invalid. Showing the Bengaluru directory.</p>}
     <DirectoryCards companies={results.companies} mappedSlugs={[...mapped]}/>
     {!results.total&&<section className="catalog-empty"><Icon name="search" size={32}/><h2>No companies match these filters.</h2><p>Try another search or include a wider location and coverage.</p><Link className="button-link" href="/directory?city=">Browse all locations</Link></section>}

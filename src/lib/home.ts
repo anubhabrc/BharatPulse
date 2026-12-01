@@ -1,7 +1,8 @@
+import {factOptions} from '@/domain/discovery-filters';
 import type {ExplorerProps} from '../../app/components/company-explorer';
 import {cache} from 'react';
 import {listCompanies} from '@/lib/companies';
-import {catalog} from '@/lib/catalog';
+import {catalog} from '@/lib/universe';
 import {companyInfo} from '@/lib/company-info';
 import {offices} from '@/lib/offices';
 import {archiveOptions,companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
@@ -14,7 +15,7 @@ export const homeData=cache(async (queryKey:string):Promise<ExplorerProps>=>{
   const filters=parsed.success?parsed.data:companyFiltersSchema.parse({city:'Bengaluru'});
   let result:Awaited<ReturnType<typeof listCompanies>>|undefined;
   try{result=await listCompanies(filters);}catch{/* Keep the selected source explicit when unavailable. */}
-  const options=result?.mode==='archive'?archiveOptions(catalog):{cities:[],sectors:[],stages:[]};
+  const options=result?.mode==='archive'?{...archiveOptions(catalog),facts:factOptions(catalog.companies.map(c=>c.facts))}:{cities:[],sectors:[],stages:[]};
   const map=result?.mode==='archive'?enrichMapDirectory(buildStartupMap(catalog,filters,cities.cities,companyInfo,cities.source_url,offices)):null;
   const names=new Map(catalog.companies.map(company=>[company.slug,company.reported_names]));
   const searchCompanies=(result?.mode==='archive'?filterArchiveRows(catalog,{...filters,q:'',sort:'name'},offices):result?.companies??[]).map(company=>({slug:company.slug,name:company.brand_name,...(names.get(company.slug)?.some(name=>name!==company.brand_name)?{aliases:names.get(company.slug)?.filter(name=>name!==company.brand_name)}:{})}));

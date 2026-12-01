@@ -1,5 +1,5 @@
 import 'server-only';
-import {catalog} from './catalog';
+import {catalog} from './universe';
 import {offices} from './offices';
 import {jobs} from './jobs';
 import {news} from './news';
