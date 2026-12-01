@@ -18,3 +18,5 @@ test('public filter facts retain unknowns and distinguish reported city, reviewe
  assert.equal(facts.hq_city,null);assert.deepEqual(facts.cities,['Mumbai','Bengaluru']);assert.equal(facts.jobs_india,null);assert.equal(facts.careers,false);assert.equal(facts.has_profile,false);
  assert.equal(facts.office_precision,'campus');assert.ok(facts.areas.includes('Bellandur / ORR'));assert.equal(facts.funding_usd,null);assert.equal(facts.sector,'AI SaaS');assert.deepEqual(facts.sector_groups,['AI & data','Software & business tools']);
 });
+
+// City spelling aliases are a read-model correction, never a new office coordinate.

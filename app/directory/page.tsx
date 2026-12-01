@@ -44,12 +44,12 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
         <label>Company signal<select name="tag" defaultValue={filters.tag}><option value="">Any signal</option><option value="careers">Sourced careers link</option><option value="bootstrapped">Bootstrapped · sourced</option><option value="profile">Reviewed admission</option></select></label>
         <label>Funding stage<select name="stage" defaultValue={filters.stage}><option value="">Any tracked stage</option>{options.stages.map(stage=><option key={stage}>{stage}</option>)}</select></label>
         <label>Announced from<input type="date" name="from" defaultValue={filters.from}/></label><label>Announced until<input type="date" name="to" defaultValue={filters.to}/></label>
-      </div><p>Funding filters select tracked events. Missing history remains unknown.</p></details>
+      </div><p>Stage/date filters narrow the events in displayed sums. Detailed funding conditions use the company’s full captured history. Missing history remains unknown.</p></details>
       <AdvancedFilters initial={filters.rules} options={factOptions(catalog.companies.map(c=>c.facts))}/><div className="catalog-filter-actions"><Link href="/directory">Reset filters</Link><button type="submit">Apply filters</button></div>
     </Form>
-    <SearchTools query={query}/><div className="catalog-results-heading"><h2>{results.total.toLocaleString('en-IN')} {results.total===1?'company':'companies'}{filters.city?` · ${filters.city}`:''}</h2><p>{summary.offices} accepted offices · {summary.events.toLocaleString('en-IN')} captured events · {compactUsd(summary.funding_usd)} tracked. Coverage is partial.</p></div>
+    <SearchTools query={query}/><div className="catalog-results-heading"><h2>{results.total.toLocaleString('en-IN')} {results.total===1?'company':'companies'}{filters.city?` · ${filters.city}`:''}</h2><p>{summary.offices} accepted {summary.offices===1?'office':'offices'} · {summary.events.toLocaleString('en-IN')} captured {summary.events===1?'event':'events'} · {compactUsd(summary.funding_usd)} tracked. Coverage is partial.</p></div>
     {!parsed.success&&<p className="inline-notice" role="alert">Some filters were invalid. Showing the Bengaluru directory.</p>}
-    <DirectoryCards companies={results.companies} mappedSlugs={[...mapped]}/>
+    <DirectoryCards key={query} companies={results.companies} mappedSlugs={[...mapped]}/>
     {!results.total&&<section className="catalog-empty"><Icon name="search" size={32}/><h2>No companies match these filters.</h2><p>Try another search or include a wider location and coverage.</p><Link className="button-link" href="/directory?city=">Browse all locations</Link></section>}
     {!!results.total&&<nav className="catalog-pagination" aria-label="Directory pages"><span>{results.offset+1}–{Math.min(results.offset+filters.limit,results.total)} of {results.total.toLocaleString('en-IN')}</span><div>{results.offset>0&&<Link href={pageUrl(Math.max(0,results.offset-filters.limit))}>Previous</Link>}{results.offset+filters.limit<results.total&&<Link href={pageUrl(results.offset+filters.limit)}>Next</Link>}</div></nav>}
   </main></>;

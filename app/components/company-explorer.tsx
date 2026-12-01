@@ -39,13 +39,14 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
   const params=(patch:Partial<CompanyFilters>)=>{const query=new URLSearchParams();for(const [key,value] of Object.entries({...filters,...patch}))if(value!==''||key==='city')query.set(key,String(value));return `/?${query}`;};
   function search(form:HTMLFormElement,name?:string){const query=new URLSearchParams();for(const [key,value] of new FormData(form))if(String(value).trim()||key==='city')query.set(key,String(value).trim());if(name!==undefined){if(name)query.set('q',name);else query.delete('q');}startTransition(()=>router.push(`/?${query}`,{scroll:false}));}
   function submit(event:FormEvent<HTMLFormElement>){event.preventDefault();filterDialog.current?.close();search(event.currentTarget);}
-  function explore(row:CompanyRow){const known=mapData?.offices.find(c=>c.slug===row.slug)??mapData?.featured.find(c=>c.slug===row.slug),hub=mapData?.hubs.find(h=>!!row.city&&h.reported_cities.includes(row.city));selectCompany(known??{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:hub?.id??'',founders:row.founders??[],description:row.description??null});if(window.matchMedia('(max-width:760px)').matches)requestAnimationFrame(()=>{
+  function explore(row:CompanyRow){const known=mapData?.offices.find(c=>c.slug===row.slug)??mapData?.featured.find(c=>c.slug===row.slug),hub=mapData?.hubs.find(h=>!!row.city&&h.reported_cities.includes(row.city));selectCompany(known??{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:hub?.id??'',founders:row.founders??[],description:row.description??null});}
+  useEffect(()=>{if(!active||!selected||selectedCompanySlug(window.location.hash)!==selected.slug||!window.matchMedia('(max-width:760px)').matches)return;requestAnimationFrame(()=>{
     const panel=document.querySelector<HTMLElement>('.home-workspace:not([hidden]) .atlas-panel');
     if(!panel)return;
     const header=document.querySelector('.home-workspace .site-header')?.getBoundingClientRect().height??84;
     window.scrollTo({top:Math.max(0,window.scrollY+panel.getBoundingClientRect().top-header),behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
     panel.querySelector<HTMLElement>('.map-inspector')?.focus({preventScroll:true});
-  });}
+  });},[active,selected?.slug]);
   const advanced=!!(filters.stage||filters.from||filters.to||filters.tag||filters.rules);
   return <><main className="discovery-workspace">
     <section className="directory-panel" aria-label="Startup directory">

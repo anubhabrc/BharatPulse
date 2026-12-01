@@ -2,7 +2,7 @@ export interface ResearchDecision {field:string;action:'retain_claim'|'use_publi
 export interface ResearchObservation {
  id:string;slug:string;name:string;pool:string;source_file:string;source_row_sha256:string;checked_on:string|null;
  identity:{status:'linked'|'unresolved'|'investor';company_slug:string|null;method:string;candidates:string[]};
- ready_format:boolean;source_claims:Record<string,unknown>;issues:string[];decisions:ResearchDecision[];source_urls:string[];
+ ready_format:boolean;source_claims:Record<string,unknown>;issues:string[];resolved_issues:string[];decisions:ResearchDecision[];source_urls:string[];
 }
 export interface ResearchAsset {slug:string;pool:string;source_url:string|null;local_file:string|null;sha256:string|null;format:string|null;width:number|null;height:number|null;integrity:string;flags:string[];decision:string}
 export interface ResearchIntake {schema_version:1;as_of:string;manifest:{file:string;bytes:number;sha256:string}[];catalog_context:{file:string;bytes:number;sha256:string}[];summary:Record<string,number>;field_ledger:{field:string;observations:number;action:string;reason:string}[];observations:ResearchObservation[];assets:ResearchAsset[]}

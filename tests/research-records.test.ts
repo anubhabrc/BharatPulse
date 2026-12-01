@@ -17,6 +17,7 @@ test('all supplied pools, ready projections, field decisions and assets remain a
  assert.equal(data.observations.filter(r=>r.pool==='vc_directory').length,74);assert.equal(data.observations.filter(r=>r.ready_format).length,315);
  assert.equal(data.assets.filter(a=>a.local_file).length,1483);assert.equal(data.assets.filter(a=>a.decision==='published_reviewed_mark').length,23);
  assert.equal(data.assets.find(a=>a.slug==='smallcase')?.decision,'excluded_wrong_brand');
+ assert.ok(data.observations.some(r=>r.resolved_issues.length));assert.ok(data.observations.every(r=>r.resolved_issues.every(issue=>!r.issues.includes(issue))));
  assert.equal(data.observations.filter(r=>r.identity.status==='linked').length+data.observations.filter(r=>r.identity.status==='unresolved').length+74,1543);
  assert.ok(data.observations.every(r=>r.source_row_sha256.length===64&&r.decisions.length));assert.ok(data.field_ledger.length>=200);assert.ok(data.manifest.every(f=>f.sha256.length===64));
  const apna=data.observations.find(r=>r.slug==='apna')!;assert.ok(apna.issues.includes('job_identifier_mistaken_for_postcode'));

@@ -1,10 +1,11 @@
 import {z} from 'zod';
+import {cityLabel} from './city-names';
 import {matchesRules,parseFilterRules} from './discovery-filters';
 import {date} from './import-schema';
 import {sumUsd,type ArchiveCompany,type ArchiveSnapshot} from './notion-archive';
 
 export const companyFiltersSchema=z.object({
-  q:z.string().max(200).default(''),city:z.string().max(150).default(''),sector:z.string().max(300).default(''),
+  q:z.string().max(200).default(''),city:z.string().max(150).default('').transform(value=>cityLabel(value)??''),sector:z.string().max(300).default(''),
   stage:z.string().max(150).default(''),from:z.union([date,z.literal('')]).default(''),to:z.union([date,z.literal('')]).default(''),
   view:z.enum(['all','mapped','reviewed']).default('all'),
   rules:z.string().max(12000).default('').refine(value=>!parseFilterRules(value).error,{message:'Invalid detailed filters'}),
@@ -28,7 +29,7 @@ function compareAmounts(a:string|null,b:string|null):number {
 }
 export function archiveOptions(snapshot:ArchiveSnapshot) {
   const unique=(values:(string|null)[])=>[...new Set(values.filter((v):v is string=>!!v))].sort((a,b)=>a.localeCompare(b));
-  return {cities:unique(snapshot.companies.flatMap(c=>[c.city,...c.directory_profile?.india_presence.cities??[]])),sectors:unique(snapshot.companies.map(c=>c.sector)),stages:unique(snapshot.companies.flatMap(c=>c.rounds.map(r=>r.stage)))};
+  return {cities:unique(snapshot.companies.flatMap(c=>c.facts?.cities??[c.city,...c.directory_profile?.india_presence.cities??[]].map(cityLabel))),sectors:unique(snapshot.companies.map(c=>c.sector)),stages:unique(snapshot.companies.flatMap(c=>c.rounds.map(r=>r.stage)))};
 }
 export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:{company_slug:string;city:string}[]=[]):CompanyRow[] {
   const query=filters.q.trim().toLocaleLowerCase('en');
@@ -40,12 +41,12 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
     const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,company.facts?.description,...company.facts?.founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
     if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
     if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
-    if(filters.city&&company.city!==filters.city&&!profile?.india_presence.cities.includes(filters.city)&&!offices.some(office=>office.company_slug===company.slug&&office.city===filters.city))continue;
+    if(filters.city&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!offices.some(office=>office.company_slug===company.slug&&cityLabel(office.city)===filters.city))continue;
     if(filters.sector&&company.sector!==filters.sector)continue;
     if(filters.tag==='profile'&&!profile||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
     const rounds=company.rounds.filter(r=>(!filters.stage||r.stage===filters.stage)&&(!filters.from||(r.announced_on!==null&&r.announced_on>=filters.from))&&(!filters.to||(r.announced_on!==null&&r.announced_on<=filters.to)));
     if(!rounds.length&&(filters.stage||filters.from||filters.to))continue;
-    const city=profile&&filters.city&&profile.india_presence.cities.includes(filters.city)?filters.city:company.city;
+    const city=profile&&filters.city&&profile.india_presence.cities.some(city=>cityLabel(city)===filters.city)?filters.city:cityLabel(company.city);
     rows.push({slug:company.slug,brand_name:company.brand_name,city,sector:company.sector,
       tracked_event_count:rounds.length,tracked_amount_usd:sumUsd(rounds.filter(r=>r.included_in_totals).map(r=>r.amount_usd)),
       unpriced_event_count:rounds.filter(r=>!r.amount_usd||!r.included_in_totals).length,is_demo:false,

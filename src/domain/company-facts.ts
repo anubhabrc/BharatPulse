@@ -1,6 +1,7 @@
 import type {ArchiveCompany} from './notion-archive';
 import type {CompanyInfo} from './company-info';
 import type {OfficeLocation} from './offices';
+import {cityLabel} from './city-names';
 import {sumUsd} from './notion-archive';
 
 /** Only published/reviewed facts feed public filters and totals. Intake claims live separately. */
@@ -25,7 +26,7 @@ export const sectorGroups=(sector:string|null)=>sector?GROUPS.filter(([,pattern]
 export function buildCompanyFacts(company:ArchiveCompany,info:CompanyInfo|undefined,office:OfficeLocation|undefined,signals:{jobs?:{stale:boolean;india:number|null;bengaluru:number|null;items:{title:string;workplace:string}[]}|null;newsCount?:number}={}):CompanyFacts{
   const profile=company.directory_profile,job=signals.jobs&&!signals.jobs.stale?signals.jobs:null;
   return {name:company.brand_name,aliases:company.reported_names,description:info?.description.text??profile?.description.text??null,founders:info?.founders.map(f=>f.name)??profile?.founders.map(f=>f.name)??[],founded_year:info?.founded_year?.value??profile?.founded_year?.value??null,
-    cities:[...new Set([company.city,...profile?.india_presence.cities??[],office?.city].filter((c):c is string=>!!c))],hq_city:profile?.headquarters?.city??null,hq_country:profile?.headquarters?.country??null,sector:company.sector,sector_groups:sectorGroups(company.sector),
+    cities:[...new Set([company.city,...profile?.india_presence.cities??[],office?.city].map(cityLabel).filter((c):c is string=>!!c))],hq_city:profile?.headquarters?.city??null,hq_country:profile?.headquarters?.country??null,sector:company.sector,sector_groups:sectorGroups(company.sector),
     stages:[...new Set(company.rounds.flatMap(r=>r.stage?[r.stage]:[]))],funding_usd:company.tracked_amount_usd,funding_events:company.rounds.length,transaction_types:[...new Set(company.rounds.map(r=>r.transaction_type))],last_funding:company.latest_announced_on,
     coverage:profile?'reviewed_directory':'funding_archive',has_profile:!!info,has_office:!!office,office_precision:office?.precision??null,office_kind:office?.kind??null,areas:office?ADDRESS_AREAS.filter(area=>area.match.test(office.address)).map(area=>area.name):[],
     careers:!!profile?.careers,tags:profile?.tags.map(t=>t.label)??[],jobs_india:job?.india??null,jobs_bengaluru:job?.bengaluru??null,job_titles:job?.items.map(j=>j.title)??[],job_workplaces:job?[...new Set(job.items.map(j=>j.workplace).filter(w=>w!=='unknown'))]:[],news_count:signals.newsCount??0,profile_checked:info?.checked_on??null,office_checked:office?.checked_on??null};
