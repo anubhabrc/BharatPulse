@@ -40,10 +40,10 @@
       "brand_name": "50Fin",
       "website_url": "https://www.50fin.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "50fin-bengaluru-2026-12-01",
+      "address_source_url": "https://www.50fin.in/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -51,10 +51,10 @@
       "brand_name": "5C Network",
       "website_url": "https://www.5cnetwork.com/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": "No exact5CTowers246 feature. Number246/6thMain refinement returns road segments, library and school, not the company building.",
+      "status": "accepted",
+      "accepted_office_id": "5c-network-bengaluru-2026-12-01",
+      "address_source_url": "https://www.5cnetwork.com/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -86,10 +86,10 @@
       "brand_name": "Acai Theory",
       "website_url": "https://acaitheory.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "acai-theory-bengaluru-2026-12-01",
+      "address_source_url": "https://acaitheory.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -213,10 +213,10 @@
       "brand_name": "Agrizy",
       "website_url": "https://agrizy.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "agrizy-bengaluru-2026-12-01",
+      "address_source_url": "https://www.agrizy.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -294,10 +294,10 @@
       "brand_name": "Algorithmic Biologics",
       "website_url": "https://algorithmicbiologics.com/index.html",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "algorithmic-biologics-bengaluru-2026-12-01",
+      "address_source_url": "https://www.algorithmicbiologics.com/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -305,10 +305,10 @@
       "brand_name": "Alive",
       "website_url": "https://www.iamalive.app/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "alive-bengaluru-2026-12-01",
+      "address_source_url": "https://www.iamalive.app/terms-and-conditions-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -327,10 +327,10 @@
       "brand_name": "Allo Health",
       "website_url": "https://www.allohealth.care/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "allo-health-bengaluru-2026-12-01",
+      "address_source_url": "https://www.allohealth.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -353,10 +353,10 @@
       "brand_name": "Alt DRX",
       "website_url": "https://altdrx.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "alt-drx-bengaluru-2026-12-01",
+      "address_source_url": "https://www.altdrx.com/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -404,10 +404,10 @@
       "brand_name": "Ammunic Systems",
       "website_url": "https://ammunicsystems.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ammunic-systems-bengaluru-2026-12-01",
+      "address_source_url": "https://ammunicsystems.com/contact.php",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -461,10 +461,10 @@
       "brand_name": "Apna",
       "website_url": "https://apna.co/",
       "reported_city": null,
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "apna-bengaluru-2026-12-01",
+      "address_source_url": "https://apna.co/privacy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -486,10 +486,10 @@
       "brand_name": "AquaAirX",
       "website_url": "https://www.aquaairx.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "aquaairx-bengaluru-2026-12-01",
+      "address_source_url": "https://www.aquaairx.com/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -508,10 +508,10 @@
       "brand_name": "Arkahub",
       "website_url": "https://www.arkahub.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "arkahub-bengaluru-2026-12-01",
+      "address_source_url": "https://www.arkahub.in/store-locator",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -521,10 +521,10 @@
       "brand_name": "Armatrix",
       "website_url": "https://armatrix.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "armatrix-bengaluru-2026-12-01",
+      "address_source_url": "https://armatrix.com/about-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -547,10 +547,10 @@
       "brand_name": "ArthAlpha",
       "website_url": "https://arthalpha.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "arthalpha-bengaluru-2026-12-01",
+      "address_source_url": "https://www.arthalpha.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -604,10 +604,10 @@
       "brand_name": "AskMyGuru",
       "website_url": "https://www.askmyguru.live/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "askmyguru-bengaluru-2026-12-01",
+      "address_source_url": "https://ask-my-guru.webflow.io/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -678,10 +678,10 @@
       "brand_name": "Atomgrid",
       "website_url": "https://www.atomgrid.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "atomgrid-bengaluru-2026-12-01",
+      "address_source_url": "https://www.atomgrid.in/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -814,10 +814,10 @@
       "brand_name": "Bambrew",
       "website_url": "https://www.bambrew.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "bambrew-bengaluru-2026-12-01",
+      "address_source_url": "https://www.bambrew.in/contact-4",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -884,10 +884,10 @@
       "brand_name": "Beatoven.ai",
       "website_url": "https://www.beatoven.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "beatoven-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.beatoven.ai/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -993,10 +993,10 @@
       "brand_name": "BigEndian",
       "website_url": "https://bigendiansemi.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "bigendian-bengaluru-2026-12-01",
+      "address_source_url": "https://bigendiansemi.com/contact-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1039,10 +1039,10 @@
       "brand_name": "Biodimension",
       "website_url": "https://www.biodimension.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "biodimension-bengaluru-2026-12-01",
+      "address_source_url": "https://biodimension.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1087,10 +1087,10 @@
       "brand_name": "Bizom",
       "website_url": "https://bizom.com/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
+      "status": "accepted",
+      "accepted_office_id": "bizom-bengaluru-2026-12-01",
       "address_source_url": "https://bizom.com/contact-us/",
-      "review_reason": "Official contact page labels Bengaluru HQ; privacy policy has older Bellandur address. Need specific building coordinate for 501. D04 review: Mobisy/Bizom name query returns unrelated mobile shops, not official 501 Parangipalya building.",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://wherewework.co.in/",
         "https://www.bangalorestartupmap.com/"
@@ -1114,10 +1114,10 @@
       "brand_name": "Blitz",
       "website_url": "https://www.blitznow.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "blitz-bengaluru-2026-12-01",
+      "address_source_url": "https://www.blitznow.in/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1140,10 +1140,10 @@
       "brand_name": "Boba Bhai",
       "website_url": "https://www.bobabhai.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "boba-bhai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.bobabhai.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1339,10 +1339,10 @@
       "brand_name": "Cellarim Labs",
       "website_url": "https://www.cellarim.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cellarim-labs-bengaluru-2026-12-01",
+      "address_source_url": "https://www.cellarim.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1350,10 +1350,10 @@
       "brand_name": "Cent",
       "website_url": null,
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cent-bengaluru-2026-12-01",
+      "address_source_url": "https://www.cent.health/about",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1385,10 +1385,10 @@
       "brand_name": "CheQ",
       "website_url": "https://www.cheq.one/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cheq-bengaluru-2026-12-01",
+      "address_source_url": "https://cheq.one/legal/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1453,10 +1453,10 @@
       "brand_name": "Citrus Freight",
       "website_url": "https://www.citrusfreight.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "citrus-freight-bengaluru-2026-12-01",
+      "address_source_url": "https://www.citrusfreight.com/terms-and-conditions",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1497,10 +1497,10 @@
       "brand_name": "ClearTrust",
       "website_url": "https://cleartrust.cc/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cleartrust-bengaluru-2026-12-01",
+      "address_source_url": "https://www.cleartrust.cc/privacy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1760,10 +1760,10 @@
       "brand_name": "Ctruh",
       "website_url": "https://www.ctruh.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ctruh-bengaluru-2026-12-01",
+      "address_source_url": "https://www.ctruh.com/about/company/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -1797,10 +1797,10 @@
       "brand_name": "Cura Care",
       "website_url": "https://curacare.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cura-care-bengaluru-2026-12-01",
+      "address_source_url": "https://curacare.in/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1835,10 +1835,10 @@
       "brand_name": "Cureous Labs",
       "website_url": "https://www.cureous.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cureous-labs-bengaluru-2026-12-01",
+      "address_source_url": "https://www.cureous.in/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -1884,10 +1884,10 @@
       "brand_name": "Cybrilla",
       "website_url": "https://cybrilla.com/about",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "cybrilla-bengaluru-2026-12-01",
+      "address_source_url": "https://cybrilla.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://wherewework.co.in/"
       ]
@@ -1923,10 +1923,10 @@
       "brand_name": "Datazip",
       "website_url": "https://datazip.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "datazip-bengaluru-2026-12-01",
+      "address_source_url": "https://olake.io/contact/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2120,10 +2120,10 @@
       "brand_name": "DPDzero",
       "website_url": "https://dpdzero.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "dpdzero-bengaluru-2026-12-01",
+      "address_source_url": "https://www.dpdzero.com/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -2179,10 +2179,10 @@
       "brand_name": "DrinkPrime",
       "website_url": "https://drinkprime.in/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
-      "address_source_url": "https://drinkprime.in/terms-of-use",
-      "review_reason": "Official address475/9/AChukkiComplex19thMainSector3HSR. No matching building/parcel point found. D04 review: Query returns Atal Bihari sports complex, not Chukki Complex. Exact9/A refinement returns19thMainRoad centre segments, not a numbered building; held.",
+      "status": "accepted",
+      "accepted_office_id": "drinkprime-bengaluru-2026-12-01",
+      "address_source_url": "https://drinkprime.in/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2203,10 +2203,10 @@
       "brand_name": "Drools",
       "website_url": "https://drools.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "drools-bengaluru-2026-12-01",
+      "address_source_url": "https://drools.com/contact-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2343,10 +2343,10 @@
       "brand_name": "EMO Energy",
       "website_url": "https://www.emoenergy.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "emo-energy-bengaluru-2026-12-01",
+      "address_source_url": "https://www.emoenergy.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2356,10 +2356,10 @@
       "brand_name": "Emversity",
       "website_url": "https://emversity.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "emversity-bengaluru-2026-12-01",
+      "address_source_url": "https://emversity.com/terms-and-conditions",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2380,10 +2380,10 @@
       "brand_name": "Epik",
       "website_url": "https://getepik.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "epik-bengaluru-2026-12-01",
+      "address_source_url": "https://getepik.in/pages/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2417,10 +2417,10 @@
       "brand_name": "Eternz",
       "website_url": "https://www.eternz.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "eternz-bengaluru-2026-12-01",
+      "address_source_url": "https://www.eternz.com/shop/luxe",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2430,10 +2430,10 @@
       "brand_name": "Ethera",
       "website_url": "https://etheradiamonds.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ethera-bengaluru-2026-12-01",
+      "address_source_url": "https://etheradiamonds.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -2441,10 +2441,10 @@
       "brand_name": "Ethereal Exploration Guild",
       "website_url": "https://www.etherealx.space/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "address_source_url": "https://guild.world/contact",
+      "review_reason": "Same source website and redirected current brand as already mapped etherealx. Preserve both historical IDs/funding, but do not add a duplicate office point before identity reconciliation.",
       "discovery_sources": []
     },
     {
@@ -2631,10 +2631,10 @@
       "brand_name": "Fibroheal Woundcare",
       "website_url": "https://fibroheal.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "fibroheal-woundcare-bengaluru-2026-12-01",
+      "address_source_url": "https://fibroheal.com/contact-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -2850,10 +2850,10 @@
       "brand_name": "Fyllo",
       "website_url": "https://fyllo.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "fyllo-bengaluru-2026-12-01",
+      "address_source_url": "https://www.fyllo.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -2863,10 +2863,10 @@
       "brand_name": "Fyno",
       "website_url": "https://fyno.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "fyno-bengaluru-2026-12-01",
+      "address_source_url": "https://www.fyno.io/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -3022,10 +3022,10 @@
       "brand_name": "GoodScore",
       "website_url": "https://goodscore.app/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "goodscore-bengaluru-2026-12-01",
+      "address_source_url": "https://goodscore.app/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3090,10 +3090,10 @@
       "brand_name": "GreenStitch",
       "website_url": "https://greenstitch.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "greenstitch-bengaluru-2026-12-01",
+      "address_source_url": "https://greenstitch.io/privacy-policy/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3150,10 +3150,10 @@
       "brand_name": "H2LooP",
       "website_url": "https://www.h2loop.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "h2loop-bengaluru-2026-12-01",
+      "address_source_url": "https://h2loop.ai/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3248,10 +3248,10 @@
       "brand_name": "HomeLane",
       "website_url": "https://www.homelane.com/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
+      "status": "accepted",
+      "accepted_office_id": "homelane-bengaluru-2026-12-01",
       "address_source_url": "https://www.homelane.com/privacypolicy",
-      "review_reason": "Published registered office of Homevista Decor and Furnishings Private Limited; official terms also identify BKN Ambaram Estates, No.648/L, Old Madras Road, Binnamangala, Indiranagar. Bounded Photon query for BKN Ambaram Estates Bengaluru returned no features on 26 November 2026. No building match accepted; retail experience centres are not substitutes for this registered office.",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -3261,10 +3261,10 @@
       "brand_name": "HomeRun",
       "website_url": "https://home-run.co/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "homerun-bengaluru-2026-12-01",
+      "address_source_url": "https://home-run.co/policies/contact-information",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3272,10 +3272,10 @@
       "brand_name": "Honestly",
       "website_url": "https://www.honestly.club/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "honestly-bengaluru-2026-12-01",
+      "address_source_url": "https://www.shopfiri.com/terms-and-conditions",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3360,10 +3360,10 @@
       "brand_name": "Hycosys",
       "website_url": "https://www.hycosys.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "hycosys-bengaluru-2026-12-01",
+      "address_source_url": "https://hycosys.in/privacy-policy.html",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3406,10 +3406,10 @@
       "brand_name": "iGoWise Mobility",
       "website_url": "https://igowise.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "igowise-mobility-bengaluru-2026-12-01",
+      "address_source_url": "https://igowise.com/privacy-policy/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3453,10 +3453,10 @@
       "brand_name": "Indkal",
       "website_url": "https://indkal.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "indkal-bengaluru-2026-12-01",
+      "address_source_url": "https://indkal.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3486,10 +3486,10 @@
       "brand_name": "Infinyte Club",
       "website_url": "https://www.infinyte.club/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "infinyte-club-bengaluru-2026-12-01",
+      "address_source_url": "https://www.infinyte.club/insider/terms-of-use",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3497,10 +3497,10 @@
       "brand_name": "Infurnia",
       "website_url": "https://www.infurnia.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "infurnia-bengaluru-2026-12-01",
+      "address_source_url": "https://www.infurnia.com/investor-relations",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3638,10 +3638,10 @@
       "brand_name": "IPF",
       "website_url": "https://www.ipfapp.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ipf-bengaluru-2026-12-01",
+      "address_source_url": "https://www.ipfapp.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3649,10 +3649,10 @@
       "brand_name": "iTuring",
       "website_url": "https://ituring.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ituring-bengaluru-2026-12-01",
+      "address_source_url": "https://ituring.ai/contact-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3671,10 +3671,10 @@
       "brand_name": "Jhana",
       "website_url": "https://jhana.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "jhana-bengaluru-2026-12-01",
+      "address_source_url": "https://jhana.ai/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -3772,10 +3772,10 @@
       "brand_name": "Kayess Square",
       "website_url": "https://kayesssquare.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "kayess-square-bengaluru-2026-12-01",
+      "address_source_url": "https://northbound-advisors.com/contact/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -3972,10 +3972,10 @@
       "brand_name": "Leap",
       "website_url": "https://leapscholar.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "leap-bengaluru-2026-12-01",
+      "address_source_url": "https://leapscholar.com/about-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://wherewework.co.in/",
         "https://www.bangalorestartupmap.com/"
@@ -4030,10 +4030,10 @@
       "brand_name": "LetzRyd",
       "website_url": "https://letzryd.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "letzryd-bengaluru-2026-12-01",
+      "address_source_url": "https://letzryd.com/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4135,10 +4135,10 @@
       "brand_name": "Loopworm",
       "website_url": "https://loopworm.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "loopworm-bengaluru-2026-12-01",
+      "address_source_url": "https://loopworm.in/contact-us/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -4181,10 +4181,10 @@
       "brand_name": "Lytmus AI",
       "website_url": "https://lytmus.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "lytmus-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://lytmus.ai/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4205,10 +4205,10 @@
       "brand_name": "Maasi",
       "website_url": null,
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "address_source_url": "https://mymaasi.com/legal/privacy/",
+      "review_reason": "First-party registered address is 431/A. The cited independent OSM node is only 431, with no separately resolved 431/A building/subdivision. Preserve the sourced address and proposed coordinate as a lead; do not silently treat 431 and 431/A as identical.",
       "discovery_sources": []
     },
     {
@@ -4262,10 +4262,10 @@
       "brand_name": "Maino.ai",
       "website_url": "https://maino.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "maino-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://maino.ai/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4332,10 +4332,10 @@
       "brand_name": "Mave Health",
       "website_url": "https://www.mavehealth.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mave-health-bengaluru-2026-12-01",
+      "address_source_url": "https://www.mavehealth.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -4431,10 +4431,10 @@
       "brand_name": "Michezo Sports",
       "website_url": "https://michezo.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "michezo-sports-bengaluru-2026-12-01",
+      "address_source_url": "https://michezo.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4464,10 +4464,10 @@
       "brand_name": "Misochain Technologies",
       "website_url": "https://misochain.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "misochain-technologies-bengaluru-2026-12-01",
+      "address_source_url": "https://misochain.in/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4475,10 +4475,10 @@
       "brand_name": "Mitigata",
       "website_url": "https://mitigata.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mitigata-bengaluru-2026-12-01",
+      "address_source_url": "https://mitigata.com/company/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4497,10 +4497,10 @@
       "brand_name": "Mojro",
       "website_url": "https://www.mojro.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mojro-bengaluru-2026-12-01",
+      "address_source_url": "https://www.mojro.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4545,10 +4545,10 @@
       "brand_name": "Morphing Machines",
       "website_url": "https://www.morphing.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "morphing-machines-bengaluru-2026-12-01",
+      "address_source_url": "https://www.morphing.in/about",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4632,10 +4632,10 @@
       "brand_name": "MyNaksh",
       "website_url": "https://www.mynaksh.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mynaksh-bengaluru-2026-12-01",
+      "address_source_url": "https://www.mynaksh.com/privacy/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4643,10 +4643,10 @@
       "brand_name": "Mynvax",
       "website_url": "https://mynvax.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mynvax-bengaluru-2026-12-01",
+      "address_source_url": "https://mynvax.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4665,10 +4665,10 @@
       "brand_name": "Mysa",
       "website_url": "https://www.mysa.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "mysa-bengaluru-2026-12-01",
+      "address_source_url": "https://www.mysa.io/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4676,10 +4676,10 @@
       "brand_name": "Nabhdrishti Aerospace",
       "website_url": "https://nabhdrishti.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "nabhdrishti-aerospace-bengaluru-2026-12-01",
+      "address_source_url": "https://nabhdrishti.in/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4744,10 +4744,10 @@
       "brand_name": "NeoSapien",
       "website_url": "https://neosapien.xyz/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "neosapien-bengaluru-2026-12-01",
+      "address_source_url": "https://neosapien.ai/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4793,10 +4793,10 @@
       "brand_name": "Newtral",
       "website_url": "https://newtral.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "newtral-bengaluru-2026-12-01",
+      "address_source_url": "https://newtral.io/terms",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4910,10 +4910,10 @@
       "brand_name": "Oben Electric",
       "website_url": "https://obenelectric.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "oben-electric-bengaluru-2026-12-01",
+      "address_source_url": "https://obenelectric.com/terms-and-condition",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -4923,10 +4923,10 @@
       "brand_name": "ODA Class",
       "website_url": "https://www.odaclass.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "oda-class-bengaluru-2026-12-01",
+      "address_source_url": "https://www.odaclass.com/contact-us",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -4970,10 +4970,10 @@
       "brand_name": "OnFinance AI",
       "website_url": "https://www.onfinance.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "onfinance-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://cs.onfinance.ai/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -5042,10 +5042,10 @@
       "brand_name": "Optimo Capital",
       "website_url": "https://optimocapital.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "optimo-capital-bengaluru-2026-12-01",
+      "address_source_url": "https://optimocapital.in/locations",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5259,10 +5259,10 @@
       "brand_name": "Peeko",
       "website_url": "https://peeko.shop/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "address_source_url": "https://peekonow.com/terms",
+      "review_reason": "Current Peeko/Zippycubs address and Mantri Commercio campus are supported, but the historical peeko.shop domain has no independently established bridge to peekonow.com. Preserve the proposed office; resolve that historical identity before attaching a pin.",
       "discovery_sources": []
     },
     {
@@ -5331,10 +5331,10 @@
       "brand_name": "PlatinumRx",
       "website_url": "https://www.platinumrx.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "platinumrx-bengaluru-2026-12-01",
+      "address_source_url": "https://www.platinumrx.in/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5473,10 +5473,10 @@
       "brand_name": "Pranos Fusion",
       "website_url": "https://www.pranosfusion.energy/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "pranos-fusion-bengaluru-2026-12-01",
+      "address_source_url": "https://www.pranosfusion.energy/terms-conditions",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5519,10 +5519,10 @@
       "brand_name": "ProLearn",
       "website_url": "https://prolearn.app/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "prolearn-bengaluru-2026-12-01",
+      "address_source_url": "https://prolearn.app/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5567,10 +5567,10 @@
       "brand_name": "Prosperr.io",
       "website_url": "https://www.prosperr.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "prosperr-io-bengaluru-2026-12-01",
+      "address_source_url": "https://www.prosperr.io/super-saver/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5635,10 +5635,10 @@
       "brand_name": "Qoruz",
       "website_url": "https://qoruz.com/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
-      "address_source_url": "https://qoruz.com/qoruz",
-      "review_reason": "Primarycorporateaddress1032/3rdFloorOffice30224thMainHSRsector1 found, no OSMbuilding resolved.",
+      "status": "accepted",
+      "accepted_office_id": "qoruz-bengaluru-2026-12-01",
+      "address_source_url": "https://qoruz.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5681,10 +5681,10 @@
       "brand_name": "Quash",
       "website_url": "https://quashbugs.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "quash-bengaluru-2026-12-01",
+      "address_source_url": "https://quashbugs.com/privacy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -5811,10 +5811,10 @@
       "brand_name": "Redacto",
       "website_url": "https://redacto.io/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "redacto-bengaluru-2026-12-01",
+      "address_source_url": "https://redacto.ai/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5858,10 +5858,10 @@
       "brand_name": "RenewCred",
       "website_url": "https://www.renewcred.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "renewcred-bengaluru-2026-12-01",
+      "address_source_url": "https://www.renewcred.com/resources-and-policies",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -5926,10 +5926,10 @@
       "brand_name": "Ringg AI",
       "website_url": "https://www.ringg.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ringg-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.ringg.ai/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -5950,10 +5950,10 @@
       "brand_name": "RIPPLR",
       "website_url": "https://ripplr.in/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
+      "status": "accepted",
+      "accepted_office_id": "ripplr-bengaluru-2026-12-01",
       "address_source_url": "https://ripplr.in/contact-us",
-      "review_reason": "Official contact page labels corporate head office; old privacy policy lists a separate Attic Space Drona address. No matching OSM result found for current address.",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://wherewework.co.in/",
         "https://www.bangalorestartupmap.com/"
@@ -5988,10 +5988,10 @@
       "brand_name": "Routematic",
       "website_url": "https://routematic.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "routematic-bengaluru-2026-12-01",
+      "address_source_url": "https://routematic.com/contacts/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -6032,10 +6032,10 @@
       "brand_name": "Rupeek",
       "website_url": "https://rupeek.com/",
       "reported_city": "Bengaluru",
-      "status": "needs_review",
-      "accepted_office_id": null,
-      "address_source_url": "https://rupeek.com/contact",
-      "review_reason": "Official contact-page evidence confirms this public business enquiry centre and publishes a short map link. Cached and additional Photon searches did not return the same property: Shubharam Complex on MG Road, RupeeZone in Indiranagar, unrelated JP Nagar hospitals and the JP Nagar suburb are not matches. The official short map URL did not resolve through the web reader. No accepted office point; do not substitute a suburb centre or another Rupeek legal entity/branch silently. Parent redirect-only checks also timed out; no destination coordinate accepted.",
+      "status": "accepted",
+      "accepted_office_id": "rupeek-bengaluru-2026-12-01",
+      "address_source_url": "https://rupeek.com/contact?city=undefined",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -6045,10 +6045,10 @@
       "brand_name": "Sahi",
       "website_url": "https://www.sahi.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "sahi-bengaluru-2026-12-01",
+      "address_source_url": "https://www.sahi.com/contact",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -6058,10 +6058,10 @@
       "brand_name": "Samaaro",
       "website_url": "https://samaaro.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "samaaro-bengaluru-2026-12-01",
+      "address_source_url": "https://samaaro.com/terms-and-conditions/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -6177,10 +6177,10 @@
       "brand_name": "Sensesemi",
       "website_url": "https://www.sensesemi.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "sensesemi-bengaluru-2026-12-01",
+      "address_source_url": "https://sensesemi.com/contactus",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -6524,10 +6524,10 @@
       "brand_name": "Stance Health",
       "website_url": "https://www.stance.health/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "stance-health-bengaluru-2026-12-01",
+      "address_source_url": "https://www.stance.health/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -6928,10 +6928,10 @@
       "brand_name": "Tijori",
       "website_url": "https://www.tijorifinance.com/dashboard/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "tijori-bengaluru-2026-12-01",
+      "address_source_url": "https://www.tijorifinance.com/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -7349,10 +7349,10 @@
       "brand_name": "Vimano",
       "website_url": "https://www.vimano.biz/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "vimano-bengaluru-2026-12-01",
+      "address_source_url": "https://www.vimano.biz/privacy-policy",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": []
     },
     {
@@ -7575,10 +7575,10 @@
       "brand_name": "Xflow",
       "website_url": "https://www.xflowpay.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "xflow-bengaluru-2026-12-01",
+      "address_source_url": "https://www.xflowpay.com/",
+      "review_reason": "N01: primary address and independent building/campus or company-published destination reviewed; see office-research-n01-2026-12-01.json.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]

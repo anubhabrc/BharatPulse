@@ -1,5 +1,15 @@
 # Source access and open-source choices
 
+## N01 office-return publication — 1 December2026
+
+G01–G24 supplies240 existing-company research outcomes, of which102 propose points. Independently reviewed all102 proposed address/coordinate pairs:99 accepted,three held,206 total offices. The public-facts catalog remains1,934 records/655Bengaluru records. Added98 primary-sourced neutral descriptions;216 profiles total, with unknown new founder/year fields left unknown. Supplier return fields and input hashes remain in the dated publication ledger; no source article bodies, personal contacts or OSM editor identities are published.
+
+Address pages were reopened; direct access failures used readable-web or rendered-browser fallbacks. All17 company-published map destinations match explicit destination coordinates, not viewport centres.85 OSM proposals refer to79 unique elements; independently fetched source tags/geometry match at the retained precision. Building/campus details and postcode/floor/tower conflicts stay in notes. Sahi is a campus-level point with independent commercial Summit office features corroborating its otherwise residential-tagged parent development. Quash's otherwise unnamed building is matched through two independently fetched36/5commercial tenants.
+
+Ethereal Exploration Guild is held to avoid duplicating mapped EtherealX; Peeko's historical domain identity bridge remains unresolved; Maasi's431/Aaddress is not silently matched to431. All prior107 office objects and previous profile records are preserved. Source snapshots/funding/job/news refresh ownership and research assignment files are unchanged. UI viewing bounds are extended for the sourced Varadanahalli Bengaluru Rural facility; the extent is not an administrative boundary.
+
+Google address discovery is a separate staging-only scraper, documented in address-discovery.md. Rendered business panels and concise search snippets are leads, never automatic office acceptance. It records query/source/date/hash and unresolved identity, suppresses panel website mismatches, stops on challenges, and retains no inferred coordinates. No search page/article bodies, private contacts, new paid provider or schedule are published.
+
 Verified 25 November 2026. These are actual access tests, not endorsements of every record or a grant of commercial redistribution rights. The machine-readable registry is data/feed-sources.json; generated feed health records preserve each run's outcome.
 
 | Source | Tested endpoint or entry point | Result | Initial use |

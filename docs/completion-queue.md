@@ -1,5 +1,20 @@
 # Remaining directory work — batched continuation
 
+## N01 — proposed offices and address discovery, 1 December 2026
+
+- [x] Fetch/check clean6ff87f2; validate all G01–G24:240 unique companies,102 proposed,134 needs_review,four no_public_office. Preserve all active packets and incoming files.
+- [x] Independently check the102 proposed address/coordinate pairs;99 supported points prepared, three specific holds retained.206 accepted points locally; deployment check follows.
+- [ ] Build and exercise a resumable Google-rendered address scraper for remaining companies. Capture unverified addresses/sources only; no automatic coordinate acceptance or assignment changes.
+- [ ] Check original107-office/source preservation, tests/build, deployed map and updated remaining queue; push checkpoints and recovery.
+
+N01 in progress. Address pages and independent OSM features are being checked in bounded cached requests; no supplier label alone authorizes acceptance. The initial supplementary discovery queue contains446 companies, excluding the102 existing proposed points.
+
+N01 implementation:99 accepted/three held, with complete per-field source checks and input fingerprints in data/office-research-n01-2026-12-01.json.17 company-published map destinations exactly match proposed coordinates;85 OSM proposals resolve to79 unique current elements, with exact node positions or feature-contained points. Additional named commercial features checked for Quash and Sahi. Address fetch failures used readable web/rendered-browser fallbacks; Eternz's current storefront footer replaces its incomplete shipping-policy response. Accepted107 original office objects remain byte-equivalent as parsed objects. Added98 neutral primary-sourced product descriptions so every mapped company retains a useful profile; supplier founders/year remain unpromoted.216 total profiles,1,934 catalog records and655 Bengaluru records. Prior profile records and all automated snapshots unchanged.
+
+Holds: Ethereal Exploration Guild duplicates already mapped EtherealX; Peeko needs the historical peeko.shop-to-peekonow.com identity bridge; Maasi needs431/A resolved separately from the cited431 map feature. Do not merge historical funding or guess the subdivision. All original Gemini files/53 assignments/23 Codex reservations stay intact. Inventory206 accepted/49 review/400 not yet researched; inventory status is a dated internal queue, not a claim that newer external returns were all imported.
+
+Google discovery implemented as a resumable rendered-browser adapter with staging-only output, source/query/date/hash, website-mismatch suppression, null coordinates, challenge/error stops and retryable incomplete captures. Initial live captures saved leads for3EV Industries and Aadyah Aerospace; Google can return an unrelated business panel, so every result remains unverified. Run bounded awaited batches; no detached browser worker or recurring job is claimed.109 tests, TypeScript and webpack build pass for the combined local change. Browser/deployment checks follow.
+
 User requested completion in turns on 1 December 2026. Each turn saves source-linked decisions, updates this queue and the roadmap, and pushes checkpoints every two or three substantial changes. Completion means each bounded case has a defensible accepted/held/out-of-scope decision; source failures never justify fabricated facts. A held case remains visibly unresolved. Broader directory and exact-office coverage must not be described as complete.
 
 ## Current turn K01 — map coverage first

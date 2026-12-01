@@ -1,6 +1,7 @@
 // A bounded viewing extent, not an administrative boundary or office evidence.
-// Approximate Bengaluru workspace [77.40,12.75,77.88,13.19], padded 1.25x.
-export const BENGALURU_VIEW_BOUNDS:[number,number,number,number]=[77.34,12.695,77.94,13.245];
+// Includes the sourced Bengaluru Rural facility at Varadanahalli; this is a UI
+// viewing extent, not an administrative boundary or inferred office position.
+export const BENGALURU_VIEW_BOUNDS:[number,number,number,number]=[77.34,12.695,77.94,13.30];
 export const BENGALURU_MIN_ZOOM=10.2;
 export const OFFICE_CLUSTER_OPTIONS={cluster:true,clusterRadius:36,clusterMaxZoom:22,maxzoom:24} as const;
 export interface ScreenPoint{x:number;y:number}

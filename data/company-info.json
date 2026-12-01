@@ -1754,6 +1754,986 @@
       "founders": [],
       "founded_year": null,
       "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "5c-network",
+      "description": {
+        "text": "AI-assisted teleradiology platform connecting hospitals and diagnostic centers with radiologists for medical imaging interpretation.",
+        "source_url": "https://www.5cnetwork.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "alt-drx",
+      "description": {
+        "text": "Digital platform for fractional real-estate investment.",
+        "source_url": "https://www.altdrx.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "biodimension",
+      "description": {
+        "text": "Non-animal methods (NAMs) and tissue-engineering company biofabricating human skin models, organoids, and primary cells for research and testing.",
+        "source_url": "https://biodimension.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "drools",
+      "description": {
+        "text": "Pet nutrition brand producing dry food, wet food, treats, supplements, and prescription diets for dogs and cats.",
+        "source_url": "https://drools.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "honestly",
+      "description": {
+        "text": "Honestly (rebranded as Firi at shopfiri.com, operated by MadRat 24 Labs Pvt. Ltd.) is a skincare and haircare discovery and quick-commerce platform curating products based on community reviews and ingredient analysis.",
+        "source_url": "https://www.shopfiri.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "leap",
+      "description": {
+        "text": "Leap (Leap Scholar / Outleap Technologies Private Limited) is an international study-abroad and student mobility platform offering overseas university counselling, IELTS test preparation, and education financing services.",
+        "source_url": "https://leapscholar.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "loopworm",
+      "description": {
+        "text": "Insect biotechnology company producing silkworm-derived nutrition ingredients and recombinant proteins.",
+        "source_url": "https://loopworm.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mitigata",
+      "description": {
+        "text": "Provides cyber insurance brokerage, managed cybersecurity and compliance software.",
+        "source_url": "https://mitigata.com/company/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "morphing-machines",
+      "description": {
+        "text": "Morphing Machines develops composable silicon systems and the REDEFINE many-core adaptive processor architecture (including MuDRA silicon) for AI inference, real-time sensor fusion, and heterogeneous compute workloads.",
+        "source_url": "https://www.morphing.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mynvax",
+      "description": {
+        "text": "Biotechnology company developing recombinant protein-subunit vaccines.",
+        "source_url": "https://mynvax.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "newtral",
+      "description": {
+        "text": "Newtral builds an AI-powered sustainability, EHS, and audit compliance platform (Noa) that structures operational data to automate risk detection, audit evidence management, and regulatory disclosures such as BRSR, ESRS, CSRD, and IFRS S1/S2.",
+        "source_url": "https://newtral.io/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "oben-electric",
+      "description": {
+        "text": "Oben Electric is an R&D-driven electric motorcycle manufacturer designing, developing, and producing electric motorcycles (such as the Rorr series) and critical EV components in-house in Bengaluru.",
+        "source_url": "https://obenelectric.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "oda-class",
+      "description": {
+        "text": "Oda Class is a live online learning application and edtech platform offering interactive classes and courses for school students, operated by Pigeon Education India Private Limited.",
+        "source_url": "https://www.odaclass.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "redacto",
+      "description": {
+        "text": "Redacto provides an AI-powered data privacy, consent governance, data discovery, and compliance management platform for enterprises across banking, financial services, insurance, and healthcare.",
+        "source_url": "https://redacto.ai/our-company/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "rupeek",
+      "description": {
+        "text": "Rupeek is an asset-backed digital lending fintech platform offering online gold loans with doorstep pickup, valuation, and partner-bank branch support across India.",
+        "source_url": "https://rupeek.com/about?city=undefined"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "sensesemi",
+      "description": {
+        "text": "Sensesemi Technologies is a fabless semiconductor company developing ultra-low-power System-on-a-Chip (SoC) solutions with embedded AI accelerators and wireless interfaces for IoT and medical IoT applications.",
+        "source_url": "https://sensesemi.com/aboutus"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "stance-health",
+      "description": {
+        "text": "Stance Health operates technology-assisted orthopaedic rehabilitation, sports physiotherapy, and strength and conditioning centres across Bengaluru.",
+        "source_url": "https://www.stance.health/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "tijori",
+      "description": {
+        "text": "Tijori Finance is an Indian equity and sector research platform providing fundamental and technical data, natural-language stock screening, portfolio tracking, raw material price monitoring, and macroeconomic datasets.",
+        "source_url": "https://www.tijorifinance.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "vimano",
+      "description": {
+        "text": "Vimano is an advanced materials startup developing PFAS-free nanotech polymer and ion-selective membranes for flow batteries, green hydrogen electrolysers, fuel cells, and R&D applications.",
+        "source_url": "https://www.vimano.biz/our-team"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "xflow",
+      "description": {
+        "text": "Xflow is a cross-border B2B payments and FX platform enabling Indian businesses, exporters, SaaS companies, platforms, and freelancers to receive and settle international payments with compliance support.",
+        "source_url": "https://www.xflowpay.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "50fin",
+      "description": {
+        "text": "Provides loan-against-securities software and lending infrastructure for borrowers and financial institutions.",
+        "source_url": "https://www.50fin.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "acai-theory",
+      "description": {
+        "text": "Cafe and delivery brand serving acai bowls, smoothies and snacks.",
+        "source_url": "https://acaitheory.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "agrizy",
+      "description": {
+        "text": "Agrizy (operated by Bizcovery Private Limited) is a B2B food, beverage, and wellness CRDMO platform providing end-to-end product development, custom manufacturing, quality testing, and supply chain traceability.",
+        "source_url": "https://www.agrizy.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "algorithmic-biologics",
+      "description": {
+        "text": "Develops molecular-computing algorithms and software for molecular assay design.",
+        "source_url": "https://www.algorithmicbiologics.com/company"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "alive",
+      "description": {
+        "text": "Alive (operated by Aspirationaldelights Digital Private Limited) is a real-world experiences discovery and booking platform offering curated outdoor, creative, culinary, and social activities across Indian cities.",
+        "source_url": "https://www.iamalive.app/careers"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "allo-health",
+      "description": {
+        "text": "Allo Health is a sexual and intimate healthcare provider offering specialist consultations, diagnostic tests, and therapy through clinics and digital care in India.",
+        "source_url": "https://www.allohealth.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ammunic-systems",
+      "description": {
+        "text": "Ammunic Systems is a defence R&D company developing weapon system electronics with core focus on advanced electronic fuzes, warheads, and munition integration technologies.",
+        "source_url": "https://ammunicsystems.com/about.php"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "aquaairx",
+      "description": {
+        "text": "AquaAirX Autonomous Systems develops AI-enabled amphibious drones and autonomous underwater vehicles capable of transitioning between aerial flight and subsea operations for defence, maritime, and offshore inspection.",
+        "source_url": "https://www.aquaairx.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "arkahub",
+      "description": {
+        "text": "Arkahub (Interglacial Renewable Technologies Pvt. Ltd.) designs and installs residential rooftop solar systems, inverters, and home energy solutions for Indian homeowners.",
+        "source_url": "https://www.arkahub.in/company"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "armatrix",
+      "description": {
+        "text": "Armatrix builds robotic arms for confined and hazardous spaces, enabling inspection and maintenance of critical industrial infrastructure.",
+        "source_url": "https://armatrix.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "arthalpha",
+      "description": {
+        "text": "ArthAlpha is a quantitative investment firm combining AI/ML-driven analytics, behavioural economics, and global macro research.",
+        "source_url": "https://www.arthalpha.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "askmyguru",
+      "description": {
+        "text": "AskMyGuru is an AI-powered Vedic wellness and astrology app offering Kundli insights, daily predictions, reports, and AI Guruavataar chats.",
+        "source_url": "https://ask-my-guru.webflow.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "atomgrid",
+      "description": {
+        "text": "Atomgrid provides custom R&D, CDMO, scaled manufacturing, and strategic sourcing of specialty chemicals for global markets.",
+        "source_url": "https://www.atomgrid.in/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "bambrew",
+      "description": {
+        "text": "Develops packaging materials and products including mailer bags, garment bags and pouches.",
+        "source_url": "https://www.bambrew.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "beatoven-ai",
+      "description": {
+        "text": "Provides AI-assisted tools for creating background music and audio.",
+        "source_url": "https://www.beatoven.ai/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "bigendian",
+      "description": {
+        "text": "BigEndian Semiconductors is a fabless semiconductor development startup building integrated circuits, surveillance system-on-chips, and microcontroller solutions.",
+        "source_url": "https://bigendiansemi.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "bizom",
+      "description": {
+        "text": "Bizom is a B2B retail intelligence and sales-force automation platform developed by Mobisy Technologies to help CPG brands optimize distribution, retail execution, and downstream trade.",
+        "source_url": "https://bizom.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "blitz",
+      "description": {
+        "text": "Blitz provides same-day, next-day, and quick-commerce fulfillment and last-mile delivery services for D2C brands in India.",
+        "source_url": "https://www.blitznow.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "boba-bhai",
+      "description": {
+        "text": "Boba Bhai is a Korean-Indian fusion street food and bubble tea brand operating dine-in stores, delivery kitchens, and packaged beverages across India.",
+        "source_url": "https://www.bobabhai.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cellarim-labs",
+      "description": {
+        "text": "Cellarim Labs develops cell-free enzymatic biomanufacturing processes to produce hyaluronic acid (NeuHyal) for personal care and beauty applications.",
+        "source_url": "https://www.cellarim.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cent",
+      "description": {
+        "text": "Operates diagnostic screening centres and a preventive-health data platform.",
+        "source_url": "https://www.cent.health/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cheq",
+      "description": {
+        "text": "Consumer fintech platform and mobile app for credit card and loan bill payments with rewards (CheQ Chips), statement insights (CheQ Wisor), and lending partner referrals.",
+        "source_url": "https://cheq.one/legal/privacy-policy"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "citrus-freight",
+      "description": {
+        "text": "Cold-chain and refrigerated container freight-booking platform by Boxnbiz Technologies for perishable exporters, offering ocean reefer booking, customs clearance, surface transport, and live cargo tracking.",
+        "source_url": "https://www.citrusfreight.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cleartrust",
+      "description": {
+        "text": "Cybersecurity and ad-fraud prevention platform by Botman Inc. that protects brands, agencies, publishers, and ad-tech platforms from invalid traffic and lead-generation fraud using its TQI Score.",
+        "source_url": "https://www.cleartrust.cc/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ctruh",
+      "description": {
+        "text": "Ctruh builds a browser-native 3D, XR, and AI content creation and streaming infrastructure platform, including VersaAI, Verse Engine, and Ctruh Studio, for retail, real estate, automotive, and enterprise spatial experiences.",
+        "source_url": "https://www.ctruh.com/about/company/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cura-care",
+      "description": {
+        "text": "Provides at-home skin-care treatments and related aftercare services in Bengaluru.",
+        "source_url": "https://curacare.in/skin-care"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cureous-labs",
+      "description": {
+        "text": "Develops devices for patient turning and repositioning in homes and care facilities.",
+        "source_url": "https://www.cureous.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "cybrilla",
+      "description": {
+        "text": "Builds mutual-fund and wealth-management technology infrastructure, including Fintech Primitives.",
+        "source_url": "https://cybrilla.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "datazip",
+      "description": {
+        "text": "Datazip (brand domain datazip.io, operating OLake at olake.io) develops an open-source Apache Iceberg data ingestion, CDC replication, and table maintenance platform including OLake Go and OLake Fusion.",
+        "source_url": "https://olake.io/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "dpdzero",
+      "description": {
+        "text": "Provides debt-collection software and collections services for banks and lenders.",
+        "source_url": "https://dpdzero.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "drinkprime",
+      "description": {
+        "text": "Offers water purifiers through rental and rent-to-own plans, with app-based monitoring and maintenance services.",
+        "source_url": "https://drinkprime.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "emo-energy",
+      "description": {
+        "text": "Electric mobility energy-systems company integrating battery engineering, thermal management, battery intelligence, and charging hardware into a unified grid-to-wheel energy platform.",
+        "source_url": "https://www.emoenergy.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "emversity",
+      "description": {
+        "text": "Industry-skilling and employability platform partnering with universities and employers to deliver vocational and degree-linked training programmes in healthcare, hospitality, and workforce sectors.",
+        "source_url": "https://emversity.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "epik",
+      "description": {
+        "text": "Live video-call shopping and doorstep demo retail platform connecting shoppers with brand-store experts for consumer electronics, home appliances, kitchen tech, and lifestyle gadgets.",
+        "source_url": "https://getepik.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "eternz",
+      "description": {
+        "text": "Curated online marketplace connecting consumers with gold, silver, diamond, and fashion jewelry and watch brands.",
+        "source_url": "https://www.eternz.com/pages/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ethera",
+      "description": {
+        "text": "Jewellery brand selling lab-grown diamond and gold jewellery online and through stores.",
+        "source_url": "https://etheradiamonds.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "fibroheal-woundcare",
+      "description": {
+        "text": "Biotech healthcare company developing and manufacturing silk-protein-based biomaterial products for active and advanced wound care management.",
+        "source_url": "https://fibroheal.com/our-company/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "fyllo",
+      "description": {
+        "text": "Builds agricultural sensors and advisory software for irrigation, crop nutrition and farm monitoring.",
+        "source_url": "https://www.fyllo.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "fyno",
+      "description": {
+        "text": "Fyno provides an enterprise customer communications orchestration platform that unifies multi-channel messaging workflows, routing, templates, and compliance governance, particularly for BFSI teams.",
+        "source_url": "https://www.fyno.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "goodscore",
+      "description": {
+        "text": "Credit-report tracking and personal-finance application with account-management tools and loan offers.",
+        "source_url": "https://goodscore.app/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "greenstitch",
+      "description": {
+        "text": "GreenStitch provides sustainability, carbon accounting, product lifecycle assessment (LCA), digital product passport, and ESG reporting software for fashion and textile supply chains.",
+        "source_url": "https://greenstitch.io/why-greenstitch/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "h2loop",
+      "description": {
+        "text": "H2LooP develops hardware-aware, domain-specific AI coding models and context engines for safety-critical embedded and system software engineering in regulated industries.",
+        "source_url": "https://h2loop.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "homelane",
+      "description": {
+        "text": "HomeLane is a tech-enabled home interiors brand offering modular kitchens, wardrobes, and end-to-end residential interior design and installation services.",
+        "source_url": "https://www.homelane.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "homerun",
+      "description": {
+        "text": "Delivers construction and building materials in Bengaluru through a commerce platform.",
+        "source_url": "https://home-run.co/pages/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "hycosys",
+      "description": {
+        "text": "Hycosys develops compact, recuperated, hydrogen-ready micro gas turbines for critical power and propulsion applications.",
+        "source_url": "https://hycosys.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "igowise-mobility",
+      "description": {
+        "text": "Designs and manufactures electric three-wheel tilting scooters for commuting and delivery.",
+        "source_url": "https://igowise.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "indkal",
+      "description": {
+        "text": "Indkal Technologies designs, manufactures, markets, and distributes consumer electronics, smartphones, and home appliances in India across homegrown and licensed brands including Wobble and Acer.",
+        "source_url": "https://indkal.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "infinyte-club",
+      "description": {
+        "text": "Infinyte Club is a wealth management and private-market investment platform enabling startup founders, operators, and investors to track net worth and access public and private market opportunities.",
+        "source_url": "https://www.infinyte.club/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "infurnia",
+      "description": {
+        "text": "Infurnia develops cloud-native architecture, interior, and kitchen design software connecting 2D layouts, parametric BIM 3D modeling, rendering, documentation, and modular furniture manufacturing execution.",
+        "source_url": "https://www.infurnia.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ipf",
+      "description": {
+        "text": "IPF (formerly India Parenting Forum) operates a peer-to-peer recommerce marketplace in India for buying and selling pre-loved kids and baby products with escrow-style payments and doorstep delivery.",
+        "source_url": "https://www.ipfapp.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ituring",
+      "description": {
+        "text": "Enterprise AI platform for banks, insurers, and lenders in regulated industries, unifying data science, MLOps, model risk governance, and agentic AI across collections, fraud detection, underwriting, and retention.",
+        "source_url": "https://ituring.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "jhana",
+      "description": {
+        "text": "Provides legal AI tools for research, court workflows, claims defence and property diligence.",
+        "source_url": "https://jhana.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "kayess-square",
+      "description": {
+        "text": "Virtual CFO, tax advisory, transfer pricing, fundraising, and risk advisory firm, founded as Kayess Square Consulting and rebranded as NorthBound Advisors with an AI advisory layer called Synth.",
+        "source_url": "https://northbound-advisors.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "letzryd",
+      "description": {
+        "text": "Multi-city mobility and fleet management platform connecting drivers, vehicles, and ride-hailing demand through daily vehicle leasing, driver onboarding, and LetzOwn vehicle-ownership programs.",
+        "source_url": "https://letzryd.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "lytmus-ai",
+      "description": {
+        "text": "24x7 AI tutor and mentor application for NEET UG self-study, offering doubt solving by chat or voice and line-by-line NCERT revision in seven Indian languages.",
+        "source_url": "https://lytmus.ai/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "maino-ai",
+      "description": {
+        "text": "AI-powered marketing and creative intelligence platform that generates product videos, talking avatars, and ad creatives while optimizing digital ad campaigns.",
+        "source_url": "https://maino.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mave-health",
+      "description": {
+        "text": "Develops a wearable neurostimulation headset and associated wellness software.",
+        "source_url": "https://www.mavehealth.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "michezo-sports",
+      "description": {
+        "text": "Designs, builds and maintains sports playing surfaces and venues.",
+        "source_url": "https://michezo.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "misochain-technologies",
+      "description": {
+        "text": "Aerospace and defence manufacturing company providing precision machining, rapid prototyping, additive manufacturing, CNC tooling, sheet metal fabrication, and engineered subsystems.",
+        "source_url": "https://misochain.in/about/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mojro",
+      "description": {
+        "text": "AI-powered transportation planning and logistics optimization software platform (PlanWyse and ExecuteWyse) helping enterprises optimize vehicle routing, load, weight, scheduling, and delivery execution across first, mid, and last mile.",
+        "source_url": "https://www.mojro.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mynaksh",
+      "description": {
+        "text": "AI Vedic astrology platform operated by Astroculture Services Private Limited offering free kundli generation, daily horoscopes, compatibility matching, astrology reports, and chat consultations.",
+        "source_url": "https://www.mynaksh.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "mysa",
+      "description": {
+        "text": "AI-native finance, accounts payable, procurement, and banking automation platform built by Mysa Innovations Private Limited for Indian finance teams, supporting bill scanning, multi-level approvals, bank payments, and ERP reconciliation.",
+        "source_url": "https://www.mysa.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "nabhdrishti-aerospace",
+      "description": {
+        "text": "Aerospace propulsion startup incubated at IISc Bengaluru developing indigenous fuel-flex micro gas turbines for aviation, UAV propulsion, and decentralized power generation.",
+        "source_url": "https://nabhdrishti.in/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "neosapien",
+      "description": {
+        "text": "NeoSapien builds AI-native wearable hardware and software, led by its Neo 1 personal AI assistant that captures and processes conversations in real time for notes, memory, and insights.",
+        "source_url": "https://neosapien.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "onfinance-ai",
+      "description": {
+        "text": "OnFinance AI builds NeoGPT-powered AI compliance agents for financial institutions to automate regulatory monitoring, risk management, and compliance workflows across regulators such as SEBI, RBI, SEC, and FINRA.",
+        "source_url": "https://www.onfinance.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "optimo-capital",
+      "description": {
+        "text": "Optimo Capital provides secured business loans against property (LAP) for MSMEs across India using a phygital underwriting and branch network.",
+        "source_url": "https://optimocapital.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "platinumrx",
+      "description": {
+        "text": "PlatinumRx is an online pharmacy platform offering generic and branded medicines with doorstep delivery across India.",
+        "source_url": "https://www.platinumrx.in/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "pranos-fusion",
+      "description": {
+        "text": "Pranos Fusion is a fusion energy company developing tokamak technology to commercialise fusion power.",
+        "source_url": "https://www.pranosfusion.energy/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "prolearn",
+      "description": {
+        "text": "AI-powered doubt-solving and tutoring mobile app for students in classes 6 to 12 covering NCERT textbooks with animated concept videos, step-by-step explanations, notes, and practice questions.",
+        "source_url": "https://prolearn.app/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "prosperr-io",
+      "description": {
+        "text": "Provides software and services for tax management, income-tax filing, employee benefits and wealth advisory.",
+        "source_url": "https://www.prosperr.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "qoruz",
+      "description": {
+        "text": "Influencer marketing and creator intelligence platform enabling brands and agencies to discover influencers, plan media campaigns, track competitors, and measure campaign reporting.",
+        "source_url": "https://qoruz.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "quash",
+      "description": {
+        "text": "AI-powered mobile, web, and API test automation platform allowing engineering and QA teams to generate plain-language tests and execute runs on real devices.",
+        "source_url": "https://quashbugs.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "renewcred",
+      "description": {
+        "text": "RenewCred is a carbon credits standard, registry, and methodology platform operated by Net Zero Initiative Private Limited with digital MRV via its Net(0) Platform.",
+        "source_url": "https://www.renewcred.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ringg-ai",
+      "description": {
+        "text": "Ringg AI, a brand of Stoic AI Private Limited, provides a multilingual AI voice and chat agent platform for businesses across inbound and outbound calls, WhatsApp, and web.",
+        "source_url": "https://www.ringg.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "ripplr",
+      "description": {
+        "text": "Ripplr, operated by Intelligent Retail Private Limited, is a tech-enabled FMCG and consumer goods distribution and logistics platform connecting brands and retailers across India.",
+        "source_url": "https://ripplr.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "routematic",
+      "description": {
+        "text": "Routematic, developed by Nivaata Systems Private Limited, provides an employee transport management and corporate commute platform combining fleet operations and mobility software.",
+        "source_url": "https://routematic.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "sahi",
+      "description": {
+        "text": "Mobile and web platform for trading stocks, derivatives and commodities and applying for IPOs.",
+        "source_url": "https://www.sahi.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "samaaro",
+      "description": {
+        "text": "Samaaro, operated by Tacnik Technology Private Limited, is an event marketing and event management software platform for planning, registrations, and on-site operations.",
+        "source_url": "https://samaaro.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
     }
   ],
   "checked_on": "2026-12-01"

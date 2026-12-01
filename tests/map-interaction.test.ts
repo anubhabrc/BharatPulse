@@ -23,10 +23,12 @@ test('sidebar selection exposes Aerchain and Ace Turtle individually while prese
   const {selectedOfficeGroup}=await import('../src/domain/map-interaction');
   const companies=offices.offices.map(office=>({slug:office.company_slug,office}));
   const original=JSON.stringify(companies);
-  for(const [slug,count] of [['aerchain',6],['groww',6],['ace-turtle',2]] as const){
+  for(const [slug,companions] of [['aerchain',['groww','kapiva','sharechat']],['groww',['aerchain']],['ace-turtle',['innoviti-technologies','apna']]] as const){
     const selected=companies.find(company=>company.slug===slug)!;
     const group=selectedOfficeGroup(companies,selected);
-    assert.equal(group.length,count);assert.equal(group[0].slug,slug);
+    assert.equal(group[0].slug,slug);
+    for(const companion of companions)assert.ok(group.some(company=>company.slug===companion),companion);
+    assert.deepEqual(new Set(group.map(company=>company.slug)),new Set(companies.filter(company=>company.office.longitude===selected.office.longitude&&company.office.latitude===selected.office.latitude).map(company=>company.slug)));
     const ids=new Set(group.map(company=>company.slug));
     assert.equal(companies.filter(company=>!ids.has(company.slug)).length+group.length,companies.length);
     assert.ok(group.every(company=>company.office.longitude===selected.office.longitude&&company.office.latitude===selected.office.latitude));

@@ -2,19 +2,6 @@
   "checked_on": "2026-12-01",
   "candidates": [
     {
-      "company_slug": "5c-network",
-      "entity_name": "5C Network (India) Private Limited",
-      "kind": "business_office",
-      "address": "5C Towers, 246, 6th Main Road, BTM 2nd Stage, Bengaluru, Karnataka 560076",
-      "place_name": "5C Towers",
-      "address_source_url": "https://www.5cnetwork.com/contact",
-      "geocode_query": "5C Towers 246 BTM Bengaluru",
-      "review_note": "The current contact-page footer publishes 5C Towers at 246. A separate terms page lists registered office No.313 Mico Employees layout; this candidate is the published business office, not an automatic replacement of the legal registered address.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "No exact5CTowers246 feature. Number246/6thMain refinement returns road segments, library and school, not the company building."
-    },
-    {
       "company_slug": "aereo",
       "entity_name": "Aarav Unmanned Systems Private Limited",
       "kind": "corporate_office",
@@ -95,14 +82,6 @@
       "checked_on": "2026-11-26"
     },
     {
-      "company_slug": "bizom",
-      "status": "needs_review",
-      "source_url": "https://bizom.com/contact-us/",
-      "reason": "Official contact page labels Bengaluru HQ; privacy policy has older Bellandur address. Need specific building coordinate for 501. D04 review: Mobisy/Bizom name query returns unrelated mobile shops, not official 501 Parangipalya building.",
-      "geocode_query": "Mobisy Technologies Private Limited, 501, Parangipalya, Sector 2, HSR Layout, Bengaluru, Karnataka 560102",
-      "checked_on": "2026-11-26"
-    },
-    {
       "company_slug": "bounce",
       "status": "unresolved",
       "source_urls": [
@@ -163,14 +142,6 @@
       "reason": "Contact page main address matches Cureskin OSM node12073835669 on13thCross(77.6529859,12.9160032), but footer/privacy list26/10,6thCrossMangammanapalya. Could be multiple business offices or stale main section. Do not choose silently.",
       "geocode_query": "656, 3rd Floor, 27th Main, 13th Cross Road, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
       "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "drinkprime",
-      "status": "needs_review",
-      "source_url": "https://drinkprime.in/terms-of-use",
-      "reason": "Official address475/9/AChukkiComplex19thMainSector3HSR. No matching building/parcel point found. D04 review: Query returns Atal Bihari sports complex, not Chukki Complex. Exact9/A refinement returns19thMainRoad centre segments, not a numbered building; held.",
-      "geocode_query": "drinkprime Bengaluru",
-      "checked_on": "2026-11-26"
     },
     {
       "company_slug": "electricpe",
@@ -276,16 +247,6 @@
       "checked_on": "2026-11-26"
     },
     {
-      "company_slug": "homelane",
-      "status": "needs_review",
-      "source_url": "https://www.homelane.com/privacypolicy",
-      "address": "BKN Ambaram Estates, 2nd Floor, 648/L, 1st Main, 1st Stage, Indiranagar, Bengaluru, Karnataka 560038",
-      "place_name": "BKN Ambaram Estates",
-      "reason": "Published registered office of Homevista Decor and Furnishings Private Limited; official terms also identify BKN Ambaram Estates, No.648/L, Old Madras Road, Binnamangala, Indiranagar. Bounded Photon query for BKN Ambaram Estates Bengaluru returned no features on 26 November 2026. No building match accepted; retail experience centres are not substitutes for this registered office.",
-      "geocode_query": "BKN Ambaram Estates Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
       "company_slug": "newtrace",
       "entity_name": "Newtrace",
       "kind": "business_office",
@@ -336,22 +297,6 @@
       "address_source_url": "https://propelld.com/contact/"
     },
     {
-      "company_slug": "qoruz",
-      "status": "needs_review",
-      "source_url": "https://qoruz.com/qoruz",
-      "reason": "Primarycorporateaddress1032/3rdFloorOffice30224thMainHSRsector1 found, no OSMbuilding resolved.",
-      "geocode_query": "qoruz Bengaluru",
-      "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "ripplr",
-      "status": "needs_review",
-      "source_url": "https://ripplr.in/contact-us",
-      "reason": "Official contact page labels corporate head office; old privacy policy lists a separate Attic Space Drona address. No matching OSM result found for current address.",
-      "geocode_query": "Ground Floor, 413/C, 15th Cross Road, Muneswara Nagar, Sector 6, HSR Layout, Bengaluru, Karnataka 560102",
-      "checked_on": "2026-11-25"
-    },
-    {
       "company_slug": "river",
       "entity_name": "River Mobility Private Limited",
       "kind": "corporate_office",
@@ -361,16 +306,6 @@
       "geocode_query": "River Mobility 25/3 Seetharampalya Bengaluru",
       "reason": "Official corporate page explicitly separates the Bengaluru corporate office from the Chennai registered address. No registered-office or original archive-HQ rewrite is implied. After network permission, the bounded River/25/3 query returned no features; the corporate plot/building point has not been matched. Do not use a retail store or factory as a substitute.",
       "status": "needs_review",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "rupeek",
-      "status": "needs_review",
-      "source_url": "https://rupeek.com/contact",
-      "address": "45/B, Ground Floor, Shubham Complex, Sarakki Industrial Layout, 3rd Phase, JP Nagar, Bengaluru, Karnataka 560078",
-      "place_name": "Rupeek JP Nagar enquiry centre",
-      "reason": "Official contact-page evidence confirms this public business enquiry centre and publishes a short map link. Cached and additional Photon searches did not return the same property: Shubharam Complex on MG Road, RupeeZone in Indiranagar, unrelated JP Nagar hospitals and the JP Nagar suburb are not matches. The official short map URL did not resolve through the web reader. No accepted office point; do not substitute a suburb centre or another Rupeek legal entity/branch silently. Parent redirect-only checks also timed out; no destination coordinate accepted.",
-      "geocode_query": "Rupeek JP Nagar Bengaluru",
       "checked_on": "2026-11-26"
     },
     {
@@ -555,6 +490,30 @@
       "address": "5th Floor, Campus31, RMZ Ecoworld, Adarsh Palm Retreat Road, Bellandur, Bengaluru, Karnataka560103",
       "place_name": "RMZ Ecoworld Campus31",
       "reason": "Supplier links archive brand Kluisz.ai to nava.com/CTM LABS mailing address at RMZ Ecoworld Campus31. That brand/domain/entity bridge has not been accepted in identity review. Keep on hold rather than attach another publisher office solely from supplier claims."
+    },
+    {
+      "company_slug": "ethereal-exploration-guild",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://guild.world/contact",
+      "reason": "Same source website and redirected current brand as already mapped etherealx. Preserve both historical IDs/funding, but do not add a duplicate office point before identity reconciliation.",
+      "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
+    },
+    {
+      "company_slug": "peeko",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://peekonow.com/terms",
+      "reason": "Current Peeko/Zippycubs address and Mantri Commercio campus are supported, but the historical peeko.shop domain has no independently established bridge to peekonow.com. Preserve the proposed office; resolve that historical identity before attaching a pin.",
+      "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
+    },
+    {
+      "company_slug": "maasi",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://mymaasi.com/legal/privacy/",
+      "reason": "First-party registered address is 431/A. The cited independent OSM node is only 431, with no separately resolved 431/A building/subdivision. Preserve the sourced address and proposed coordinate as a lead; do not silently treat 431 and 431/A as identical.",
+      "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
     }
   ]
 }

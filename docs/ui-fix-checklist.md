@@ -1,5 +1,19 @@
 # Temporary UI fix checklist — 30 November 2026
 
+## N01 — office publication and supplementary address discovery
+
+- [x] Check/fetch remote and preserve active research files.
+- [x] Review102 proposed locations, retain three specific holds, and prepare99 source-qualified points plus98 neutral product descriptions.
+- [x] Preserve original107 accepted objects, prior profiles and automated source snapshots; update inventory and field-level decision ledger.
+- [x] Include sourced Bengaluru Rural facility inside navigable UI extent; preserve sourced coordinates and exact shared-building groups.
+- [x] Implement and exercise staging-only Google-rendered address discovery, with resumable bounded batches and identity/coordinate boundaries.
+- [x]109 tests, TypeScript and production webpack build.
+- [ ] Desktop/mobile/local and deployed map verification; push/checkpoint/recovery.
+
+Current local counts206 offices/655Bengaluru/1,934catalog/216profiles. No Gemini assignment or return file changed. Final browser/deployment evidence follows.
+
+N01 local validation:109 tests, TypeScript and production webpack build pass. Map API206features/206offices/655records; all three held cases remain unpinned. Desktop Ripplr selected inspector exposes exact company-published destination/address/source dates and one ready canvas.390px mobile Apna selection shows separate Apna/AceTurtle/Innoviti bubbles at their unchanged shared campus, with no horizontal overflow. Map viewing extent includes sourced Varadanahalli facility; no office was moved. Existing feed/source hashes and original107 office objects checked. Final production release verification follows.
+
 Recovery baseline: clean `3ff3945`, safely fast-forwarded through nine automated data updates to `7fa85ee`. No source snapshot or accepted coordinate changes are planned. Update this file after each task; commit/push every 2–3 substantial changes. Broader directory admissions and unresolved offices remain pending.
 
 - [x] 0 Sticky main navbar.
