@@ -1,5 +1,18 @@
 # Remaining directory work — batched continuation
 
+## N02 — next100 address leads only, 1 December2026
+
+User explicitly selected address collection only; no verification/publication or accepted-data update in this round.
+
+- [x] Fetch/check clean e659c53; snapshot next100 after the12-company pilot, preserving active assignments.
+- [x] Run100 Google-rendered searches in bounded awaited batches, checkpointing each company.
+- [x] Audit100unique cases with no pilot overlap; flag wording precision, website mismatches and possible mapped-identity aliases.
+- [x] Export contact-minimized source-linked claims and save cumulative resume state; confirm accepted/profile/owned-source hashes unchanged.
+
+Result:100companies searched,99with claims, one no extractable address (CuePilot AI).339unverified claims:61business-panel and278search-snippet claims. Wording screens flag49locality/unclear claims;176contain property/facility terms and114street terms. These screens do not establish actual location precision. Six Google business panels were suppressed for website mismatch. Four company records share the exact website domain of an already mapped record: Beyond Odds Technologies/Emversity, BigEndian Semiconductors/BigEndian, Bobba Bhai/Boba Bhai and Curefit/Cult.fit; identity relationships remain review leads, with no merge or extra pin.
+
+Raw round:work/address-discovery/n02-next100.json; audited round:work/address-discovery/n02-audit.json. Current chat outputs contain JSON/text exports named bharatpulse-address-leads-n02-next100-2026-12-01. Canonical resumable work/address-discovery/leads.json now combines the12-case final pilot and this100-case round:112companies/383claims. The original early leads.json pilot was preserved separately before replacement. Remaining334supplementary searches are listed in work/address-discovery/remaining-after-n02.json; no background job is active. Original446queue/assignments stay unchanged.206accepted offices,216profiles,1,934catalog/655Bengaluru records unchanged; all seven protected hashes and original24Gemini return hashes match. No application change or new build was required; data assertions and diff checks are the validation for this research-only checkpoint.
+
 ## N01 — proposed offices and address discovery, 1 December 2026
 
 - [x] Fetch/check clean6ff87f2; validate all G01–G24:240 unique companies,102 proposed,134 needs_review,four no_public_office. Preserve all active packets and incoming files.
