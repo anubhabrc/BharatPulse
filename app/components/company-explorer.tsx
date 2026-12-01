@@ -45,7 +45,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
   const advanced=!!(filters.stage||filters.from||filters.to||filters.tag);
   return <><main className="discovery-workspace">
     <section className="directory-panel" aria-label="Startup directory">
-      <h1 className="sr-only">Bengaluru startup map and company guide</h1>
+      <div className="directory-heading"><p className="eyebrow">BENGALURU LISTED CITY GUIDE <span>BLR / 2026</span></p><h1>Bengaluru, mapped.<span className="heading-star" aria-hidden="true">✳</span></h1><p>A field guide to the city’s builders.</p></div>
       <form key={filterKey} ref={form} onSubmit={submit} role="search" className="directory-filters">
         <CompanySearch companies={searchCompanies} initialQuery={filters.q} filterCount={[filters.sector,filters.stage,filters.from,filters.to,filters.tag].filter(Boolean).length} onOpenFilters={()=>filterDialog.current?.showModal()} onChoose={name=>{if(form.current)search(form.current,name);}}/>
         <input type="hidden" name="city" value="Bengaluru"/>
@@ -69,7 +69,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
       <div ref={list} className={`directory-scroll${pending?' is-pending':''}`} aria-busy={pending}>
         {error&&<div role="alert" className="inline-notice">{error}</div>}{mode==='demo'&&<div className="inline-notice">Synthetic test mode · fictional companies</div>}
         {visibleCompanies.map(company=><article key={company.slug} className={`directory-card${selected?.slug===company.slug?' is-selected':''}`}>
-          <button className="company-card-select" type="button" aria-label={`Explore ${company.brand_name}`} aria-pressed={selected?.slug===company.slug} onClick={()=>explore(company)}>
+          <button className="company-card-select" type="button" data-sound="interaction.tap" aria-label={`Explore ${company.brand_name}`} aria-pressed={selected?.slug===company.slug} onClick={()=>explore(company)}>
             <div className="company-card-top"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h2>{company.brand_name}</h2><p>{company.sector??'Sector not reported'}</p></div><span className="card-locate"><Icon name="pin" size={17}/></span></div>
             {company.description&&<p className="directory-description">{company.description}</p>}
             {!!company.founders?.length&&<p className="directory-founders"><span>Founded by</span> {company.founders.slice(0,2).join(' · ')}{company.founders.length>2?` +${company.founders.length-2}`:''}</p>}

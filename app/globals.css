@@ -2611,3 +2611,21 @@ main.catalog-page{max-width:1392px;margin:0 auto;padding:40px 32px 56px}
 .map-coverage-panel a{font-size:12px;font-weight:700}
 @media(max-width:440px){.map-coverage>summary{flex-direction:column;gap:0;padding:2px 5px}}
 @media(max-width:340px){.map-coverage>summary{flex-direction:row;gap:3px}.map-coverage-panel{left:0;transform:none}}
+
+/* Restore the field-guide masthead and breathing room around each map listing. */
+.home-workspace .directory-heading{flex-shrink:0;padding:18px 18px 0;background:#faf9ff}
+.home-workspace .directory-heading .eyebrow{font:10px var(--mono);letter-spacing:.45px;margin:0 0 10px;display:flex;justify-content:space-between;gap:10px}
+.home-workspace .directory-heading h1{font-size:28px;line-height:1.15;margin:0 0 7px;padding-right:30px;letter-spacing:-1.2px}
+.home-workspace .directory-heading .heading-star{font-size:28px;right:0}
+.home-workspace .directory-heading p:last-child{font-size:13px;line-height:1.5;margin:0;color:var(--muted)}
+.home-workspace .directory-filters{padding:14px 18px 16px;background:#faf9ff}
+.home-workspace .company-search .search-box{margin-bottom:0}
+.home-workspace .directory-scroll{padding:16px 18px 20px;background:#faf9ff}
+.home-workspace .directory-card{margin:0 3px 15px 0;border:2px solid var(--ink);border-radius:5px;box-shadow:3px 3px 0 var(--ink)}
+.home-workspace .directory-card:hover{box-shadow:4px 4px 0 var(--ink)}
+.home-workspace .directory-card.is-selected{border-color:#5e3e9c;box-shadow:3px 3px 0 #5e3e9c}
+.sound-toggle{display:grid;place-items:center;flex-shrink:0;width:32px;height:32px;min-height:32px;padding:5px;border:1.5px solid var(--ink);border-radius:4px;box-shadow:1px 1px 0 var(--ink);background:#eee7fb;color:#5e3e9c}
+.sound-toggle[aria-pressed="false"]{background:#f6f5f8;color:#797282}
+.sound-toggle:hover{background:#ded0f8;box-shadow:2px 2px 0 var(--ink)}
+.sound-toggle:focus-visible{outline:2px solid #6b43ad;outline-offset:3px}
+@media(max-width:760px){.home-workspace .directory-scroll{overflow-y:auto}.site-header nav{order:2}.site-header .sound-toggle{margin-left:auto;width:29px;height:29px;min-height:29px}.home-workspace .directory-heading{padding-top:19px}.home-workspace .directory-heading h1{font-size:28px}.home-workspace .directory-heading .eyebrow{font-size:9px}}

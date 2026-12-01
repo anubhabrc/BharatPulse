@@ -140,3 +140,17 @@ K01 released d716057: Vercel success https://vercel.com/anubhabs-projects-acfa2d
 K02 implementation:17 accepted offices (90→107),13 sourced product profiles, three explicit holds. Shared-campus source coordinates preserved; Instamojo embed viewport rejected in favour of named Maa Grace OSM building.525 remaining Gemini tasks exported in53 disjoint10-case packets,38 named-place leads first; the next20 cases plus three current holds reserved. No Gemini run dispatched. Validation/build/deployment follow.
 
 K02 released e66eb83: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/uKLCxCsJbuTNWGQ8u3zwoB2wdDGA. Live API107 offices/655 records and desktop Fit107 verified. Desktop six shared-campus companies and mobile CodeKarma/Oolka separate building bubbles show correct address/precision.91 tests, final build/TypeScript and no-overflow checks pass. Canonical snapshots/90 prior office records unchanged. Ready-to-paste Gemini packet525 cases/53 batches; Codex next20+three follow-ups reserved; no Gemini run dispatched.
+
+## L01 — restore field-guide spacing and Portfolio sounds
+
+- [x] Check clean checkout/remote and inspect screenshot plus Portfolio sound source/notices.
+- [x] Restore visible Bengaluru, mapped. heading above home search and separated bordered company cards with surrounding space.
+- [x] Adapt Portfolio crisp interaction sounds at restrained volume, with no hover/scroll/drag audio and a persistent mute control. Preserve attribution.
+- [x] Validate sound policy/engine, desktop/mobile search/cards/map persistence and build/tests. Live deployment follows.
+- [ ] Push checkpoints and update recovery; office research queues/107 accepted points remain intact.
+
+L01 implementation checkpoint: restored field-guide title/tagline/BLR plate and15px gaps around individually bordered/shadowed home cards. Portfolio crisp tap/subtle/toggle/confirm synthesis adapted with master gain0.65 (reference1.2), lazy trusted-action playback,120ms repeat guard, no hover/typing/scroll/drag sounds, reduced-motion/hidden-page silence and persistent mute. Both MIT notices retained.95 tests and production build/TypeScript pass; local1280/390px checks confirm heading/cards,84px mobile navbar, mute persistence across reload/routes and retained map canvas. Final visual/deployment checks follow.
+
+L01 mobile QA found an older overflow:visible rule underneath the70dvh list cap, allowing cards to paint past the panel and across the sticky ticker. Restore actual list scrolling on mobile; final recheck follows.
+
+L01 final local checks:95 tests, production webpack build/TypeScript and diff checks pass. Desktop1280/mobile390 verify visible field-guide heading, aligned search and15px card gaps with2px borders/3px shadows. Fixed mobile overflow rule: list590.8px with internal scrolling; ticker remains at814–844px. Saved mute persists across reload/Directory navigation; one ready canvas survives the route round-trip. Search suggestion selection, filter open/close and drawing/cancel work; no runtime errors/horizontal overflow. Audio unit checks cover lazy creation, trusted/motion/visibility/disabled/mute gates, repeat suppression, stopping old/pending sounds and unsupported/blocked audio. Final deployed verification pending.
