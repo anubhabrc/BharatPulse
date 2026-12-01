@@ -135,6 +135,8 @@ K01 released d716057: Vercel success https://vercel.com/anubhabs-projects-acfa2d
 - [x] Preserve remote automated snapshot029a6c7 and identify76 named-office/campus leads.
 - [x] K02a Review20 prioritized offices with current primary address and independent precise location evidence.
 - [x] K02b Prepare Gemini research batches, return schema and instructions; no automatic acceptance of producer labels.
-- [ ] K02c Import accepted points/profiles, record holds, verify unchanged funding/original coordinates and deploy.
+- [x] K02c Import accepted points/profiles, record holds, verify unchanged funding/original coordinates and deploy.
 
 K02 implementation:17 accepted offices (90→107),13 sourced product profiles, three explicit holds. Shared-campus source coordinates preserved; Instamojo embed viewport rejected in favour of named Maa Grace OSM building.525 remaining Gemini tasks exported in53 disjoint10-case packets,38 named-place leads first; the next20 cases plus three current holds reserved. No Gemini run dispatched. Validation/build/deployment follow.
+
+K02 released e66eb83: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/uKLCxCsJbuTNWGQ8u3zwoB2wdDGA. Live API107 offices/655 records and desktop Fit107 verified. Desktop six shared-campus companies and mobile CodeKarma/Oolka separate building bubbles show correct address/precision.91 tests, final build/TypeScript and no-overflow checks pass. Canonical snapshots/90 prior office records unchanged. Ready-to-paste Gemini packet525 cases/53 batches; Codex next20+three follow-ups reserved; no Gemini run dispatched.

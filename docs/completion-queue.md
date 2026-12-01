@@ -35,7 +35,11 @@ User requested faster verification and a plan to share research with Gemini in A
 - [x] Identify76 pending company leads with named-office/campus clues in supplied data; prioritize existing campus matches and explicit first-party destinations.
 - [x] Review20 prioritized cases; publish accepted office points/profiles, retain all holds and evidence.
 - [x] Export disjoint remaining-company research batches and a strict evidence-return schema/ready-to-paste Gemini prompt. Do not claim Gemini is running without actual dispatch.
-- [ ] Validate import/queue boundaries, data preservation, map co-location, test/build and live release.
-- [ ] Save updated counts, checkpoints and next handoff.
+- [x] Validate import/queue boundaries, data preservation, map co-location, test/build and live release.
+- [x] Save updated counts, checkpoints and next handoff.
 
 K02 source outcomes:17 accepted /3 held, total107 offices. Added13 primary-sourced product profiles with unknown founders/year preserved. Held Hevo Data (exact building missing), Licious (independent named commercial location unresolved), Kluisz.ai (publisher identity bridge unresolved). Inventory107 accepted/53 review/495 awaiting research. Research packet:525 Gemini companies in53 disjoint10-case batches (first38 named-campus leads); the next20 cases plus three current holds reserved to Codex. Packet is prepared, not dispatched. Strict read-only offices:review validation guards company assignments, completeness, provenance, dates and unsupported/coarse coordinates; manual source review still required.
+
+K02 released e66eb83; successful Vercel deployment: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/uKLCxCsJbuTNWGQ8u3zwoB2wdDGA. Live API107 offices/655 records; desktop Fit107. FirstClub/Aerchain/Groww/Kapiva/Lucidity/ShareChat remain six separate campus bubbles; CodeKarma/Oolka are individually selectable at their sourced building on mobile.91 tests, production webpack build and separate TypeScript pass; no overflow. Original90 office objects, prior profile records and archive/funding/jobs/news snapshots unchanged. Final research packet525 Gemini +23 Codex equals all548 pending, no overlap.
+
+K03 next: check packet returns first. In parallel, research the20 next cases reserved in data/office-research-reserved.json (excluding Hevo/Licious/Kluisz current follow-ups). Preserve this ownership split so Gemini does not duplicate Codex research. Packet is prepared, not dispatched; if no Gemini returns exist, continue reserved Codex work immediately. Recheck remote snapshots before edits; publish source-qualified groups and update the handoff each time.

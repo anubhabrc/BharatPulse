@@ -1,6 +1,6 @@
 # Directory expansion — work ledger
 
-Updated 1 December 2026. The latest live Directory/admission release is e30955b (recovery c040a93). K01 now adds a coverage explanation, Groww campus point and reconciled office inventory; deployment verification follows. The current continuation queue is `docs/completion-queue.md`; earlier sections and counts below are historical checkpoints, not current coverage.
+Updated 1 December 2026. Latest office release **e66eb83** is deployed:107 accepted offices/655 Bengaluru records,20 reviewed cases with17 accepted/three held,13 additional product profiles. Current Directory/admission implementation remains e30955b. See docs/completion-queue.md and docs/office-research.md for current status/ownership; earlier sections/counts below are historical.
 
 ## Current state
 
@@ -160,3 +160,5 @@ Map count badge now explains numbered clusters and precise-office coverage via h
 User request supersedes the former three-case cadence.20 prioritized cases reviewed:17 accepted,three held;107 sourced offices/655 Bengaluru records.13 sourced product summaries added with unknown founders/year retained. Hevo/Licious/Kluisz.ai holds carry explicit coordinate/identity reasons. All90 original accepted offices and funding snapshots unchanged.
 
 Shared research package:525 Gemini cases in53 disjoint batches (10 each),38 named-place leads first.20 next cases andthree current holds reserved for Codex. No Gemini run dispatched. Reproducible exporter and strict read-only return validator documented in docs/office-research.md.91 tests and production build/TypeScript pass; deployment verification follows.
+
+K02 release verified: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/uKLCxCsJbuTNWGQ8u3zwoB2wdDGA. Live map API107 offices/655 records, desktop Fit107, six named campus companions and mobile shared-building selection checked.91 tests/build/TypeScript pass. Pending research is525 Gemini +23 Codex; no Gemini run started by Codex. Recovery/checklist and K03 source-first continuation saved.
