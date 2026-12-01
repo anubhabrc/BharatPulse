@@ -1,8 +1,221 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:40:59.294Z",
+  "updated_at": "2026-12-01T02:33:02.437Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "c6794bb32117c37f39a16d70",
+      "title": "Aadit Palicha is talking less and fixing more after Zepto’s IPO stumble",
+      "url": "https://the-ken.com/story/aadit-palicha-is-talking-less-and-fixing-more-after-zeptos-ipo-stumble/",
+      "published_at": "2026-12-01T02:30:17.000Z",
+      "source_id": "the-ken",
+      "source_name": "The Ken",
+      "company_slugs": [
+        "zepto"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "2b2360bd5781b26b9ddc4359",
+      "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
+      "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
+      "published_at": "2026-12-01T00:30:58.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "1e7a90d8aeb9f6d28a1d261c",
+      "title": "OYO, Groww, Skyroot, Lenskart, Sarvam Founders Named To National Startup Advisory Council",
+      "url": "https://inc42.com/buzz/govt-reconstitutes-national-startup-advisory-council-founders-of-oyo-groww-skyroot-lenskart-sarvam-named/",
+      "published_at": "2026-11-30T16:32:35.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "lenskart",
+        "sarvam",
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "883449748bb7d189929689bd",
+      "title": "ED raids Aspora and Dodo Payments over alleged crypto-linked FEMA violations",
+      "url": "https://yourstory.com/2026/11/ed-raids-aspora-and-dodo-payments-over-alleged-crypto-linked-fema-violations",
+      "published_at": "2026-11-30T16:31:42.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "dodo-payments"
+      ],
+      "tags": []
+    },
+    {
+      "id": "7f0a27935dde4d69f40de30f",
+      "title": "BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals",
+      "url": "https://inc42.com/buzz/bnp-paribas-millennium-sell-meesho-shares-via-%e2%82%b91782-cr-bulk-deals/",
+      "published_at": "2026-11-30T16:05:13.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "a34769403734c0399cd79383",
+      "title": "Ola Electric Slips Below Greaves Electric In November E2W Registrations",
+      "url": "https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/",
+      "published_at": "2026-11-30T14:22:11.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "ola-electric"
+      ],
+      "tags": []
+    },
+    {
+      "id": "6a61795a601c063f4b62942f",
+      "title": "How AI is changing celebrity marketing, from one shoot to weekly ads",
+      "url": "https://yourstory.com/2026/11/how-ai-is-changing-celebrity-marketing-from-one-shoot-to-weekly-ads",
+      "published_at": "2026-11-30T13:41:38.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "289586895fbdcd56258af530",
+      "title": "Tata Sons board backs listing amid Tata Trusts opposition",
+      "url": "https://yourstory.com/2026/11/tata-sons-board-backs-listing-amid-tata-trusts-opposition",
+      "published_at": "2026-11-30T12:53:20.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "962e4895b0cc9dde9e937f52",
+      "title": "Groww Beats Zerodha To Lead F&O Trading",
+      "url": "https://inc42.com/buzz/groww-beats-zerodha-to-lead-fo-trading/",
+      "published_at": "2026-11-30T12:45:05.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "zerodha",
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "3be3f259dffcdf84ac452ed5",
+      "title": "Cars24 unveils 32 AI systems as it pushes to become AI-native",
+      "url": "https://yourstory.com/2026/11/cars24-unveils-32-ai-systems-as-it-pushes-to-become-ai-native",
+      "published_at": "2026-11-30T12:36:25.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "443a0306370d49e404f5ff46",
+      "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat exit Meesho’s board",
+      "url": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731",
+      "published_at": "2026-11-30T11:19:11.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "c322352aea72e9ddba824717",
+      "title": "Two directors resign from Meesho board",
+      "url": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board",
+      "published_at": "2026-11-30T11:15:47.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "3667d4a62dfc3dd49901bb55",
+      "title": "Building trust in every connection: How AI is making real-time digital interactions safer in India",
+      "url": "https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india",
+      "published_at": "2026-11-30T10:44:22.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2543d093c7932fabb8d4935d",
+      "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models",
+      "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/",
+      "published_at": "2026-11-30T10:35:40.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "8d293b38b18ca59a714c61e4",
+      "title": "Qure.ai's revenue plunges to Rs 120 Cr in FY26, losses jump 2.48X to Rs 223 Cr",
+      "url": "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434",
+      "published_at": "2026-11-30T10:30:01.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "7d0efbb25a0a8a2794b3eb3f",
+      "title": "ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations",
+      "url": "https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/",
+      "published_at": "2026-11-30T10:14:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "dodo-payments"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f4c8c4b6f49ecb283cc2d01c",
+      "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+      "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+      "published_at": "2026-11-30T09:24:12.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c208c5378b5484be47a351a8",
+      "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat Resign From Meesho’s Board",
+      "url": "https://inc42.com/buzz/peak-xvs-mohit-bhatnagar-rohit-bhagat-resign-from-meeshos-board/",
+      "published_at": "2026-11-30T09:17:16.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
     {
       "id": "263f1c12ad813c925c42ba50",
       "title": "Groww replaces Zerodha as the top F&O broker",
@@ -11,7 +224,8 @@
       "source_id": "entrackr",
       "source_name": "Entrackr",
       "company_slugs": [
-        "zerodha"
+        "zerodha",
+        "groww"
       ],
       "tags": []
     },
@@ -581,7 +795,9 @@
       "published_at": "2026-11-26T16:52:35.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "amagi"
+      ],
       "tags": []
     },
     {
@@ -2077,6 +2293,18 @@
       ]
     },
     {
+      "id": "2a197741f586b63012cf3def",
+      "title": "Groww turns to IPOs, wealth as derivatives engine slows",
+      "url": "https://thearcweb.com/article/groww-turns-to-ipos-wealth-as-derivatives-engine-slows-tdsR4tEUirCGCbp9",
+      "published_at": "2026-10-15T00:30:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "groww"
+      ],
+      "tags": []
+    },
+    {
       "id": "1301a038966bec04e0ea983e",
       "title": "Can Dezerv scale wealth management for India’s newly rich?",
       "url": "https://thearcweb.com/article/can-dezerv-scale-wealth-management-for-indias-newly-rich-xyfltVrWr5kZZFw1",
@@ -2178,7 +2406,8 @@
       "source_id": "the-arc",
       "source_name": "The Arc",
       "company_slugs": [
-        "sahi"
+        "sahi",
+        "groww"
       ],
       "tags": []
     }
@@ -2189,9 +2418,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-30T08:40:59.294Z",
-      "last_success_at": "2026-11-30T08:40:59.294Z",
-      "latest_entry_at": "2026-11-30T08:15:42.000Z",
+      "checked_at": "2026-12-01T02:33:02.437Z",
+      "last_success_at": "2026-12-01T02:33:02.437Z",
+      "latest_entry_at": "2026-12-01T00:30:58.000Z",
       "item_count": 24,
       "error": null
     },
@@ -2200,9 +2429,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-11-30T08:40:59.294Z",
-      "last_success_at": "2026-11-30T08:40:59.294Z",
-      "latest_entry_at": "2026-11-30T08:24:36.000Z",
+      "checked_at": "2026-12-01T02:33:02.437Z",
+      "last_success_at": "2026-12-01T02:33:02.437Z",
+      "latest_entry_at": "2026-11-30T11:19:11.000Z",
       "item_count": 50,
       "error": null
     },
@@ -2211,9 +2440,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-11-30T08:40:59.294Z",
-      "last_success_at": "2026-11-30T08:40:59.294Z",
-      "latest_entry_at": "2026-11-30T08:20:44.000Z",
+      "checked_at": "2026-12-01T02:33:02.437Z",
+      "last_success_at": "2026-12-01T02:33:02.437Z",
+      "latest_entry_at": "2026-12-01T02:00:00.000Z",
       "item_count": 20,
       "error": null
     },
@@ -2222,9 +2451,9 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-11-30T08:40:59.294Z",
-      "last_success_at": "2026-11-30T08:40:59.294Z",
-      "latest_entry_at": "2026-11-30T02:30:01.000Z",
+      "checked_at": "2026-12-01T02:33:02.437Z",
+      "last_success_at": "2026-12-01T02:33:02.437Z",
+      "latest_entry_at": "2026-12-01T02:30:17.000Z",
       "item_count": 10,
       "error": null
     },
@@ -2233,8 +2462,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-11-30T08:40:59.294Z",
-      "last_success_at": "2026-11-30T08:40:59.294Z",
+      "checked_at": "2026-12-01T02:33:02.437Z",
+      "last_success_at": "2026-12-01T02:33:02.437Z",
       "latest_entry_at": "2026-11-27T14:11:00.000Z",
       "item_count": 50,
       "error": null
