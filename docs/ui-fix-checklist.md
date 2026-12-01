@@ -146,11 +146,13 @@ K02 released e66eb83: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/
 - [x] Check clean checkout/remote and inspect screenshot plus Portfolio sound source/notices.
 - [x] Restore visible Bengaluru, mapped. heading above home search and separated bordered company cards with surrounding space.
 - [x] Adapt Portfolio crisp interaction sounds at restrained volume, with no hover/scroll/drag audio and a persistent mute control. Preserve attribution.
-- [x] Validate sound policy/engine, desktop/mobile search/cards/map persistence and build/tests. Live deployment follows.
-- [ ] Push checkpoints and update recovery; office research queues/107 accepted points remain intact.
+- [x] Validate sound policy/engine, desktop/mobile search/cards/map persistence, build/tests and live deployment.
+- [x] Push checkpoints and update recovery; office research queues/107 accepted points remain intact.
 
 L01 implementation checkpoint: restored field-guide title/tagline/BLR plate and15px gaps around individually bordered/shadowed home cards. Portfolio crisp tap/subtle/toggle/confirm synthesis adapted with master gain0.65 (reference1.2), lazy trusted-action playback,120ms repeat guard, no hover/typing/scroll/drag sounds, reduced-motion/hidden-page silence and persistent mute. Both MIT notices retained.95 tests and production build/TypeScript pass; local1280/390px checks confirm heading/cards,84px mobile navbar, mute persistence across reload/routes and retained map canvas. Final visual/deployment checks follow.
 
 L01 mobile QA found an older overflow:visible rule underneath the70dvh list cap, allowing cards to paint past the panel and across the sticky ticker. Restore actual list scrolling on mobile; final recheck follows.
 
 L01 final local checks:95 tests, production webpack build/TypeScript and diff checks pass. Desktop1280/mobile390 verify visible field-guide heading, aligned search and15px card gaps with2px borders/3px shadows. Fixed mobile overflow rule: list590.8px with internal scrolling; ticker remains at814–844px. Saved mute persists across reload/Directory navigation; one ready canvas survives the route round-trip. Search suggestion selection, filter open/close and drawing/cancel work; no runtime errors/horizontal overflow. Audio unit checks cover lazy creation, trusted/motion/visibility/disabled/mute gates, repeat suppression, stopping old/pending sounds and unsupported/blocked audio. Final deployed verification pending.
+
+L01 released60b7c64: successful Vercel deployment https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/EDy3WtP9KPtNZn2SKQo4ru7miz5p. Live1280/390px independently confirms heading/tagline/BLR plate,15px card gaps/2px borders, saved sound toggle across reload and a properly contained mobile list/ticker.95 tests and final build/TypeScript pass; no runtime errors/overflow. Portfolio source blob67cec7c and both MIT notices retained. Code synthesizes short feedback only after trusted interaction; no autoplay/hover/typing/scroll/drag audio. Physical speaker loudness was not measured. Data and active research assignments unchanged.
