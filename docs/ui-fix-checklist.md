@@ -129,3 +129,12 @@ User requested completion in turns and queried the low visible pin count. The ac
 - [x] K01c Tests/build, desktop/mobile interaction and deployment verification; save recovery checkpoint.
 
 K01 released d716057: Vercel success https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8jMoU7e6HS3Mj8tP23UVqsxtN6iV.87 tests, final build/TypeScript, live1280/390px coverage and four named campus companions pass. Deployed map API90 offices/655 records; desktop Fit shows90. Original89 offices/48 holds/641 inventory rows identical, source snapshots unchanged. K02 office priorities and remaining work saved in docs/completion-queue.md.
+
+## K02 — accelerated office verification
+
+- [x] Preserve remote automated snapshot029a6c7 and identify76 named-office/campus leads.
+- [x] K02a Review20 prioritized offices with current primary address and independent precise location evidence.
+- [x] K02b Prepare Gemini research batches, return schema and instructions; no automatic acceptance of producer labels.
+- [ ] K02c Import accepted points/profiles, record holds, verify unchanged funding/original coordinates and deploy.
+
+K02 implementation:17 accepted offices (90→107),13 sourced product profiles, three explicit holds. Shared-campus source coordinates preserved; Instamojo embed viewport rejected in favour of named Maa Grace OSM building.525 remaining Gemini tasks exported in53 disjoint10-case packets,38 named-place leads first; the next20 cases plus three current holds reserved. No Gemini run dispatched. Validation/build/deployment follow.

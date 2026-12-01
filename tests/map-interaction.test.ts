@@ -23,7 +23,7 @@ test('sidebar selection exposes Aerchain and Ace Turtle individually while prese
   const {selectedOfficeGroup}=await import('../src/domain/map-interaction');
   const companies=offices.offices.map(office=>({slug:office.company_slug,office}));
   const original=JSON.stringify(companies);
-  for(const [slug,count] of [['aerchain',4],['groww',4],['ace-turtle',2]] as const){
+  for(const [slug,count] of [['aerchain',6],['groww',6],['ace-turtle',2]] as const){
     const selected=companies.find(company=>company.slug===slug)!;
     const group=selectedOfficeGroup(companies,selected);
     assert.equal(group.length,count);assert.equal(group[0].slug,slug);

@@ -1624,6 +1624,137 @@
         "source_url": "https://www.werize.com/about-us/"
       },
       "checked_on": "2026-11-26"
+    },
+    {
+      "slug": "ablecredit",
+      "description": {
+        "text": "Provides AI software for lenders to automate credit assessment and lending workflows.",
+        "source_url": "https://www.ablecredit.com/company/contact/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "contrails-ai",
+      "description": {
+        "text": "Builds software to assess digital media authenticity and detect deepfakes and manipulated content.",
+        "source_url": "https://www.contrails.ai/privacy-policy"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "firstclub",
+      "description": {
+        "text": "Runs a grocery shopping and delivery platform focused on a curated selection of food and household products.",
+        "source_url": "https://www.firstclub.site/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "lucidity",
+      "description": {
+        "text": "Develops AI tools that identify and help implement cloud infrastructure cost savings.",
+        "source_url": "https://www.lucidity.cloud/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "stimuler",
+      "description": {
+        "text": "Provides an AI conversation tutor for spoken English practice and feedback.",
+        "source_url": "https://stimuler.tech/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "olyv",
+      "description": {
+        "text": "Provides a digital platform that connects borrowers with lending partners for personal loans.",
+        "source_url": "https://www.olyv.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "agnit-semiconductors",
+      "description": {
+        "text": "Designs gallium nitride wafers, semiconductor components and modules for radio-frequency and power applications.",
+        "source_url": "https://www.agnitsemi.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "immunitoai",
+      "description": {
+        "text": "Uses artificial intelligence to design antibody therapeutics and develop drug candidates.",
+        "source_url": "https://www.immunitoai.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "peptris",
+      "description": {
+        "text": "Develops AI tools and preclinical research programmes for drug discovery.",
+        "source_url": "https://www.peptris.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "iom-bioworks",
+      "description": {
+        "text": "Offers gut microbiome testing, prebiotic products and guided gut-health programmes.",
+        "source_url": "https://iombio.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "investor-ai",
+      "description": {
+        "text": "Builds AI-based investment research and product tools for retail and institutional users.",
+        "source_url": "https://investorai.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "codekarma",
+      "description": {
+        "text": "Develops runtime observability and developer productivity software for engineering teams.",
+        "source_url": "https://codekarma.ai/privacy-policy/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "oolka",
+      "description": {
+        "text": "Provides credit-score monitoring and tools that help users understand and improve their credit profile.",
+        "source_url": "https://oolka.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-01"
     }
-  ]
+  ],
+  "checked_on": "2026-12-01"
 }

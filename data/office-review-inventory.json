@@ -75,10 +75,10 @@
       "brand_name": "AbleCredit",
       "website_url": "https://ablecredit.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "ablecredit-bengaluru-2026-12-01",
+      "address_source_url": "https://www.ablecredit.com/company/contact/",
+      "review_reason": "Official contact identifies Lightbees and its WeWork Salarpuria Symbiosis address. Fresh Photon matches named commercial Salarpuria Symbiosys campus in Arekere/Bannerghatta area. Spelling variant retained in OSM place name; HD-093 desk and entrance are not resolved.",
       "discovery_sources": []
     },
     {
@@ -191,10 +191,10 @@
       "brand_name": "AGNIT Semiconductors",
       "website_url": "https://www.agnitsemi.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "agnit-semiconductors-bengaluru-2026-12-01",
+      "address_source_url": "https://www.agnitsemi.com/",
+      "review_reason": "Official site publishes FSID/IISc office and its own maps link https://maps.app.goo.gl/cSsC8vvp6SV1PQqc8. Fresh resolution contains explicit destination !3d13.0137346!4d77.5673182. Retain as company-published research-campus point; named building, laboratory suite/floor and entrance are not independently resolved. Photon FSID query did not provide an exact building.",
       "discovery_sources": []
     },
     {
@@ -375,7 +375,7 @@
     {
       "company_slug": "amagi",
       "brand_name": "Amagi",
-      "website_url": null,
+      "website_url": "https://www.amagi.com/",
       "reported_city": null,
       "status": "needs_review",
       "accepted_office_id": null,
@@ -459,7 +459,7 @@
     {
       "company_slug": "apna",
       "brand_name": "Apna",
-      "website_url": null,
+      "website_url": "https://apna.co/",
       "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
@@ -1484,7 +1484,7 @@
     {
       "company_slug": "cleartax",
       "brand_name": "Clear (ClearTax)",
-      "website_url": null,
+      "website_url": "https://cleartax.in/",
       "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,
@@ -1522,10 +1522,10 @@
       "brand_name": "CodeKarma",
       "website_url": "https://codekarma.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "codekarma-bengaluru-2026-12-01",
+      "address_source_url": "https://codekarma.ai/privacy-policy/",
+      "review_reason": "Official privacy policy identifies CodeKarma Technologies and publishes its WeWork Vaishnavi Signature business contact address. Fresh Photon independently matches named office building Vaishnavi Signature near Bellandur/ServiceRoad. HD197 desk and visitor entrance unresolved.",
       "discovery_sources": []
     },
     {
@@ -1628,10 +1628,10 @@
       "brand_name": "Contrails AI",
       "website_url": "https://www.contrails.ai/contact",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "contrails-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.contrails.ai/privacy-policy",
+      "review_reason": "Company privacy policy explicitly links Contrails AI to Safetrails Infotech and labels the WeWork address Registered Address. Fresh named commercial Salarpuria Symbiosys campus match supports campus precision only; desk/floor/entrance unresolved.",
       "discovery_sources": []
     },
     {
@@ -2512,12 +2512,12 @@
     {
       "company_slug": "exotel",
       "brand_name": "Exotel",
-      "website_url": null,
+      "website_url": "https://exotel.com/",
       "reported_city": null,
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "exotel-bengaluru-2026-12-01",
+      "address_source_url": "https://exotel.com/contact/",
+      "review_reason": "Current contact publishes the office and an Open in maps link (https://maps.app.goo.gl/qgvzPJusqyadZEpt7). It resolves to named Maruthi Infotech Center with destination !3d12.9521219!4d77.6404922. Use that company-published campus point; Tower A, floor and entrance remain unresolved. Entity name is corroborated by official Exotel terms.",
       "discovery_sources": []
     },
     {
@@ -2700,10 +2700,10 @@
       "brand_name": "FirstClub",
       "website_url": "https://www.firstclub.site/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "firstclub-bengaluru-2026-12-01",
+      "address_source_url": "https://www.firstclub.site/",
+      "review_reason": "Current official footer publishes North Tower Vaishnavi Tech Park. Reuses independently matched named commercial campus way1084971895 and exact accepted coordinates. North Tower, floor and entrance not separately resolved. Brand is recorded as publisher; no unverified legal-entity name is inferred.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -3099,7 +3099,7 @@
     {
       "company_slug": "groww",
       "brand_name": "Groww",
-      "website_url": null,
+      "website_url": "https://groww.in/",
       "reported_city": null,
       "status": "accepted",
       "accepted_office_id": "groww-bengaluru-2026-12-01",
@@ -3195,7 +3195,7 @@
     {
       "company_slug": "healthplix",
       "brand_name": "HealthPlix",
-      "website_url": null,
+      "website_url": "https://www.healthplix.com/",
       "reported_city": null,
       "status": "needs_review",
       "accepted_office_id": null,
@@ -3222,13 +3222,15 @@
     {
       "company_slug": "hevo-data",
       "brand_name": "Hevo Data",
-      "website_url": null,
+      "website_url": "https://hevodata.com/",
       "reported_city": null,
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
-      "discovery_sources": []
+      "address_source_url": "https://hevodata.com/contact/",
+      "review_reason": "Current company contact confirms1177/5thMain/HSR Sector6 business address, but exact company/building not found. Photon returns unrelated Hero Motocorp, road segments and juice shop. Do not substitute older third-party registered-office address at Prestige Atlanta.",
+      "discovery_sources": [
+        "https://hevodata.com/contact/"
+      ]
     },
     {
       "company_slug": "high-time-foods",
@@ -3429,10 +3431,10 @@
       "brand_name": "immunitoAI",
       "website_url": "https://www.immunitoai.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "immunitoai-bengaluru-2026-12-01",
+      "address_source_url": "https://www.immunitoai.com/contact-us",
+      "review_reason": "Current company page publishes C-CAMP/NCBS-TIFR business laboratory. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. A separate corporate office also appears; the selected public laboratory is a business office, not an automatic registered-office replacement.",
       "discovery_sources": []
     },
     {
@@ -3568,12 +3570,12 @@
     {
       "company_slug": "instamojo",
       "brand_name": "Instamojo",
-      "website_url": null,
+      "website_url": "https://www.instamojo.com/",
       "reported_city": null,
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "instamojo-bengaluru-2026-12-01",
+      "address_source_url": "https://www.instamojo.com/company/terms/",
+      "review_reason": "Official terms explicitly identify the principal office and Instamojo R&D entity. Contact page corroborates Maa Grace/7th Cross (number shortened to12); fresh Photon independently matches named commercial Maa Grace building in Koramangala1A Block. The embedded map viewport centre is offset and was not used. Floor and visitor entrance are unresolved.",
       "discovery_sources": []
     },
     {
@@ -3603,10 +3605,10 @@
       "brand_name": "Investor AI",
       "website_url": "https://investorai.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "investor-ai-bengaluru-2026-12-01",
+      "address_source_url": "https://investorai.in/",
+      "review_reason": "Official site labels Registered address at Innov8 Mantri Commercia and separately labels corporate Mumbai address. Named commercial Mantri Commercio campus independently matches this Devarabisanahalli complex; spelling variation preserved in source address. Campus centre only; Tower A/Innov8/floor/entrance unresolved. Legal publisher name from official footer.",
       "discovery_sources": []
     },
     {
@@ -3614,10 +3616,10 @@
       "brand_name": "Iom Bioworks",
       "website_url": "https://www.iombio.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "iom-bioworks-bengaluru-2026-12-01",
+      "address_source_url": "https://iombio.com/contact-us/",
+      "review_reason": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. ",
       "discovery_sources": []
     },
     {
@@ -3841,11 +3843,13 @@
       "brand_name": "Kluisz.ai",
       "website_url": "https://kluisz.ai/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
-      "discovery_sources": []
+      "address_source_url": "https://nava.com/privacy-policy",
+      "review_reason": "Supplier links archive brand Kluisz.ai to nava.com/CTM LABS mailing address at RMZ Ecoworld Campus31. That brand/domain/entity bridge has not been accepted in identity review. Keep on hold rather than attach another publisher office solely from supplier claims.",
+      "discovery_sources": [
+        "https://nava.com/privacy-policy"
+      ]
     },
     {
       "company_slug": "knot",
@@ -4046,13 +4050,15 @@
     {
       "company_slug": "licious",
       "brand_name": "Licious",
-      "website_url": null,
+      "website_url": "https://www.licious.in/",
       "reported_city": null,
-      "status": "not_yet_researched",
+      "status": "needs_review",
       "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
-      "discovery_sources": []
+      "address_source_url": "https://www.licious.in/terms",
+      "review_reason": "Current company terms confirm Delightful Gourmet registered office Maruthi Infotech Center B wing. Exact independent named campus/building not resolved by Photon. Exotel destination and nearby Unacademy company point are not used as a guessed Licious block/entrance.",
+      "discovery_sources": [
+        "https://www.licious.in/terms"
+      ]
     },
     {
       "company_slug": "lifetime-health",
@@ -4142,10 +4148,10 @@
       "brand_name": "Lucidity",
       "website_url": "https://www.lucidity.cloud/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "lucidity-bengaluru-2026-12-01",
+      "address_source_url": "https://www.lucidity.cloud/contact-us",
+      "review_reason": "Current company contact labels this India location and separately labels its USA location. Matches existing independently named commercial Vaishnavi Tech Park campus; source coordinates unchanged. North Tower, floor and entrance remain unresolved; this does not establish global HQ.",
       "discovery_sources": []
     },
     {
@@ -4313,7 +4319,7 @@
     {
       "company_slug": "matters-ai",
       "brand_name": "Matters.AI",
-      "website_url": null,
+      "website_url": "http://matters.ai/",
       "reported_city": "Bengaluru",
       "status": "not_yet_researched",
       "accepted_office_id": null,
@@ -4478,12 +4484,12 @@
     {
       "company_slug": "moengage",
       "brand_name": "MoEngage",
-      "website_url": null,
+      "website_url": "https://www.moengage.com/",
       "reported_city": null,
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "moengage-bengaluru-2026-12-01",
+      "address_source_url": "https://www.moengage.com/contact-us/",
+      "review_reason": "Official Bengaluru contact names Tower II on Hosur Road. Fresh Photon independently returns named commercial Salarpuria Towers campus, with 315 Work Avenue coworking feature nearby on Hosur Road. Campus centre only; Tower II, office floor and entrance not separately resolved. The company India DPA names MoEngage India Private Limited.",
       "discovery_sources": []
     },
     {
@@ -4942,10 +4948,10 @@
       "brand_name": "Olyv",
       "website_url": "https://www.olyv.co.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "olyv-bengaluru-2026-12-01",
+      "address_source_url": "https://www.olyv.co.in/",
+      "review_reason": "Current official Olyv footer publishes IndiQube Exora/Etamin WingB within Prestige Tech Park. Independently accepted named commercial campus matches Kadubeesanahalli/ORR; reuse exact campus centre. Wing, floor and visitor entrance not separately resolved; brand-published office does not establish a separate legal-entity record.",
       "discovery_sources": []
     },
     {
@@ -5012,10 +5018,10 @@
       "brand_name": "Oolka",
       "website_url": "https://oolka.in/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "oolka-bengaluru-2026-12-01",
+      "address_source_url": "https://oolka.in/",
+      "review_reason": "Official site explicitly names Oolka as trade name of Sixdis Technologies and lists the Vaishnavi Signature address. Fresh Photon independently matches named office building. L2-106 desk/suite and entrance unresolved; distinct company identity is retained at shared building coordinates.",
       "discovery_sources": [
         "https://www.bangalorestartupmap.com/"
       ]
@@ -5264,10 +5270,10 @@
       "brand_name": "Peptris",
       "website_url": "https://www.peptris.com/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "peptris-bengaluru-2026-12-01",
+      "address_source_url": "https://www.peptris.com/",
+      "review_reason": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. ",
       "discovery_sources": []
     },
     {
@@ -5931,12 +5937,12 @@
     {
       "company_slug": "rippling",
       "brand_name": "Rippling",
-      "website_url": null,
+      "website_url": "https://www.rippling.com/",
       "reported_city": null,
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "rippling-bengaluru-2026-12-01",
+      "address_source_url": "https://www.rippling.com/company/about",
+      "review_reason": "Current official About page lists Bengaluru at Embassy Tech Village, Tulip6thFloor BlockG&H. Fresh Photon independently matches named commercial Embassy TechVillage campus. Tulip/block/floor/entrance not resolved; use campus centre. Brand-published Indian office is separate from global headquarters and does not establish a different legal entity.",
       "discovery_sources": []
     },
     {
@@ -6564,10 +6570,10 @@
       "brand_name": "Stimuler",
       "website_url": "https://stimuler.tech/",
       "reported_city": "Bengaluru",
-      "status": "not_yet_researched",
-      "accepted_office_id": null,
-      "address_source_url": null,
-      "review_reason": null,
+      "status": "accepted",
+      "accepted_office_id": "stimuler-bengaluru-2026-12-01",
+      "address_source_url": "https://stimuler.tech/privacy-policy",
+      "review_reason": "Current official privacy policy names Stimuler and its BHIVE HSR/AKR Tech Park business contact address. Matches the independently accepted named commercial campus; reuse exact campus centre. Block, desk/floor and entrance not separately resolved. This is a published business contact location, not a separately verified global HQ.",
       "discovery_sources": []
     },
     {
@@ -6992,7 +6998,7 @@
     {
       "company_slug": "tracxn",
       "brand_name": "Tracxn",
-      "website_url": null,
+      "website_url": "https://tracxn.com/",
       "reported_city": null,
       "status": "not_yet_researched",
       "accepted_office_id": null,

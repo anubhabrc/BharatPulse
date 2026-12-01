@@ -154,3 +154,9 @@ Three cases reviewed: Groww registered office accepted at Vaishnavi Tech Park co
 Map count badge now explains numbered clusters and precise-office coverage via hover/focus/tap and links to Fit offices and Directory, without a permanent information strip. Explicit absolute camera padding fixes Fit after inspector selection/resizing. Sources dates derive from current datasets.87 tests and production build/TypeScript pass; browser/deployment verification tracked in queue/checklist. Broader directory admission, exact office and identity/logo review remain pending.
 
 - 1 December2026 K01 released as d716057: successful Vercel deployment https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8jMoU7e6HS3Mj8tP23UVqsxtN6iV. Live1280/390px confirms coverage disclosure, independent Groww/Aerchain/Kapiva/ShareChat bubbles, precise campus evidence and no overflow; API90 offices/655 records. Desktop Fit shows90; mobile count respects the existing city viewing lock. One ready canvas/camera persists across Directory navigation.87 tests and final production webpack build/TypeScript pass. K02:Exotel/MoEngage/Hevo Data source-first office reviews; broader research remains pending.
+
+## K02 — accelerated office batch and shared research contract
+
+User request supersedes the former three-case cadence.20 prioritized cases reviewed:17 accepted,three held;107 sourced offices/655 Bengaluru records.13 sourced product summaries added with unknown founders/year retained. Hevo/Licious/Kluisz.ai holds carry explicit coordinate/identity reasons. All90 original accepted offices and funding snapshots unchanged.
+
+Shared research package:525 Gemini cases in53 disjoint batches (10 each),38 named-place leads first.20 next cases andthree current holds reserved for Codex. No Gemini run dispatched. Reproducible exporter and strict read-only return validator documented in docs/office-research.md.91 tests and production build/TypeScript pass; deployment verification follows.

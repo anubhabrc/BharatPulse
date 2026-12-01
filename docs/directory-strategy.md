@@ -76,6 +76,6 @@ Proposed refreshes (not live schedules): jobs daily, stale after 72 hours withou
 3. **Catalog delivery — shipped:** identity is decoupled from rounds; profiles/search/map share the catalog. Regression checks cover unknown funding and explicit funding filters. Deployment verification is tracked in the ledger.
 4. **Card delivery — shipped:** compact summaries, sourced chips, available linked news and jobs, with expanded profiles and source evidence.
 5. **Jobs pilot — cloud-verified:** Razorpay Greenhouse and PhonePe SmartRecruiters public postings. Daily workflow is active and a successful cloud run is recorded in the ledger. Other employer adapters remain future work.
-6. **Broader admission/review tooling:** source adapters, aliases, candidate queue, correction workflow and additional filters. Continue Bengaluru office work in separate batches of at most three pending cases, saving results and the next handoff after each batch.
+6. **Broader admission/review tooling:** source adapters, aliases, candidate queue, correction workflow and additional filters. As superseded by the1December2026 K02 user request, continue Bengaluru office work in prioritized20-case review batches with checkpoint releases; Gemini handoffs use disjoint10-case evidence packets. Save outcomes and the next handoff after each release.
 
 Delivery tracking and the precise next action live in `docs/directory-status.md`. Existing stable roadmap IDs remain; new work uses R44–R47.

@@ -1,0 +1,34 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {z} from 'zod';
+import {officeResearchReturnSchema} from '../src/domain/office-research.ts';
+import {composeCatalog} from '../src/domain/catalog.ts';
+import {applyIdentityReviews,identityReviewSchema} from '../src/domain/company-identity.ts';
+import {parseDirectoryEntries} from '../src/domain/directory-profile.ts';
+const args=process.argv.slice(2);
+if(args.length!==8||args[0]!=='--out'||args[2]!=='--supplier'||args[4]!=='--reserve'||args[6]!=='--as-of')throw Error('Usage: npm run offices:assign -- --out output-folder --supplier active_directory.json --reserve reserved-slugs.json --as-of YYYY-MM-DD');
+const out=path.resolve(args[1]),source=path.resolve(args[3]),reserveFile=path.resolve(args[5]),reviewDate=args[7];
+if(!/^\d{4}-\d{2}-\d{2}$/.test(reviewDate))throw Error('Explicit research date required');
+const read=async n=>JSON.parse(await fs.readFile(`data/${n}.json`,'utf8'));
+const [archive,directory,identities,offices,inventory,supplier,reserved]=await Promise.all([read('bwm-archive'),read('company-directory'),read('company-identity-review'),read('bengaluru-offices'),read('office-review-inventory'),fs.readFile(source,'utf8').then(JSON.parse),fs.readFile(reserveFile,'utf8').then(JSON.parse)]);
+if(!Array.isArray(reserved)||reserved.some(slug=>typeof slug!=='string'))throw Error('Reserve file must be an array of exact company slugs');
+const profileSlugs=new Set([...(await read('company-info')).companies.map(c=>c.slug),...directory.companies.map(c=>c.slug)]);
+const catalog=composeCatalog(applyIdentityReviews(archive,identities.records.map(r=>identityReviewSchema.parse(r))),parseDirectoryEntries(directory.companies));
+const bySlug=new Map(catalog.companies.map(c=>[c.slug,c])),supplierBySlug=new Map(supplier.map(c=>[c.slug,c]));
+const known=/Tech\s?Park|Tech\s?Village|Infotech|Business Park|Tower|Centre|Center|Campus|Urban Vault|WeWork|BHIVE|IndiQube/i;
+const tasks=inventory.companies.filter(c=>c.status!=='accepted'&&!reserved.includes(c.company_slug)).map(c=>{
+ const lead=supplierBySlug.get(c.company_slug),first=lead?.location?.first_party_bengaluru;
+ const namedLead=Boolean(first?.confirmed&&known.test(first.snippet??''));
+ return {company_slug:c.company_slug,brand_name:c.brand_name,website_url:bySlug.get(c.company_slug)?.website_url??c.website_url,has_reviewed_profile:profileSlugs.has(c.company_slug),priority:namedLead?'named_office_lead':first?.confirmed?'primary_address_lead':c.status==='needs_review'?'held_case':'unresearched',prior_status:c.status,prior_reason:c.review_reason,first_party_lead_url:first?.source_url??null,supplier_match_slug:lead?.slug??null,rule:'Supplier coordinates/verified labels are discovery leads only; independently establish exact office evidence.'};
+}).sort((a,b)=>({named_office_lead:0,primary_address_lead:1,held_case:2,unresearched:3}[a.priority]-{named_office_lead:0,primary_address_lead:1,held_case:2,unresearched:3}[b.priority])||a.company_slug.localeCompare(b.company_slug));
+if(new Set(tasks.map(c=>c.company_slug)).size!==tasks.length||tasks.some(c=>offices.offices.some(o=>o.company_slug===c.company_slug)||reserved.includes(c.company_slug)))throw Error('Overlapping assignment');
+await fs.mkdir(path.join(out,'batches'),{recursive:true});await fs.mkdir(path.join(out,'returns'),{recursive:true});
+const batches=[];
+for(let i=0;i<tasks.length;i+=10){const batch_id=`G${String(batches.length+1).padStart(2,'0')}`,companies=tasks.slice(i,i+10),batch={version:1,batch_id,assigned_to:'Gemini in Antigravity (not dispatched)',checked_on:reviewDate,slugs:companies.map(c=>c.company_slug),companies};await fs.writeFile(path.join(out,'batches',batch_id+'.json'),JSON.stringify(batch,null,2)+'\n');batches.push({batch_id,file:`batches/${batch_id}.json`,count:companies.length,named_office_leads:companies.filter(c=>c.priority==='named_office_lead').length});}
+await fs.writeFile(path.join(out,'research-return.schema.json'),JSON.stringify(z.toJSONSchema(officeResearchReturnSchema),null,2)+'\n');
+await fs.writeFile(path.join(out,'accepted-office-reference.json'),JSON.stringify({checked_on:reviewDate,note:'Existing accepted building/campus references. Reuse exact coordinates only after the new company address independently matches this named place; never copy another company-specific point as if it identified the entire campus.',offices:offices.offices},null,2)+'\n');
+await fs.writeFile(path.join(out,'all-gemini-tasks.json'),JSON.stringify(tasks,null,2)+'\n');
+const manifest={version:1,created_on:reviewDate,research_not_running:true,batch_size:10,catalog_records:catalog.companies.length,bengaluru_records:inventory.companies.length,accepted_offices:offices.offices.length,pending:inventory.companies.length-offices.offices.length,codex_reserved:reserved,codex_held:inventory.companies.filter(c=>reserved.includes(c.company_slug)&&c.status==='needs_review').map(c=>c.company_slug),gemini_assigned:tasks.length,batches,source_paths:{supplier:source,repo:process.cwd()},source_hashes:{accepted_offices:createHash('sha256').update(await fs.readFile('data/bengaluru-offices.json')).digest('hex'),inventory:createHash('sha256').update(await fs.readFile('data/office-review-inventory.json')).digest('hex')}};
+await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
+console.log(JSON.stringify({gemini_tasks:tasks.length,batches:batches.length,named_leads:tasks.filter(c=>c.priority==='named_office_lead').length,codex_held:manifest.codex_held,accepted:offices.offices.length,out},null,2));

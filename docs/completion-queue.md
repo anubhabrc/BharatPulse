@@ -12,7 +12,7 @@ User requested completion in turns on 1 December 2026. Each turn saves source-li
 
 ## Following turns
 
-- [ ] Continue precise-office research in batches of at most three cases; do not display locality centres or scraped map pins as accepted offices.
+- [ ] Continue precise-office research in larger prioritized batches with checkpoint releases (three-case limit superseded by user request for faster verification on1Dec); do not display locality centres or scraped map pins as accepted offices.
 - [ ] Resolve the seven first-batch company holds: Chargebee, NoBroker, Practo, Khatabook, Cuemath, Ola and Mu Sigma. Keep group/brand/legal-entity boundaries explicit.
 - [ ] Review remaining127 new ready-format candidates (seven holds plus120 not yet batch-reviewed) in bounded20-case batches. Sources must meet directory policy; schema validity alone is not admission.
 - [ ] Review remaining existing mapped-company logo candidates and reject unrelated assets; preserve a neutral fallback for unavailable/unverified brands.
@@ -25,4 +25,17 @@ K01 implementation: Groww accepted as a registered office for Groww Invest Tech 
 
 K01 released as d716057; Vercel success: https://vercel.com/anubhabs-projects-acfa2d88/bharatpulse/8jMoU7e6HS3Mj8tP23UVqsxtN6iV. Desktop Fit returns90 in view; mobile remains subject to the existing Bengaluru zoom/area lock, so in-view can be lower. Fit no longer accumulates inspector padding. Hover/focus/tap explanation closes on Escape/outside/route departure. One ready map canvas and camera retained across Directory navigation.
 
-Next turn K02: research **Exotel, MoEngage and Hevo Data** exact offices from their primary contact/legal pages, then independently resolve named building/campus features. Keep any unresolved cases in office-review.json. Update inventory and sources dates only for actual decisions, verify unchanged original coordinates/funding and map shared-point behavior, push and save the handoff. Other admission/logo/identity queues above remain open.
+Original K02 plan (superseded by accelerated queue below): research **Exotel, MoEngage and Hevo Data** exact offices from their primary contact/legal pages, then independently resolve named building/campus features. Keep any unresolved cases in office-review.json. Update inventory and sources dates only for actual decisions, verify unchanged original coordinates/funding and map shared-point behavior, push and save the handoff. Other admission/logo/identity queues above remain open.
+
+## K02 — accelerated verification, 1 December2026
+
+User requested faster verification and a plan to share research with Gemini in Antigravity. Replace the former three-case cadence with20-case prioritized batches and publish independently accepted points after every meaningful group. Source precision and evidence requirements remain unchanged.
+
+- [x] Fast-forward automated news update029a6c7 before edits.
+- [x] Identify76 pending company leads with named-office/campus clues in supplied data; prioritize existing campus matches and explicit first-party destinations.
+- [x] Review20 prioritized cases; publish accepted office points/profiles, retain all holds and evidence.
+- [x] Export disjoint remaining-company research batches and a strict evidence-return schema/ready-to-paste Gemini prompt. Do not claim Gemini is running without actual dispatch.
+- [ ] Validate import/queue boundaries, data preservation, map co-location, test/build and live release.
+- [ ] Save updated counts, checkpoints and next handoff.
+
+K02 source outcomes:17 accepted /3 held, total107 offices. Added13 primary-sourced product profiles with unknown founders/year preserved. Held Hevo Data (exact building missing), Licious (independent named commercial location unresolved), Kluisz.ai (publisher identity bridge unresolved). Inventory107 accepted/53 review/495 awaiting research. Research packet:525 Gemini companies in53 disjoint10-case batches (first38 named-campus leads); the next20 cases plus three current holds reserved to Codex. Packet is prepared, not dispatched. Strict read-only offices:review validation guards company assignments, completeness, provenance, dates and unsupported/coarse coordinates; manual source review still required.

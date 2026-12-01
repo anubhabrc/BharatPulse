@@ -528,6 +528,33 @@
         "https://www.healthplix.com/contact-us",
         "https://vendor.awfis.com/office-space/bengaluru"
       ]
+    },
+    {
+      "company_slug": "hevo-data",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://hevodata.com/contact/",
+      "address": "1177, 5th Main Road, Sector6, HSR Layout, Bengaluru, Karnataka 560102",
+      "place_name": "Hevo Bengaluru office",
+      "reason": "Current company contact confirms1177/5thMain/HSR Sector6 business address, but exact company/building not found. Photon returns unrelated Hero Motocorp, road segments and juice shop. Do not substitute older third-party registered-office address at Prestige Atlanta."
+    },
+    {
+      "company_slug": "licious",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://www.licious.in/terms",
+      "address": "Maruthi Infotech Center,11/1 and12/1,B Wing,1stFloor,Amarjyothi Layout,Intermediate Ring Road,Domlur,Bengaluru,Karnataka560071",
+      "place_name": "Maruthi Infotech Center",
+      "reason": "Current company terms confirm Delightful Gourmet registered office Maruthi Infotech Center B wing. Exact independent named campus/building not resolved by Photon. Exotel destination and nearby Unacademy company point are not used as a guessed Licious block/entrance."
+    },
+    {
+      "company_slug": "kluisz-ai",
+      "status": "needs_review",
+      "checked_on": "2026-12-01",
+      "address_source_url": "https://nava.com/privacy-policy",
+      "address": "5th Floor, Campus31, RMZ Ecoworld, Adarsh Palm Retreat Road, Bellandur, Bengaluru, Karnataka560103",
+      "place_name": "RMZ Ecoworld Campus31",
+      "reason": "Supplier links archive brand Kluisz.ai to nava.com/CTM LABS mailing address at RMZ Ecoworld Campus31. That brand/domain/entity bridge has not been accepted in identity review. Keep on hold rather than attach another publisher office solely from supplier claims."
     }
   ]
 }

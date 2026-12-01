@@ -16,8 +16,10 @@
     "data:sync": "node --import tsx scripts/sync-notion.ts",
     "news:sync": "node --import tsx scripts/sync-news.ts",
     "offices:geocode": "node --import tsx scripts/geocode-offices.ts",
+    "offices:review": "node --import tsx scripts/validate-office-research.ts",
     "jobs:sync": "node --import tsx scripts/sync-jobs.ts",
-    "directory:audit": "node --import tsx scripts/audit-directory-bundle.mjs"
+    "directory:audit": "node --import tsx scripts/audit-directory-bundle.mjs",
+    "offices:assign": "node --import tsx scripts/export-office-research.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

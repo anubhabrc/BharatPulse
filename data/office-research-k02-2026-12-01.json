@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "batch_id": "K02",
+  "checked_on": "2026-12-01",
+  "decision_note": "Manually reviewed source evidence; supplier verified labels were not accepted automatically. Source proposals passed shape/scope validation before these decisions.",
+  "records": [
+    {
+      "company_slug": "exotel",
+      "status": "accepted",
+      "office": {
+        "id": "exotel-bengaluru-2026-12-01",
+        "company_slug": "exotel",
+        "city": "Bengaluru",
+        "entity_name": "Exotel Techcom Private Limited",
+        "kind": "business_office",
+        "address": "Maruthi Infotech Center, 2nd Floor, Tower A, 540, 100 Feet Road, Krishna Reddy Layout, Amarjyoti Layout, Domlur, Bengaluru, Karnataka 560071",
+        "place_name": "Maruthi Infotech Center",
+        "precision": "campus",
+        "longitude": 77.6404922,
+        "latitude": 12.9521219,
+        "address_source_url": "https://exotel.com/contact/",
+        "coordinate_source_url": "https://exotel.com/contact/",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_note": "Current contact publishes the office and an Open in maps link (https://maps.app.goo.gl/qgvzPJusqyadZEpt7). It resolves to named Maruthi Infotech Center with destination !3d12.9521219!4d77.6404922. Use that company-published campus point; Tower A, floor and entrance remain unresolved. Entity name is corroborated by official Exotel terms."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://exotel.com/contact/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://exotel.com/contact/",
+          "note": "Current contact publishes the office and an Open in maps link (https://maps.app.goo.gl/qgvzPJusqyadZEpt7). It resolves to named Maruthi Infotech Center with destination !3d12.9521219!4d77.6404922. Use that company-published campus point; Tower A, floor and entrance remain unresolved. Entity name is corroborated by official Exotel terms."
+        },
+        {
+          "kind": "identity",
+          "url": "https://exotel.com/terms-of-service-exotel/",
+          "note": "Official terms name Exotel Techcom Private Limited."
+        }
+      ],
+      "reason": "Current contact publishes the office and an Open in maps link (https://maps.app.goo.gl/qgvzPJusqyadZEpt7). It resolves to named Maruthi Infotech Center with destination !3d12.9521219!4d77.6404922. Use that company-published campus point; Tower A, floor and entrance remain unresolved. Entity name is corroborated by official Exotel terms."
+    },
+    {
+      "company_slug": "moengage",
+      "status": "accepted",
+      "office": {
+        "id": "moengage-bengaluru-2026-12-01",
+        "company_slug": "moengage",
+        "city": "Bengaluru",
+        "entity_name": "MoEngage India Private Limited",
+        "kind": "business_office",
+        "address": "1st Floor, No.32, Salarpuria Tower II, Chikku Lakshmaiah Layout, Luskar Hosur Road, Koramangala, Bengaluru, Karnataka 560034",
+        "place_name": "Salarpuria Towers",
+        "precision": "campus",
+        "longitude": 77.6122886,
+        "latitude": 12.933662,
+        "address_source_url": "https://www.moengage.com/contact-us/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/323458353",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official Bengaluru contact names Tower II on Hosur Road. Fresh Photon independently returns named commercial Salarpuria Towers campus, with 315 Work Avenue coworking feature nearby on Hosur Road. Campus centre only; Tower II, office floor and entrance not separately resolved. The company India DPA names MoEngage India Private Limited."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.moengage.com/contact-us/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/323458353",
+          "note": "Official Bengaluru contact names Tower II on Hosur Road. Fresh Photon independently returns named commercial Salarpuria Towers campus, with 315 Work Avenue coworking feature nearby on Hosur Road. Campus centre only; Tower II, office floor and entrance not separately resolved. The company India DPA names MoEngage India Private Limited."
+        },
+        {
+          "kind": "identity",
+          "url": "https://www.moengage.com/wp-content/uploads/MoEngage-India-DPA-2024.pdf",
+          "note": "Official India DPA identifies MoEngage India Private Limited."
+        }
+      ],
+      "reason": "Official Bengaluru contact names Tower II on Hosur Road. Fresh Photon independently returns named commercial Salarpuria Towers campus, with 315 Work Avenue coworking feature nearby on Hosur Road. Campus centre only; Tower II, office floor and entrance not separately resolved. The company India DPA names MoEngage India Private Limited."
+    },
+    {
+      "company_slug": "instamojo",
+      "status": "accepted",
+      "office": {
+        "id": "instamojo-bengaluru-2026-12-01",
+        "company_slug": "instamojo",
+        "city": "Bengaluru",
+        "entity_name": "Instamojo Research and Development Private Limited",
+        "kind": "business_office",
+        "address": "3rd Floor, Maa Grace, 12/1, 7th Cross Road, Koramangala 1A Block, Bengaluru, Karnataka 560034",
+        "place_name": "Maa Grace",
+        "precision": "building",
+        "longitude": 77.6326636,
+        "latitude": 12.9294213,
+        "address_source_url": "https://www.instamojo.com/company/terms/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/347474401",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official terms explicitly identify the principal office and Instamojo R&D entity. Contact page corroborates Maa Grace/7th Cross (number shortened to12); fresh Photon independently matches named commercial Maa Grace building in Koramangala1A Block. The embedded map viewport centre is offset and was not used. Floor and visitor entrance are unresolved."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.instamojo.com/company/terms/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/347474401",
+          "note": "Official terms explicitly identify the principal office and Instamojo R&D entity. Contact page corroborates Maa Grace/7th Cross (number shortened to12); fresh Photon independently matches named commercial Maa Grace building in Koramangala1A Block. The embedded map viewport centre is offset and was not used. Floor and visitor entrance are unresolved."
+        },
+        {
+          "kind": "address",
+          "url": "https://www.instamojo.com/company/contact/",
+          "note": "Contact page corroborates Maa Grace and 7th Cross office; terms provide full12/1 and legal entity."
+        }
+      ],
+      "reason": "Official terms explicitly identify the principal office and Instamojo R&D entity. Contact page corroborates Maa Grace/7th Cross (number shortened to12); fresh Photon independently matches named commercial Maa Grace building in Koramangala1A Block. The embedded map viewport centre is offset and was not used. Floor and visitor entrance are unresolved."
+    },
+    {
+      "company_slug": "rippling",
+      "status": "accepted",
+      "office": {
+        "id": "rippling-bengaluru-2026-12-01",
+        "company_slug": "rippling",
+        "city": "Bengaluru",
+        "entity_name": "Rippling",
+        "kind": "business_office",
+        "address": "Embassy Tech Village, Tulip, 6th Floor, Block G&H, Outer Ring Road, Devarabisanahalli, Bengaluru, Karnataka 560103",
+        "place_name": "Embassy TechVillage",
+        "precision": "campus",
+        "longitude": 77.6914167,
+        "latitude": 12.9306853,
+        "address_source_url": "https://www.rippling.com/company/about",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/232970396",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current official About page lists Bengaluru at Embassy Tech Village, Tulip6thFloor BlockG&H. Fresh Photon independently matches named commercial Embassy TechVillage campus. Tulip/block/floor/entrance not resolved; use campus centre. Brand-published Indian office is separate from global headquarters and does not establish a different legal entity."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.rippling.com/company/about",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/232970396",
+          "note": "Current official About page lists Bengaluru at Embassy Tech Village, Tulip6thFloor BlockG&H. Fresh Photon independently matches named commercial Embassy TechVillage campus. Tulip/block/floor/entrance not resolved; use campus centre. Brand-published Indian office is separate from global headquarters and does not establish a different legal entity."
+        }
+      ],
+      "reason": "Current official About page lists Bengaluru at Embassy Tech Village, Tulip6thFloor BlockG&H. Fresh Photon independently matches named commercial Embassy TechVillage campus. Tulip/block/floor/entrance not resolved; use campus centre. Brand-published Indian office is separate from global headquarters and does not establish a different legal entity."
+    },
+    {
+      "company_slug": "ablecredit",
+      "status": "accepted",
+      "office": {
+        "id": "ablecredit-bengaluru-2026-12-01",
+        "company_slug": "ablecredit",
+        "city": "Bengaluru",
+        "entity_name": "Lightbees Technologies Private Limited",
+        "kind": "business_office",
+        "address": "HD-093, WeWork Salarpuria Symbiosis, Arekere Village, Bannerghatta Road, Bengaluru, Karnataka 560076",
+        "place_name": "Salarpuria Symbiosys",
+        "precision": "campus",
+        "longitude": 77.5974716,
+        "latitude": 12.8871169,
+        "address_source_url": "https://www.ablecredit.com/company/contact/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/121005197",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official contact identifies Lightbees and its WeWork Salarpuria Symbiosis address. Fresh Photon matches named commercial Salarpuria Symbiosys campus in Arekere/Bannerghatta area. Spelling variant retained in OSM place name; HD-093 desk and entrance are not resolved."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.ablecredit.com/company/contact/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/121005197",
+          "note": "Official contact identifies Lightbees and its WeWork Salarpuria Symbiosis address. Fresh Photon matches named commercial Salarpuria Symbiosys campus in Arekere/Bannerghatta area. Spelling variant retained in OSM place name; HD-093 desk and entrance are not resolved."
+        }
+      ],
+      "reason": "Official contact identifies Lightbees and its WeWork Salarpuria Symbiosis address. Fresh Photon matches named commercial Salarpuria Symbiosys campus in Arekere/Bannerghatta area. Spelling variant retained in OSM place name; HD-093 desk and entrance are not resolved."
+    },
+    {
+      "company_slug": "contrails-ai",
+      "status": "accepted",
+      "office": {
+        "id": "contrails-ai-bengaluru-2026-12-01",
+        "company_slug": "contrails-ai",
+        "city": "Bengaluru",
+        "entity_name": "Safetrails Infotech Private Limited",
+        "kind": "registered_office",
+        "address": "Ground Floor, WeWork, Salarpuria Symbiosis, Bannerghatta Road, Bengaluru South, Karnataka 560076",
+        "place_name": "Salarpuria Symbiosys",
+        "precision": "campus",
+        "longitude": 77.5974716,
+        "latitude": 12.8871169,
+        "address_source_url": "https://www.contrails.ai/privacy-policy",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/121005197",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Company privacy policy explicitly links Contrails AI to Safetrails Infotech and labels the WeWork address Registered Address. Fresh named commercial Salarpuria Symbiosys campus match supports campus precision only; desk/floor/entrance unresolved."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.contrails.ai/privacy-policy",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/121005197",
+          "note": "Company privacy policy explicitly links Contrails AI to Safetrails Infotech and labels the WeWork address Registered Address. Fresh named commercial Salarpuria Symbiosys campus match supports campus precision only; desk/floor/entrance unresolved."
+        }
+      ],
+      "reason": "Company privacy policy explicitly links Contrails AI to Safetrails Infotech and labels the WeWork address Registered Address. Fresh named commercial Salarpuria Symbiosys campus match supports campus precision only; desk/floor/entrance unresolved."
+    },
+    {
+      "company_slug": "firstclub",
+      "status": "accepted",
+      "office": {
+        "id": "firstclub-bengaluru-2026-12-01",
+        "company_slug": "firstclub",
+        "city": "Bengaluru",
+        "entity_name": "FirstClub",
+        "kind": "business_office",
+        "address": "6th Floor, North Tower, Vaishnavi Tech Park, Sarjapur Main Road, Bellandur, Bengaluru, Karnataka 560103",
+        "place_name": "Vaishnavi Tech Park",
+        "precision": "campus",
+        "longitude": 77.6718745,
+        "latitude": 12.9201902,
+        "address_source_url": "https://www.firstclub.site/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1084971895",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current official footer publishes North Tower Vaishnavi Tech Park. Reuses independently matched named commercial campus way1084971895 and exact accepted coordinates. North Tower, floor and entrance not separately resolved. Brand is recorded as publisher; no unverified legal-entity name is inferred."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.firstclub.site/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1084971895",
+          "note": "Current official footer publishes North Tower Vaishnavi Tech Park. Reuses independently matched named commercial campus way1084971895 and exact accepted coordinates. North Tower, floor and entrance not separately resolved. Brand is recorded as publisher; no unverified legal-entity name is inferred."
+        }
+      ],
+      "reason": "Current official footer publishes North Tower Vaishnavi Tech Park. Reuses independently matched named commercial campus way1084971895 and exact accepted coordinates. North Tower, floor and entrance not separately resolved. Brand is recorded as publisher; no unverified legal-entity name is inferred."
+    },
+    {
+      "company_slug": "lucidity",
+      "status": "accepted",
+      "office": {
+        "id": "lucidity-bengaluru-2026-12-01",
+        "company_slug": "lucidity",
+        "city": "Bengaluru",
+        "entity_name": "Lucidity",
+        "kind": "business_office",
+        "address": "1st Floor, North Tower, Vaishnavi Tech Park, Survey No.16/1 and17/2, Bellandur Gate, Sarjapur Road, Ambalipura, Bengaluru, Karnataka 560103",
+        "place_name": "Vaishnavi Tech Park",
+        "precision": "campus",
+        "longitude": 77.6718745,
+        "latitude": 12.9201902,
+        "address_source_url": "https://www.lucidity.cloud/contact-us",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1084971895",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current company contact labels this India location and separately labels its USA location. Matches existing independently named commercial Vaishnavi Tech Park campus; source coordinates unchanged. North Tower, floor and entrance remain unresolved; this does not establish global HQ."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.lucidity.cloud/contact-us",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1084971895",
+          "note": "Current company contact labels this India location and separately labels its USA location. Matches existing independently named commercial Vaishnavi Tech Park campus; source coordinates unchanged. North Tower, floor and entrance remain unresolved; this does not establish global HQ."
+        }
+      ],
+      "reason": "Current company contact labels this India location and separately labels its USA location. Matches existing independently named commercial Vaishnavi Tech Park campus; source coordinates unchanged. North Tower, floor and entrance remain unresolved; this does not establish global HQ."
+    },
+    {
+      "company_slug": "stimuler",
+      "status": "accepted",
+      "office": {
+        "id": "stimuler-bengaluru-2026-12-01",
+        "company_slug": "stimuler",
+        "city": "Bengaluru",
+        "entity_name": "Stimuler Private Limited",
+        "kind": "business_office",
+        "address": "Block A, Second Floor, BHIVE HSR Workspace, AKR Tech Park, HSR Layout Sector6, Bengaluru, Karnataka 560068",
+        "place_name": "AKR Tech Park, BHIVE HSR Premium Campus",
+        "precision": "campus",
+        "longitude": 77.6423147,
+        "latitude": 12.8924692,
+        "address_source_url": "https://stimuler.tech/privacy-policy",
+        "coordinate_source_url": "https://www.openstreetmap.org/node/9828625308",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current official privacy policy names Stimuler and its BHIVE HSR/AKR Tech Park business contact address. Matches the independently accepted named commercial campus; reuse exact campus centre. Block, desk/floor and entrance not separately resolved. This is a published business contact location, not a separately verified global HQ."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://stimuler.tech/privacy-policy",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/node/9828625308",
+          "note": "Current official privacy policy names Stimuler and its BHIVE HSR/AKR Tech Park business contact address. Matches the independently accepted named commercial campus; reuse exact campus centre. Block, desk/floor and entrance not separately resolved. This is a published business contact location, not a separately verified global HQ."
+        }
+      ],
+      "reason": "Current official privacy policy names Stimuler and its BHIVE HSR/AKR Tech Park business contact address. Matches the independently accepted named commercial campus; reuse exact campus centre. Block, desk/floor and entrance not separately resolved. This is a published business contact location, not a separately verified global HQ."
+    },
+    {
+      "company_slug": "olyv",
+      "status": "accepted",
+      "office": {
+        "id": "olyv-bengaluru-2026-12-01",
+        "company_slug": "olyv",
+        "city": "Bengaluru",
+        "entity_name": "Olyv",
+        "kind": "business_office",
+        "address": "2nd Floor, IndiQube Exora, Etamin Wing B, Prestige Tech Park, Kadubeesanahalli Village, Varthur Hobli, Outer Ring Road, Bengaluru East Taluk, Karnataka 560103",
+        "place_name": "Prestige Tech Park",
+        "precision": "campus",
+        "longitude": 77.6935966,
+        "latitude": 12.9422716,
+        "address_source_url": "https://www.olyv.co.in/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/233001388",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current official Olyv footer publishes IndiQube Exora/Etamin WingB within Prestige Tech Park. Independently accepted named commercial campus matches Kadubeesanahalli/ORR; reuse exact campus centre. Wing, floor and visitor entrance not separately resolved; brand-published office does not establish a separate legal-entity record."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.olyv.co.in/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/233001388",
+          "note": "Current official Olyv footer publishes IndiQube Exora/Etamin WingB within Prestige Tech Park. Independently accepted named commercial campus matches Kadubeesanahalli/ORR; reuse exact campus centre. Wing, floor and visitor entrance not separately resolved; brand-published office does not establish a separate legal-entity record."
+        }
+      ],
+      "reason": "Current official Olyv footer publishes IndiQube Exora/Etamin WingB within Prestige Tech Park. Independently accepted named commercial campus matches Kadubeesanahalli/ORR; reuse exact campus centre. Wing, floor and visitor entrance not separately resolved; brand-published office does not establish a separate legal-entity record."
+    },
+    {
+      "company_slug": "agnit-semiconductors",
+      "status": "accepted",
+      "office": {
+        "id": "agnit-semiconductors-bengaluru-2026-12-01",
+        "company_slug": "agnit-semiconductors",
+        "city": "Bengaluru",
+        "entity_name": "AGNIT Semiconductors Pvt. Ltd.",
+        "kind": "business_office",
+        "address": "2nd Floor, Stem Cell5 and6, Innovation Centre, FSID, Indian Institute of Science, Bengaluru, Karnataka 560012",
+        "place_name": "AGNIT, FSID Innovation Centre, IISc",
+        "precision": "campus",
+        "longitude": 77.5673182,
+        "latitude": 13.0137346,
+        "address_source_url": "https://www.agnitsemi.com/",
+        "coordinate_source_url": "https://www.agnitsemi.com/",
+        "coordinate_method": "company_published_map_link",
+        "checked_on": "2026-12-01",
+        "review_note": "Official site publishes FSID/IISc office and its own maps link https://maps.app.goo.gl/cSsC8vvp6SV1PQqc8. Fresh resolution contains explicit destination !3d13.0137346!4d77.5673182. Retain as company-published research-campus point; named building, laboratory suite/floor and entrance are not independently resolved. Photon FSID query did not provide an exact building."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.agnitsemi.com/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.agnitsemi.com/",
+          "note": "Official site publishes FSID/IISc office and its own maps link https://maps.app.goo.gl/cSsC8vvp6SV1PQqc8. Fresh resolution contains explicit destination !3d13.0137346!4d77.5673182. Retain as company-published research-campus point; named building, laboratory suite/floor and entrance are not independently resolved. Photon FSID query did not provide an exact building."
+        }
+      ],
+      "reason": "Official site publishes FSID/IISc office and its own maps link https://maps.app.goo.gl/cSsC8vvp6SV1PQqc8. Fresh resolution contains explicit destination !3d13.0137346!4d77.5673182. Retain as company-published research-campus point; named building, laboratory suite/floor and entrance are not independently resolved. Photon FSID query did not provide an exact building."
+    },
+    {
+      "company_slug": "immunitoai",
+      "status": "accepted",
+      "office": {
+        "id": "immunitoai-bengaluru-2026-12-01",
+        "company_slug": "immunitoai",
+        "city": "Bengaluru",
+        "entity_name": "immunitoAI Private Limited",
+        "kind": "business_office",
+        "address": "Centre for Cellular and Molecular Platforms (C-CAMP), NCBS-TIFR, GKVK Post, Bellary Road, Bengaluru, Karnataka 560065",
+        "place_name": "C-CAMP, NCBS-TIFR",
+        "precision": "building",
+        "longitude": 77.5780779,
+        "latitude": 13.0728047,
+        "address_source_url": "https://www.immunitoai.com/contact-us",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/230471734",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current company page publishes C-CAMP/NCBS-TIFR business laboratory. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. A separate corporate office also appears; the selected public laboratory is a business office, not an automatic registered-office replacement."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.immunitoai.com/contact-us",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/230471734",
+          "note": "Current company page publishes C-CAMP/NCBS-TIFR business laboratory. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. A separate corporate office also appears; the selected public laboratory is a business office, not an automatic registered-office replacement."
+        }
+      ],
+      "reason": "Current company page publishes C-CAMP/NCBS-TIFR business laboratory. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. A separate corporate office also appears; the selected public laboratory is a business office, not an automatic registered-office replacement."
+    },
+    {
+      "company_slug": "peptris",
+      "status": "accepted",
+      "office": {
+        "id": "peptris-bengaluru-2026-12-01",
+        "company_slug": "peptris",
+        "city": "Bengaluru",
+        "entity_name": "Peptris Technologies Pvt. Ltd.",
+        "kind": "business_office",
+        "address": "Centre for Cellular and Molecular Platforms (C-CAMP), NCBS-TIFR, GKVK Post, Bellary Road, Bengaluru, Karnataka 560065",
+        "place_name": "C-CAMP, NCBS-TIFR",
+        "precision": "building",
+        "longitude": 77.5780779,
+        "latitude": 13.0728047,
+        "address_source_url": "https://www.peptris.com/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/230471734",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.peptris.com/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/230471734",
+          "note": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+        }
+      ],
+      "reason": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+    },
+    {
+      "company_slug": "iom-bioworks",
+      "status": "accepted",
+      "office": {
+        "id": "iom-bioworks-bengaluru-2026-12-01",
+        "company_slug": "iom-bioworks",
+        "city": "Bengaluru",
+        "entity_name": "Iom Bioworks Private Limited",
+        "kind": "business_office",
+        "address": "Centre for Cellular and Molecular Platforms (C-CAMP), NCBS-TIFR, GKVK Post, Bellary Road, Bengaluru, Karnataka 560065",
+        "place_name": "C-CAMP, NCBS-TIFR",
+        "precision": "building",
+        "longitude": 77.5780779,
+        "latitude": 13.0728047,
+        "address_source_url": "https://iombio.com/contact-us/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/230471734",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://iombio.com/contact-us/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/230471734",
+          "note": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+        }
+      ],
+      "reason": "Current company page publishes C-CAMP/NCBS-TIFR business location. Fresh Photon independently matches named Centre for Cellular and Molecular Platforms university/research building way230471734, consistent with prior Eyestem source. Suite and visitor entrance are unresolved. "
+    },
+    {
+      "company_slug": "investor-ai",
+      "status": "accepted",
+      "office": {
+        "id": "investor-ai-bengaluru-2026-12-01",
+        "company_slug": "investor-ai",
+        "city": "Bengaluru",
+        "entity_name": "InvestorAi Technologies India Pvt. Ltd.",
+        "kind": "registered_office",
+        "address": "5th Floor, No.51 Tower A, Innov8 Mantri Commercia, Devarabisanahalli Main Road, Bengaluru, Karnataka 560103",
+        "place_name": "Mantri Commercio",
+        "precision": "campus",
+        "longitude": 77.6837245,
+        "latitude": 12.9322819,
+        "address_source_url": "https://investorai.in/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/320455185",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official site labels Registered address at Innov8 Mantri Commercia and separately labels corporate Mumbai address. Named commercial Mantri Commercio campus independently matches this Devarabisanahalli complex; spelling variation preserved in source address. Campus centre only; Tower A/Innov8/floor/entrance unresolved. Legal publisher name from official footer."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://investorai.in/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/320455185",
+          "note": "Official site labels Registered address at Innov8 Mantri Commercia and separately labels corporate Mumbai address. Named commercial Mantri Commercio campus independently matches this Devarabisanahalli complex; spelling variation preserved in source address. Campus centre only; Tower A/Innov8/floor/entrance unresolved. Legal publisher name from official footer."
+        }
+      ],
+      "reason": "Official site labels Registered address at Innov8 Mantri Commercia and separately labels corporate Mumbai address. Named commercial Mantri Commercio campus independently matches this Devarabisanahalli complex; spelling variation preserved in source address. Campus centre only; Tower A/Innov8/floor/entrance unresolved. Legal publisher name from official footer."
+    },
+    {
+      "company_slug": "codekarma",
+      "status": "accepted",
+      "office": {
+        "id": "codekarma-bengaluru-2026-12-01",
+        "company_slug": "codekarma",
+        "city": "Bengaluru",
+        "entity_name": "CodeKarma Technologies Private Limited",
+        "kind": "business_office",
+        "address": "HD197, WeWork Vaishnavi Signature, Outer Ring Road, Bellandur, Bengaluru, Karnataka 560103",
+        "place_name": "Vaishnavi Signature",
+        "precision": "building",
+        "longitude": 77.6745613,
+        "latitude": 12.9258109,
+        "address_source_url": "https://codekarma.ai/privacy-policy/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1066396962",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official privacy policy identifies CodeKarma Technologies and publishes its WeWork Vaishnavi Signature business contact address. Fresh Photon independently matches named office building Vaishnavi Signature near Bellandur/ServiceRoad. HD197 desk and visitor entrance unresolved."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://codekarma.ai/privacy-policy/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1066396962",
+          "note": "Official privacy policy identifies CodeKarma Technologies and publishes its WeWork Vaishnavi Signature business contact address. Fresh Photon independently matches named office building Vaishnavi Signature near Bellandur/ServiceRoad. HD197 desk and visitor entrance unresolved."
+        }
+      ],
+      "reason": "Official privacy policy identifies CodeKarma Technologies and publishes its WeWork Vaishnavi Signature business contact address. Fresh Photon independently matches named office building Vaishnavi Signature near Bellandur/ServiceRoad. HD197 desk and visitor entrance unresolved."
+    },
+    {
+      "company_slug": "oolka",
+      "status": "accepted",
+      "office": {
+        "id": "oolka-bengaluru-2026-12-01",
+        "company_slug": "oolka",
+        "city": "Bengaluru",
+        "entity_name": "Sixdis Technologies Private Limited",
+        "kind": "business_office",
+        "address": "L2-106, WeWork Vaishnavi Signature, Marathahalli-Sarjapur Outer Ring Road, Bellandur, Bengaluru, Karnataka 560103",
+        "place_name": "Vaishnavi Signature",
+        "precision": "building",
+        "longitude": 77.6745613,
+        "latitude": 12.9258109,
+        "address_source_url": "https://oolka.in/",
+        "coordinate_source_url": "https://www.openstreetmap.org/way/1066396962",
+        "coordinate_method": "osm_feature",
+        "checked_on": "2026-12-01",
+        "review_note": "Official site explicitly names Oolka as trade name of Sixdis Technologies and lists the Vaishnavi Signature address. Fresh Photon independently matches named office building. L2-106 desk/suite and entrance unresolved; distinct company identity is retained at shared building coordinates."
+      },
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://oolka.in/",
+          "note": "Current company-published business address read on the check date."
+        },
+        {
+          "kind": "coordinate",
+          "url": "https://www.openstreetmap.org/way/1066396962",
+          "note": "Official site explicitly names Oolka as trade name of Sixdis Technologies and lists the Vaishnavi Signature address. Fresh Photon independently matches named office building. L2-106 desk/suite and entrance unresolved; distinct company identity is retained at shared building coordinates."
+        }
+      ],
+      "reason": "Official site explicitly names Oolka as trade name of Sixdis Technologies and lists the Vaishnavi Signature address. Fresh Photon independently matches named office building. L2-106 desk/suite and entrance unresolved; distinct company identity is retained at shared building coordinates."
+    },
+    {
+      "company_slug": "hevo-data",
+      "status": "needs_review",
+      "office": null,
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://hevodata.com/contact/",
+          "note": "Primary page read; unresolved precise location or identity bridge recorded."
+        }
+      ],
+      "reason": "Current company contact confirms1177/5thMain/HSR Sector6 business address, but exact company/building not found. Photon returns unrelated Hero Motocorp, road segments and juice shop. Do not substitute older third-party registered-office address at Prestige Atlanta."
+    },
+    {
+      "company_slug": "licious",
+      "status": "needs_review",
+      "office": null,
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://www.licious.in/terms",
+          "note": "Primary page read; unresolved precise location or identity bridge recorded."
+        }
+      ],
+      "reason": "Current company terms confirm Delightful Gourmet registered office Maruthi Infotech Center B wing. Exact independent named campus/building not resolved by Photon. Exotel destination and nearby Unacademy company point are not used as a guessed Licious block/entrance."
+    },
+    {
+      "company_slug": "kluisz-ai",
+      "status": "needs_review",
+      "office": null,
+      "evidence": [
+        {
+          "kind": "address",
+          "url": "https://nava.com/privacy-policy",
+          "note": "Primary page read; unresolved precise location or identity bridge recorded."
+        }
+      ],
+      "reason": "Supplier links archive brand Kluisz.ai to nava.com/CTM LABS mailing address at RMZ Ecoworld Campus31. That brand/domain/entity bridge has not been accepted in identity review. Keep on hold rather than attach another publisher office solely from supplier claims."
+    }
+  ]
+}

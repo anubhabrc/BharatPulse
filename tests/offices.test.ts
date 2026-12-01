@@ -48,7 +48,8 @@ test('office layer covers the full filtered cohort independently of directory pa
   }
   const all=build();assert.equal(all.matched_companies,snapshot.companies.length);
   assert.equal(all.hubs.reduce((n,hub)=>n+hub.company_count,0),all.mapped_companies);
-  assert.ok(Buffer.byteLength(JSON.stringify(all))<150000);
+  // Fixed city-discovery overhead plus a per-office budget scales with accepted coverage.
+  assert.ok(Buffer.byteLength(JSON.stringify(all))<60000+offices.length*1300);
 });
 test('geographical office filtering preserves a different source-reported HQ and keeps list/map totals consistent',()=>{
   const filters=companyFiltersSchema.parse({city:'Bengaluru',q:'Zepto'}),list=queryArchive(snapshot,filters,offices),map=build({city:'Bengaluru',q:'Zepto'});
@@ -101,4 +102,21 @@ test('office inventory covers the current Bengaluru cohort and keeps rejected pl
   assert.equal(groww.precision,'campus');
   const aerchain=offices.find(o=>o.company_slug==='aerchain')!;
   assert.deepEqual([groww.longitude,groww.latitude],[aerchain.longitude,aerchain.latitude]);
+});
+
+
+test('accelerated office review records every decision and keeps held cases out of accepted locations',async()=>{
+  const batch=JSON.parse(await readFile('data/office-research-k02-2026-12-01.json','utf8'));
+  assert.equal(batch.records.length,20);assert.equal(new Set(batch.records.map((r:{company_slug:string})=>r.company_slug)).size,20);
+  for(const record of batch.records){
+    const accepted=offices.find(o=>o.company_slug===record.company_slug);
+    if(record.status==='accepted'){
+      assert.ok(accepted);assert.equal(accepted.checked_on,batch.checked_on);
+      assert.ok(record.evidence.some((e:{kind:string;url:string})=>e.kind==='address'&&e.url===accepted.address_source_url));
+      assert.ok(record.evidence.some((e:{kind:string;url:string})=>e.kind==='coordinate'&&e.url===accepted.coordinate_source_url));
+    }else{assert.ok(!accepted);assert.ok(review.candidates.some(c=>c.company_slug===record.company_slug));}
+  }
+  const instamojo=offices.find(o=>o.company_slug==='instamojo')!;
+  assert.equal(instamojo.coordinate_source_url,'https://www.openstreetmap.org/way/347474401');
+  assert.notEqual(instamojo.longitude,77.63057331433376,'An embedded map viewport centre is not an office point');
 });
