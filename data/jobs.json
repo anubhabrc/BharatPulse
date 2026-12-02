@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T16:47:00.998Z",
+  "updated_at": "2026-12-02T22:09:03.531Z",
   "stale_after_hours": 72,
   "sources": [
     {
@@ -13,9 +13,9 @@
       "listing_url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-12-01T16:47:00.998Z",
-      "last_success_at": "2026-12-01T16:47:00.998Z",
-      "job_count": 21,
+      "checked_at": "2026-12-02T22:09:03.531Z",
+      "last_success_at": "2026-12-02T22:09:03.531Z",
+      "job_count": 23,
       "error": null
     },
     {
@@ -28,27 +28,27 @@
       "listing_url": "https://api.smartrecruiters.com/v1/companies/PHONEPELIMITED/postings",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-12-01T16:47:00.998Z",
-      "last_success_at": "2026-12-01T16:47:00.998Z",
-      "job_count": 169,
+      "checked_at": "2026-12-02T22:09:03.531Z",
+      "last_success_at": "2026-12-02T22:09:03.531Z",
+      "job_count": 173,
       "error": null
     }
   ],
   "items": [
     {
-      "id": "4759115005",
+      "id": "4759109005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Analyst, Financial Operations",
+      "title": "Analyst, Business Operations",
       "location": "Bengaluru",
       "cities": [
         "Bengaluru"
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
-      "published_at": "2026-12-01T05:28:39.000Z",
-      "updated_at": "2026-12-01T05:28:39.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759109005",
+      "published_at": "2026-12-02T11:11:59.000Z",
+      "updated_at": "2026-12-02T11:12:19.000Z"
     },
     {
       "id": "4753866005",
@@ -169,6 +169,19 @@
       "updated_at": "2026-10-19T09:20:50.000Z"
     },
     {
+      "id": "4749790005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Manager, Events Marketing",
+      "location": "Malaysia",
+      "cities": [],
+      "country": null,
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749790005",
+      "published_at": "2026-12-02T06:57:50.000Z",
+      "updated_at": "2026-12-02T06:57:50.000Z"
+    },
+    {
       "id": "4759451005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
@@ -287,6 +300,36 @@
       "updated_at": "2026-10-28T09:16:57.000Z"
     },
     {
+      "id": "4759467005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Associate, Emerging Business",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759467005",
+      "published_at": "2026-12-02T06:53:07.000Z",
+      "updated_at": "2026-12-02T06:57:03.000Z"
+    },
+    {
+      "id": "4759910005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Associate, Emerging Business",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759910005",
+      "published_at": "2026-12-02T06:59:20.000Z",
+      "updated_at": "2026-12-02T09:29:34.000Z"
+    },
+    {
       "id": "4757682005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
@@ -315,21 +358,6 @@
       "updated_at": "2026-10-14T02:42:41.000Z"
     },
     {
-      "id": "4759082005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Senior Manager, Strategic Accounts",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759082005",
-      "published_at": "2026-11-30T12:26:11.000Z",
-      "updated_at": "2026-11-30T12:26:11.000Z"
-    },
-    {
       "id": "4721391005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
@@ -341,6 +369,64 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4721391005",
       "published_at": "2026-08-06T06:20:46.000Z",
       "updated_at": "2026-09-28T11:02:10.000Z"
+    },
+    {
+      "id": "1000000000007322",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager, Telangana",
+      "location": "Hyderabad, Telangana, India",
+      "cities": [
+        "Hyderabad"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007322",
+      "published_at": "2026-12-02T11:39:18.146Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007277",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Associate Manager, Accounting",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007277",
+      "published_at": "2026-12-02T06:49:25.428Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007254",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Financial Analyst, Accounting",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007254",
+      "published_at": "2026-12-02T06:42:25.703Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007249",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Lead, Kollam",
+      "location": "Kochi, Kerala, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007249",
+      "published_at": "2026-12-01T22:02:36.893Z",
+      "updated_at": null
     },
     {
       "id": "1000000000007182",
