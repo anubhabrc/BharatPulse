@@ -1,8 +1,424 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:33:02.437Z",
+  "updated_at": "2026-12-02T03:00:50.308Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "ae038ed23303ad1cbdbb231f",
+      "title": "Trading places: Groww, Dhan move into each other’s territory",
+      "url": "https://thearcweb.com/article/trading-places-groww-dhan-move-into-each-others-territory-y7nEf5qFuctVSz9X",
+      "published_at": "2026-12-02T13:30:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "dhan",
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "7922555ce5ec608d4a41de49",
+      "title": "4baseCare uses cancer data to build diagnostic tests and an AI treatment platform",
+      "url": "https://yourstory.com/2026/12/4basecare-indian-cancer-data-ai-treatment",
+      "published_at": "2026-12-02T01:45:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "4basecare"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f19891469d75443b08474d23",
+      "title": "An AI chip every 14 seconds: AWS chief details cloud blitz for the agentic era",
+      "url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
+      "published_at": "2026-12-01T23:07:56.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "blitz"
+      ],
+      "tags": []
+    },
+    {
+      "id": "8b84bbb01ed9974893170a4b",
+      "title": "Sam Altman says what AI can do will ‘totally change’ by end of 2027",
+      "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027",
+      "published_at": "2026-12-01T22:11:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "3b5fc09ac15d5d7611ad9c21",
+      "title": "FirstCry-backed Swara Baby Products raises Rs 239.6 Cr from anchor investors ahead of IPO",
+      "url": "https://entrackr.com/news/firstcry-backed-swara-baby-products-raises-rs-2396-cr-from-anchor-investors-ahead-of-ipo-12857741",
+      "published_at": "2026-12-01T16:38:39.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "5ebecdd14eacc535feac302a",
+      "title": "PhysicsWallah to acquire College Vidya, TeamLease EdTech for Rs 134 Cr",
+      "url": "https://entrackr.com/news/physicswallah-to-acquire-college-vidya-teamlease-edtech-for-rs-134-cr-12857682",
+      "published_at": "2026-12-01T16:28:11.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "physicswallah"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "38f384abd60d9b3b35db6816",
+      "title": "Fabhotels Parent Travelstack Turns Profitable In FY26; Reports ₹43 Cr Profit",
+      "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-turns-profitable-in-fy26-reports-%e2%82%b943-cr-profit/",
+      "published_at": "2026-12-01T15:10:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "88e70a4d73e8a40bbde9b2ce",
+      "title": "BlackRock Buys Shadowfax Shares Worth ₹123.4 Cr Via Bulk Deal",
+      "url": "https://inc42.com/buzz/blackrock-buys-shadowfax-shares-worth-%e2%82%b9123-4-cr-via-bulk-deal/",
+      "published_at": "2026-12-01T14:16:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "shadowfax"
+      ],
+      "tags": []
+    },
+    {
+      "id": "8365251a0a1d323ecc6aeb15",
+      "title": "Swiggy Instamart Faces Regulatory Heat Over Stock Violations In Vizag: Report",
+      "url": "https://inc42.com/buzz/582947/",
+      "published_at": "2026-12-01T13:25:48.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b552e24340b512d89ea1e3d8",
+      "title": "Fame, Fortune & Fresh Bets: The Stars Who Backed Indian Startups In 2026",
+      "url": "https://inc42.com/buzz/fame-fortune-fresh-bets-the-stars-who-backed-indian-startups-in-2026/",
+      "published_at": "2026-12-01T12:32:14.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "21328f08d8dbe9667596a312",
+      "title": "Rapido barred from operating in Gujarat for 60 days",
+      "url": "https://entrackr.com/news/rapido-barred-from-operating-in-gujarat-for-60-days-12857053",
+      "published_at": "2026-12-01T12:21:05.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "85edb9f181084a0b8e9bfd79",
+      "title": "BlackRock buys 0.67% stake in Shadowfax for Rs 123 crore",
+      "url": "https://yourstory.com/2026/12/-blackrock-buys-067-stake-in-shadowfax-for-rs-123-crore",
+      "published_at": "2026-12-01T12:06:22.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "shadowfax"
+      ],
+      "tags": []
+    },
+    {
+      "id": "430df532b7880764b1193219",
+      "title": "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh",
+      "url": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
+      "published_at": "2026-12-01T12:03:38.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "55561ff700c40c08ba01b2b8",
+      "title": "Ixana raises $16M to power the next generation of AI wearables",
+      "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+      "published_at": "2026-12-01T11:33:13.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2410c04c55755ae8f57f0c47",
+      "title": "30 Startups To Watch: Startups That Caught Our Eye In November 2026",
+      "url": "https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-november-2026/",
+      "published_at": "2026-12-01T11:19:55.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "c0e03a8ae2bd356e524a85fa",
+      "title": "HireForCare: How two fathers built a special-needs care startup",
+      "url": "https://yourstory.com/2026/12/hireforcare-how-two-fathers-built-a-special-needs-care-startup",
+      "published_at": "2026-12-01T11:08:29.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "168650ed30cea5f85fb8e32b",
+      "title": "Soket AI raises $27 Mn seed round",
+      "url": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725",
+      "published_at": "2026-12-01T10:53:13.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "soket-ai"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "d22178aa1d5172e8139c45a9",
+      "title": "Mobile Retailers’ Body Raises Alarm Over Smartphone Price Hikes, Used Chips",
+      "url": "https://inc42.com/buzz/mobile-retailers-body-raises-alarm-over-smartphone-price-hikes-used-chips/",
+      "published_at": "2026-12-01T10:08:37.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "8530a00b6aa78bfbff481d52",
+      "title": "When should startups buy health insurance for employees? A founder's guide",
+      "url": "https://yourstory.com/2026/11/when-should-startups-buy-health-insurance-employees-founders-guide",
+      "published_at": "2026-12-01T09:52:43.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "97be51bb29026211cf24f372",
+      "title": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+      "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+      "published_at": "2026-12-01T09:41:45.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "49e764e4795e9bc5aa943925",
+      "title": "QUA raises Rs 7 Cr in seed round led by Spotlight Strategic Partners",
+      "url": "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291",
+      "published_at": "2026-12-01T09:12:54.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "f2c3a7bceb615ed3d474d6c9",
+      "title": "Exovolt Energy acquires majority stake in Austrian-based my-PV",
+      "url": "https://yourstory.com/2026/12/exovolt-energy-acquires-majority-stake-austrian-based-my-pv",
+      "published_at": "2026-12-01T09:10:01.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "b72d851c1a44a2ad6debf74b",
+      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+      "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+      "published_at": "2026-12-01T08:57:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "soket-ai"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "4b0c42899a644982b05e97be",
+      "title": "FabHotels parent Travelstack to open IPO on December 4; sets price band at Rs 166-175",
+      "url": "https://entrackr.com/news/fabhotels-parent-travelstack-to-open-ipo-on-december-4-sets-price-band-at-rs-166-175-12856205",
+      "published_at": "2026-12-01T08:44:29.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "4c3430e0b27499460d645a2f",
+      "title": "Ahmedabad RTO Suspends Rapido’s Licence To Operate In Gujarat",
+      "url": "https://inc42.com/buzz/ahmedabad-rto-suspends-rapidos-licence-to-operate-in-gujarat/",
+      "published_at": "2026-12-01T08:13:29.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e1179567602d420ef46ece3f",
+      "title": "Startup news and updates: daily roundup (December 01, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-01-2026",
+      "published_at": "2026-12-01T08:08:28.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "f8fc7d781c8fd833eb776830",
+      "title": "Startup India Fund of Funds 2.0 to be anchor investor in Capria Ventures Rs 800 Cr Fund III",
+      "url": "https://yourstory.com/2026/12/startup-india-fund-of-funds-20-to-be-anchor-investor-in-capria-ventures-rs-800-cr-fund-iii",
+      "published_at": "2026-12-01T08:00:20.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "a2003dddc1253f8367ba6532",
+      "title": "FabHotels Parent Travelstack’s IPO To Open On December 4, Price Band Set At ₹166–175",
+      "url": "https://inc42.com/buzz/fabhotels-parent-travelstacks-ipo-to-open-on-december-4-price-band-set-at-%e2%82%b9166-175/",
+      "published_at": "2026-12-01T07:51:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "bc3d0661dca5d03824b0d47e",
+      "title": "Navam Capital leads $3 Mn Series A round in NeuralGarage",
+      "url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+      "published_at": "2026-12-01T06:49:36.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "ebac6025a2c1d97ec000484c",
+      "title": "Away AI raises $1.1 Mn seed round led by IndiaQuotient",
+      "url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+      "published_at": "2026-12-01T06:27:35.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "949d8a7a3ed1baea7489c8c7",
+      "title": "Indian startup funding rebounds 26% to $857 Mn in November",
+      "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566",
+      "published_at": "2026-12-01T06:18:56.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "fa2fc03ea44da42737b90998",
+      "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
+      "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
+      "published_at": "2026-12-01T06:09:40.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "ambak"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "14d54c91624e8d709015049b",
+      "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+      "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+      "published_at": "2026-12-01T05:30:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "577435cc3c2936b37035a870",
+      "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+      "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+      "published_at": "2026-12-01T04:33:30.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "ambak"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "d054b10ece1c1f1f409d47ce",
+      "title": "Ola Electric drops out of top five in November EV sales",
+      "url": "https://entrackr.com/news/ola-electric-drops-out-of-top-five-in-november-ev-sales-12855187",
+      "published_at": "2026-12-01T04:12:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "ola-electric"
+      ],
+      "tags": []
+    },
     {
       "id": "c6794bb32117c37f39a16d70",
       "title": "Aadit Palicha is talking less and fixing more after Zepto’s IPO stumble",
@@ -2397,19 +2813,6 @@
         "plazza"
       ],
       "tags": []
-    },
-    {
-      "id": "d4d397af28db9594ef6182b2",
-      "title": "Why Sahi isn’t trying to be the next Groww",
-      "url": "https://thearcweb.com/article/sahi-dale-vaz-stocks-groww-zerodha-JvhwMSEL0109eyoX",
-      "published_at": "2026-09-02T13:35:00.000Z",
-      "source_id": "the-arc",
-      "source_name": "The Arc",
-      "company_slugs": [
-        "sahi",
-        "groww"
-      ],
-      "tags": []
     }
   ],
   "feeds": [
@@ -2418,9 +2821,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-01T02:33:02.437Z",
-      "last_success_at": "2026-12-01T02:33:02.437Z",
-      "latest_entry_at": "2026-12-01T00:30:58.000Z",
+      "checked_at": "2026-12-02T03:00:50.308Z",
+      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "latest_entry_at": "2026-12-02T02:30:43.000Z",
       "item_count": 24,
       "error": null
     },
@@ -2429,9 +2832,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-01T02:33:02.437Z",
-      "last_success_at": "2026-12-01T02:33:02.437Z",
-      "latest_entry_at": "2026-11-30T11:19:11.000Z",
+      "checked_at": "2026-12-02T03:00:50.308Z",
+      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "latest_entry_at": "2026-12-01T16:38:39.000Z",
       "item_count": 50,
       "error": null
     },
@@ -2440,9 +2843,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-01T02:33:02.437Z",
-      "last_success_at": "2026-12-01T02:33:02.437Z",
-      "latest_entry_at": "2026-12-01T02:00:00.000Z",
+      "checked_at": "2026-12-02T03:00:50.308Z",
+      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "latest_entry_at": "2026-12-02T02:00:00.000Z",
       "item_count": 20,
       "error": null
     },
@@ -2451,9 +2854,9 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-01T02:33:02.437Z",
-      "last_success_at": "2026-12-01T02:33:02.437Z",
-      "latest_entry_at": "2026-12-01T02:30:17.000Z",
+      "checked_at": "2026-12-02T03:00:50.308Z",
+      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "latest_entry_at": "2026-12-02T02:30:21.000Z",
       "item_count": 10,
       "error": null
     },
@@ -2462,9 +2865,9 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-01T02:33:02.437Z",
-      "last_success_at": "2026-12-01T02:33:02.437Z",
-      "latest_entry_at": "2026-11-27T14:11:00.000Z",
+      "checked_at": "2026-12-02T03:00:50.308Z",
+      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "latest_entry_at": "2026-12-02T13:30:00.000Z",
       "item_count": 50,
       "error": null
     }
