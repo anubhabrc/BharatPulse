@@ -1,8 +1,258 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T03:00:50.308Z",
+  "updated_at": "2026-12-03T07:48:10.457Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "cd49e69a9af3e70bc9104413",
+      "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
+      "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+      "published_at": "2026-12-03T06:59:46.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "simplismart"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "f714c4e24412c9399a4c43f7",
+      "title": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest",
+      "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
+      "published_at": "2026-12-03T06:05:17.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cdf00fd4936c0e0f1242455a",
+      "title": "Flipkart Picks PhonePe Chair Rohit Bhagat To Succeed Kalyan Krishnamurthy",
+      "url": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/",
+      "published_at": "2026-12-03T04:59:42.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "5c79c391a29f9e29500103b8",
+      "title": "Equity Payday: 1,825+ Startup Employees Unlocked $212 Mn In 2026",
+      "url": "https://inc42.com/buzz/equity-payday-1825-startup-employees-unlocked-212-mn-in-2026/",
+      "published_at": "2026-12-03T04:30:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "ce8977f9f83e94cb14aaa897",
+      "title": "Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
+      "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+      "published_at": "2026-12-03T04:20:03.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "ipo",
+        "financials"
+      ]
+    },
+    {
+      "id": "100a52af289df64a60c6fda0",
+      "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+      "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/",
+      "published_at": "2026-12-03T04:07:47.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "b217ebc365e8b613455be151",
+      "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
+      "url": "https://inc42.com/buzz/axis-bank-to-target-deeptech-startups-to-fuel-its-next-growth-chapter/",
+      "published_at": "2026-12-03T03:03:48.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "47279d615b8d74fa57b3c60d",
+      "title": "Eternal And Jio’s Enterprise AI Bets, VC Exits In 2026 & More",
+      "url": "https://inc42.com/buzz/eternal-and-jios-enterprise-ai-bets-vc-exits-in-2026-more/",
+      "published_at": "2026-12-03T02:30:07.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "736c19358cd22bce32cb94cf",
+      "title": "FarMart Nets $35 Mn To Scale AI Stack",
+      "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+      "published_at": "2026-12-03T00:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "farmart"
+      ],
+      "tags": []
+    },
+    {
+      "id": "eb6e349eb88f0fa46748e9ea",
+      "title": "Agrifood services platform FarMart raises $35 Mn in Series C round",
+      "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
+      "published_at": "2026-12-03T00:30:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "farmart"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "b32f7caaba8700bb3d47a607",
+      "title": "FarMart raises $35M in Series C led by overseas impact funds",
+      "url": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds",
+      "published_at": "2026-12-03T00:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "farmart"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "b1bc030af1e5591ca258b703",
+      "title": "Data infra is ‘second child’ of AI revolution: AWS agentic AI head",
+      "url": "https://yourstory.com/2026/12/data-infrastructure-is-second-child-of-ai-revolution-aws-agentic-ai-head",
+      "published_at": "2026-12-02T21:21:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "b53be2b7fbe199f507001390",
+      "title": "Spinny Lays Off 50 Employees Amid Automation Push",
+      "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+      "published_at": "2026-12-02T16:40:57.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "spinny"
+      ],
+      "tags": [
+        "workforce"
+      ]
+    },
+    {
+      "id": "ca610d37d050ee6cfc9074c9",
+      "title": "SoftBank Mints Over ₹3,700 Cr From Meesho, Lenskart Stake Sale",
+      "url": "https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/",
+      "published_at": "2026-12-02T16:08:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "lenskart",
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "965c86641037645d59b3b46a",
+      "title": "Eternal Launches Enterprise AI Platform Ether",
+      "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+      "published_at": "2026-12-02T15:50:35.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d3b824b1c533a3682231861d",
+      "title": "Inflexor Ventures secures commitment from AIIB for its Rs 1,250 Cr Fund III",
+      "url": "https://yourstory.com/2026/12/inflexor-ventures-secures-commitment-aiib-rs-1250-cr-fund-iii",
+      "published_at": "2026-12-02T15:17:52.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "8053430312778c10a3f4f346",
+      "title": "Student Accommodation Startup EzStays Nets $2 Mn Ahead Of SME IPO",
+      "url": "https://inc42.com/buzz/student-accommodation-startup-ezstays-nets-2-mn-ahead-of-sme-ipo/",
+      "published_at": "2026-12-02T14:56:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "beb8b2a2f31ca74f5b629a69",
+      "title": "Akasa Air to raise funds from two global investors",
+      "url": "https://yourstory.com/2026/12/akasa-air-to-raise-funds-from-two-global-investors",
+      "published_at": "2026-12-02T14:55:02.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "9f8398229a06660dfde17687",
+      "title": "Axis Bank targets 200 deeptech startups as it expands lending portfolio",
+      "url": "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio",
+      "published_at": "2026-12-02T14:36:24.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "778edb4f719cd7c6895b0ec2",
+      "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
+      "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+      "published_at": "2026-12-02T13:42:50.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "8f1c0ac70816a788523a3ea1",
+      "title": "VC funding rebounds in November with 10% YoY growth",
+      "url": "https://yourstory.com/2026/12/vc-funding-rebounds-in-november-with-10-yoy-growth",
+      "published_at": "2026-12-02T13:37:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
     {
       "id": "ae038ed23303ad1cbdbb231f",
       "title": "Trading places: Groww, Dhan move into each other’s territory",
@@ -15,6 +265,235 @@
         "groww"
       ],
       "tags": []
+    },
+    {
+      "id": "6fb39f364f49102ebb388302",
+      "title": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund",
+      "url": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund",
+      "published_at": "2026-12-02T13:08:12.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "handypanda"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cee38dde16a661282b6670ea",
+      "title": "Accenture, Jio to form new company with $480M investment for AI-led autonomous offerings",
+      "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
+      "published_at": "2026-12-02T12:56:46.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "b04678ffb0d0ae249d842030",
+      "title": "Jio Partners Accenture To Expand Into Enterprise AI Business",
+      "url": "https://inc42.com/buzz/jio-partners-accenture-to-expand-into-enterprise-ai-business/",
+      "published_at": "2026-12-02T12:45:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "622b47f6e1e2ea2bfa761a65",
+      "title": "Sridhar Vembu says Zoho Schools is shifting focus beyond software training",
+      "url": "https://yourstory.com/2026/12/sridhar-vembu-zoho-schools-shifting-focus-beyond-software-training",
+      "published_at": "2026-12-02T11:37:21.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "18c6e28db420bd81f6371176",
+      "title": "Startup news and updates: Daily roundup (December 02, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-02-2026",
+      "published_at": "2026-12-02T11:01:09.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "9437d7b6daa1b104e516c5ea",
+      "title": "Secret Alchemist raises $6 Mn in fresh funding round",
+      "url": "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773",
+      "published_at": "2026-12-02T10:08:03.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "secret-alchemist"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "35e6b87f453d02c8281a0d6b",
+      "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+      "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/",
+      "published_at": "2026-12-02T09:58:08.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "b66193607214666b4a5211b9",
+      "title": "Zoho Schools Pauses Software Development Training For Students Due To “Poor” Job Prospects",
+      "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/",
+      "published_at": "2026-12-02T09:30:47.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "48fc93a645f33dee3e0c8501",
+      "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+      "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/",
+      "published_at": "2026-12-02T09:05:29.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "secret-alchemist"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "30a007a1fbcf636700bc86b6",
+      "title": "Kae Capital Offloads Zetwerk Shares Worth ₹250 Cr",
+      "url": "https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/",
+      "published_at": "2026-12-02T08:14:17.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "zetwerk"
+      ],
+      "tags": []
+    },
+    {
+      "id": "dc6a3c071ccd77b381caa79d",
+      "title": "Mobility infra startup Baaz raises $5 Mn in Series B led by Big Capital",
+      "url": "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216",
+      "published_at": "2026-12-02T07:56:31.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "28f8b0f94c2351cdb0a137a6",
+      "title": "Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+      "url": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/",
+      "published_at": "2026-12-02T07:03:24.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "4355a06adce718f1a21648ce",
+      "title": "EzStays raises $2 Mn ahead of SME IPO; targets DRHP filing this month",
+      "url": "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840",
+      "published_at": "2026-12-02T06:38:14.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "eddb101de38672edb693398a",
+      "title": "Accel Sells 70 Lakh Swiggy Shares, Cuts Stake To 2.23%",
+      "url": "https://inc42.com/buzz/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-2-23/",
+      "published_at": "2026-12-02T06:37:57.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "8e0c9a0da00982c8eafb5d58",
+      "title": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
+      "url": "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761",
+      "published_at": "2026-12-02T06:21:54.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "45e3d3eede5ea932ea670a8a",
+      "title": "Deloitte In Talks To Acquihire Rocket’s 50-Member Team Ahead Of Shutdown: Report",
+      "url": "https://inc42.com/buzz/deloitte-in-talks-to-acquihire-rockets-50-member-team-ahead-of-shutdown-report/",
+      "published_at": "2026-12-02T06:14:58.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rocket"
+      ],
+      "tags": []
+    },
+    {
+      "id": "de0bf55484934f373c54398a",
+      "title": "Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+      "url": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+      "published_at": "2026-12-02T05:28:47.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "rangsons-aerospace"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "768ba9f7e614b2ea50e6637f",
+      "title": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",
+      "url": "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554",
+      "published_at": "2026-12-02T05:25:46.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "6f1ef49cd5f139e03faa0d3d",
+      "title": "FabHotels IPO: Anupam Mittal set for 44X returns as investors offload Rs 463 Cr via OFS",
+      "url": "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002",
+      "published_at": "2026-12-02T03:31:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
     },
     {
       "id": "7922555ce5ec608d4a41de49",
@@ -2801,18 +3280,6 @@
       "tags": [
         "ipo"
       ]
-    },
-    {
-      "id": "bc79b99994021c89341a596b",
-      "title": "Plazza takes an early shot at pharmacy quick commerce",
-      "url": "https://thearcweb.com/article/plazza-takes-an-early-shot-at-pharmacy-quick-commerce-dyvQ4RIHqVjtgEiI",
-      "published_at": "2026-09-03T23:59:00.000Z",
-      "source_id": "the-arc",
-      "source_name": "The Arc",
-      "company_slugs": [
-        "plazza"
-      ],
-      "tags": []
     }
   ],
   "feeds": [
@@ -2821,9 +3288,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-02T03:00:50.308Z",
-      "last_success_at": "2026-12-02T03:00:50.308Z",
-      "latest_entry_at": "2026-12-02T02:30:43.000Z",
+      "checked_at": "2026-12-03T07:48:10.457Z",
+      "last_success_at": "2026-12-03T07:48:10.457Z",
+      "latest_entry_at": "2026-12-03T05:57:32.000Z",
       "item_count": 24,
       "error": null
     },
@@ -2832,9 +3299,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-02T03:00:50.308Z",
-      "last_success_at": "2026-12-02T03:00:50.308Z",
-      "latest_entry_at": "2026-12-01T16:38:39.000Z",
+      "checked_at": "2026-12-03T07:48:10.457Z",
+      "last_success_at": "2026-12-03T07:48:10.457Z",
+      "latest_entry_at": "2026-12-03T06:59:46.000Z",
       "item_count": 50,
       "error": null
     },
@@ -2843,9 +3310,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-02T03:00:50.308Z",
-      "last_success_at": "2026-12-02T03:00:50.308Z",
-      "latest_entry_at": "2026-12-02T02:00:00.000Z",
+      "checked_at": "2026-12-03T07:48:10.457Z",
+      "last_success_at": "2026-12-03T07:48:10.457Z",
+      "latest_entry_at": "2026-12-03T06:55:53.000Z",
       "item_count": 20,
       "error": null
     },
@@ -2854,9 +3321,9 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-02T03:00:50.308Z",
-      "last_success_at": "2026-12-02T03:00:50.308Z",
-      "latest_entry_at": "2026-12-02T02:30:21.000Z",
+      "checked_at": "2026-12-03T07:48:10.457Z",
+      "last_success_at": "2026-12-03T07:48:10.457Z",
+      "latest_entry_at": "2026-12-03T02:30:30.000Z",
       "item_count": 10,
       "error": null
     },
@@ -2865,8 +3332,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-02T03:00:50.308Z",
-      "last_success_at": "2026-12-02T03:00:50.308Z",
+      "checked_at": "2026-12-03T07:48:10.457Z",
+      "last_success_at": "2026-12-03T07:48:10.457Z",
       "latest_entry_at": "2026-12-02T13:30:00.000Z",
       "item_count": 50,
       "error": null
