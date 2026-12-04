@@ -1,8 +1,336 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:48:10.457Z",
+  "updated_at": "2026-12-04T08:02:27.748Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "022f7280c05edabd279e3da9",
+      "title": "PharmEasy founders try a different model for India’s Home Depot",
+      "url": "https://thearcweb.com/article/allhome-pharmeasy-dhaval-shah-india-home-depot-t3y660USIPWdNYhI",
+      "published_at": "2026-12-04T14:28:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "pharmeasy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "8a480c1b7ffbef7ed2260d22",
+      "title": "Five entrepreneurs who launched new ventures in 2026",
+      "url": "https://yourstory.com/2026/12/five-entrepreneurs-who-launched-new-ventures-in-2026",
+      "published_at": "2026-12-04T07:57:18.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "14904e09856be3b51839a80f",
+      "title": "InCred IPO: KKR set to face losses on OFS; smaller investors eye up to 4.72X returns",
+      "url": "https://entrackr.com/news-analysis/incred-ipo-kkr-set-to-face-losses-on-ofs-smaller-investors-eye-up-to-472x-returns-12865360",
+      "published_at": "2026-12-04T07:07:16.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "4ce7840175e27f803f7f8fca",
+      "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
+      "url": "https://yourstory.com/2026/12/devsparks-delhi-2026-meet-technology-leaders-from-zoho-intel-nvidia-ibm",
+      "published_at": "2026-12-04T06:44:58.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "6a8c189c53c0963543c75ea0",
+      "title": "InCred fixes IPO price band at Rs 123-130 for its Rs 1,494 Cr IPO",
+      "url": "https://entrackr.com/news/incred-fixes-ipo-price-band-at-rs-123-130-for-its-rs-1494-cr-ipo-12864887",
+      "published_at": "2026-12-04T05:16:39.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "6c0bd9402f6f872cf64f6ef4",
+      "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
+      "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
+      "published_at": "2026-12-04T04:48:44.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "7e3ffeb1c06e571e502b2d7d",
+      "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
+      "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/",
+      "published_at": "2026-12-04T04:20:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "38c130f2547eb72ccf3e2a68",
+      "title": "TBX (formerly TransBnk) revenue jumps over 5X to Rs 80 Cr in FY26",
+      "url": "https://entrackr.com/fintrackr/tbx-formerly-transbnks-revenue-jumps-over-5x-to-rs-80-cr-in-fy26-12864643",
+      "published_at": "2026-12-04T03:57:32.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "transbnk"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "dae2f99d36a5d4fc71ff8e35",
+      "title": "Sarvam In 2026, Change Of Guard At Flipkart & More",
+      "url": "https://inc42.com/buzz/sarvam-in-2026-change-of-guard-at-flipkart-more/",
+      "published_at": "2026-12-04T02:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "sarvam"
+      ],
+      "tags": []
+    },
+    {
+      "id": "719d2c995cb7d5900166d8f8",
+      "title": "The Year AI Rewrote India’s Microdrama Script",
+      "url": "https://inc42.com/features/the-year-ai-rewrote-indias-microdrama-script/",
+      "published_at": "2026-12-04T02:00:08.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "30113f46e39ed028d1b5751e",
+      "title": "Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue",
+      "url": "https://yourstory.com/2026/12/why-flipkart-picked-wall-street-veteran-ceo-razorpay-plans-rs-2700-crore-fresh-issue",
+      "published_at": "2026-12-04T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": []
+    },
+    {
+      "id": "7cd6328545932745b93fc6a8",
+      "title": "When Sarvam Became The Poster Child Of Sovereign AI",
+      "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
+      "published_at": "2026-12-04T01:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "sarvam"
+      ],
+      "tags": []
+    },
+    {
+      "id": "4e7de235448df7594d009883",
+      "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+      "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
+      "published_at": "2026-12-03T15:06:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "438bf5a7fa44e8a7a32db864",
+      "title": "Kusha Kapila’s Underneat Clocks ₹80 Cr Revenue In FY26, Posts ₹1.3 Cr Profit",
+      "url": "https://inc42.com/buzz/kusha-kapilas-underneat-clocks-%e2%82%b980-cr-revenue-in-fy26-posts-%e2%82%b91-3-cr-profit/",
+      "published_at": "2026-12-03T15:06:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "underneat"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "552824e2c2934a4874bea625",
+      "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+      "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+      "published_at": "2026-12-03T13:49:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "ac2bd2d40ddb5b84b4343ec6",
+      "title": "Startup news and updates: Daily roundup (December 3, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-3-2026",
+      "published_at": "2026-12-03T12:59:27.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "665659a039f9f587cb2a871f",
+      "title": "MasterChow Revenue Grows 74% In FY26, Misses 3X Growth Projection",
+      "url": "https://inc42.com/buzz/masterchow-revenue-grows-74-in-fy26-misses-3x-growth-projection/",
+      "published_at": "2026-12-03T12:30:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "masterchow"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "3928ad124f079b026b3cd177",
+      "title": "Anthropic to set up applied frontier AI lab in India",
+      "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
+      "published_at": "2026-12-03T11:32:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "9dbda05c70ba2c53e4eac07c",
+      "title": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
+      "url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
+      "published_at": "2026-12-03T11:23:13.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "09d87be72c58312200d1bf34",
+      "title": "Emversity Acquires DFLY International To Expand Into Aviation, Hospitality Skilling",
+      "url": "https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/",
+      "published_at": "2026-12-03T11:20:02.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "emversity"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "97e68229900b1b46997a90d4",
+      "title": "Razorpay files updated DRHP, plans to raise Rs 2,700 Cr through fresh issue",
+      "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue",
+      "published_at": "2026-12-03T10:59:02.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "fb70e3e4b9741b40d8661a83",
+      "title": "RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
+      "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056",
+      "published_at": "2026-12-03T10:46:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "1dc1f3b299c305a41c669f13",
+      "title": "Exclusive: Pristyn Care’s Auditor Quits Over Proposed Fee Cut",
+      "url": "https://inc42.com/buzz/exclusive-pristyn-cares-auditor-quits-over-proposed-fee-cut/",
+      "published_at": "2026-12-03T10:43:48.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "pristyn-care"
+      ],
+      "tags": []
+    },
+    {
+      "id": "78f94d0f3d5577eba86544e5",
+      "title": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO",
+      "url": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/",
+      "published_at": "2026-12-03T10:34:44.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "e53a1ed6f2e839a4d58d8300",
+      "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
+      "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+      "published_at": "2026-12-03T10:26:45.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "b5bf7b6b592b35f282a19ef5",
+      "title": "Emversity acquires DFLY International",
+      "url": "https://entrackr.com/snippets/emversity-acquires-dfly-international-12862494",
+      "published_at": "2026-12-03T09:18:05.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "emversity"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "9afb72bdac85a2dfe340c77f",
+      "title": "InCred Holdings’ IPO To Open On December 9, KKR To Offload 4 Cr Shares",
+      "url": "https://inc42.com/buzz/incred-holdings-ipo-to-open-on-december-9-kkr-to-offload-4-cr-shares/",
+      "published_at": "2026-12-03T07:34:17.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
     {
       "id": "cd49e69a9af3e70bc9104413",
       "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
@@ -3288,9 +3616,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-03T07:48:10.457Z",
-      "last_success_at": "2026-12-03T07:48:10.457Z",
-      "latest_entry_at": "2026-12-03T05:57:32.000Z",
+      "checked_at": "2026-12-04T08:02:27.748Z",
+      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "latest_entry_at": "2026-12-04T04:48:44.000Z",
       "item_count": 24,
       "error": null
     },
@@ -3299,9 +3627,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-03T07:48:10.457Z",
-      "last_success_at": "2026-12-03T07:48:10.457Z",
-      "latest_entry_at": "2026-12-03T06:59:46.000Z",
+      "checked_at": "2026-12-04T08:02:27.748Z",
+      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "latest_entry_at": "2026-12-04T07:07:16.000Z",
       "item_count": 50,
       "error": null
     },
@@ -3310,9 +3638,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-03T07:48:10.457Z",
-      "last_success_at": "2026-12-03T07:48:10.457Z",
-      "latest_entry_at": "2026-12-03T06:55:53.000Z",
+      "checked_at": "2026-12-04T08:02:27.748Z",
+      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "latest_entry_at": "2026-12-04T07:57:18.000Z",
       "item_count": 20,
       "error": null
     },
@@ -3321,9 +3649,9 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-03T07:48:10.457Z",
-      "last_success_at": "2026-12-03T07:48:10.457Z",
-      "latest_entry_at": "2026-12-03T02:30:30.000Z",
+      "checked_at": "2026-12-04T08:02:27.748Z",
+      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "latest_entry_at": "2026-12-04T02:30:05.000Z",
       "item_count": 10,
       "error": null
     },
@@ -3332,9 +3660,9 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-03T07:48:10.457Z",
-      "last_success_at": "2026-12-03T07:48:10.457Z",
-      "latest_entry_at": "2026-12-02T13:30:00.000Z",
+      "checked_at": "2026-12-04T08:02:27.748Z",
+      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "latest_entry_at": "2026-12-04T14:28:00.000Z",
       "item_count": 50,
       "error": null
     }
