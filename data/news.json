@@ -1,8 +1,44 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:02:27.748Z",
+  "updated_at": "2026-12-04T20:58:52.349Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "2319332648e5dc6e627d6875",
+      "title": "Kedaara Capital invests in Mosaic Wellness",
+      "url": "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
+      "published_at": "2026-12-04T17:30:40.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "mosaic-wellness"
+      ],
+      "tags": []
+    },
+    {
+      "id": "612923d2ae3f84ca2cd853a1",
+      "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
+      "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+      "published_at": "2026-12-04T15:24:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "8448dbd9e8fefb0a3c048de3",
+      "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+      "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/",
+      "published_at": "2026-12-04T15:16:02.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "infra-market"
+      ],
+      "tags": []
+    },
     {
       "id": "022f7280c05edabd279e3da9",
       "title": "PharmEasy founders try a different model for India’s Home Depot",
@@ -16,6 +52,152 @@
       "tags": []
     },
     {
+      "id": "297d98ebc24210587f7206f3",
+      "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
+      "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/",
+      "published_at": "2026-12-04T14:18:55.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e957ed59025e406a952532f7",
+      "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
+      "published_at": "2026-12-04T13:41:08.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cae7652eb6f862837f6c29ec",
+      "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
+      "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
+      "published_at": "2026-12-04T12:21:20.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "ce99dff67f439a059fdc50ae",
+      "title": "Isomorph raises $3.5M in seed round led by RTP Global",
+      "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global",
+      "published_at": "2026-12-04T12:18:22.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "b9c5d133a2ca81938f732dc4",
+      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "url": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december",
+      "published_at": "2026-12-04T12:06:42.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "d2400c790f5b908d992b73f5",
+      "title": "Zetwerk to acquire OGO Energy India for Rs 8 Cr",
+      "url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+      "published_at": "2026-12-04T11:52:25.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zetwerk"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0039a44384c0ddad9ec47d96",
+      "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+      "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/",
+      "published_at": "2026-12-04T10:50:22.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "7e734ddd1d6a0775c69babc3",
+      "title": "OYO parent PRISM fast-tracks IPO, to file RHP next week",
+      "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+      "published_at": "2026-12-04T09:58:13.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "90b0ce849b0ede20b10689ed",
+      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+      "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+      "published_at": "2026-12-04T09:56:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2d948fbde77b447ed241710f",
+      "title": "OYO Parent PRISM To Launch IPO Next Week",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/",
+      "published_at": "2026-12-04T08:52:28.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "e5f755218e1a41fec4aeb0bf",
+      "title": "Zetwerk to acquire Ogo India for Rs 8 Cr",
+      "url": "https://entrackr.com/snippets/zetwerk-to-acquire-ogo-india-for-rs-8-cr-12865602",
+      "published_at": "2026-12-04T08:10:00.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "zetwerk"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "377fa6248d37c42d5f968e52",
+      "title": "Startup news and updates: daily roundup (December 04, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-04-2026",
+      "published_at": "2026-12-04T08:07:22.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
       "id": "8a480c1b7ffbef7ed2260d22",
       "title": "Five entrepreneurs who launched new ventures in 2026",
       "url": "https://yourstory.com/2026/12/five-entrepreneurs-who-launched-new-ventures-in-2026",
@@ -24,6 +206,32 @@
       "source_name": "YourStory",
       "company_slugs": [],
       "tags": []
+    },
+    {
+      "id": "59176cb45ddc4b148f492c59",
+      "title": "Inside Razorpay’s IPO: Major Shareholders, Stake Sales, And Leadership",
+      "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
+      "published_at": "2026-12-04T07:34:19.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "46927ac5542cf03425d94224",
+      "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+      "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
+      "published_at": "2026-12-04T07:13:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
     },
     {
       "id": "14904e09856be3b51839a80f",
@@ -3616,9 +3824,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-04T08:02:27.748Z",
-      "last_success_at": "2026-12-04T08:02:27.748Z",
-      "latest_entry_at": "2026-12-04T04:48:44.000Z",
+      "checked_at": "2026-12-04T20:58:52.349Z",
+      "last_success_at": "2026-12-04T20:58:52.349Z",
+      "latest_entry_at": "2026-12-04T15:24:51.000Z",
       "item_count": 24,
       "error": null
     },
@@ -3627,9 +3835,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-04T08:02:27.748Z",
-      "last_success_at": "2026-12-04T08:02:27.748Z",
-      "latest_entry_at": "2026-12-04T07:07:16.000Z",
+      "checked_at": "2026-12-04T20:58:52.349Z",
+      "last_success_at": "2026-12-04T20:58:52.349Z",
+      "latest_entry_at": "2026-12-04T17:30:40.000Z",
       "item_count": 50,
       "error": null
     },
@@ -3638,9 +3846,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-04T08:02:27.748Z",
-      "last_success_at": "2026-12-04T08:02:27.748Z",
-      "latest_entry_at": "2026-12-04T07:57:18.000Z",
+      "checked_at": "2026-12-04T20:58:52.349Z",
+      "last_success_at": "2026-12-04T20:58:52.349Z",
+      "latest_entry_at": "2026-12-04T13:41:08.000Z",
       "item_count": 20,
       "error": null
     },
@@ -3649,8 +3857,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-04T08:02:27.748Z",
-      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "checked_at": "2026-12-04T20:58:52.349Z",
+      "last_success_at": "2026-12-04T20:58:52.349Z",
       "latest_entry_at": "2026-12-04T02:30:05.000Z",
       "item_count": 10,
       "error": null
@@ -3660,8 +3868,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-04T08:02:27.748Z",
-      "last_success_at": "2026-12-04T08:02:27.748Z",
+      "checked_at": "2026-12-04T20:58:52.349Z",
+      "last_success_at": "2026-12-04T20:58:52.349Z",
       "latest_entry_at": "2026-12-04T14:28:00.000Z",
       "item_count": 50,
       "error": null
