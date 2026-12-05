@@ -1,8 +1,79 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T08:00:18.221Z",
+  "updated_at": "2026-12-05T20:40:51.929Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "31f167b4e29d0a84cf026ba2",
+      "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
+      "url": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/",
+      "published_at": "2026-12-05T14:59:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "df4875f6fd39efce2b3c57b5",
+      "title": "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
+      "url": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/",
+      "published_at": "2026-12-05T12:00:11.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "physicswallah",
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "07e38b488747f006cf75e73c",
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+      "published_at": "2026-12-05T11:25:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "084aab5d8b8f06661ddb9298",
+      "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+      "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+      "published_at": "2026-12-05T11:18:42.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "474e8348873c182ab64d5f51",
+      "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+      "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+      "published_at": "2026-12-05T10:14:55.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "78c8ebc05d533be8a492ec00",
+      "title": "Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026",
+      "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
+      "published_at": "2026-12-05T07:24:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
     {
       "id": "e2515a8ab301777ad76f508f",
       "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
@@ -274,13 +345,14 @@
     },
     {
       "id": "14904e09856be3b51839a80f",
-      "title": "InCred IPO: KKR set to face losses on OFS; smaller investors eye up to 4.72X returns",
+      "title": "Update: KKR’s InCred stake worth nearly 3X its merger investment in IPO; smaller investors eye up to 4.72X returns",
       "url": "https://entrackr.com/news-analysis/incred-ipo-kkr-set-to-face-losses-on-ofs-smaller-investors-eye-up-to-472x-returns-12865360",
       "published_at": "2026-12-04T07:07:16.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
       "company_slugs": [],
       "tags": [
+        "acquisition",
         "ipo"
       ]
     },
@@ -1900,18 +1972,6 @@
       "source_name": "Inc42",
       "company_slugs": [],
       "tags": []
-    },
-    {
-      "id": "07e38b488747f006cf75e73c",
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-      "published_at": "2026-11-28T11:21:59.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": [
-        "financials"
-      ]
     },
     {
       "id": "7e7a0ea85f168df751995286",
@@ -3863,9 +3923,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-05T08:00:18.221Z",
-      "last_success_at": "2026-12-05T08:00:18.221Z",
-      "latest_entry_at": "2026-12-05T06:03:16.000Z",
+      "checked_at": "2026-12-05T20:40:51.929Z",
+      "last_success_at": "2026-12-05T20:40:51.929Z",
+      "latest_entry_at": "2026-12-05T14:59:15.000Z",
       "item_count": 24,
       "error": null
     },
@@ -3874,8 +3934,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-05T08:00:18.221Z",
-      "last_success_at": "2026-12-05T08:00:18.221Z",
+      "checked_at": "2026-12-05T20:40:51.929Z",
+      "last_success_at": "2026-12-05T20:40:51.929Z",
       "latest_entry_at": "2026-12-05T06:42:24.000Z",
       "item_count": 50,
       "error": null
@@ -3885,8 +3945,8 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-05T08:00:18.221Z",
-      "last_success_at": "2026-12-05T08:00:18.221Z",
+      "checked_at": "2026-12-05T20:40:51.929Z",
+      "last_success_at": "2026-12-05T20:40:51.929Z",
       "latest_entry_at": "2026-12-05T04:30:00.000Z",
       "item_count": 20,
       "error": null
@@ -3896,8 +3956,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-05T08:00:18.221Z",
-      "last_success_at": "2026-12-05T08:00:18.221Z",
+      "checked_at": "2026-12-05T20:40:51.929Z",
+      "last_success_at": "2026-12-05T20:40:51.929Z",
       "latest_entry_at": "2026-12-04T02:30:05.000Z",
       "item_count": 10,
       "error": null
@@ -3907,8 +3967,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-05T08:00:18.221Z",
-      "last_success_at": "2026-12-05T08:00:18.221Z",
+      "checked_at": "2026-12-05T20:40:51.929Z",
+      "last_success_at": "2026-12-05T20:40:51.929Z",
       "latest_entry_at": "2026-12-04T14:28:00.000Z",
       "item_count": 50,
       "error": null
