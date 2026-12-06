@@ -1,8 +1,42 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:40:51.929Z",
+  "updated_at": "2026-12-06T07:47:25.325Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "73e1723d36f81117c20f79e4",
+      "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+      "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+      "published_at": "2026-12-06T06:30:19.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "da94e3544b6dd82fcb08103c",
+      "title": "Rocket Crash: Reality Check For India’s AI Dream",
+      "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
+      "published_at": "2026-12-06T05:30:08.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rocket"
+      ],
+      "tags": []
+    },
+    {
+      "id": "237beb33c1699775937eddb4",
+      "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz",
+      "published_at": "2026-12-06T02:35:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
     {
       "id": "31f167b4e29d0a84cf026ba2",
       "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
@@ -3923,9 +3957,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-05T20:40:51.929Z",
-      "last_success_at": "2026-12-05T20:40:51.929Z",
-      "latest_entry_at": "2026-12-05T14:59:15.000Z",
+      "checked_at": "2026-12-06T07:47:25.325Z",
+      "last_success_at": "2026-12-06T07:47:25.325Z",
+      "latest_entry_at": "2026-12-06T05:30:08.000Z",
       "item_count": 24,
       "error": null
     },
@@ -3934,8 +3968,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:40:51.929Z",
-      "last_success_at": "2026-12-05T20:40:51.929Z",
+      "checked_at": "2026-12-06T07:47:25.325Z",
+      "last_success_at": "2026-12-06T07:47:25.325Z",
       "latest_entry_at": "2026-12-05T06:42:24.000Z",
       "item_count": 50,
       "error": null
@@ -3945,9 +3979,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-05T20:40:51.929Z",
-      "last_success_at": "2026-12-05T20:40:51.929Z",
-      "latest_entry_at": "2026-12-05T04:30:00.000Z",
+      "checked_at": "2026-12-06T07:47:25.325Z",
+      "last_success_at": "2026-12-06T07:47:25.325Z",
+      "latest_entry_at": "2026-12-06T06:30:19.000Z",
       "item_count": 20,
       "error": null
     },
@@ -3956,8 +3990,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-05T20:40:51.929Z",
-      "last_success_at": "2026-12-05T20:40:51.929Z",
+      "checked_at": "2026-12-06T07:47:25.325Z",
+      "last_success_at": "2026-12-06T07:47:25.325Z",
       "latest_entry_at": "2026-12-04T02:30:05.000Z",
       "item_count": 10,
       "error": null
@@ -3967,8 +4001,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-05T20:40:51.929Z",
-      "last_success_at": "2026-12-05T20:40:51.929Z",
+      "checked_at": "2026-12-06T07:47:25.325Z",
+      "last_success_at": "2026-12-06T07:47:25.325Z",
       "latest_entry_at": "2026-12-04T14:28:00.000Z",
       "item_count": 50,
       "error": null
