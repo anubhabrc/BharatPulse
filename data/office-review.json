@@ -1,161 +1,6 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-07",
   "candidates": [
-    {
-      "company_slug": "aereo",
-      "entity_name": "Aarav Unmanned Systems Private Limited",
-      "kind": "corporate_office",
-      "address": "#3, 80 Feet Road, MCHS Layout, Jakkur, Bengaluru, Karnataka 560064",
-      "place_name": "Aereo head office",
-      "address_source_url": "https://aereo.io/contact/",
-      "geocode_query": "Aereo 3 MCHS Jakkur Bengaluru",
-      "review_note": "Official contact explicitly HEAD OFFICE; company legal entity from official 2023 data-security terms PDF. Require actual commercial company POI or building match, not neighborhood centroid.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "No exact company building or number3/80FeetRoad returned; search returns MCHS3rdMain road segments, insufficient."
-    },
-    {
-      "company_slug": "akshayakalpa-organic",
-      "status": "unresolved",
-      "checked_on": "2026-11-26",
-      "source_urls": [
-        "https://akshayakalpa.org/",
-        "https://akshayakalpa.org/leadership/",
-        "https://akshayakalpa.org/bengaluru/request-sample-landing/"
-      ],
-      "reason": "Official company pages publish Akshayakalpa Farms And Foods Private Limited address 367/G, 3rd Main Road, Sharadanagar, Tiptur 572201 outside Bengaluru. Bengaluru delivery service is confirmed but does not establish a Bengaluru public business office. Do not pin Tiptur as Bengaluru or use customer/distributor residential addresses."
-    },
-    {
-      "company_slug": "anscer-robotics",
-      "entity_name": "ANSCER Robotics Pvt Ltd",
-      "kind": "business_office",
-      "address": "Plot 28B, 4th Main, Industrial Area, Bommasandra, Bengaluru, Karnataka 560099",
-      "place_name": "ANSCER Robotics",
-      "address_source_url": "https://www.anscer.com/terms-and-conditions",
-      "geocode_query": "ANSCER Robotics Bommasandra Bengaluru",
-      "review_note": "The official page explicitly lists this India office in a commercial industrial area. The terms also restrict automated access, so this factual address research does not imply permission for a recurring scraping adapter.",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "reason": "Google panel shows IKPEDEN, but supplied primary research identifies28B/4thMain/Bommasandra. Exact current site requires a fresh bridge; do not use the incubator pin solely from the search panel."
-    },
-    {
-      "company_slug": "appsforbharat",
-      "status": "needs_review",
-      "source_url": "https://www.appsforbharat.com/en/careers",
-      "reason": "CPR Origin address is corroborated by the company/store legal pages, but targeted independent named-building search did not resolve CPR Origin. Preserve the address; do not substitute Fortius Origin, CPR Arcade or opposite VELS school coordinates.",
-      "geocode_query": "appsforbharat Bengaluru",
-      "checked_on": "2026-12-01"
-    },
-    {
-      "company_slug": "arzooo",
-      "entity_name": "Moksha Retails Global Private Limited",
-      "kind": "business_office",
-      "address": "Phoenix Citadel, 25, Castle Street, Ashok Nagar, Bengaluru, Karnataka 560025",
-      "place_name": "Phoenix Citadel",
-      "address_source_url": "https://moksharetails.com/contact-us/",
-      "geocode_query": "Phoenix Citadel 25 Castle Bengaluru",
-      "review_note": "CURRENT OPERATOR office, not historic Arzooo entity/HQ. Arzooo official about-us states operated by Moksha Retails Global Private Limited and links Moksha; Moksha official Arzooo brand page independently shows this address. Preserve operator context and do not assign historical funding entity to current operator.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "corroborating_source_urls": [
-        "https://www.arzooo.com/about-us",
-        "https://moksharetails.com/arzooo/"
-      ],
-      "reason": "Held. Current operator MokshaRetailsGlobalPrivateLimited differs from historic Arzooo company/funding entity; operator-brand relation needs explicit presentation review. Also no exact PhoenixCitadel25CastleStreet feature; similarly named hospitals/hotels/apartments are rejected."
-    },
-    {
-      "company_slug": "avanti-finance",
-      "status": "needs_review",
-      "source_url": "https://www.avantifinance.in/policies/",
-      "reason": "Company pages show multiple correspondence/registeredaddresses(4564thBlockKoramangala vs2727HAL3rdStage); need resolvecurrentoffice and mapfeature.",
-      "geocode_query": "avanti finance Bengaluru",
-      "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "axio",
-      "status": "needs_review",
-      "source_url": "https://www.axio.co.in/contact-us",
-      "address": "3 (Old 211), Gokaldas Platinum, Upper Palace Orchards, Bellary Road, Sadashiva Nagar, Bengaluru, Karnataka 560080",
-      "place_name": "Gokaldas Platinum",
-      "reason": "Company contact page explicitly associates axio with CapFloat Financial Services and lists this Bengaluru office; not the separate Pune registered office of Axio Digital. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication. D04 review: Gokaldas Platinum query returns unrelated Gokaldas industrial premises and residential Platinum properties; no matching Sadashiva Nagar building.",
-      "geocode_query": "Gokaldas Platinum Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "bounce",
-      "status": "unresolved",
-      "source_urls": [
-        "https://bounceinfinity.com/contactus",
-        "https://play.google.com/store/apps/details?id=com.bounceshare.app"
-      ],
-      "reason": "Current first-party Bounce Infinity contact page names Wickedride Adventure Services Private Limited but publishes only a Spaze Plazo, Sector 69, Haryana business address. The company-published Play developer listing contains a Bengaluru Jayanagar address; its relationship to the current primary public office is not established. No geocoder request made: a Bengaluru operating footprint or developer correspondence address alone does not establish the current mapped office.",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "chara-technologies",
-      "status": "needs_review",
-      "source_url": "https://www.chara.co.in/privacy-policy",
-      "address": "733/147, 2nd Cross, 21st Main Road, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Chara Technologies",
-      "reason": "Published business correspondence office, checked against a company map feature if accepted. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication.",
-      "geocode_query": "Chara Technologies Bengaluru",
-      "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "colive",
-      "entity_name": "Colife Advisory Private Limited",
-      "kind": "business_office",
-      "address": "No. 755/95, BBMP Katha, Kote MR Plaza, First Floor, Marathahalli Outer Ring Road, Doddanekundi, Bengaluru, Karnataka 560037",
-      "place_name": "Kote MR Plaza",
-      "address_source_url": "https://www.colive.com/contactus",
-      "geocode_query": "Kote MR Plaza Doddanekundi Bengaluru",
-      "review_note": "Official corporate contact address, not a tenant residence or individual accommodation listing.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "No matching KoteMRPlaza; refinement returns PSSPlaza on WindTunnelRoad and unrelated overseas features, not official Doddanekundi ORR office."
-    },
-    {
-      "company_slug": "convin",
-      "status": "needs_review",
-      "source_url": "https://us.convin.ai/terms-and-conditions",
-      "address": "3rd Floor, HustleHub H207, Somasundarapalya Main Road, adjacent to 27th Main Road, PWD Quarters, Sector 2, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "HustleHub H207",
-      "reason": "Published business contact office. Match the H207 property, not an unrelated HustleHub coworking location. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication. D04 review: HustleHub H207 query returns H1901 and other branches, not H207 Somasundarapalya. Current official terms moved from us.convin.ai to convin.ai/terms-and-conditions.",
-      "geocode_query": "HustleHub H207 Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "coreel-technologies",
-      "status": "needs_review",
-      "source_url": "https://coreel.com/contact-us/",
-      "reason": "Current official contact page and company homepage distinguish the Sattva Citadel corporate office from the Koramangala branch. The FY 2024–25 MGT-7 contains a coordinate for the registered/branch address (12.930460,77.631533), but the named OSM CoreEL educational-institution node is on 80 Feet Road about 600 m away and does not corroborate the same building. Neither Sattva Citadel nor its publicly listed Salarpuria Citadel alias resolved to an independently matching commercial OSM feature. Fresh primary contact HTML has no exact published destination coordinate. Keep pending; do not map the old training POI, an unrelated Sattva campus, or the filing point by assumption.",
-      "geocode_query": "Sattva Citadel Bengaluru",
-      "checked_on": "2026-11-26",
-      "coordinate_evidence_url": "https://coreel.com/wp-content/uploads/2026/02/Form-MGT-7_AB8984921_CoreEL_signed.pdf",
-      "address": "Corporate office: No.3, Sattva Citadel, Hosur Road, Adugodi, Bengaluru, Karnataka 560030. Separately published branch: No.21, 7th Main, 1st Block, Koramangala, Bengaluru, Karnataka 560034.",
-      "place_name": "Sattva Citadel"
-    },
-    {
-      "company_slug": "cureskin",
-      "status": "needs_review",
-      "source_url": "https://cureskin.com/contact/",
-      "reason": "Contact page main address matches Cureskin OSM node12073835669 on13thCross(77.6529859,12.9160032), but footer/privacy list26/10,6thCrossMangammanapalya. Could be multiple business offices or stale main section. Do not choose silently.",
-      "geocode_query": "656, 3rd Floor, 27th Main, 13th Cross Road, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
-      "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "electricpe",
-      "entity_name": "Wattapp Technologies Private Limited",
-      "kind": "business_office",
-      "address": "1st Floor, Hanto Orion, 14th Main Street, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Hanto Orion",
-      "address_source_url": "https://electricpe.com/privacy",
-      "geocode_query": "Hanto Orion Bengaluru",
-      "review_note": "Current company-published policy updated 5 November 2026 gives named commercial office; old charging-station footer says 1781 19th Main Road, so use current policy rather than old footer.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "HantoOrion query returns unrelated Orion malls and motors store; old1781 office not substituted for current policy address."
-    },
     {
       "company_slug": "ethereal-machines",
       "status": "needs_review",
@@ -173,16 +18,6 @@
       "reason": "Published company business address. A charging station or former HSR address is not the same office. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication.",
       "geocode_query": "Exponent Energy Kammasandra Bengaluru",
       "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "furlenco",
-      "status": "needs_review",
-      "source_url": "https://econsent.furlenco.com/agreement-2.html",
-      "address": "2nd, 3rd and 4th Floor, Krishna Annex, Survey 8/12, 9/183, opposite Central Silk Board Junction, Sector 6, HSR Layout, Bengaluru, Karnataka 560068",
-      "place_name": "Krishna Annex",
-      "reason": "Published registered office in subscription terms; not an inferred warehouse address. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication. D04 review: Krishna Annex Silk Board query returns no matching feature. Current Furlenco contact map is only a named Furlenco Head search, not explicit destination coordinates.",
-      "geocode_query": "Krishna Annex Bengaluru",
-      "checked_on": "2026-11-26"
     },
     {
       "company_slug": "galaxeye",
@@ -205,135 +40,11 @@
       "checked_on": "2026-11-26"
     },
     {
-      "company_slug": "gnani-ai",
-      "status": "needs_review",
-      "source_urls": [
-        "https://www.gnani.ai/",
-        "https://www.gnani.ai/privacy",
-        "https://www.nielit.in/sites/default/files/headquarter/Signed%20MOU%20NIELIT-Gnani.ai_.pdf",
-        "https://www.intel.com/content/www/us/en/partner/showcase/storefront/a5s3b000000b63eeas/gnaniai.html"
-      ],
-      "geocode_query": "Lamora Cube 94 RV Road Bengaluru",
-      "reason": "Official homepage/privacy no longer expose a usable street address in readable content. Indexed NIELIT-Gnani memorandum gives No.94, 1st Floor, RV Road, Basavanagudi; Intel partner listing instead gives 37/3 MN Krishna Rao Road. Direct PDF extraction/screenshot was unavailable; after network permission, the bounded Lamora Cube/94 RV Road query returned no features. Keep both evidence leads pending; do not infer that the older partner listing is current or that the Lamora Cube discovery name is verified.",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "goat-brand-labs",
-      "status": "needs_review",
-      "source_url": "https://goatbrandlabs.com/contact-us/",
-      "address": "3rd Floor, Urban Vault 2908/688, 22nd Cross, Club Road, Sector 2, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Urban Vault 2908",
-      "reason": "Published Bangalore office. Main contact section gives postcode 560102 while the footer gives 560034; street/building agree. The decorative 51.2211 N,6.7745 W shown on the page is outside India and must never be used as this office coordinate. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication. D04 review: Urban Vault 2908 query returns other properties. Official page has query-only street map plus unrelated Barcelona template coordinates; those coordinates are rejected.",
-      "geocode_query": "Urban Vault 2908 Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "gps-renewables",
-      "status": "needs_review",
-      "source_url": "https://gpsrenewables.com/contact-us/",
-      "reason": "Current official contact text confirms GPS House at 43 Richmond Road. Its current HTML map widget still publishes a GPS Renewables marker at 12.93489,77.61298, consistent with the older Prestige Pinnacle/Koramangala office, about 3.6 km from the as-on-filing Richmond Road coordinate. The FY 2024–25 MGT-7 separately reports the current-address coordinate 12.967292,77.610353, but no independent commercial-building/parcel match was found. Photon returned Ramapuram House at No.11 Richmond Road, a Kerala GPS Renewables office, and unrelated features. Keep pending; neither the stale current-page marker nor blind filing coordinates are accepted.",
-      "geocode_query": "GPS Renewables Bengaluru",
-      "checked_on": "2026-11-26",
-      "coordinate_evidence_url": "https://gpsrenewables.com/wp-content/uploads/2026/01/MGT-7_GPS_24-25.pdf",
-      "address": "GPS House, 43, Richmond Road, Bengaluru, Karnataka 560025",
-      "place_name": "GPS House"
-    },
-    {
-      "company_slug": "healthify",
-      "status": "needs_review",
-      "source_url": "https://www.healthifyme.com/terms-of-use/",
-      "reason": "Official current registered address confirmed; OSM Healthify Me POI on 12th Main Road differs. Do not use obsolete directory point without further review. D04 review: Query returns 80 Feet Road segments rather than office building; no street-centre pin accepted. Exact-number refinement returns30/9 on80FeetRoad,Michaelpalya560038, not officialNo30HAL3rdStage560075; held.",
-      "geocode_query": "30, 80 Feet Road, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560075",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "newtrace",
-      "entity_name": "Newtrace",
-      "kind": "business_office",
-      "address": "23, 1st Cross, 2nd Main Road, Doddanakundi Industrial Area, Phase 1, Doddanekkundi, Bengaluru, Karnataka 560048",
-      "place_name": "Newtrace office",
-      "address_source_url": "https://www.newtrace.io/",
-      "geocode_query": "Newtrace Doddanakundi Bengaluru",
-      "review_note": "Company homepage labels Office at this industrial address. Require company POI or independently matching parcel/building; no area centroid.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26",
-      "reason": "No named Newtrace company or exact23 industrial parcel returned. Initial search returns Doddanekundi area/lake/road and cafe, none accepted."
-    },
-    {
-      "company_slug": "orange-health-labs",
-      "status": "unresolved",
-      "checked_on": "2026-11-26",
-      "source_urls": [
-        "https://www.orangehealth.in/contact",
-        "https://www.orangehealth.in/terms",
-        "https://www.orangehealth.in/health-checkups-bangalore"
-      ],
-      "reason": "Official corporate contact/registered office for Orchard Healthcare Private Limited is Prem Tower, Plot4, Kirti Nagar, Sector15Part1, Gurgaon122001. Official Bengaluru pages list public diagnostic collection centres but no source-checked Bengaluru corporate office. Do not present collection centre as headquarters; requires explicit operating-lab/collection-centre kind if product scope expands."
-    },
-    {
-      "company_slug": "portea-medical",
-      "status": "needs_review",
-      "source_url": "https://www.portea.com/contact-us/",
-      "address": "No. 69/B, 1st Cross, 1st Stage, Domlur Layout, Bengaluru, Karnataka 560071",
-      "place_name": "Portea Medical head office",
-      "reason": "D04 parent review: No matching independent feature returned for Portea head office69/B Domlur. Company map link can be reviewed separately.",
-      "geocode_query": "Portea Medical 69 Domlur Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "propelld",
-      "status": "needs_review",
-      "source_urls": [
-        "https://propelld.com/contact/",
-        "https://propelld.com/privacy"
-      ],
-      "geocode_query": "Enzyme 1614 19th Main HSR Bengaluru",
-      "reason": "Current official contact page was rendered in the browser and explicitly confirms Bluebear Technology Private Limited HQ at1614, Enzyme,7thCross,19thMain,1stSector,HSR560102, opposite Sudha Hospital. Footer also calls1614 the registered office, while indexed privacy text gives Delhi; registered-address chronology is not inferred. Partner material using1654 is not an exact-number match. Bounded Enzyme/1614/19thMain Photon query returned no features after network permission. Hold for an exact commercial building match; do not substitute1654 or a generic Enzyme branch.",
-      "checked_on": "2026-11-26",
-      "entity_name": "Bluebear Technology Private Limited",
-      "kind": "corporate_office",
-      "address": "No. 1614, Enzyme, 7th Cross, 19th Main, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Propelld HQ, 1614",
-      "address_source_url": "https://propelld.com/contact/"
-    },
-    {
-      "company_slug": "river",
-      "entity_name": "River Mobility Private Limited",
-      "kind": "corporate_office",
-      "address": "No. 25/3, KIADB EPIP Zone, Seetharampalya-Hoodi Road, Mahadevapura, Whitefield, Bengaluru, Karnataka 560048",
-      "place_name": "River corporate office, 25/3",
-      "address_source_url": "https://www.rideriver.com/corporate",
-      "geocode_query": "River Mobility 25/3 Seetharampalya Bengaluru",
-      "reason": "Official corporate page explicitly separates the Bengaluru corporate office from the Chennai registered address. No registered-office or original archive-HQ rewrite is implied. After network permission, the bounded River/25/3 query returned no features; the corporate plot/building point has not been matched. Do not use a retail store or factory as a substitute.",
-      "status": "needs_review",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "sigtuple",
-      "status": "needs_review",
-      "source_urls": [
-        "https://sigtuple.com/",
-        "https://as76.sigtuple.com/contact/",
-        "https://sigtuple.com/terms/"
-      ],
-      "geocode_query": "Balaji Complex 284/11 Garvebhavipalya Bengaluru",
-      "reason": "Current official homepage and linked contact publish Balaji Complex, 284/11, Garvebhavipalya, Hosur Road 560068 as headquarters, while official terms retain L-162, 14th Cross, Sector 6, HSR Layout 560102. These are distinct published locations; address currency and office kind require review. After network permission, the bounded Balaji Complex/284/11 query returned no features. No point accepted and no legacy HSR point substituted.",
-      "checked_on": "2026-11-26"
-    },
-    {
       "company_slug": "skydo",
       "status": "needs_review",
       "source_url": "https://www.skydo.com/terms-of-use",
       "reason": "Official terms label registered office. Photon returns unrelated IndiQube buildings; no accepted coordinate. D04 review: IndiQube query returns unnamed-specific branch on 9th Main and residential Salarpuria Serenity, not confirmed Hosur Road Serenity Phase 2. Official short map destination under review. Official maps.app.goo.gl destination redirect could not be read because request timed out; no destination coordinate is inferred.",
       "geocode_query": "Second Floor, IndiQube Serenity, Phase 2, 31, Hosur Road, Muneswara Nagar, Sector 6, HSR Layout, Bengaluru, Karnataka 560068",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "spotdraft",
-      "status": "needs_review",
-      "source_url": "https://legal.spotdraft.com/signup/privacy-policy",
-      "reason": "Official current privacy notice publishes this business office, conflicting with directory UrbanVault97/17thCross. Official source takes priority; precise building unresolved. D04 review: Query returns unrelated fitness centre number 1196 in BTM, not office 1193/1194 HSR.",
-      "geocode_query": "Ground Floor, 1193 and1194, Sector VII, HSR Layout, Bengaluru, Karnataka 560102",
       "checked_on": "2026-11-26"
     },
     {
@@ -344,34 +55,6 @@
       "place_name": "UBGO Tower",
       "reason": "D04 parent review: UBGO Tower query returned unrelated towers and tourist locations; no exact Kasturba Road feature.",
       "geocode_query": "UBGO Tower Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "sugar-fit",
-      "status": "needs_review",
-      "source_url": "https://www.sugarfit.com/",
-      "reason": "Company footer lists this office. Photon points are clinics on Margosa Road or 24th Main, not this corporate address; do not substitute.",
-      "geocode_query": "17/N, 18th Cross Road, Sector 3, HSR Layout, Bengaluru, Karnataka 560102",
-      "checked_on": "2026-11-25"
-    },
-    {
-      "company_slug": "testsigma",
-      "status": "needs_review",
-      "source_url": "https://testsigma.com/contactus",
-      "address": "3rd Floor, No. 7, Leela Landmark, 1st Cross, 3rd Main, Ashwini Layout, Bengaluru, Karnataka 560047",
-      "place_name": "Leela Landmark",
-      "reason": "D04 parent review: No independent feature returned for Leela Landmark in Ashwini Layout. Hold exact building unresolved.",
-      "geocode_query": "Leela Landmark Ashwini Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "tonbo-imaging",
-      "status": "needs_review",
-      "source_url": "https://tonboimaging.com/main/contact/",
-      "address": "3, Chikkayellappa Tower II, 1st C Main, Sarjapur Main Road, Jakkasandra Extension, Chikkayellappa Industrial Layout, Bengaluru, Karnataka 560034",
-      "place_name": "Chikkayellappa Tower II",
-      "reason": "Registered office published by the company; its corporate office and branches are listed separately. Coordinate match was not accepted before the interruption; review the cached source and geocoder results before publication. D04 review: Chikkayellappa Tower query returns unrelated buildings. Need distinguish current registered and corporate addresses before any map point.",
-      "geocode_query": "Tonbo Imaging Chikkayellappa Bengaluru",
       "checked_on": "2026-11-26"
     },
     {
@@ -401,53 +84,6 @@
       "checked_on": "2026-11-25"
     },
     {
-      "company_slug": "varthana",
-      "status": "needs_review",
-      "source_url": "https://varthana.com/school/contact-us/",
-      "address": "Varasiddhi, 3rd Floor, No. 5BC-110, Service Road, 3rd Block, HRBR Layout, Bengaluru, Karnataka 560043",
-      "place_name": "Varasiddhi",
-      "reason": "D04 parent review: Varasiddhi search returned unrelated temples in other localities; no matching HRBR commercial building.",
-      "geocode_query": "Varasiddhi HRBR Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "whatfix",
-      "status": "needs_review",
-      "source_url": "https://whatfix.com/privacy-policy/",
-      "address": "No. 1289/1090E, 18th Cross Road, Sector 3, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Whatfix registered office, HSR Layout",
-      "reason": "The official privacy policy identifies registered office 1090E; the official about page corroborates 1289/1090E. OSM has several nearby named Whatfix commercial-office POIs, but the only independently numbered commercial building is 1090/F rather than 1090/E. Do not label neighboring F as registered E. Two additional 18th Cross POIs have no address numbers, while another 17th Cross POI is a different address. A bounded house-number Overpass query failed with HTTP 502; a small OSM map query did not resolve E. No accepted office coordinate is proposed.",
-      "geocode_query": "Whatfix 1090E HSR Layout Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "zolve",
-      "status": "needs_review",
-      "source_url": "https://zolve.com/policies/global/grievance-redressal-and-cibil-consent",
-      "address": "Campus 31, 4th Floor, The Retail Street, RMZ Ecoworld Road, Adarsh Palm Retreat, Bellandur, Bengaluru, Karnataka 560103",
-      "place_name": "The Retail Street Campus 31",
-      "reason": "Official policy updated 1 July 2026 publishes this business correspondence address. Rechecked policy on 26 November 2026. Bounded Photon query for The Retail Street Campus 31 Bengaluru returned no features. No exact commercial-building/campus match accepted; the wider Ecoworld area is not an adequate point.",
-      "geocode_query": "The Retail Street Campus 31 Bengaluru",
-      "checked_on": "2026-11-26"
-    },
-    {
-      "company_slug": "amagi",
-      "entity_name": "Amagi Media Labs Limited",
-      "kind": "corporate_office",
-      "address": "4th Floor, Raj Alkaa Park, Kalena Agrahara, Bannerghatta Road, Bengaluru, Karnataka 560076",
-      "place_name": "Raj Alkaa Park",
-      "address_source_url": "https://www.amagi.com/contact",
-      "geocode_query": "Raj Alkaa Park Bengaluru",
-      "review_note": "Official contact labels this Global HQ; company recruitment privacy policy corroborates the legal entity and Raj Alkaa Park address. No explicit company-published coordinate destination found.",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "reason": "Named-place and company refinements return unrelated parks, another media company or no results. No independently matched Raj Alkaa Park commercial building/campus; locality/road centres rejected.",
-      "source_urls": [
-        "https://www.amagi.com/contact",
-        "https://www.amagi.com/recruitment-privacy-policy"
-      ]
-    },
-    {
       "company_slug": "healthplix",
       "entity_name": "HealthPlix Technologies Private Limited",
       "kind": "corporate_office",
@@ -465,24 +101,6 @@
       ]
     },
     {
-      "company_slug": "hevo-data",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "address_source_url": "https://hevodata.com/contact/",
-      "address": "1177, 5th Main Road, Sector6, HSR Layout, Bengaluru, Karnataka 560102",
-      "place_name": "Hevo Bengaluru office",
-      "reason": "Current company contact confirms1177/5thMain/HSR Sector6 business address, but exact company/building not found. Photon returns unrelated Hero Motocorp, road segments and juice shop. Do not substitute older third-party registered-office address at Prestige Atlanta."
-    },
-    {
-      "company_slug": "licious",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "address_source_url": "https://www.licious.in/terms",
-      "address": "Maruthi Infotech Center,11/1 and12/1,B Wing,1stFloor,Amarjyothi Layout,Intermediate Ring Road,Domlur,Bengaluru,Karnataka560071",
-      "place_name": "Maruthi Infotech Center",
-      "reason": "Current company terms confirm Delightful Gourmet registered office Maruthi Infotech Center B wing. Exact independent named campus/building not resolved by Photon. Exotel destination and nearby Unacademy company point are not used as a guessed Licious block/entrance."
-    },
-    {
       "company_slug": "kluisz-ai",
       "status": "needs_review",
       "checked_on": "2026-12-01",
@@ -497,14 +115,6 @@
       "checked_on": "2026-12-01",
       "address_source_url": "https://guild.world/contact",
       "reason": "Same source website and redirected current brand as already mapped etherealx. Preserve both historical IDs/funding, but do not add a duplicate office point before identity reconciliation.",
-      "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
-    },
-    {
-      "company_slug": "peeko",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "address_source_url": "https://peekonow.com/terms",
-      "reason": "Current Peeko/Zippycubs address and Mantri Commercio campus are supported, but the historical peeko.shop domain has no independently established bridge to peekonow.com. Preserve the proposed office; resolve that historical identity before attaching a pin.",
       "review_note": "Supplier proposal preserved in office-research-n01-2026-12-01.json; no guessed or duplicate point published."
     },
     {
@@ -536,26 +146,6 @@
         "https://deepmatrix.io/contact-us"
       ],
       "reason": "Google lead names Collab24/RegentGateway and the commercial feature is mapped, but current company home/contact/privacy text checked in this pass does not publish that address. A mapped building alone is insufficient to attach the company."
-    },
-    {
-      "company_slug": "belong",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "source_urls": [
-        "https://getbelong.com/",
-        "https://getbelong.com/about-us/",
-        "https://getbelong.com/contact-us/"
-      ],
-      "reason": "Google lead names IndiQube Omega, whereas the current company footer publishes IndiQube at ITPLMainRoad/Thubarahalli. Preserve current address and resolve site/identity history; do not substitute a different IndiQube branch."
-    },
-    {
-      "company_slug": "craftifai",
-      "status": "needs_review",
-      "checked_on": "2026-12-01",
-      "source_urls": [
-        "https://craftifai.com/"
-      ],
-      "reason": "Primary contact confirms H206Hustlehub, but targeted geocoder results are other unqualified Hustlehub branches. Do not reuse H207/36/5 or H208 coordinates without a specific building match."
     },
     {
       "company_slug": "beyond-odds-technologies",

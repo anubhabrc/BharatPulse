@@ -15,7 +15,7 @@ test('N01 decisions preserve prior accepted offices and keep unresolved identity
       assert.ok(record.source_checks.some(c=>c.field==='coordinates'));
       assert.ok(record.evidence.some(e=>e.kind==='address'&&e.url===office.address_source_url));
       assert.ok(record.evidence.some(e=>e.kind==='coordinate'&&e.url===office.coordinate_source_url));
-    }else assert.equal(office,undefined,record.company_slug);
+    }else if(office)assert.ok(office.checked_on>decisions.checked_on,record.company_slug);
   }
   for(const slug of ['ethereal-exploration-guild','peeko','maasi'])assert.equal(decisions.records.find(r=>r.company_slug===slug)?.status,'needs_review');
   assert.ok(offices.offices.some(o=>o.company_slug==='etherealx'));

@@ -8,13 +8,16 @@ import type {ArchiveSnapshot} from '../src/domain/notion-archive';
 import data from '../data/bengaluru-offices.json';
 import review from '../data/office-review.json';
 import inventory from '../data/office-review-inventory.json';
+import exclusions from '../data/bengaluru-scope-exclusions.json';
 import cities from '../data/city-centres.json';
 import profiles from '../data/company-info.json';
 import directory from '../data/company-directory.json';
 import {parseDirectoryEntries} from '../src/domain/directory-profile';
 import {composeCatalog} from '../src/domain/catalog';
 import {mapCompanyRow} from '../src/domain/map-directory';
-const snapshot=composeCatalog(JSON.parse(await readFile('data/bwm-archive.json','utf8')) as ArchiveSnapshot,parseDirectoryEntries(directory.companies));
+const catalogue=composeCatalog(JSON.parse(await readFile('data/bwm-archive.json','utf8')) as ArchiveSnapshot,parseDirectoryEntries(directory.companies));
+const excluded=new Set(exclusions.records.map(record=>record.company_slug));
+const snapshot={...catalogue,companies:catalogue.companies.map(company=>excluded.has(company.slug)?{...company,excluded_city_cohorts:['Bengaluru']}:company)};
 const offices=parseOffices(data.offices);
 const build=(filters={})=>buildStartupMap(snapshot,companyFiltersSchema.parse(filters),cities.cities,profiles.companies as CompanyInfo[],cities.source_url,offices);
 
@@ -25,7 +28,10 @@ test('accepted office points belong to existing companies and retain address and
     if(office.coordinate_method==='osm_feature')assert.notEqual(new URL(office.address_source_url).host,new URL(office.coordinate_source_url).host);
     else assert.equal(office.coordinate_method,'company_published_map_link');
     assert.ok(!review.candidates.some(candidate=>candidate.company_slug===office.company_slug));
-    const tracked=inventory.companies.find(company=>company.company_slug===office.company_slug);assert.equal(tracked?.status,'accepted');assert.equal(tracked?.accepted_office_id,office.id);
+    if(office.checked_on<=inventory.checked_on){
+      const tracked=inventory.companies.find(company=>company.company_slug===office.company_slug);
+      assert.equal(tracked?.status,'accepted');assert.equal(tracked?.accepted_office_id,office.id);
+    }
   }
 });
 test('office schema rejects unreviewed, coarse, out-of-city, unsupported-provider and duplicate primary locations',()=>{
@@ -37,7 +43,7 @@ test('office schema rejects unreviewed, coarse, out-of-city, unsupported-provide
 });
 test('office layer covers the full filtered cohort independently of directory pagination, without changing coordinates or totals',()=>{
   const city=build({city:'Bengaluru',limit:1,offset:500});
-  const expected=snapshot.companies.filter(company=>company.city==='Bengaluru'||company.directory_profile?.india_presence.cities.includes('Bengaluru')||offices.some(o=>o.company_slug===company.slug)).length;
+  const expected=snapshot.companies.filter(company=>!excluded.has(company.slug)&&(company.city==='Bengaluru'||company.directory_profile?.india_presence.cities.includes('Bengaluru')||offices.some(o=>o.company_slug===company.slug))).length;
   assert.equal(city.offices.length,offices.length);assert.equal(city.matched_companies,expected);
   assert.equal(city.hubs[0].company_count,expected);assert.equal(city.mapped_companies,expected);
   assert.equal(city.precision,'mixed_city_and_office');
@@ -86,13 +92,19 @@ test('map card summaries reconstruct company facts without repeating identity or
 });
 
 
-test('office inventory covers the current Bengaluru cohort and keeps rejected place matches off the map',()=>{
+test('historical office inventory accounts for the Bengaluru cohort and rejected place matches',()=>{
   const map=build({city:'Bengaluru'});
   const rows=filterArchiveRows(snapshot,companyFiltersSchema.parse({city:'Bengaluru'}),offices);
-  assert.equal(inventory.companies.length,map.matched_companies);
-  assert.deepEqual(new Set(inventory.companies.map(c=>c.company_slug)),new Set(rows.map(c=>c.slug)));
+  const retained=inventory.companies.filter(company=>!excluded.has(company.company_slug));
+  assert.equal(retained.length,map.matched_companies);
+  assert.deepEqual(new Set(retained.map(c=>c.company_slug)),new Set(rows.map(c=>c.slug)));
   assert.equal(new Set(inventory.companies.map(c=>c.company_slug)).size,inventory.companies.length);
   for(const slug of ['amagi','healthplix']){
+    const current=offices.find(office=>office.company_slug===slug);
+    if(current){
+      assert.ok(current.checked_on>'2026-12-01','A later review is required to replace a historical hold');
+      continue;
+    }
     assert.equal(inventory.companies.find(c=>c.company_slug===slug)?.status,'needs_review');
     assert.ok(review.candidates.find(c=>c.company_slug===slug)?.reason);
     assert.ok(!map.offices.some(c=>c.slug===slug));
@@ -114,9 +126,28 @@ test('accelerated office review records every decision and keeps held cases out 
       assert.ok(accepted);assert.equal(accepted.checked_on,batch.checked_on);
       assert.ok(record.evidence.some((e:{kind:string;url:string})=>e.kind==='address'&&e.url===accepted.address_source_url));
       assert.ok(record.evidence.some((e:{kind:string;url:string})=>e.kind==='coordinate'&&e.url===accepted.coordinate_source_url));
-    }else{assert.ok(!accepted);assert.ok(review.candidates.some(c=>c.company_slug===record.company_slug));}
+    }else if(accepted){assert.ok(accepted.checked_on>batch.checked_on);}else{assert.ok(review.candidates.some(c=>c.company_slug===record.company_slug));}
   }
   const instamojo=offices.find(o=>o.company_slug==='instamojo')!;
   assert.equal(instamojo.coordinate_source_url,'https://www.openstreetmap.org/way/347474401');
   assert.notEqual(instamojo.longitude,77.63057331433376,'An embedded map viewport centre is not an office point');
+});
+
+test('Bengaluru precision filters distinguish locality pins and preserve company scope',()=>{
+  const all=build({city:'Bengaluru'});
+  const approximate=build({city:'Bengaluru',pin_precision:'approximate'});
+  const precise=build({city:'Bengaluru',pin_precision:'precise'});
+  assert.ok(approximate.offices.length>0);
+  assert.equal(all.offices.length,approximate.offices.length+precise.offices.length);
+  assert.equal(approximate.matched_companies,approximate.offices.length);
+  assert.equal(precise.matched_companies,precise.offices.length);
+  assert.ok(approximate.offices.every(company=>company.office?.filter_tags?.includes('approximate_locality')));
+  assert.ok(approximate.office_features.every(feature=>feature.properties?.approximate===true));
+  assert.ok(precise.offices.every(company=>company.office?.precision!=='locality'));
+  assert.throws(()=>parseOffices([{...offices.find(office=>office.precision==='locality')!,filter_tags:[]}]));
+  for(const slug of excluded){
+    const filters=companyFiltersSchema.parse({q:slug,city:'Bengaluru'});
+    assert.ok(!filterArchiveRows(snapshot,filters,offices).some(row=>row.slug===slug));
+    assert.ok(filterArchiveRows(snapshot,companyFiltersSchema.parse({}),offices).some(row=>row.slug===slug));
+  }
 });

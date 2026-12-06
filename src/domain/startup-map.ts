@@ -44,7 +44,7 @@ export function buildStartupMap(snapshot:ArchiveSnapshot,filters:CompanyFilters,
   const hubs=[...groups.values()].sort((a,b)=>b.company_count-a.company_count||a.name.localeCompare(b.name));
   const located=[...allMapped.values()].filter(company=>company.office);
   return {type:'FeatureCollection',features:hubs.map(h=>({type:'Feature',id:h.id,geometry:{type:'Point',coordinates:[h.longitude,h.latitude]},properties:{hub_id:h.id,city:h.name,company_count:h.company_count,has_offices:located.some(company=>company.hub_id===h.id)}})),
-    offices:located,office_features:located.map(company=>({type:'Feature',id:company.slug,geometry:{type:'Point',coordinates:[company.office!.longitude,company.office!.latitude]},properties:{slug:company.slug,name:company.name,initials:company.name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).slice(0,2).map(word=>word[0]).join('').toUpperCase(),color:sectorStyle(company.sector).color}})),
+    offices:located,office_features:located.map(company=>({type:'Feature',id:company.slug,geometry:{type:'Point',coordinates:[company.office!.longitude,company.office!.latitude]},properties:{slug:company.slug,name:company.name,initials:company.name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).slice(0,2).map(word=>word[0]).join('').toUpperCase(),color:sectorStyle(company.sector).color,approximate:company.office!.precision==='locality'}})),
     hubs,featured:profiles.map(p=>allMapped.get(p.slug)).filter((c):c is MapCompany=>!!c&&!c.office).map(summary),matched_companies:rows.length,mapped_companies:rows.length-unmapped,unmapped_companies:unmapped,
     precision:located.length?'mixed_city_and_office':'representative_city_centre',source_url:snapshot.source_url,source_date:snapshot.retrieved_at,city_source_url:citySourceUrl};
 }

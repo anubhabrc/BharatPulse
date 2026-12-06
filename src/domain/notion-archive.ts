@@ -23,6 +23,7 @@ export interface ArchiveCompany {
   latest_announced_on:string|null;
   directory_profile?:DirectoryEntry;
   facts?:CompanyFacts;
+  excluded_city_cohorts?:readonly string[];
 }
 export interface ArchiveSnapshot {
   schema_version:1; source_name:string; source_url:string; retrieved_at:string;

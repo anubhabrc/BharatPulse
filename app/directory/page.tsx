@@ -40,7 +40,8 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
         <label>Coverage<select name="view" defaultValue={view}><option value="all">All records</option><option value="reviewed">Reviewed</option><option value="mapped">Office mapped</option></select></label>
         <label>Sort by<select name="sort" defaultValue={filters.sort}><option value="name">Name · A–Z</option><option value="recent">Latest funding</option><option value="funding">Tracked funding amount</option></select></label>
       </div>
-      <details className="catalog-more-filters" open={!!(filters.stage||filters.tag||filters.from||filters.to)}><summary>More filters</summary><div className="catalog-filter-grid">
+      <details className="catalog-more-filters" open={!!(filters.stage||filters.tag||filters.from||filters.to||filters.pin_precision)}><summary>More filters</summary><div className="catalog-filter-grid">
+        <label>Map location precision<select name="pin_precision" defaultValue={filters.pin_precision}><option value="">Any precision</option><option value="precise">Building and campus points</option><option value="approximate">Approximate localities</option></select></label>
         <label>Company signal<select name="tag" defaultValue={filters.tag}><option value="">Any signal</option><option value="careers">Sourced careers link</option><option value="bootstrapped">Bootstrapped · sourced</option><option value="profile">Reviewed admission</option></select></label>
         <label>Funding stage<select name="stage" defaultValue={filters.stage}><option value="">Any tracked stage</option>{options.stages.map(stage=><option key={stage}>{stage}</option>)}</select></label>
         <label>Announced from<input type="date" name="from" defaultValue={filters.from}/></label><label>Announced until<input type="date" name="to" defaultValue={filters.to}/></label>

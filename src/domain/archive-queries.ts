@@ -7,6 +7,7 @@ import {sumUsd,type ArchiveCompany,type ArchiveSnapshot} from './notion-archive'
 export const companyFiltersSchema=z.object({
   q:z.string().max(200).default(''),city:z.string().max(150).default('').transform(value=>cityLabel(value)??''),sector:z.string().max(300).default(''),
   stage:z.string().max(150).default(''),from:z.union([date,z.literal('')]).default(''),to:z.union([date,z.literal('')]).default(''),
+  pin_precision:z.enum(['','precise','approximate']).default(''),
   view:z.enum(['all','mapped','reviewed']).default('all'),
   rules:z.string().max(12000).default('').refine(value=>!parseFilterRules(value).error,{message:'Invalid detailed filters'}),
   tag:z.enum(['','profile','bootstrapped','careers']).default(''),
@@ -31,17 +32,29 @@ export function archiveOptions(snapshot:ArchiveSnapshot) {
   const unique=(values:(string|null)[])=>[...new Set(values.filter((v):v is string=>!!v))].sort((a,b)=>a.localeCompare(b));
   return {cities:unique(snapshot.companies.flatMap(c=>c.facts?.cities??[c.city,...c.directory_profile?.india_presence.cities??[]].map(cityLabel))),sectors:unique(snapshot.companies.map(c=>c.sector)),stages:unique(snapshot.companies.flatMap(c=>c.rounds.map(r=>r.stage)))};
 }
-export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:{company_slug:string;city:string}[]=[]):CompanyRow[] {
+type QueryOffice={company_slug:string;city:string;precision?:'building'|'campus'|'locality'};
+export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:QueryOffice[]=[]):CompanyRow[] {
   const query=filters.q.trim().toLocaleLowerCase('en');
   const rows:CompanyRow[]=[];
+  const officesByCompany=new Map<string,QueryOffice[]>();
+  for(const office of offices){
+    const group=officesByCompany.get(office.company_slug);
+    if(group)group.push(office);else officesByCompany.set(office.company_slug,[office]);
+  }
   const rules=parseFilterRules(filters.rules??'').tree;
   for(const company of snapshot.companies) {
     const profile=company.directory_profile;
-    if(filters.view==='reviewed'&&!profile||filters.view==='mapped'&&!offices.some(o=>o.company_slug===company.slug))continue;
+    if(filters.city&&company.excluded_city_cohorts?.includes(filters.city))continue;
+    const companyOffices=officesByCompany.get(company.slug)??[];
+    if(filters.view==='reviewed'&&!profile||filters.view==='mapped'&&!companyOffices.length)continue;
+    if(filters.pin_precision&&!companyOffices.some(office=>
+      (!filters.city||cityLabel(office.city)===filters.city)&&
+      (filters.pin_precision==='approximate'?office.precision==='locality':office.precision==='building'||office.precision==='campus')
+    ))continue;
     const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,company.facts?.description,...company.facts?.founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
     if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
     if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
-    if(filters.city&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!offices.some(office=>office.company_slug===company.slug&&cityLabel(office.city)===filters.city))continue;
+    if(filters.city&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!companyOffices.some(office=>cityLabel(office.city)===filters.city))continue;
     if(filters.sector&&company.sector!==filters.sector)continue;
     if(filters.tag==='profile'&&!profile||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
     const rounds=company.rounds.filter(r=>(!filters.stage||r.stage===filters.stage)&&(!filters.from||(r.announced_on!==null&&r.announced_on>=filters.from))&&(!filters.to||(r.announced_on!==null&&r.announced_on<=filters.to)));
@@ -61,7 +74,7 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
     filters.sort==='recent'?(b.latest_announced_on??'').localeCompare(a.latest_announced_on??'')||a.brand_name.localeCompare(b.brand_name):a.brand_name.localeCompare(b.brand_name));
   return rows;
 }
-export function queryArchive(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:{company_slug:string;city:string}[]=[] ) {
+export function queryArchive(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:QueryOffice[]=[] ) {
   const rows=filterArchiveRows(snapshot,filters,offices);
   return {mode:'archive' as const,companies:rows.slice(filters.offset,filters.offset+filters.limit),total:rows.length,
     metrics:{company_count:rows.length,event_count:rows.reduce((n,c)=>n+c.tracked_event_count,0),

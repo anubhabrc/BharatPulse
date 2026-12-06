@@ -26,5 +26,5 @@ export interface SpatialDataset {
   jobs:JobsSnapshot;news:NewsSnapshot;rents:RentObservation[];
 }
 export function buildSpatialDataset(catalog:ArchiveSnapshot,offices:OfficeLocation[],jobs:JobsSnapshot,news:NewsSnapshot):SpatialDataset{
-  return {schema_version:1,catalog,jobs,news,rents:[],offices:offices.filter(o=>o.review_status==='accepted').map(o=>({id:o.id,company_slug:o.company_slug,city:o.city,geometry:{type:'Point',coordinates:[o.longitude,o.latitude]},precision:o.precision,kind:o.kind,checked_on:o.checked_on,address_source_url:o.address_source_url,coordinate_source_url:o.coordinate_source_url}))};
+  return {schema_version:1,catalog,jobs,news,rents:[],offices:offices.flatMap(o=>o.review_status==='accepted'&&o.precision!=='locality'?[{id:o.id,company_slug:o.company_slug,city:o.city,geometry:{type:'Point',coordinates:[o.longitude,o.latitude]},precision:o.precision,kind:o.kind,checked_on:o.checked_on,address_source_url:o.address_source_url,coordinate_source_url:o.coordinate_source_url}]:[])};
 }

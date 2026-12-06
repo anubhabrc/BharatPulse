@@ -25,7 +25,7 @@ export const glossary=[
  ['secondary','Secondary transaction','Funding','A sale of existing ownership interests. The money may go to a selling shareholder rather than the company.'],
  ['grant','Grant','Funding','Non-equity support reported as a grant. Its terms and source remain separate from investment rounds.'],
  ['bootstrapped','Bootstrapped','Funding','An explicit, source-backed company description. We never assign it just because funding data is missing.'],
- ['office-mapped','Office mapped','Locations','A company-published address has a matching building or campus location, or an explicit map destination published by that company. A city label is not enough to create a pin.'],
+ ['office-mapped','Office mapped','Locations','A sourced company location has a matched building or campus, or a tagged approximate locality. A city label alone is insufficient.'],
  ['building','Building-level point','Locations','The source identifies the named building. It does not establish a particular floor, suite or visitor entrance.'],
  ['campus','Campus-level point','Locations','The source matches a larger named business or research campus. The exact tower, floor or entrance may be unresolved.'],
  ['in-view','In view','Locations','Accepted company office points inside the current map camera. Nearby offices can be grouped into a numbered circle, so visible bubbles can be fewer than this count.'],

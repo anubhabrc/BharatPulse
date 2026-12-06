@@ -1,0 +1,126 @@
+{
+  "checked_on": "2026-12-07",
+  "scope": "Editorial Bengaluru cohort only. Reported archive locations and national identities remain as supplied.",
+  "records": [
+    {
+      "company_slug": "pocketatm",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://pocketatm.in/contact-us/",
+      "reported_scope": "mumbai_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "orange-sugar",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.orangesugar.in/pages/contact",
+      "reported_scope": "tirupur_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "flick-tv",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.flicktv.in/",
+      "reported_scope": "noida_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "high-time-foods",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://hightimefoods.com/policies/contact-information",
+      "reported_scope": "mumbai_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "lamark-biotech",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://lamarkbiotech.com/connect-with-us/",
+      "reported_scope": "pune_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "make-in-the-box",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.makeinthebox.com/",
+      "reported_scope": "gauribidanur_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "plus-gold",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.plusgold.in/privacy-and-policy",
+      "reported_scope": "ahmedabad_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "pure-ev",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.pureenergy.co.in/contact",
+      "reported_scope": "telangana_hq",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "sisir-radar",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://sisirradar.com/",
+      "reported_scope": "kolkata_ahmedabad",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "zactor-tech",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.zactortech.com/",
+      "reported_scope": "panchkula_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "clairva",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.clairva.ai/media",
+      "reported_scope": "singapore_hq",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "khiladipro",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://kprosport.com/contact",
+      "reported_scope": "lucknow_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "bazaarnow",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.bazaarnow.in/terms-of-service",
+      "reported_scope": "mysuru_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "tiea-connectors",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://www.tieaconnectors.com/contact",
+      "reported_scope": "kanakapura_only",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "company_slug": "healthcred",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://healthcred.co.in/privacy-policy",
+      "reported_scope": "delhi_only",
+      "checked_on": "2026-12-07"
+    }
+  ]
+}
