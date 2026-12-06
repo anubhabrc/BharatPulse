@@ -1,8 +1,82 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:47:25.325Z",
+  "updated_at": "2026-12-06T20:43:05.018Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "a96034e3b308d93a13b36912",
+      "title": "Indian Startup IPO Tracker 2026",
+      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "published_at": "2026-12-06T15:34:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "ba4f29be52927957b4802d40",
+      "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+      "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
+      "published_at": "2026-12-06T13:58:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "18e01c2b64e93815519eb6e7",
+      "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+      "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
+      "published_at": "2026-12-06T13:44:17.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "cd5d35b5044433dd8cffa179",
+      "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
+      "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
+      "published_at": "2026-12-06T11:49:23.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "37ead916457f0bdf6f0cd41a",
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+      "published_at": "2026-12-06T08:39:43.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "84d57077c0634129a58ee606",
+      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+      "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+      "published_at": "2026-12-06T08:34:14.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
     {
       "id": "73e1723d36f81117c20f79e4",
       "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
@@ -1972,18 +2046,6 @@
         "battery-smart"
       ],
       "tags": []
-    },
-    {
-      "id": "a96034e3b308d93a13b36912",
-      "title": "Indian Startup IPO Tracker 2026",
-      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-      "published_at": "2026-11-29T00:22:54.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": [
-        "ipo"
-      ]
     },
     {
       "id": "f35c2080139409a1fb868b0c",
@@ -3957,9 +4019,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-06T07:47:25.325Z",
-      "last_success_at": "2026-12-06T07:47:25.325Z",
-      "latest_entry_at": "2026-12-06T05:30:08.000Z",
+      "checked_at": "2026-12-06T20:43:05.018Z",
+      "last_success_at": "2026-12-06T20:43:05.018Z",
+      "latest_entry_at": "2026-12-06T15:34:54.000Z",
       "item_count": 24,
       "error": null
     },
@@ -3968,8 +4030,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-06T07:47:25.325Z",
-      "last_success_at": "2026-12-06T07:47:25.325Z",
+      "checked_at": "2026-12-06T20:43:05.018Z",
+      "last_success_at": "2026-12-06T20:43:05.018Z",
       "latest_entry_at": "2026-12-05T06:42:24.000Z",
       "item_count": 50,
       "error": null
@@ -3979,9 +4041,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-06T07:47:25.325Z",
-      "last_success_at": "2026-12-06T07:47:25.325Z",
-      "latest_entry_at": "2026-12-06T06:30:19.000Z",
+      "checked_at": "2026-12-06T20:43:05.018Z",
+      "last_success_at": "2026-12-06T20:43:05.018Z",
+      "latest_entry_at": "2026-12-06T13:44:17.000Z",
       "item_count": 20,
       "error": null
     },
@@ -3990,8 +4052,8 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-06T07:47:25.325Z",
-      "last_success_at": "2026-12-06T07:47:25.325Z",
+      "checked_at": "2026-12-06T20:43:05.018Z",
+      "last_success_at": "2026-12-06T20:43:05.018Z",
       "latest_entry_at": "2026-12-04T02:30:05.000Z",
       "item_count": 10,
       "error": null
@@ -4001,8 +4063,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-06T07:47:25.325Z",
-      "last_success_at": "2026-12-06T07:47:25.325Z",
+      "checked_at": "2026-12-06T20:43:05.018Z",
+      "last_success_at": "2026-12-06T20:43:05.018Z",
       "latest_entry_at": "2026-12-04T14:28:00.000Z",
       "item_count": 50,
       "error": null
