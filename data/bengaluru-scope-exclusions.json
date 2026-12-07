@@ -8,7 +8,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://pocketatm.in/contact-us/",
       "reported_scope": "mumbai_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Mumbai"
     },
     {
       "company_slug": "orange-sugar",
@@ -16,7 +17,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.orangesugar.in/pages/contact",
       "reported_scope": "tirupur_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Tirupur"
     },
     {
       "company_slug": "flick-tv",
@@ -24,7 +26,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.flicktv.in/",
       "reported_scope": "noida_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Noida"
     },
     {
       "company_slug": "high-time-foods",
@@ -32,7 +35,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://hightimefoods.com/policies/contact-information",
       "reported_scope": "mumbai_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Mumbai"
     },
     {
       "company_slug": "lamark-biotech",
@@ -40,7 +44,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://lamarkbiotech.com/connect-with-us/",
       "reported_scope": "pune_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Pune"
     },
     {
       "company_slug": "make-in-the-box",
@@ -48,7 +53,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.makeinthebox.com/",
       "reported_scope": "gauribidanur_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Gauribidanur (Chikkaballapur district, Karnataka)"
     },
     {
       "company_slug": "plus-gold",
@@ -56,7 +62,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.plusgold.in/privacy-and-policy",
       "reported_scope": "ahmedabad_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Ahmedabad"
     },
     {
       "company_slug": "pure-ev",
@@ -64,7 +71,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.pureenergy.co.in/contact",
       "reported_scope": "telangana_hq",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Hyderabad"
     },
     {
       "company_slug": "sisir-radar",
@@ -72,7 +80,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://sisirradar.com/",
       "reported_scope": "kolkata_ahmedabad",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Kolkata; Ahmedabad"
     },
     {
       "company_slug": "zactor-tech",
@@ -80,7 +89,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.zactortech.com/",
       "reported_scope": "panchkula_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Panchkula"
     },
     {
       "company_slug": "clairva",
@@ -88,7 +98,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.clairva.ai/media",
       "reported_scope": "singapore_hq",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Singapore (no India office found)"
     },
     {
       "company_slug": "khiladipro",
@@ -96,7 +107,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://kprosport.com/contact",
       "reported_scope": "lucknow_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Lucknow"
     },
     {
       "company_slug": "bazaarnow",
@@ -104,7 +116,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.bazaarnow.in/terms-of-service",
       "reported_scope": "mysuru_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Mysuru (Karnataka)"
     },
     {
       "company_slug": "tiea-connectors",
@@ -112,7 +125,8 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://www.tieaconnectors.com/contact",
       "reported_scope": "kanakapura_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Kanakapura (Ramanagara district, Karnataka)"
     },
     {
       "company_slug": "healthcred",
@@ -120,7 +134,17 @@
       "status": "exclude_from_city_cohort",
       "source_url": "https://healthcred.co.in/privacy-policy",
       "reported_scope": "delhi_only",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "lead_city": "Delhi"
+    },
+    {
+      "company_slug": "difacto",
+      "city": "Bengaluru",
+      "status": "exclude_from_city_cohort",
+      "source_url": "https://difacto.com/contact-us/",
+      "reported_scope": "bidadi_outside_bengaluru_city",
+      "checked_on": "2026-12-07",
+      "lead_city": "Bidadi (Ramanagara district)"
     }
   ]
 }

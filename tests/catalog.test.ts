@@ -31,6 +31,26 @@ test('funding filters deliberately exclude no-event companies, while identity an
   assert.equal(queryArchive(pilot,companyFiltersSchema.parse({tag:'bootstrapped'}),offices).total,2);
   assert.equal(queryArchive(pilot,companyFiltersSchema.parse({tag:'profile'}),offices).total,entries.length);
 });
+
+test('a reviewed company without funding events can appear in the Bengaluru directory and locality map',()=>{
+  const entry=entries.find(candidate=>candidate.slug==='healthplix')!;
+  assert.ok(entry.india_presence.source_url);
+  assert.ok(entry.evidence.some(source=>source.kind==='establishment'));
+  assert.ok(!archive.companies.some(company=>company.slug===entry.slug));
+
+  const citySearch={city:'Bengaluru',q:'HealthPlix',view:'reviewed'};
+  const filters=companyFiltersSchema.parse(citySearch);
+  const result=queryArchive(catalog,filters,offices);
+  assert.equal(result.total,1);
+  assert.equal(result.companies[0].tracked_event_count,0);
+  assert.equal(result.companies[0].tracked_amount_usd,null);
+
+  const map=buildStartupMap(catalog,filters,cities.cities,profiles.companies as CompanyInfo[],cities.source_url,offices);
+  assert.equal(map.matched_companies,result.total);
+  assert.equal(map.offices[0]?.slug,entry.slug);
+  assert.equal(map.offices[0]?.office?.precision,'locality');
+  assert.equal(queryArchive(catalog,companyFiltersSchema.parse({...citySearch,from:'2024-01-01'}),offices).total,0);
+});
 test('list and map agree on reviewed India office cities without turning a global office into an Indian HQ',()=>{
   const filters=companyFiltersSchema.parse({city:'Bengaluru',q:'Freshworks'});
   const list=queryArchive(catalog,filters,offices),map=buildStartupMap(catalog,filters,cities.cities,profiles.companies as CompanyInfo[],cities.source_url,offices);
