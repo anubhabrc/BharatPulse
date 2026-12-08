@@ -45,17 +45,23 @@ for(const r of registry.investors){
 // ---- portfolio captures ----
 const PERSON=/^(?:(?:mr|ms|mrs|dr)\.?\s)?[A-Z][a-z]+(?:(?:\s[A-Z]\.?)?(?:\s[A-Z][a-z]+){1,2}|\s[A-Z]\.?)(?:\s[A-Z]\.?)?$/;
 const COMPANY_WORD=/\b(labs?|tech|technologies|foods?|health|care|systems?|solutions|ventures|studio|bio|energy|motors?|robotics|ai|club|kitchen|farms?|works|india|global|network|services|capital|finance|pay|go|desi|clinic|wellness|fit|green|cafe|store|mart|digital|media|games?|learning|academy|education|consulting|pvt|ltd|llp|inc|private|limited|foundation|enterprises?|fashions?|lifestyle|exports?|art|arts|gallery|impact|electric|creations|designs?|industries|innovations?|traders|agro|organics?|naturals?|homes?|kids|beauty|jewels?|crafts?|bakery|bakes|bakehouse|brews?|apparels?|textiles|logistics|mobility|robots|space|semiconductors?|money|payments?|wealth|bikes|housing|studios?)\b/i;
+const AMBIGUOUS=/^(circle|atlas|ring|nest|plum|august|apollo|arc|orbit|pulse|spark|bolt|wave|zest|loop|nova|fold|kite|axis|mint|context|clicker|crest|knot|empirical)$/;
+const INDIAN=/\b(india|indian|bengaluru|bangalore|mumbai|delhi|gurugram|gurgaon|noida|pune|hyderabad|chennai|kolkata|ahmedabad|jaipur|kochi)\b/i;
 let withheld=0;
 for(const s of captures.sources){
   const inv=investors.get(s.investor);if(!inv)throw new Error(`capture ${s.id} names unknown investor ${s.investor}`);
-  const source={id:s.id,url:s.list_url,captured_on:s.captured_on,method:s.method,count:s.rows.length,shown:0};inv.portfolio_sources.push(source);
+  const source={id:s.id,url:s.list_url,captured_on:s.captured_on,method:s.method,count:s.rows.length,shown:0,...(s.india_only?{india_only:true,not_indian:0}:{})};inv.portfolio_sources.push(source);
   const seen=new Set(inv.portfolio.map(p=>p.name.toLowerCase()));
   for(let row of s.rows){
     if(/\[REDACTED/i.test(row.name)||!row.name.trim())continue; // redacted by the crawler's privacy filter: not a usable company name
     // Some programme lists show a founder's name instead of the company: never publish a person's name as a company.
     if(s.id==='nsrcel'&&PERSON.test(row.name.trim())&&!COMPANY_WORD.test(row.name)){withheld++;const d=row.website&&!GENERIC.test(domainOf(row.website)??'')?domainOf(row.website):null;if(!d)continue;row={...row,name:d};}
     if(seen.has(row.name.toLowerCase()))continue;seen.add(row.name.toLowerCase());
-    const m=matchCompany(row.name,row.website);
+    let m=matchCompany(row.name,row.website);
+    // Global firms list their whole worldwide portfolio: show only companies in our India catalog or tagged as Indian on the list.
+    // A one-word name that is also a common English word (Circle, Atlas, Ring) is too ambiguous to tie a global portfolio row to an Indian company.
+    if(s.india_only&&!row.india_list&&m?.by==='name'&&AMBIGUOUS.test(normName(row.name)))m=null;
+    if(s.india_only&&!row.india_list&&!m&&!INDIAN.test(row.location??'')&&!/\.in$/.test(domainOf(row.website)??'')){source.not_indian++;continue;}
     source.shown++;
     inv.portfolio.push({name:row.name,website:row.website??null,company_slug:m?.slug??null,company_name:m?companies.get(m.slug)?.name??null:null,matched_by:m?.by??null,source:s.id,...(row.programme?{programme:row.programme}:{}),...(row.year?{year:row.year}:{}),...(row.status?{status:row.status}:{}),...(row.location?{location:row.location}:{})});
   }
