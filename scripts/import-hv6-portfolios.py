@@ -7,7 +7,7 @@ news pages; logo-alt suffixes ('-logo'); UI words; duplicates. Foreign / global 
 import json,re,sys,collections as C
 rows=[json.loads(l) for l in open(sys.argv[1]) if l.strip()]
 INV={i['slug']:i for i in json.load(open(sys.argv[2]))['investors']}
-INVNAMES={re.sub(r'[^a-z0-9]','',i['name'].lower()) for i in INV.values()}   # another investor named on the page is a co-investor, not a portfolio company
+INVNAMES={re.sub(r'[^a-z0-9]','',re.sub(r'\s+india$','',i['name'].lower())) for i in INV.values()}   # another investor named on the page is a co-investor, not a portfolio company
 LISTSEG=('portfolio','portfolio-listing','companies','startups','investments','portfolio.html','deep-tech-venture-capital-fund','india','about')
 UI=re.compile(r'^(view|load|see|read|show|more|all|next|previous|prev|back|home|portfolio|companies|startups|filter|sector|stage|search|menu|close|logo|image|icon|\d+)( (all|more|portfolio|companies|details|story))?$',re.I)
 def listpage(u):
@@ -17,7 +17,7 @@ def listpage(u):
   if len(segs)==0: return True                       # homepage logo strip
   if len(segs)==1: return True                       # /portfolio, /companies, /startups ...
   return segs[-1] in('india',) or (segs[0] in('portfolio','investments') and segs[-1] in('portfolio','investments'))
-LABEL={'active','exited','exits','current','fabless','semiconductor','semiconductors','saas','fintech','healthtech','edtech','consumer','enterprise','deeptech','deep','tech','b2b','d2c','climate','ai','all','sector','sectors','fund','i','ii','iii','iv','healthcare','health','cybersecurity','faq','mobility','agritech','agri','fintechs','financial','services','industrial','robotics','space','energy','software','infrastructure','consumer-tech','commerce','media','gaming','retail','others','other','spotlight','featured','new','portfolio','companies','backed','acquired','ipo','vertical','marketplaces','marketplace','developer','life','sciences','automotive','quantum','cryptography','communication','artificial','intelligence','smart','manufacturing','spacetech','cloud','infra','analytics','vision','ev','technology','ops','pathology','hr','generative','data','logistics','marketing','platform','defence','powered','itsm','conversational','biotech','infrastructure','security','devtools','climatetech','web3'}
+LABEL={'active','exited','exits','current','fabless','semiconductor','semiconductors','saas','fintech','healthtech','edtech','consumer','enterprise','deeptech','deep','tech','b2b','d2c','climate','ai','all','sector','sectors','fund','i','ii','iii','iv','healthcare','health','cybersecurity','faq','mobility','agritech','agri','fintechs','financial','services','industrial','robotics','space','energy','software','infrastructure','consumer-tech','commerce','media','gaming','retail','others','other','spotlight','featured','new','portfolio','companies','backed','acquired','ipo','vertical','marketplaces','marketplace','developer','life','sciences','automotive','quantum','cryptography','communication','artificial','intelligence','smart','manufacturing','spacetech','cloud','infra','analytics','vision','ev','technology','ops','pathology','hr','generative','data','logistics','marketing','platform','defence','powered','itsm','conversational','biotech','infrastructure','security','devtools','climatetech','web3','education','aerospace','surveillance','undisclosed'}
 def clean(n):
   n=re.sub(r'\s+featured (photo|image)$','',n.strip(),flags=re.I)
   n=re.sub(r'\s*[–—-]\s*[^–—-]*portfolio company$','',n,flags=re.I)
@@ -34,8 +34,8 @@ def descriptive(n):
 FUND=re.compile(r'\bfund\b',re.I)                                                    # the firm's own funds ('IITM Unicorn Frontier Fund I')
 NAV={'the firm','our team','team','media & press','media','press','contact','contact us','submit a pitch','submit your pitch','lp enquiries','lp login',
      'investor login','partner login','resources','faq','faqs','careers','blog','news','insights','about','about us','work with us','apply','apply now',
-     'privacy & policy','privacy policy','terms & conditions','terms of use','disclaimer'}
-JUNK=re.compile(r'^founded \d{4}\b|^[0-9a-f]{8}[ -][0-9a-f]{4}[ -][0-9a-f]{4}|\bfounder$|^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z &]+$|opens a new tab',re.I)   # card metadata, image ids, founder-photo alt text, status+sector labels
+     'privacy & policy','privacy policy','terms & conditions','terms of use','disclaimer','editorial policy','youtube'}
+JUNK=re.compile(r'^founded \d{4}\b|^[0-9a-f]{8}[ -][0-9a-f]{4}[ -][0-9a-f]{4}|\bfounder$|^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z &]+$|opens a new tab|^(nasdaq|nyse|nse|bse):|why we invested|^[^\w(&]',re.I)   # card metadata, image ids, founder-photo alt text, status+sector labels
 # Rows checked live by Claude (8 Dec) and found not to be portfolio companies.
 MANUAL_DROP={'blume-ventures':('Reliance Industries Limited',),'unicorn-india-ventures':('Founders Forge',)}   # Founders Forge: the firm's programme (footer link)   # acquirer of NowFloats, recorded from the 'Acquired by' line
 out=[];stats=C.Counter()
@@ -53,7 +53,7 @@ for r in rows:
     if len(n)<2 or UI.match(n) or n.lower() in NAV: stats['dropped_ui_text']+=1; continue
     if descriptive(n): stats['dropped_description_text']+=1; continue
     if re.sub(r'[^a-z0-9]','',n.lower()) in INVNAMES: stats['dropped_investor_name']+=1; continue
-    if n.endswith(':') or JUNK.search(n) or re.match(r'^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z][A-Z &]+$',n): stats['dropped_card_metadata']+=1; continue
+    if n.endswith(':') or JUNK.search(n) or re.match(r'^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z0-9][A-Z0-9 &]+$',n) or re.fullmatch(r'[A-Z]{1,2}',n): stats['dropped_card_metadata']+=1; continue
     if FUND.search(n): stats['dropped_fund_name']+=1; continue
     if n.lower() in seen: stats['dropped_duplicate']+=1; continue
     seen.add(n.lower())
@@ -66,6 +66,19 @@ for r in rows:
       if it.get(k) and k not in row: row[k]=str(it[k])[:60]
     keep.append(row)
   stats['kept']+=len(keep)
+  if not keep: continue
+  PERSONLIKE=re.compile(r'^[A-Z][a-z]+(?:[A-Z][a-z]*){1,3}$')
+  # A long unbroken run of run-together names without a website (Prime: 'SharadSenSharma', 'NavneetRastogi', ... ~40 in a row) is a
+  # founder/team photo grid, not portfolio cards. Person names are never published. Single CamelCase brands (BlackBuck) are kept.
+  run=[];best=[]
+  for x in keep:
+    if not x.get('website') and PERSONLIKE.match(x['name']): run.append(x)
+    else:
+      if len(run)>len(best): best=run
+      run=[]
+  if len(run)>len(best): best=run
+  if len(best)>=10:
+    drop={id(x) for x in best}; keep=[x for x in keep if id(x) not in drop]; stats['dropped_person_grid']+=len(best)
   if not keep: continue
   pages=sorted({x['source_url'] for x in keep})
   glob=inv['origin'] in('foreign','global_with_india_team')

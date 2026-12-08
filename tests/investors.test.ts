@@ -76,8 +76,14 @@ test('portfolio captures hold company names only: no card taglines, own funds or
   const tagline=(n:string)=>{const w=n.split(/\s+/);return w.length>=3&&w.slice(1).filter(x=>/^[a-z]/.test(x)&&!FUNC.test(x)).length>=Math.max(2,Math.floor(w.length/2));};
   const NAV=/^(the firm|our team|media & press|contact us|submit a pitch|lp enquiries|privacy & policy|privacy policy|terms & conditions)$/i;
   const bad=captures.sources.filter((s:{id:string})=>s.id.startsWith('hv6-')).flatMap((s:{id:string;rows:{name:string}[]})=>s.rows.map(r=>`${s.id}: ${r.name}`))
-    .filter((x:string)=>{const n=x.split(': ').slice(1).join(': ');return tagline(n)||NAV.test(n)||/\bfund\b/i.test(n)||/opens a new tab|^founded \d{4}|founder$/i.test(n);});
+    .filter((x:string)=>{const n=x.split(': ').slice(1).join(': ');return tagline(n)||NAV.test(n)||/\bfund\b/i.test(n)||/opens a new tab|^founded \d{4}|founder$|^(nasdaq|nyse):|why we invested/i.test(n)||/^[A-Z]{1,2}$/.test(n);});
   assert.deepEqual(bad,[]);
+  // Prime's page has a founder photo grid ('SharadSenSharma', ...): person names must never become portfolio rows.
+  const prime=rows('hv6-prime-venture-partners');
+  for(const person of ['SharadSenSharma','NavneetRastogi','ShitalGohil'])assert.ok(!prime.includes(person),person);
+  // Co-investors named on a firm's page are not its portfolio (Antler India lists Accel, Peak XV, Blume ...).
+  const antler=rows('hv6-antler-india');
+  for(const firm of ['Accel','Blume Ventures','General Catalyst'])assert.ok(!antler.includes(firm),firm);
   const av=index.investors.find((i:{slug:string})=>i.slug==='avaana-capital');
   assert.equal(av.portfolio.filter((p:{source:string})=>p.source==='hv6-avaana-capital').length,21);
 });

@@ -33582,12 +33582,6 @@
 "location": "India, Delhi NCR"
 },
 {
-"name": "BH",
-"source_url": "https://blume.vc/startups",
-"year": "2024",
-"location": "India, Bengaluru"
-},
-{
 "name": "Glamrs",
 "source_url": "https://blume.vc/startups",
 "status": "Acquired by Purplle",
@@ -37062,10 +37056,6 @@
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
-"name": "NYSE: FVRR",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
 "name": "GlossGenius",
 "source_url": "https://www.bvp.com/portfolio"
 },
@@ -37080,10 +37070,6 @@
 },
 {
 "name": "House Rx",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: KYMR",
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
@@ -37127,10 +37113,6 @@
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
-"name": "NASDAQ: SHOP",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
 "name": "ShopMy",
 "source_url": "https://www.bvp.com/portfolio"
 },
@@ -37167,10 +37149,6 @@
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
-"name": "NASDAQ: WIX",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
 "name": "Wonderful",
 "source_url": "https://www.bvp.com/portfolio"
 },
@@ -37187,23 +37165,7 @@
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
-"name": "NASDAQ: IONS BIOTECH",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
 "name": "Mach9",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: NCNO FINTECH",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NYSE: PINS CONSUMER",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NYSE: PCOR VERTICAL AI",
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
@@ -37219,39 +37181,7 @@
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
-"name": "NASDAQ: RKLB DEEP TECH & DEFENSE",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: TTAN VERTICAL AI",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NYSE: TOST VERTICAL",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NYSE: TWLO DATA & CLOUD AI",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: TWOU VERTICAL",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: ACVA MARKETPLACES",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
 "name": "Aiwyn",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: ALNA BIOTECH HEALTHCARE",
-"source_url": "https://www.bvp.com/portfolio"
-},
-{
-"name": "NASDAQ: MDRX HEALTHCARE",
 "source_url": "https://www.bvp.com/portfolio"
 },
 {
@@ -39563,39 +39493,6 @@
 ]
 },
 {
-"id": "hv6-transition-vc",
-"investor": "transition-vc",
-"list_url": "https://www.transitionventurecapital.com/",
-"captured_on": "2026-12-08",
-"method": "Hydrogen bounded crawl (HV6) of the firm's own portfolio pages; company names and card tags only; detail pages and job boards excluded",
-"rows": [
-{
-"name": "DR",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=greentech-mw"
-},
-{
-"name": "MR",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=greentech-mw"
-},
-{
-"name": "AP",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=fitsol"
-},
-{
-"name": "SB",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=fitsol"
-},
-{
-"name": "AT",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=fitsol"
-},
-{
-"name": "VK",
-"source_url": "https://www.transitionventurecapital.com/portfolio/?company=fitsol"
-}
-]
-},
-{
 "id": "hv6-prime-venture-partners",
 "investor": "prime-venture-partners",
 "list_url": "https://www.primevp.in/portfolio",
@@ -39870,175 +39767,6 @@
 "name": "Zu",
 "source_url": "https://www.primevp.in/portfolio",
 "website": "https://www.zuai.co/"
-},
-{
-"name": "AnandSubbaraj",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "RaghavGurumani",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "VijayNarasiman",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "KarthikV",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "BalaParthasarathy",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AnujKacker",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "KunalVarma",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "VijayArisetty",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AbhishekKumar",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "ShreyansDaga",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "RiteshKumar",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "SharadSenSharma",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "RohanSenSharma",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AkhileshMajumdar",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "RahulAgrawal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "ShitalGohil",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "KarthikJagannathan",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "YathindharPanchanathan",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "YogeshNarayanan",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AmitDhakad",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "HiralJain",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AjitDandekar",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "ArshadFahoum",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AshwiniPurohit",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "SaurabhVyas",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "HemantLuthra",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AdityaAgrawal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "DharmgyaSharma",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "SubhraShankhaBhattacherjee",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "SurajHS",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "PratapChandana",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "NavneetRastogi",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "PurvaGoyal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "SourabhAgarwal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "NitinAgrawal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AmitRanjanBiswal",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "VijayHaswani",
-"source_url": "https://www.primevp.in/portfolio"
-},
-{
-"name": "AnirudhRamakuru",
-"source_url": "https://www.primevp.in/portfolio"
-}
-]
-},
-{
-"id": "hv6-turbostart",
-"investor": "turbostart",
-"list_url": "https://turbostart.co/portfolio",
-"captured_on": "2026-12-08",
-"method": "Hydrogen bounded crawl (HV6) of the firm's own portfolio pages; company names and card tags only; detail pages and job boards excluded",
-"rows": [
-{
-"name": "Youtube",
-"source_url": "https://turbostart.co/portfolio"
-},
-{
-"name": "Editorial Policy",
-"source_url": "https://turbostart.co/portfolio"
 }
 ]
 },
@@ -40151,17 +39879,7 @@
 "india_list": true
 },
 {
-"name": "Accel",
-"source_url": "https://india.antler.co/",
-"india_list": true
-},
-{
 "name": "PeakXV",
-"source_url": "https://india.antler.co/",
-"india_list": true
-},
-{
-"name": "General Catalyst",
 "source_url": "https://india.antler.co/",
 "india_list": true
 },
@@ -41489,10 +41207,6 @@
 {
 "name": "Deeplase",
 "source_url": "https://yali.vc/"
-},
-{
-"name": "AEROSPACE & SURVEILLANCE",
-"source_url": "https://yali.vc/investments/"
 }
 ]
 },
@@ -41614,11 +41328,6 @@
 {
 "name": "Sortizy",
 "source_url": "https://yourcampusfund.com/portfolio/"
-},
-{
-"name": "Undisclosed",
-"source_url": "https://yourcampusfund.com/portfolio/",
-"location": "The London School of Economics"
 },
 {
 "name": "Bidaal",
@@ -41840,10 +41549,6 @@
 {
 "name": "Sula",
 "source_url": "https://saama.vc/"
-},
-{
-"name": "Education",
-"source_url": "https://saama.vc/portfolio/"
 }
 ]
 },
@@ -42704,10 +42409,6 @@
 {
 "name": "Maieutic",
 "source_url": "https://www.exfinityventures.com/"
-},
-{
-"name": "ACTIVE B2B MARKETPLACE",
-"source_url": "https://www.exfinityventures.com/portfolio"
 }
 ]
 },
@@ -42757,20 +42458,6 @@
 "name": "Healium",
 "source_url": "https://www.javacapital.co/portfolio",
 "website": "https://www.healiumintelliscan.com/"
-},
-{
-"name": "↗ WEBSITE",
-"source_url": "https://www.javacapital.co/portfolio",
-"website": "https://cynlr.com/"
-},
-{
-"name": "✦ WHY WE INVESTED",
-"source_url": "https://www.javacapital.co/portfolio"
-},
-{
-"name": "◈ DEEP SIGNAL",
-"source_url": "https://www.javacapital.co/portfolio",
-"website": "https://docsend.com/view/cytr9cvxbbqe9i5y"
 },
 {
 "name": "AuditCue",
