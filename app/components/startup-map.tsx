@@ -1,4 +1,5 @@
 'use client';
+import SearchSelect from './search-select';
 import {useEffect,useRef,useState} from 'react';
 import Link from 'next/link';
 import type {Map as GLMap,GeoJSONSource,ExpressionSpecification} from 'maplibre-gl';
@@ -208,7 +209,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
   return <div ref={outer} className="startup-atlas atlas-v2" data-map-ready={loaded} data-map-zoom={view.zoom} data-office-view={officeMode} data-basemap={basemap}>
     <div ref={container} className="map-canvas"/>
     {!loaded&&!error&&<div className="map-boot" role="status"><span className="boot-mark"><Icon name="globe" size={32}/></span><strong>Opening your city guide.</strong><span>Streets, neighbourhoods and the companies building here.</span></div>}
-    <div className="atlas-toolbar"><div className="atlas-location-tools">{availableAreas.length>0&&<label className="neighbourhood-control" htmlFor="map-area"><span>Explore the city</span><select aria-label="Bengaluru neighbourhoods" id="map-area" value={area} onChange={e=>areaView(e.target.value)}><option value="">Bengaluru neighbourhoods</option>{availableAreas.map(a=><option key={a.name}>{a.name}</option>)}</select></label>}</div></div>
+    <div className="atlas-toolbar"><div className="atlas-location-tools">{availableAreas.length>0&&<label className="neighbourhood-control" htmlFor="map-area"><span>Explore the city</span><SearchSelect><select aria-label="Bengaluru neighbourhoods" id="map-area" value={area} onChange={e=>areaView(e.target.value)}><option value="">Bengaluru neighbourhoods</option>{availableAreas.map(a=><option key={a.name}>{a.name}</option>)}</select></SearchSelect></label>}</div></div>
     <div className="atlas-action-stack"><button className="map-tool" aria-label="Fit all office locations" title="Fit all office locations" onClick={()=>{dismiss();setArea('');if(map.current){if(data.offices.length)fitOffices(map.current,data.offices);else startView(map.current,data,true);}}}><Icon name="reset" size={18}/><span>Fit</span></button><button className={`map-tool${tilted?' is-active':''}`} aria-label="Toggle 3D map view" disabled={basemap==='satellite'} aria-pressed={tilted} onClick={()=>map.current?.easeTo({pitch:tilted?0:45,duration:duration(450)})}><span className="map-tool-text">3D</span></button><button className={`map-tool${help?' is-active':''}`} aria-label="Map keyboard controls" aria-expanded={help} onClick={()=>setHelp(!help)}><span className="map-tool-text">?</span></button></div>
     {hover&&!spotlight&&!spread&&<div className="map-hover-card" style={{left:Math.max(12,Math.min(hover.x-90,(container.current?.clientWidth??400)-215)),top:Math.max(75,hover.y-80)}}><strong>{hover.name}</strong><span>{hover.label}</span></div>}
     {selectionGroup.length>0&&map.current&&loaded&&<SelectedOfficeBubbles instance={map.current} companies={selectionGroup} selectedSlug={selectedCompany!.slug} onSelect={onSelectCompany} onClose={dismiss}/>}

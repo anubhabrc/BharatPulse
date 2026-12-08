@@ -1,3 +1,4 @@
+import SearchSelect from '../components/search-select';
 import Link from 'next/link';
 import Form from 'next/form';
 import type {Metadata} from 'next';
@@ -34,15 +35,15 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
     <Form key={JSON.stringify({...filters,view})} className="catalog-filters" action="/directory" role="search">
       <div className="catalog-search"><label htmlFor="catalog-query">Search companies</label><div><Icon name="search" size={20}/><input id="catalog-query" name="q" type="search" placeholder="Name, founder or product…" defaultValue={filters.q}/><button type="submit">Search</button></div></div>
       <div className="catalog-filter-grid">
-        <label>Location<select name="city" defaultValue={filters.city}><option value="">All locations</option>{options.cities.map(city=><option key={city}>{city}</option>)}</select></label>
-        <label>Sector<select name="sector" defaultValue={filters.sector}><option value="">All sectors</option>{options.sectors.map(sector=><option key={sector}>{sector}</option>)}</select></label>
-        <label>Coverage<select name="view" defaultValue={view}><option value="all">All records</option><option value="reviewed">Reviewed</option><option value="mapped">Office mapped</option></select></label>
-        <label>Sort by<select name="sort" defaultValue={filters.sort}><option value="name">Name · A–Z</option><option value="recent">Latest funding</option><option value="funding">Tracked funding amount</option></select></label>
+        <label>Location<SearchSelect><select name="city" defaultValue={filters.city}><option value="">All locations</option>{options.cities.map(city=><option key={city}>{city}</option>)}</select></SearchSelect></label>
+        <label>Sector<SearchSelect><select name="sector" defaultValue={filters.sector}><option value="">All sectors</option>{options.sectors.map(sector=><option key={sector}>{sector}</option>)}</select></SearchSelect></label>
+        <label>Coverage<SearchSelect><select name="view" defaultValue={view}><option value="all">All records</option><option value="reviewed">Reviewed</option><option value="mapped">Office mapped</option></select></SearchSelect></label>
+        <label>Sort by<SearchSelect><select name="sort" defaultValue={filters.sort}><option value="name">Name · A–Z</option><option value="recent">Latest funding</option><option value="funding">Tracked funding amount</option></select></SearchSelect></label>
       </div>
       <details className="catalog-more-filters" open={!!(filters.stage||filters.tag||filters.from||filters.to||filters.pin_precision)}><summary>More filters</summary><div className="catalog-filter-grid">
-        <label>Map location precision<select name="pin_precision" defaultValue={filters.pin_precision}><option value="">Any precision</option><option value="precise">Building and campus points</option><option value="approximate">Approximate localities</option></select></label>
-        <label>Company signal<select name="tag" defaultValue={filters.tag}><option value="">Any signal</option><option value="careers">Sourced careers link</option><option value="bootstrapped">Bootstrapped · sourced</option><option value="profile">Reviewed admission</option></select></label>
-        <label>Funding stage<select name="stage" defaultValue={filters.stage}><option value="">Any tracked stage</option>{options.stages.map(stage=><option key={stage}>{stage}</option>)}</select></label>
+        <label>Map location precision<SearchSelect><select name="pin_precision" defaultValue={filters.pin_precision}><option value="">Any precision</option><option value="precise">Building and campus points</option><option value="approximate">Approximate localities</option></select></SearchSelect></label>
+        <label>Company signal<SearchSelect><select name="tag" defaultValue={filters.tag}><option value="">Any signal</option><option value="careers">Sourced careers link</option><option value="bootstrapped">Bootstrapped · sourced</option><option value="profile">Reviewed admission</option></select></SearchSelect></label>
+        <label>Funding stage<SearchSelect><select name="stage" defaultValue={filters.stage}><option value="">Any tracked stage</option>{options.stages.map(stage=><option key={stage}>{stage}</option>)}</select></SearchSelect></label>
         <label>Announced from<input type="date" name="from" defaultValue={filters.from}/></label><label>Announced until<input type="date" name="to" defaultValue={filters.to}/></label>
       </div><p>Stage/date filters narrow the events in displayed sums. Detailed funding conditions use the company’s full captured history. Missing history remains unknown.</p></details>
       <AdvancedFilters initial={filters.rules} options={factOptions(catalog.companies.map(c=>c.facts))}/><div className="catalog-filter-actions"><Link href="/directory">Reset filters</Link><button type="submit">Apply filters</button></div>
