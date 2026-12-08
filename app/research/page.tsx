@@ -1,8 +1,10 @@
+import type {Metadata} from 'next';
 import Link from 'next/link';
 import Form from 'next/form';
 import SiteHeader from '../components/site-header';
 import {researchIntake} from '@/lib/research';
 import {POOL_LABELS,researchText,issueLabel,decisionLabel} from '@/domain/research-records';
+export const metadata:Metadata={title:'Research intake',description:'Incoming source claims awaiting review.'};
 export const dynamic='force-dynamic';
 export default async function ResearchPage({searchParams}:{searchParams:Promise<Record<string,string|string[]|undefined>>}){
  const raw=await searchParams,get=(key:string)=>typeof raw[key]==='string'?raw[key] as string:'',q=get('q').slice(0,200).trim(),pool=get('pool'),status=get('status'),issue=get('issue'),data=researchIntake();

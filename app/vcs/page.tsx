@@ -1,7 +1,9 @@
+import type {Metadata} from 'next';
 import Link from 'next/link';
 import Form from 'next/form';
 import SiteHeader from '../components/site-header';
 import {researchIntake} from '@/lib/research';
+export const metadata:Metadata={title:'Investors & incubators',description:'Indian and foreign investors, accelerators and incubators, with the Indian companies they back.'};
 export const dynamic='force-dynamic';
 const text=(value:unknown)=>typeof value==='string'?value:'';
 const safe=(value:string)=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};

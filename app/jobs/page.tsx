@@ -1,7 +1,9 @@
+import type {Metadata} from 'next';
 import SiteHeader from '../components/site-header';
 import {jobs,companyJobs} from '@/lib/jobs';
 import {catalog} from '@/lib/catalog';
 import {displayDate} from '@/domain/presentation';
+export const metadata:Metadata={title:'Jobs',description:'Open roles published on verified employer job boards.'};
 export const dynamic='force-dynamic';
 export default function Jobs(){
   const employers=jobs.sources.map(source=>({source,summary:companyJobs(source.company_slug),name:catalog.companies.find(company=>company.slug===source.company_slug)?.brand_name??source.company_slug}));

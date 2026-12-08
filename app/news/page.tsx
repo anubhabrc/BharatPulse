@@ -1,9 +1,11 @@
+import type {Metadata} from 'next';
 import SiteHeader from '../components/site-header';
 import Link from 'next/link';
 import NewsList from '../components/news-list';
 import NewsFocus from '../components/news-focus';
 import {news} from '@/lib/news';
 import {newsPageForStory} from '@/domain/news-navigation';
+export const metadata:Metadata={title:'Newsroom',description:'Startup funding and company headlines from Indian publications, linked to companies where they are named.'};
 export const dynamic='force-dynamic';
 export default async function News({searchParams}:{searchParams:Promise<{view?:string;page?:string;story?:string}>}) {
   const params=await searchParams,unmatched=params.view==='unmatched',items=unmatched?news.items.filter(item=>!item.company_slugs.length):news.items;

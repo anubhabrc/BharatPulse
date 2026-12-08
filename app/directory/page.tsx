@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Form from 'next/form';
-import {SITE_TITLE} from '@/domain/site';
 import type {Metadata} from 'next';
 import SiteHeader from '../components/site-header';
 import DirectoryCards from '../components/directory-cards';
@@ -16,7 +15,7 @@ import {archiveOptions,companyFiltersSchema,filterArchiveRows} from '@/domain/ar
 import {directoryResults,type DirectoryView} from '@/domain/directory-query';
 import {compactUsd,displayDate} from '@/domain/presentation';
 export const dynamic='force-dynamic';
-export const metadata:Metadata={title:SITE_TITLE,description:'Search companies, sourced profiles and funding history, with or without a mapped office.'};
+export const metadata:Metadata={title:'Company directory',description:'Search companies, sourced profiles and funding history, with or without a mapped office.'};
 export default async function DirectoryPage({searchParams}:{searchParams:Promise<Record<string,string|string[]|undefined>>}){
   const raw=await searchParams;
   const input=Object.fromEntries(Object.entries(raw).map(([key,value])=>[key,Array.isArray(value)?value[0]:value]));

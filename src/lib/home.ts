@@ -10,6 +10,8 @@ import {buildStartupMap} from '@/domain/startup-map';
 import {news} from '@/lib/news';
 import {enrichDirectoryRows,enrichMapDirectory} from '@/lib/directory-signals';
 import cities from '../../data/city-centres.json';
+/** Stable cache key for a query string: last value wins per key, keys sorted (matches zod's single-value filters). */
+export const homeDataKey=(params:URLSearchParams)=>JSON.stringify(Object.fromEntries([...new Map([...params.entries()]).entries()].sort(([a],[b])=>a.localeCompare(b))));
 export const homeData=cache(async (queryKey:string):Promise<ExplorerProps>=>{
   const parsed=companyFiltersSchema.safeParse({...JSON.parse(queryKey),city:'Bengaluru'});
   const filters=parsed.success?parsed.data:companyFiltersSchema.parse({city:'Bengaluru'});

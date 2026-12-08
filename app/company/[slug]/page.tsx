@@ -17,6 +17,10 @@ import {dataMode} from '@/lib/db';
 import {findArchiveCompany} from '@/domain/archive-queries';
 import {formatUsd} from '@/domain/money';
 export const dynamic='force-dynamic';
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<import('next').Metadata>{
+  const {slug}=await params,company=dataMode()==='archive'?findArchiveCompany(catalog,slug):undefined;
+  return company?{title:company.brand_name,description:`${company.brand_name}: company profile, funding history, founders, office and news on Listed Bharat.`}:{title:'Company'};
+}
 const day=(date:string|null)=>date?new Date(`${date}T00:00:00Z`).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}):'Date not provided';
 export default async function CompanyPage({params}:{params:Promise<{slug:string}>}) {
   const {slug}=await params;
