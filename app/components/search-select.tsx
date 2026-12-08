@@ -102,13 +102,13 @@ export default function SearchSelect({children,className,searchPlaceholder='Type
       <div ref={panel} className="search-select-panel" popover="manual" hidden={!open} onKeyDown={onListKey}>
         <input ref={input} type="search" className="search-select-input" value={query} placeholder={searchPlaceholder} aria-label={`Search ${label}`} role="combobox" aria-expanded={open} aria-controls={`${id}-list`} aria-activedescendant={open&&visible.some(v=>v.index===active)?`${id}-o${active}`:undefined} aria-autocomplete="list" onChange={e=>{setQuery(e.target.value);const first=options.map((o,index)=>({...o,index})).find(o=>!o.disabled&&fold(o.label+' '+(o.group??'')).includes(fold(e.target.value)));if(first)setActive(first.index);}}/>
         <ul id={`${id}-list`} role="listbox" aria-label={label} aria-multiselectable={multiple||undefined}>
-          {visible.map(o=>{
+          {open&&visible.map(o=>{ // options are only rendered while the list is open (keeps closed dropdowns cheap)
             const header=o.group&&o.group!==lastGroup?<li role="presentation" className="search-select-group" key={'g'+o.index}>{o.group}</li>:null;lastGroup=o.group;
             return [header,<li key={o.index} id={`${id}-o${o.index}`} role="option" aria-selected={o.selected} aria-disabled={o.disabled||undefined} data-active={o.index===active} onPointerMove={()=>setActive(o.index)} onMouseDown={e=>e.preventDefault()} onClick={()=>!o.disabled&&choose(o.value)}>
               {multiple&&<span className="search-select-check" aria-hidden="true">{o.selected?'✓':''}</span>}<span>{o.label}</span>{!multiple&&o.selected&&<span className="search-select-tick" aria-hidden="true">✓</span>}
             </li>];
           })}
-          {!visible.length&&<li className="search-select-empty" role="presentation">No matches</li>}
+          {open&&!visible.length&&<li className="search-select-empty" role="presentation">No matches</li>}
         </ul>
         {multiple&&<div className="search-select-footer"><span>{selected.length} selected</span><button type="button" onClick={()=>{setOpen(false);button.current?.focus();}}>Done</button></div>}
       </div>

@@ -2205,3 +2205,29 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   .investor-tally{min-width:0}
   .investors-head h1,.investor-profile-head h1{font-size:24px}
 }
+
+/* Density refresh: map overlays (lighter chrome so the map shows through) */
+.startup-atlas .maplibregl-ctrl-group,.atlas-v2 .maplibregl-ctrl-group{border:1px solid var(--line-strong)!important;box-shadow:var(--shadow)!important;border-radius:var(--radius)!important}
+.map-tool,.atlas-status,.area-launch,.map-appearance>summary,.neighbourhood-control,.map-error{border:1px solid var(--line-strong)!important;box-shadow:var(--shadow)!important;border-radius:var(--radius)}
+.atlas-v2 .map-tool:not(:disabled):hover,.atlas-v2 .maplibregl-ctrl-group button:hover{box-shadow:0 2px 8px rgba(42,39,35,.16)!important}
+.atlas-location-tools select{box-shadow:none}
+.neighbourhood-control .search-select-button{min-height:26px;padding:2px 6px 2px 8px;border-color:var(--line)}
+/* Density refresh: generic pages */
+.intro{padding:18px 0 12px}
+.intro h1,.reference-page .intro h1,.catalog-intro h1,.reference-page>h1{font-size:30px;line-height:1.1;margin-bottom:6px}
+.intro p,.catalog-intro p{max-width:780px}
+.repository{padding:14px 16px;margin:10px 0}
+.section-head h2,.repository>h2{font-size:17px}
+.news-list>li{padding:8px 0}
+.profile-brand-heading h1{font-size:34px}
+.profile-brand-heading .company-mark{width:48px;height:48px}
+.catalog-tally{padding:10px 14px}
+.catalog-tally strong{font-size:26px}
+.catalog-filters{padding:12px}
+.catalog-filter-grid select,.catalog-filter-grid input{height:var(--control-h);padding-top:4px;padding-bottom:4px}
+.catalog-search input{min-height:34px}
+.catalog-card{padding:12px}
+main.catalog-page{padding:20px 24px 40px}
+main.reference-page{padding:20px 24px 48px}
+@media (max-width:760px){main.catalog-page,main.reference-page{padding:14px 12px 32px}.intro h1,.catalog-intro h1{font-size:24px}}
+.search-box input{padding-left:38px}
