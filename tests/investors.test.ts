@@ -62,3 +62,22 @@ test('round coverage counts distinct archive rounds with at least one resolved i
   assert.ok(withInvestor<index.coverage.headline_investor_phrases,'phrase count over-states coverage and must not be used as the metric');
   assert.ok(!readFileSync('app/vcs/page.tsx','utf8').includes('headline_investor_phrases/coverage.rounds'),'the page must show the resolved-round metric');
 });
+
+test('portfolio captures hold company names only: no card taglines, own funds or navigation links (Avaana, Unicorn India Ventures)',()=>{
+  const captures=read('data/investor-sources/portfolio-captures.json'),index=read('data/investors.json');
+  const rows=(id:string)=>captures.sources.find((s:{id:string})=>s.id===id).rows.map((r:{name:string})=>r.name) as string[];
+  const avaana=rows('hv6-avaana-capital');
+  assert.equal(avaana.length,21,'Avaana lists 21 companies; its card descriptions are not companies');
+  assert.ok(!avaana.some(n=>/solution|platform|enabling|redefining|supply chains|for mass/i.test(n)));
+  const unicorn=rows('hv6-unicorn-india-ventures');
+  assert.ok(!unicorn.some(n=>/\bfund\b/i.test(n)),'the firm\'s own funds are not portfolio companies');
+  for(const nav of ['The Firm','Submit a Pitch','Media & Press','LP Enquiries','Founders Forge'])assert.ok(!unicorn.includes(nav),nav);
+  const FUNC=/^(for|of|with|and|from|to|in|through|via|across|on)$/;
+  const tagline=(n:string)=>{const w=n.split(/\s+/);return w.length>=3&&w.slice(1).filter(x=>/^[a-z]/.test(x)&&!FUNC.test(x)).length>=Math.max(2,Math.floor(w.length/2));};
+  const NAV=/^(the firm|our team|media & press|contact us|submit a pitch|lp enquiries|privacy & policy|privacy policy|terms & conditions)$/i;
+  const bad=captures.sources.filter((s:{id:string})=>s.id.startsWith('hv6-')).flatMap((s:{id:string;rows:{name:string}[]})=>s.rows.map(r=>`${s.id}: ${r.name}`))
+    .filter((x:string)=>{const n=x.split(': ').slice(1).join(': ');return tagline(n)||NAV.test(n)||/\bfund\b/i.test(n)||/opens a new tab|^founded \d{4}|founder$/i.test(n);});
+  assert.deepEqual(bad,[]);
+  const av=index.investors.find((i:{slug:string})=>i.slug==='avaana-capital');
+  assert.equal(av.portfolio.filter((p:{source:string})=>p.source==='hv6-avaana-capital').length,21);
+});

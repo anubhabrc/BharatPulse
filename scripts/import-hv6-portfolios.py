@@ -7,6 +7,7 @@ news pages; logo-alt suffixes ('-logo'); UI words; duplicates. Foreign / global 
 import json,re,sys,collections as C
 rows=[json.loads(l) for l in open(sys.argv[1]) if l.strip()]
 INV={i['slug']:i for i in json.load(open(sys.argv[2]))['investors']}
+INVNAMES={re.sub(r'[^a-z0-9]','',i['name'].lower()) for i in INV.values()}   # another investor named on the page is a co-investor, not a portfolio company
 LISTSEG=('portfolio','portfolio-listing','companies','startups','investments','portfolio.html','deep-tech-venture-capital-fund','india','about')
 UI=re.compile(r'^(view|load|see|read|show|more|all|next|previous|prev|back|home|portfolio|companies|startups|filter|sector|stage|search|menu|close|logo|image|icon|\d+)( (all|more|portfolio|companies|details|story))?$',re.I)
 def listpage(u):
@@ -24,8 +25,19 @@ def clean(n):
   if all(w in LABEL for w in re.findall(r'[a-z]+',n.lower())): return ''   # sector/status filter labels, e.g. 'FABLESS SEMICONDUCTOR', 'EXITED'
   return re.sub(r'\s+',' ',n)
 INDIAPAGE=re.compile(r'^https?://(india\.|[^/]*\.in/)|/india(/|$)|[?&]regions?=india')   # an India-specific portfolio page needs no India filter
+# Card text that is not a company name (Codex review 8 Dec: Avaana card descriptions, Unicorn India Ventures fund + nav links).
+FUNCW=re.compile(r'\b(for|of|with|and|from|to|in|through|via|across|on)\b')
+def descriptive(n):
+  w=n.split(); low=[x for x in w[1:] if x[:1].islower() and not FUNCW.fullmatch(x)]   # lowercase content words after the first
+  if len(w)>=3 and re.match(r'^[A-Z][a-z]+ing$',w[0]) and low: return True        # 'Enabling EV adoption', 'Redefining food with ...' (not 'Nothing Before Coffee')
+  return len(w)>=3 and len(low)>=max(2,len(w)//2)                                   # sentence-case taglines; brand names are title case ('MoM (Meal of the Moment)')
+FUND=re.compile(r'\bfund\b',re.I)                                                    # the firm's own funds ('IITM Unicorn Frontier Fund I')
+NAV={'the firm','our team','team','media & press','media','press','contact','contact us','submit a pitch','submit your pitch','lp enquiries','lp login',
+     'investor login','partner login','resources','faq','faqs','careers','blog','news','insights','about','about us','work with us','apply','apply now',
+     'privacy & policy','privacy policy','terms & conditions','terms of use','disclaimer'}
+JUNK=re.compile(r'^founded \d{4}\b|^[0-9a-f]{8}[ -][0-9a-f]{4}[ -][0-9a-f]{4}|\bfounder$|^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z &]+$|opens a new tab',re.I)   # card metadata, image ids, founder-photo alt text, status+sector labels
 # Rows checked live by Claude (8 Dec) and found not to be portfolio companies.
-MANUAL_DROP={'blume-ventures':('Reliance Industries Limited',)}   # acquirer of NowFloats, recorded from the 'Acquired by' line
+MANUAL_DROP={'blume-ventures':('Reliance Industries Limited',),'unicorn-india-ventures':('Founders Forge',)}   # Founders Forge: the firm's programme (footer link)   # acquirer of NowFloats, recorded from the 'Acquired by' line
 out=[];stats=C.Counter()
 for r in rows:
   if r['site_is_firm']!='yes' or not r['items']: stats['firm_skipped']+=1; continue
@@ -38,7 +50,11 @@ for r in rows:
     if it['name'].strip().lower() in ACQ: stats['dropped_acquirer_name']+=1; continue
     if not listpage(it['source_page']): stats['dropped_detail_or_jobs_page']+=1; continue
     n=clean(it['name'])
-    if len(n)<2 or UI.match(n): stats['dropped_ui_text']+=1; continue
+    if len(n)<2 or UI.match(n) or n.lower() in NAV: stats['dropped_ui_text']+=1; continue
+    if descriptive(n): stats['dropped_description_text']+=1; continue
+    if re.sub(r'[^a-z0-9]','',n.lower()) in INVNAMES: stats['dropped_investor_name']+=1; continue
+    if n.endswith(':') or JUNK.search(n) or re.match(r'^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z][A-Z &]+$',n): stats['dropped_card_metadata']+=1; continue
+    if FUND.search(n): stats['dropped_fund_name']+=1; continue
     if n.lower() in seen: stats['dropped_duplicate']+=1; continue
     seen.add(n.lower())
     part=re.match(r'^(.*?)\s*\((part of [^)]+)\)$',n,re.I)
