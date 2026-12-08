@@ -21,7 +21,8 @@
     "jobs:sync": "node --import tsx scripts/sync-jobs.ts",
     "directory:audit": "node --import tsx scripts/audit-directory-bundle.mjs",
     "offices:assign": "node --import tsx scripts/export-office-research.mjs",
-    "research:ingest": "node --import tsx scripts/ingest-research.mjs"
+    "research:ingest": "node --import tsx scripts/ingest-research.mjs",
+    "investors:build": "node scripts/build-investors.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

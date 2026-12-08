@@ -1,0 +1,12 @@
+{
+"purpose": "Reviewed pairs of website domains that belong to the same company. scripts/build-investors.mjs links a portfolio row to a catalog company by name only when the row's website and the company's website are the same site or are listed here; otherwise the row stays unlinked (name collision, e.g. Ember AI vs Ember Cookware).",
+"aliases": [
+{
+"domains": [
+"curefoods.in",
+"eatfit.in"
+],
+"reason": "EatFit is a Curefoods brand; eatfit.in is the brand site Curefoods links from curefoods.in (Claude review, 8 Dec 2026)."
+}
+]
+}

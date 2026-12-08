@@ -1,3 +1,4 @@
+import type {Metadata} from 'next';
 import Link from 'next/link';
 import SiteHeader from '../components/site-header';
 import {archive} from '@/lib/archive';
@@ -7,6 +8,7 @@ import {offices} from '@/lib/offices';
 import {universeSummary} from '@/lib/universe';
 import {displayDate} from '@/domain/presentation';
 import registry from '../../data/feed-sources.json';
+export const metadata:Metadata={title:'Sources & methods',description:'Where Listed Bharat data comes from, how fresh it is and how it is checked.'};
 export const dynamic='force-dynamic';
 export default function Sources(){
  const n=(value:number)=>value.toLocaleString('en-IN');

@@ -1,0 +1,1557 @@
+{
+ "purpose": "Investor, accelerator, incubator and programme registry for /vcs. Kind and origin are labelled with their basis; headline-only investors are editorial classifications flagged for checking.",
+ "origins": {
+  "india": "Indian",
+  "global_with_india_team": "Global, with an India team",
+  "foreign": "Foreign",
+  "unknown": "Origin not yet classified"
+ },
+ "investors": [
+  {
+   "slug": "3one4-capital",
+   "name": "3one4 Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:3one4-capital",
+   "aliases": [
+    "3one4"
+   ]
+  },
+  {
+   "slug": "accel-india",
+   "name": "Accel India",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:accel-india",
+   "aliases": [
+    "accel",
+    "accel-partners"
+   ]
+  },
+  {
+   "slug": "alpha-wave-global",
+   "name": "Alpha Wave Global",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:alpha-wave-global",
+   "aliases": [
+    "alpha-wave",
+    "alpha-wave-ventures"
+   ]
+  },
+  {
+   "slug": "anicut-capital",
+   "name": "Anicut Capital",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:anicut-capital",
+   "aliases": [
+    "anicut"
+   ]
+  },
+  {
+   "slug": "ankur-capital",
+   "name": "Ankur Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:ankur-capital",
+   "aliases": [
+    "ankur"
+   ]
+  },
+  {
+   "slug": "antler-india",
+   "name": "Antler India",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:antler-india",
+   "aliases": [
+    "antler"
+   ]
+  },
+  {
+   "slug": "arali-ventures",
+   "name": "Arali Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:arali-ventures",
+   "aliases": [
+    "arali"
+   ]
+  },
+  {
+   "slug": "arkam-ventures",
+   "name": "Arkam Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:arkam-ventures",
+   "aliases": [
+    "arkam"
+   ]
+  },
+  {
+   "slug": "athera-venture-partners",
+   "name": "Athera Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:athera-venture-partners",
+   "aliases": [
+    "inventus-capital",
+    "athera"
+   ]
+  },
+  {
+   "slug": "avataar-venture-partners",
+   "name": "Avataar Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:avataar-venture-partners",
+   "aliases": [
+    "avataar-ventures",
+    "avataar"
+   ]
+  },
+  {
+   "slug": "axilor-ventures",
+   "name": "Axilor Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:axilor-ventures",
+   "aliases": [
+    "axilor"
+   ]
+  },
+  {
+   "slug": "bessemer-venture-partners-india",
+   "name": "Bessemer Venture Partners India",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:bessemer-venture-partners-india",
+   "aliases": [
+    "bessemer",
+    "bessemer-venture-partners",
+    "bvp"
+   ]
+  },
+  {
+   "slug": "beyond-next-ventures",
+   "name": "Beyond Next Ventures",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:beyond-next-ventures",
+   "aliases": [
+    "beyond-next"
+   ]
+  },
+  {
+   "slug": "blume-ventures",
+   "name": "Blume Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:blume-ventures",
+   "aliases": [
+    "blume",
+    "blume-founders-fund"
+   ]
+  },
+  {
+   "slug": "cactus-venture-partners",
+   "name": "Cactus Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:cactus-venture-partners",
+   "aliases": [
+    "cactus-partners",
+    "cactus"
+   ]
+  },
+  {
+   "slug": "campus-fund",
+   "name": "Campus Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:campus-fund",
+   "aliases": [
+    "campus"
+   ]
+  },
+  {
+   "slug": "capria-ventures",
+   "name": "Capria Ventures",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:capria-ventures",
+   "aliases": [
+    "capria"
+   ]
+  },
+  {
+   "slug": "catamaran-ventures",
+   "name": "Catamaran Ventures",
+   "kind": "family_office",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:catamaran-ventures",
+   "aliases": [
+    "catamaran"
+   ]
+  },
+  {
+   "slug": "chiratae-ventures",
+   "name": "Chiratae Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:chiratae-ventures",
+   "aliases": [
+    "idg-ventures-india",
+    "chiratae"
+   ]
+  },
+  {
+   "slug": "dexter-ventures",
+   "name": "Dexter Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:dexter-ventures",
+   "aliases": [
+    "dexter-angels",
+    "devc"
+   ]
+  },
+  {
+   "slug": "eight-roads-ventures-india",
+   "name": "Eight Roads Ventures India",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:eight-roads-ventures-india",
+   "aliases": [
+    "eight-roads",
+    "eight-roads-ventures",
+    "f-prime"
+   ]
+  },
+  {
+   "slug": "elevar-equity",
+   "name": "Elevar Equity",
+   "kind": "vc",
+   "origin": "unknown",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:elevar-equity",
+   "aliases": [
+    "elevar"
+   ]
+  },
+  {
+   "slug": "elevation-capital",
+   "name": "Elevation Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:elevation-capital",
+   "aliases": [
+    "saif-partners"
+   ]
+  },
+  {
+   "slug": "exfinity-ventures",
+   "name": "Exfinity Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:exfinity-ventures",
+   "aliases": [
+    "exfinity"
+   ]
+  },
+  {
+   "slug": "fireside-ventures",
+   "name": "Fireside Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:fireside-ventures",
+   "aliases": [
+    "fireside"
+   ]
+  },
+  {
+   "slug": "flipkart-ventures",
+   "name": "Flipkart Ventures",
+   "kind": "corporate_vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:flipkart-ventures",
+   "aliases": [
+    "flipkart-leap-ahead"
+   ]
+  },
+  {
+   "slug": "general-catalyst-india",
+   "name": "General Catalyst India",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:general-catalyst-india",
+   "aliases": [
+    "general-catalyst",
+    "venture-highway"
+   ]
+  },
+  {
+   "slug": "gruhas",
+   "name": "Gruhas",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:gruhas",
+   "aliases": [
+    "gruhas-proptech",
+    "gruhas-collective-consumer"
+   ]
+  },
+  {
+   "slug": "ideaspring-capital",
+   "name": "Ideaspring Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:ideaspring-capital",
+   "aliases": [
+    "ideaspring"
+   ]
+  },
+  {
+   "slug": "incubate-fund-asia",
+   "name": "Incubate Fund Asia",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:incubate-fund-asia",
+   "aliases": [
+    "incubate-fund",
+    "incubate-fund-india"
+   ]
+  },
+  {
+   "slug": "india-quotient",
+   "name": "India Quotient",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:india-quotient",
+   "aliases": [
+    "indiaquotient",
+    "iq"
+   ]
+  },
+  {
+   "slug": "infosys-innovation-fund",
+   "name": "Infosys Innovation Fund",
+   "kind": "corporate_vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:infosys-innovation-fund",
+   "aliases": [
+    "infosys"
+   ]
+  },
+  {
+   "slug": "iron-pillar",
+   "name": "Iron Pillar",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:iron-pillar",
+   "aliases": [
+    "ironpillar"
+   ]
+  },
+  {
+   "slug": "java-capital",
+   "name": "Java Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:java-capital",
+   "aliases": [
+    "java"
+   ]
+  },
+  {
+   "slug": "kalaari-capital",
+   "name": "Kalaari Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:kalaari-capital",
+   "aliases": [
+    "kalaari"
+   ]
+  },
+  {
+   "slug": "letsventure",
+   "name": "LetsVenture",
+   "kind": "angel_platform",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:letsventure",
+   "aliases": [
+    "lvx",
+    "letsventure"
+   ]
+  },
+  {
+   "slug": "lighthouse-canton",
+   "name": "Lighthouse Canton",
+   "kind": "venture_debt",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:lighthouse-canton",
+   "aliases": [
+    "lighthouse"
+   ]
+  },
+  {
+   "slug": "lightspeed-india-partners",
+   "name": "Lightspeed India Partners",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:lightspeed-india-partners",
+   "aliases": [
+    "lightspeed",
+    "lightspeed-venture-partners",
+    "lightspeed-india"
+   ]
+  },
+  {
+   "slug": "mela-ventures",
+   "name": "Mela Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:mela-ventures",
+   "aliases": [
+    "mela"
+   ]
+  },
+  {
+   "slug": "menterra-venture-advisors",
+   "name": "Menterra Venture Advisors",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:menterra-venture-advisors",
+   "aliases": [
+    "menterra"
+   ]
+  },
+  {
+   "slug": "micelio-fund",
+   "name": "Micelio Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:micelio-fund",
+   "aliases": [
+    "micelio",
+    "micelio-mobility"
+   ]
+  },
+  {
+   "slug": "multiply-ventures",
+   "name": "Multiply Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:multiply-ventures",
+   "aliases": [
+    "multiply"
+   ]
+  },
+  {
+   "slug": "nadathur-holdings-investments",
+   "name": "Nadathur Holdings & Investments",
+   "kind": "family_office",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:nadathur-holdings-investments",
+   "aliases": [
+    "nadathur"
+   ]
+  },
+  {
+   "slug": "neon-fund",
+   "name": "Neon Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:neon-fund",
+   "aliases": [
+    "neon"
+   ]
+  },
+  {
+   "slug": "nexus-venture-partners",
+   "name": "Nexus Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:nexus-venture-partners",
+   "aliases": [
+    "nexus",
+    "nexusvp"
+   ]
+  },
+  {
+   "slug": "northern-arc-capital",
+   "name": "Northern Arc Capital",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:northern-arc-capital",
+   "aliases": [
+    "northern-arc"
+   ]
+  },
+  {
+   "slug": "omnivore",
+   "name": "Omnivore",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:omnivore",
+   "aliases": [
+    "omnivore-partners"
+   ]
+  },
+  {
+   "slug": "peak-xv-partners",
+   "name": "Peak XV Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:peak-xv-partners",
+   "aliases": [
+    "peak-xv",
+    "peak-xvs-surge",
+    "surge",
+    "sequoia-capital-india",
+    "sequoia-india"
+   ]
+  },
+  {
+   "slug": "pi-ventures",
+   "name": "pi Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:pi-ventures",
+   "aliases": [
+    "pi-ventures",
+    "piventures"
+   ]
+  },
+  {
+   "slug": "pointone-capital",
+   "name": "PointOne Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:pointone-capital",
+   "aliases": [
+    "pointone",
+    "point-one-capital"
+   ]
+  },
+  {
+   "slug": "premji-invest",
+   "name": "Premji Invest",
+   "kind": "family_office",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:premji-invest",
+   "aliases": [
+    "premji"
+   ]
+  },
+  {
+   "slug": "prime-venture-partners",
+   "name": "Prime Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:prime-venture-partners",
+   "aliases": [
+    "prime-venture",
+    "prime-ventures"
+   ]
+  },
+  {
+   "slug": "qualcomm-ventures",
+   "name": "Qualcomm Ventures",
+   "kind": "corporate_vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:qualcomm-ventures",
+   "aliases": [
+    "qualcomm"
+   ]
+  },
+  {
+   "slug": "rainmatter-capital",
+   "name": "Rainmatter Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:rainmatter-capital",
+   "aliases": [
+    "rainmatter",
+    "zerodha-rainmatter"
+   ]
+  },
+  {
+   "slug": "rebright-partners",
+   "name": "Rebright Partners",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:rebright-partners",
+   "aliases": [
+    "rebright"
+   ]
+  },
+  {
+   "slug": "rtp-global",
+   "name": "RTP Global",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:rtp-global",
+   "aliases": [
+    "rtp"
+   ]
+  },
+  {
+   "slug": "saama-capital",
+   "name": "Saama Capital",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:saama-capital",
+   "aliases": [
+    "saama"
+   ]
+  },
+  {
+   "slug": "seafund",
+   "name": "Seafund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:seafund",
+   "aliases": [
+    "sea-fund"
+   ]
+  },
+  {
+   "slug": "silverneedle-ventures",
+   "name": "Silverneedle Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:silverneedle-ventures",
+   "aliases": [
+    "silverneedle"
+   ]
+  },
+  {
+   "slug": "sparrow-capital",
+   "name": "Sparrow Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:sparrow-capital",
+   "aliases": [
+    "sparrow"
+   ]
+  },
+  {
+   "slug": "speciale-invest",
+   "name": "Speciale Invest",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:speciale-invest",
+   "aliases": [
+    "speciale"
+   ]
+  },
+  {
+   "slug": "stellaris-venture-partners",
+   "name": "Stellaris Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:stellaris-venture-partners",
+   "aliases": [
+    "stellaris"
+   ]
+  },
+  {
+   "slug": "stride-ventures",
+   "name": "Stride Ventures",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:stride-ventures",
+   "aliases": [
+    "stride"
+   ]
+  },
+  {
+   "slug": "tdv-partners",
+   "name": "TDV Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:tdv-partners",
+   "aliases": [
+    "tdv"
+   ]
+  },
+  {
+   "slug": "together-fund",
+   "name": "Together Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:together-fund",
+   "aliases": [
+    "together"
+   ]
+  },
+  {
+   "slug": "transition-vc",
+   "name": "Transition VC",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:transition-vc",
+   "aliases": [
+    "transition"
+   ]
+  },
+  {
+   "slug": "trifecta-capital",
+   "name": "Trifecta Capital",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:trifecta-capital",
+   "aliases": [
+    "trifecta"
+   ]
+  },
+  {
+   "slug": "turbostart",
+   "name": "Turbostart",
+   "kind": "accelerator",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:turbostart",
+   "aliases": [
+    "turbostart"
+   ]
+  },
+  {
+   "slug": "upekkha",
+   "name": "Upekkha",
+   "kind": "accelerator",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:upekkha",
+   "aliases": [
+    "upekkha"
+   ]
+  },
+  {
+   "slug": "ventureast",
+   "name": "Ventureast",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:ventureast",
+   "aliases": [
+    "venture-east"
+   ]
+  },
+  {
+   "slug": "waterbridge-ventures",
+   "name": "WaterBridge Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:waterbridge-ventures",
+   "aliases": [
+    "waterbridge"
+   ]
+  },
+  {
+   "slug": "westbridge-capital",
+   "name": "WestBridge Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:westbridge-capital",
+   "aliases": [
+    "westbridge"
+   ]
+  },
+  {
+   "slug": "yali-capital",
+   "name": "Yali Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:yali-capital",
+   "aliases": [
+    "yali"
+   ]
+  },
+  {
+   "slug": "z47",
+   "name": "Z47",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Supplier description (Bangalore Startup Map investor directory), not yet independently checked",
+   "research_id": "vc_directory:z47",
+   "aliases": [
+    "matrix-partners-india",
+    "matrix-partners"
+   ]
+  },
+  {
+   "slug": "y-combinator",
+   "name": "Y Combinator",
+   "kind": "accelerator",
+   "origin": "foreign",
+   "origin_basis": "US accelerator; Indian companies listed in its startup directory",
+   "website": "https://www.ycombinator.com/",
+   "aliases": [
+    "yc"
+   ]
+  },
+  {
+   "slug": "nsrcel-iim-bangalore",
+   "name": "NSRCEL, IIM Bangalore",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Incubator at IIM Bangalore",
+   "website": "https://nsrcel.org/",
+   "aliases": [
+    "nsrcel"
+   ]
+  },
+  {
+   "slug": "sine-iit-bombay",
+   "name": "SINE, IIT Bombay",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Society for Innovation and Entrepreneurship, IIT Bombay",
+   "website": "https://www.sineiitb.org/",
+   "aliases": [
+    "sine"
+   ]
+  },
+  {
+   "slug": "iima-ventures",
+   "name": "IIMA Ventures",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Incubator of IIM Ahmedabad (formerly CIIE.CO)",
+   "website": "https://www.iimaventures.com/",
+   "aliases": [
+    "ciie",
+    "ciie-co",
+    "iima-ventures"
+   ]
+  },
+  {
+   "slug": "iiit-hyderabad-cie",
+   "name": "CIE, IIIT Hyderabad",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Centre for Innovation and Entrepreneurship, IIIT Hyderabad",
+   "website": "https://cie.iiit.ac.in/",
+   "aliases": [
+    "cie-iiit-hyderabad"
+   ]
+  },
+  {
+   "slug": "iiitb-innovation-centre",
+   "name": "IIITB Innovation Centre",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Incubator of IIIT Bangalore",
+   "website": "https://ic.iiitb.ac.in/",
+   "aliases": [
+    "iiitb-innovation-centre"
+   ]
+  },
+  {
+   "slug": "kiit-tbi",
+   "name": "KIIT-TBI",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Technology business incubator at KIIT, Bhubaneswar",
+   "website": "https://kiittbi.com/",
+   "aliases": [
+    "kiit-tbi"
+   ]
+  },
+  {
+   "slug": "bangalore-bioinnovation-centre",
+   "name": "Bangalore Bioinnovation Centre",
+   "kind": "incubator",
+   "origin": "india",
+   "origin_basis": "Life-sciences incubator, Government of Karnataka",
+   "website": "https://bioinnovationcentre.com/",
+   "aliases": [
+    "bbc",
+    "bangalore-bioinnovation-centre"
+   ]
+  },
+  {
+   "slug": "karnataka-elevate",
+   "name": "Elevate (Government of Karnataka)",
+   "kind": "government_programme",
+   "origin": "india",
+   "origin_basis": "Karnataka state startup grant programme",
+   "website": "https://startup.karnataka.gov.in/",
+   "aliases": [
+    "elevate"
+   ]
+  },
+  {
+   "slug": "startup-madhya-pradesh",
+   "name": "Startup Madhya Pradesh",
+   "kind": "government_programme",
+   "origin": "india",
+   "origin_basis": "Madhya Pradesh state startup programme",
+   "website": "https://startup.mp.gov.in/",
+   "aliases": []
+  },
+  {
+   "slug": "inflection-point-ventures",
+   "name": "Inflection Point Ventures",
+   "kind": "angel_platform",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "ipv"
+   ]
+  },
+  {
+   "slug": "ajvc",
+   "name": "AJVC",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "ivycap-ventures",
+   "name": "IvyCap Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "ivycap"
+   ]
+  },
+  {
+   "slug": "unicorn-india-ventures",
+   "name": "Unicorn India Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "zeropearl-vc",
+   "name": "Zeropearl VC",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "zeropearl"
+   ]
+  },
+  {
+   "slug": "vertex-ventures",
+   "name": "Vertex Ventures",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "vertex-ventures-sea-india",
+    "vertex-holdings",
+    "vertex-growth"
+   ]
+  },
+  {
+   "slug": "titan-capital",
+   "name": "Titan Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "atomic-capital",
+   "name": "Atomic Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "venture-catalysts",
+   "name": "Venture Catalysts",
+   "kind": "angel_platform",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "vcats",
+    "9unicorns"
+   ]
+  },
+  {
+   "slug": "jungle-ventures",
+   "name": "Jungle Ventures",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "capital-a",
+   "name": "Capital A",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "pedalstart",
+   "name": "PedalStart",
+   "kind": "accelerator",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "avaana-capital",
+   "name": "Avaana Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "avaana"
+   ]
+  },
+  {
+   "slug": "info-edge-ventures",
+   "name": "Info Edge Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "info-edge",
+    "infoedge-ventures",
+    "infoedge"
+   ]
+  },
+  {
+   "slug": "kae-capital",
+   "name": "Kae Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "kae"
+   ]
+  },
+  {
+   "slug": "indian-angel-network",
+   "name": "Indian Angel Network",
+   "kind": "angel_platform",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "ian",
+    "ian-group",
+    "ian-alpha-fund",
+    "ian-fund"
+   ]
+  },
+  {
+   "slug": "merak-ventures",
+   "name": "Merak Ventures",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "merak"
+   ]
+  },
+  {
+   "slug": "nabventures",
+   "name": "NABVENTURES",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "nabventures"
+   ]
+  },
+  {
+   "slug": "piper-serica",
+   "name": "Piper Serica",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "alteria-capital",
+   "name": "Alteria Capital",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "alteria"
+   ]
+  },
+  {
+   "slug": "recur-club",
+   "name": "Recur Club",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "rukam-capital",
+   "name": "Rukam Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "bertelsmann-india-investments",
+   "name": "Bertelsmann India Investments",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "bertelsmann",
+    "bii-bertelsmann"
+   ]
+  },
+  {
+   "slug": "enrission-india-capital",
+   "name": "Enrission India Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "fundamentum",
+   "name": "Fundamentum Partnership",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "fundamentum-partnership"
+   ]
+  },
+  {
+   "slug": "unilever-ventures",
+   "name": "Unilever Ventures",
+   "kind": "corporate_vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "a91-partners",
+   "name": "A91 Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "a91"
+   ]
+  },
+  {
+   "slug": "endiya-partners",
+   "name": "Endiya Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "endiya"
+   ]
+  },
+  {
+   "slug": "british-international-investment",
+   "name": "British International Investment",
+   "kind": "dfi",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "bii",
+    "cdc-group"
+   ]
+  },
+  {
+   "slug": "rpsg-capital",
+   "name": "RPSG Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "rpsg-ventures"
+   ]
+  },
+  {
+   "slug": "gvfl",
+   "name": "GVFL",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "bharat-innovation-fund",
+   "name": "Bharat Innovation Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "sidbi",
+   "name": "SIDBI",
+   "kind": "government_programme",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "sidbi-venture-capital"
+   ]
+  },
+  {
+   "slug": "cornerstone-ventures",
+   "name": "Cornerstone Venture Partners",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "cornerstone-venture-partners"
+   ]
+  },
+  {
+   "slug": "sauce-vc",
+   "name": "Sauce.vc",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "saucevc"
+   ]
+  },
+  {
+   "slug": "prosus",
+   "name": "Prosus",
+   "kind": "corporate_vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "prosus-ventures",
+    "naspers"
+   ]
+  },
+  {
+   "slug": "bharat-value-fund",
+   "name": "Bharat Value Fund",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "aavishkaar-capital",
+   "name": "Aavishkaar Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "aavishkaar"
+   ]
+  },
+  {
+   "slug": "100unicorns",
+   "name": "100Unicorns",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "all-in-capital",
+   "name": "All In Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "tiger-global",
+   "name": "Tiger Global",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "tiger-global-management"
+   ]
+  },
+  {
+   "slug": "softbank",
+   "name": "SoftBank",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "softbank-vision-fund"
+   ]
+  },
+  {
+   "slug": "general-atlantic",
+   "name": "General Atlantic",
+   "kind": "growth_equity",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "temasek",
+   "name": "Temasek",
+   "kind": "growth_equity",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "gic",
+   "name": "GIC",
+   "kind": "growth_equity",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "sequoia-capital",
+   "name": "Sequoia Capital",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "google",
+   "name": "Google",
+   "kind": "corporate_vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "gradient-ventures"
+   ]
+  },
+  {
+   "slug": "mitsubishi-ufj",
+   "name": "MUFG Innovation Partners",
+   "kind": "corporate_vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "mufg"
+   ]
+  },
+  {
+   "slug": "goodwater-capital",
+   "name": "Goodwater Capital",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "dst-global",
+   "name": "DST Global",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "insight-partners",
+   "name": "Insight Partners",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "steadview-capital",
+   "name": "Steadview Capital",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "steadview"
+   ]
+  },
+  {
+   "slug": "falcon-edge",
+   "name": "Falcon Edge Capital",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "alpha-wave-incubation"
+   ]
+  },
+  {
+   "slug": "hdfc-capital",
+   "name": "HDFC Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "blacksoil",
+   "name": "BlackSoil",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "innoven-capital",
+   "name": "InnoVen Capital",
+   "kind": "venture_debt",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "innoven"
+   ]
+  },
+  {
+   "slug": "khosla-ventures",
+   "name": "Khosla Ventures",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "khosla-venture"
+   ]
+  },
+  {
+   "slug": "b-capital",
+   "name": "B Capital",
+   "kind": "vc",
+   "origin": "foreign",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "b-capital-group"
+   ]
+  },
+  {
+   "slug": "d2c-insider-super-angels",
+   "name": "D2C Insider Super Angels",
+   "kind": "angel_platform",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "d2c-insider-super-angels-fund"
+   ]
+  },
+  {
+   "slug": "good-capital",
+   "name": "Good Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "better-capital",
+   "name": "Better Capital",
+   "kind": "vc",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "gaja-capital",
+   "name": "Gaja Capital",
+   "kind": "growth_equity",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "jm-financial",
+   "name": "JM Financial",
+   "kind": "other",
+   "origin": "india",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": []
+  },
+  {
+   "slug": "dsg-consumer-partners",
+   "name": "DSG Consumer Partners",
+   "kind": "vc",
+   "origin": "global_with_india_team",
+   "origin_basis": "Editorial classification (Listed Bharat), not yet source-checked",
+   "aliases": [
+    "dsgcp"
+   ]
+  }
+ ]
+}
