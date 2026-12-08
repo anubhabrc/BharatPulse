@@ -11,7 +11,7 @@ export interface Investor{slug:string;name:string;kind:InvestorKind;origin:Inves
   portfolio_sources:{id:string;url:string;captured_on:string;method:string;count:number;shown:number;india_only?:boolean;not_indian?:number}[];deals:Deal[];
   stats:{portfolio:number;portfolio_in_directory:number;deals:number;lead_deals:number;companies_in_directory:number;latest_deal:string|null;top_cities:{city:string;count:number}[]}}
 export interface CompanyInvestorLink{investor:string;name:string;kind:InvestorKind;basis:'portfolio'|'headline_lead'|'headline_participant';source?:string;announced_on?:string|null;article_url?:string}
-interface InvestorData{coverage:Record<string,number>;origins:Record<InvestorOrigin,string>;archive_retrieved_at:string;investors:Investor[];by_company:Record<string,CompanyInvestorLink[]>}
+interface InvestorData{coverage:Record<string,number>;name_conflicts:{name:string;row_domain:string;company_slug:string;company_domain:string}[];origins:Record<InvestorOrigin,string>;archive_retrieved_at:string;investors:Investor[];by_company:Record<string,CompanyInvestorLink[]>}
 let data:InvestorData|undefined;
 export const investorData=()=>data??=JSON.parse(readFileSync(join(process.cwd(),'data/investors.json'),'utf8')) as InvestorData;
 export const findInvestor=(slug:string)=>investorData().investors.find(i=>i.slug===slug);

@@ -36,3 +36,19 @@ export function jobSummary(snapshot:JobsSnapshot,slug:string,now=new Date()){
   const items=stale?[]:snapshot.items.filter(item=>item.company_slug===slug);
   return {source,stale,items,total:stale?null:items.length,india:stale?null:items.filter(j=>j.country==='IN').length,bengaluru:stale?null:items.filter(j=>j.country==='IN'&&j.cities.includes('Bengaluru')).length};
 }
+
+/** Instants at which any source's freshness changes (jobSummary: stale before last_success_at and after last_success_at + stale_after_hours). */
+export function jobFreshnessBoundaries(snapshot:JobsSnapshot):number[]{
+  const ms=snapshot.stale_after_hours*3600000,b=new Set<number>();
+  for(const s of snapshot.sources){const t=s.last_success_at?Date.parse(s.last_success_at):NaN;if(Number.isFinite(t)){b.add(t);b.add(t+ms+1);}}
+  return [...b].sort((x,y)=>x-y);
+}
+/** Memoise a value that depends on the clock only through job freshness: rebuilt whenever `now` crosses a freshness boundary. */
+export function freshnessCache<T>(boundaries:number[],build:(now:Date)=>T){
+  let segment=-1,value:T|undefined;
+  return (now=new Date()):T=>{
+    const t=now.getTime();let i=0;while(i<boundaries.length&&boundaries[i]<=t)i++;
+    if(i!==segment||value===undefined){value=build(now);segment=i;}
+    return value;
+  };
+}

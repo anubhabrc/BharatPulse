@@ -25,8 +25,24 @@ const byDomain=new Map(),byName=new Map();
 for(const c of companies.values()){const d=c.website&&domainOf(c.website);if(d&&!byDomain.has(d))byDomain.set(d,c.slug);const n=normName(c.name??'');if(n&&!byName.has(n))byName.set(n,c.slug);}
 // Shared platforms and site builders: a link there says nothing about which company it is.
 const GENERIC=/(^|\.)(linkedin\.com|facebook\.com|instagram\.com|twitter\.com|x\.com|youtube\.com|medium\.com|notion\.site|notion\.so|google\.com|sites\.google\.com|wixsite\.com|vercel\.app|netlify\.app|github\.io|blogspot\.com|wordpress\.com|linktr\.ee|bit\.ly|play\.google\.com|apps\.apple\.com|wa\.me)$/;
+const PUBLISHER=/(^|\.)(entrackr\.com|inc42\.com|yourstory\.com|economictimes\.indiatimes\.com|techcrunch\.com|livemint\.com|moneycontrol\.com|vccircle\.com|business-standard\.com|thehindubusinessline\.com)$/;
 const pathOf=url=>{try{return new URL(/^https?:/i.test(url)?url:`https://${url}`).pathname.replace(/\/+$/,'');}catch{return '';}};
-const matchCompany=(name,website)=>{const d=website&&!GENERIC.test(domainOf(website)??'')&&!pathOf(website)?domainOf(website):null;if(d&&byDomain.has(d))return {slug:byDomain.get(d),by:'website'};const n=normName(name);if(n.length>3&&byName.has(n))return {slug:byName.get(n),by:'name'};return null;};
+// Registrable site of a host (store.embercookware.com -> embercookware.com; abc.co.in -> abc.co.in).
+const siteOf=host=>{const p=(host??'').split('.');return p.slice(/^(co|com|net|org|gov|ac|edu)$/.test(p.at(-2)??'')&&p.length>2?-3:-2).join('.');};
+const aliases=read('data/investor-sources/domain-aliases.json').aliases.map(a=>[siteOf(a.domains[0]),siteOf(a.domains[1])].sort().join(' '));
+const sameCompanySite=(a,b)=>siteOf(a)===siteOf(b)||aliases.includes([siteOf(a),siteOf(b)].sort().join(' '));
+const nameConflicts=[];
+// Website first. A name match is used only when it does not contradict the row's own website: two companies can share a
+// name (Ember AI, embercopilot.ai, is not Ember Cookware, embercookware.com). Conflicts stay unlinked unless a reviewed alias joins the domains.
+const matchCompany=(name,website)=>{
+  const d=website&&!GENERIC.test(domainOf(website)??'')&&!pathOf(website)?domainOf(website):null;
+  if(d&&byDomain.has(d))return {slug:byDomain.get(d),by:'website'};
+  const n=normName(name);if(!(n.length>3&&byName.has(n)))return null;
+  // A catalog 'website' that is a news article or a profile on a shared platform says nothing about the company's own domain.
+  const slug=byName.get(n),cw=domainOf(companies.get(slug).website??''),cd=cw&&!GENERIC.test(cw)&&!PUBLISHER.test(cw)?cw:null;
+  if(d&&cd&&!sameCompanySite(d,cd)){nameConflicts.push({name,row_domain:d,company_slug:slug,company_domain:cd});return null;}
+  return {slug,by:'name'};
+};
 
 // ---- registry ----
 const investors=new Map(),alias=new Map();
@@ -71,8 +87,9 @@ for(const s of captures.sources){
 const FIRM=/(capital|ventures?|partners|fund|vc|invest|holdings|group|global|equity|angels?|network|labs|advisors|asset|management|securities|bank|finance|financial|family-office)/;
 const STOP=/-(and-others|others|existing-investors|existing-backers|its-existing|in-pre|in-seed|in-series|in-a-|in-funding|round|to-|for-|amid|as-|with-|at-a-|at-valuation|valuation|investors?)(-|$)/;
 let unmatched=new Map(),dealCount=0,phraseCount=0;
+const roundsWithInvestor=new Set(); // distinct archive rounds linked to at least one resolved investor
 const aliasKeys=[...alias.keys()].sort((a,b)=>b.length-a.length);
-for(const c of archive.companies)for(const round of c.rounds){
+for(const c of archive.companies)for(const [ri,round] of c.rounds.entries()){
   const found=new Map();
   for(const url of round.article_urls??[]){
     const slug=url.replace(/[?#].*$/,'').replace(/\/+$/,'').split('/').pop()??'';
@@ -85,7 +102,7 @@ for(const c of archive.companies)for(const round of c.rounds){
     for(const part of rest.split(/-and-|--/).map(p=>p.replace(/^-|-$/g,'')).filter(Boolean))if(FIRM.test(part)&&part.split('-').length<=5)unmatched.set(part,(unmatched.get(part)??0)+1);
   }
   for(const [id,{role,url}] of found){
-    const inv=investors.get(id);dealCount++;
+    const inv=investors.get(id);dealCount++;roundsWithInvestor.add(`${c.slug}#${ri}`);
     inv.deals.push({company_slug:c.slug,company_name:c.brand_name,city:c.city,stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role,article_url:url});
   }
 }
@@ -96,14 +113,14 @@ for(const [part,n] of unmatched){
   const slug=slugify(part);investors.set(slug,{slug,name:titled(part),kind:'unclassified',origin:'unknown',origin_basis:'Named in publisher headlines only; not yet classified',website:null,description:null,description_source:null,focus:[],area:null,portfolio:[],portfolio_sources:[],deals:[]});alias.set(part,slug);
 }
 // second pass for the newly added headline-only firms
-for(const c of archive.companies)for(const round of c.rounds){
+for(const c of archive.companies)for(const [ri,round] of c.rounds.entries()){
   for(const url of round.article_urls??[]){
     const slug=url.replace(/[?#].*$/,'').replace(/\/+$/,'').split('/').pop()??'';
     const m=slug.match(/(co-led-by|led-by|backed-by|from)-(.+?)(?:-\d{5,})?$/);if(!m)continue;
     let phrase=m[2];const stop=phrase.search(STOP);if(stop>0)phrase=phrase.slice(0,stop);
     for(const part of `-${phrase}-`.split(/-and-|--/).map(p=>p.replace(/^-|-$/g,'')).filter(Boolean)){
       const id=alias.get(part);const inv=id&&investors.get(id);
-      if(inv&&inv.kind==='unclassified'&&!inv.deals.some(d=>d.article_url===url)){inv.deals.push({company_slug:c.slug,company_name:c.brand_name,city:c.city,stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role:/led-by/.test(m[1])?'lead':'participant',article_url:url});dealCount++;}
+      if(inv&&inv.kind==='unclassified'&&!inv.deals.some(d=>d.article_url===url)){inv.deals.push({company_slug:c.slug,company_name:c.brand_name,city:c.city,stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role:/led-by/.test(m[1])?'lead':'participant',article_url:url});dealCount++;roundsWithInvestor.add(`${c.slug}#${ri}`);}
     }
   }
 }
@@ -126,7 +143,8 @@ for(const inv of list){
 const out={schema_version:1,generated_from:['data/investor-sources/investor-registry.json','data/investor-sources/portfolio-captures.json','data/research-intake.json','data/bwm-archive.json','data/company-directory.json'],
   archive_retrieved_at:archive.retrieved_at,
   coverage:{investors:list.length,with_portfolio:list.filter(i=>i.portfolio.length).length,with_deals:list.filter(i=>i.deals.length).length,portfolio_rows:list.reduce((n,i)=>n+i.portfolio.length,0),
-    portfolio_rows_in_directory:list.reduce((n,i)=>n+i.stats.portfolio_in_directory,0),headline_investor_phrases:phraseCount,headline_deals:dealCount,programme_rows_withheld_person_names:withheld,rounds:archive.companies.reduce((n,c)=>n+c.rounds.length,0)},
+    portfolio_rows_in_directory:list.reduce((n,i)=>n+i.stats.portfolio_in_directory,0),headline_investor_phrases:phraseCount,headline_deals:dealCount,programme_rows_withheld_person_names:withheld,rounds:archive.companies.reduce((n,c)=>n+c.rounds.length,0),rounds_with_named_investor:roundsWithInvestor.size,name_conflicts_unlinked:nameConflicts.length},
+  name_conflicts:nameConflicts,
   origins:registry.origins,investors:list,by_company:byCompany};
 writeFileSync(new URL('../data/investors.json',import.meta.url),JSON.stringify(out));
 console.log(JSON.stringify(out.coverage));

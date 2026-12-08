@@ -37,7 +37,7 @@ export default async function Page({searchParams}:{searchParams:Promise<Record<s
         <div><dt>Portfolio rows</dt><dd>{coverage.portfolio_rows.toLocaleString('en-IN')}</dd></div>
         <div><dt>In our directory</dt><dd>{coverage.portfolio_rows_in_directory.toLocaleString('en-IN')}</dd></div>
         <div><dt>Headline deals</dt><dd>{coverage.headline_deals.toLocaleString('en-IN')}</dd></div>
-        <div><dt>Rounds with a named investor</dt><dd>{Math.round(coverage.headline_investor_phrases/coverage.rounds*100)}%</dd></div>
+        <div><dt>Rounds with a named investor</dt><dd>{Math.round(coverage.rounds_with_named_investor/coverage.rounds*100)}%</dd></div>
       </dl>
     </header>
     <Form action="/vcs" className="investor-filters" role="search">
