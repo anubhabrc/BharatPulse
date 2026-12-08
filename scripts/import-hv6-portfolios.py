@@ -37,6 +37,11 @@ NAV={'the firm','our team','team','media & press','media','press','contact','con
      'privacy & policy','privacy policy','terms & conditions','terms of use','disclaimer','editorial policy','youtube'}
 JUNK=re.compile(r'^founded \d{4}\b|^[0-9a-f]{8}[ -][0-9a-f]{4}[ -][0-9a-f]{4}|\bfounder$|^(EXITED|ACTIVE|ACQUIRED|IPO)\s+[A-Z &]+$|opens a new tab|^(nasdaq|nyse|nse|bse):|why we invested|^[^\w(&]',re.I)   # card metadata, image ids, founder-photo alt text, status+sector labels
 # Rows checked live by Claude (8 Dec) and found not to be portfolio companies.
+# Co-investor sections, cut from their first name to the end of that page (Codex review 8 Dec, PR #1 at 8ab392e). Antler India's homepage
+# follows its 11 portfolio logos with a strip headed 'Antler portfolio companies raise further capital from leading VCs' (Accel, PeakXV,
+# Kalaari ... BEENEXT, DeVC, Global Founders Capital): follow-on investors, not Antler's portfolio. Per firm and per page on purpose:
+# a generic 'first investor name starts a section' rule would cut hundreds of real companies whose names match an investor (tested).
+COINV_START={'antler-india':('https://india.antler.co/','Accel')}
 MANUAL_DROP={'blume-ventures':('Reliance Industries Limited',),'unicorn-india-ventures':('Founders Forge',)}   # Founders Forge: the firm's programme (footer link)   # acquirer of NowFloats, recorded from the 'Acquired by' line
 out=[];stats=C.Counter()
 for r in rows:
@@ -45,7 +50,10 @@ for r in rows:
   seen=set();keep=[]
   # Exit cards ('Acquired by Reliance Retail') sometimes put the ACQUIRER in the name field: drop names that the firm's own tags call an acquirer.
   ACQ={m.lower() for it in r['items'] for k in('sector','status','stage') for m in re.findall(r'(?:acquired by|part of|merged (?:with|into))\s+(.+)',it.get(k) or '',re.I)}
+  cut=COINV_START.get(r['investor_slug']); in_coinv=False
   for it in r['items']:
+    if cut and it['source_page']==cut[0] and it['name'].strip()==cut[1]: in_coinv=True
+    if in_coinv and it['source_page']==cut[0]: stats['dropped_coinvestor_section']+=1; continue
     if it['name'].strip() in MANUAL_DROP.get(r['investor_slug'],()): stats['dropped_manual']+=1; continue
     if it['name'].strip().lower() in ACQ: stats['dropped_acquirer_name']+=1; continue
     if not listpage(it['source_page']): stats['dropped_detail_or_jobs_page']+=1; continue

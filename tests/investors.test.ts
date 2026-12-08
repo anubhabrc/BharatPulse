@@ -84,6 +84,11 @@ test('portfolio captures hold company names only: no card taglines, own funds or
   // Co-investors named on a firm's page are not its portfolio (Antler India lists Accel, Peak XV, Blume ...).
   const antler=rows('hv6-antler-india');
   for(const firm of ['Accel','Blume Ventures','General Catalyst'])assert.ok(!antler.includes(firm),firm);
+  // Codex review 8 Dec: the follow-on investor strip ('Antler portfolio companies raise further capital from leading VCs') is cut whole.
+  for(const firm of ['PeakXV','Peak XV','BEENEXT','DeVC','Global Founders Capital'])assert.ok(!antler.some(n=>n.toLowerCase()===firm.toLowerCase()),firm);
+  assert.deepEqual(antler.filter((n:string)=>n!==undefined).slice(0,11),['BazaarNow','Armory','Green Aero','Aspera','DusQ','Dodge AI','InspeCity','Navana.AI','HouseEazy','Dodo Payments','Freshcon'],'Antler India homepage lists 11 portfolio companies');
+  const antlerIdx=index.investors.find((i:{slug:string})=>i.slug==='antler-india');
+  for(const firm of ['PeakXV','BEENEXT','DeVC','Global Founders Capital'])assert.ok(!antlerIdx.portfolio.some((p:{name:string})=>p.name===firm),'index: '+firm);
   const av=index.investors.find((i:{slug:string})=>i.slug==='avaana-capital');
   assert.equal(av.portfolio.filter((p:{source:string})=>p.source==='hv6-avaana-capital').length,21);
 });
