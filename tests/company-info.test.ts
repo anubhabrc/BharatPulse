@@ -25,7 +25,7 @@ test('profile admission rejects unknown identities, duplicates and dates inconsi
 test('existing office profiles are preserved and new map locations join existing company identities',async()=>{
   const archive=JSON.parse(await readFile('data/bwm-archive.json','utf8'));
   const slugs=[...archive.companies,...directory.companies].map(company=>company.slug);
-  const profiles=parseCompanyInfo([...data.companies,...directory.companies.map(entry=>({slug:entry.slug,description:entry.description,founders:entry.founders,founded_year:entry.founded_year,checked_on:entry.admission.checked_on}))],slugs);
+  const profiles=parseCompanyInfo([...data.companies,...directory.companies.flatMap(entry=>entry.description?[{slug:entry.slug,description:entry.description,founders:entry.founders,founded_year:entry.founded_year,checked_on:entry.admission.checked_on}]:[])],slugs);
   for(const office of offices.offices.filter(office=>office.checked_on<'2026-12-07'))assert.ok(profiles.some(profile=>profile.slug===office.company_slug),office.company_slug);
   for(const office of offices.offices)assert.ok(slugs.includes(office.company_slug),office.company_slug);
   assert.equal(profiles.find(profile=>profile.slug==='fluxgen')?.founded_year,null);

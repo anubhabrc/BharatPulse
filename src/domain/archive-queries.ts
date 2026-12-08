@@ -67,7 +67,7 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       flagged_event_count:rounds.filter(r=>r.quality_flags.length>0).length,
       coverage:profile?'reviewed_directory':'funding_archive',
       ...(company.facts?{description:company.facts.description??undefined,founders:company.facts.founders}:{}),
-      ...(profile?{description:profile.description.text,founders:profile.founders.map(f=>f.name),tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
+      ...(profile?{description:profile.description?.text,founders:profile.founders.map(f=>f.name),tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
     });
   }
   rows.sort((a,b)=>filters.sort==='funding'?compareAmounts(a.tracked_amount_usd,b.tracked_amount_usd)||a.brand_name.localeCompare(b.brand_name):

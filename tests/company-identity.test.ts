@@ -31,7 +31,10 @@ test('first20 review admits only supported companies and adds neither funding ob
  assert.equal(batch.records.length,20);assert.equal(batch.accepted,13);assert.equal(batch.held,7);assert.equal(batch.new_offices,0);
  const accepted=batch.records.filter(r=>r.decision==='accepted');
  for(const record of accepted){const entry=entries.find(e=>e.slug===record.slug)!;assert.ok(entry);assert.ok(entry.evidence.some(e=>e.kind==='establishment'&&!/^HTTP\b/.test(e.note)));const company=catalog.companies.find(c=>c.slug===record.slug)!;assert.deepEqual(company.rounds,[]);assert.equal(company.tracked_amount_usd,null);}
- for(const record of batch.records.filter(r=>r.decision==='needs_review'))assert.ok(!entries.some(e=>e.slug===record.slug));
+ for(const record of batch.records.filter(r=>r.decision==='needs_review')){
+   const later=entries.find(entry=>entry.slug===record.slug);
+   if(later)assert.ok(later.admission.checked_on>record.checked_on,'An earlier hold can only be superseded by a newer review');
+ }
  const before=queryArchive(archive,companyFiltersSchema.parse({})).metrics,after=queryArchive(catalog,companyFiltersSchema.parse({})).metrics;
  assert.equal(after.event_count,before.event_count);assert.equal(after.tracked_amount_usd,before.tracked_amount_usd);
  assert.deepEqual(entries.find(e=>e.slug==='clevertap')!.india_presence.cities,['Mumbai']);

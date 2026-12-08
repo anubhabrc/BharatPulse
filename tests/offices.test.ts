@@ -96,8 +96,10 @@ test('historical office inventory accounts for the Bengaluru cohort and rejected
   const map=build({city:'Bengaluru'});
   const rows=filterArchiveRows(snapshot,companyFiltersSchema.parse({city:'Bengaluru'}),offices);
   const retained=inventory.companies.filter(company=>!excluded.has(company.company_slug));
-  assert.equal(retained.length,map.matched_companies);
-  assert.deepEqual(new Set(retained.map(c=>c.company_slug)),new Set(rows.map(c=>c.slug)));
+  const priorIds=new Set(retained.map(company=>company.company_slug));
+  const laterAdmissions=new Set(directory.companies.filter(entry=>entry.admission.checked_on>inventory.checked_on).map(entry=>entry.slug));
+  assert.equal(rows.length,map.matched_companies);
+  assert.deepEqual(new Set(rows.filter(row=>!laterAdmissions.has(row.slug)||priorIds.has(row.slug)).map(row=>row.slug)),priorIds);
   assert.equal(new Set(inventory.companies.map(c=>c.company_slug)).size,inventory.companies.length);
   for(const slug of ['amagi','healthplix']){
     const current=offices.find(office=>office.company_slug===slug);
