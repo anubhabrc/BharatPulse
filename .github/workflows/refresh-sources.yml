@@ -44,6 +44,8 @@ jobs:
         continue-on-error: true
         if: github.event.schedule == '41 0 * * *' || (github.event_name == 'workflow_dispatch' && (inputs.source == 'all' || inputs.source == 'jobs'))
         run: npm run jobs:sync
+      - name: Rebuild investor index from the refreshed archive
+        run: npm run investors:build
       - name: Check source invariants and database behavior
         run: npm test
       - name: Verify deployable site
@@ -54,7 +56,7 @@ jobs:
         run: |
           git config user.name 'Anubhab Roy Chowdhury'
           git config user.email '64949713+anubhabrc@users.noreply.github.com'
-          git add data/bwm-archive.json data/bwm-import-report.json data/news.json data/jobs.json
+          git add data/bwm-archive.json data/bwm-import-report.json data/news.json data/jobs.json data/investors.json
           if git diff --cached --quiet; then
             echo 'Source snapshots unchanged.'
             exit 0
