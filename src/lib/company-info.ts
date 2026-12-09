@@ -2,5 +2,15 @@ import 'server-only';
 import info from '../../data/company-info.json';
 import {parseCompanyInfo} from '@/domain/company-info';
 import {catalog,directoryEntries} from './catalog';
-export const companyInfo=parseCompanyInfo([...info.companies,...directoryEntries.flatMap(entry=>entry.description?[{slug:entry.slug,description:entry.description,founders:entry.founders,founded_year:entry.founded_year,checked_on:entry.admission.checked_on}]:[])],catalog.companies.map(company=>company.slug));
+import {canonicalCompanySlug} from '@/domain/company-merges';
+const known=new Set(catalog.companies.map(company=>company.slug));
+const previous=info.companies.filter(profile=>known.has(canonicalCompanySlug(profile.slug)));
+const profiles=new Map(previous.map(profile=>[canonicalCompanySlug(profile.slug),{...profile,slug:canonicalCompanySlug(profile.slug)}]));
+for(const entry of directoryEntries){
+  const old=profiles.get(entry.slug),description=entry.description??old?.description;
+  if(!description)continue;
+  profiles.set(entry.slug,{slug:entry.slug,description,founders:entry.founders.length?entry.founders:old?.founders??[],
+    founded_year:entry.bengaluru_proof?entry.founded_year:entry.founded_year??old?.founded_year??null,checked_on:entry.admission.checked_on});
+}
+export const companyInfo=parseCompanyInfo([...profiles.values()],[...known]);
 export const findCompanyInfo=(slug:string)=>companyInfo.find(company=>company.slug===slug);

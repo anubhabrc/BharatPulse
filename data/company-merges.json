@@ -1,0 +1,65 @@
+[
+  {
+    "from": "ferra",
+    "to": "aroleap",
+    "alias": "Ferra",
+    "website": "https://ferra.club/",
+    "registration": "U85300KA2020PTC135204"
+  },
+  {
+    "from": "kutumb",
+    "to": "primetrace",
+    "alias": "Kutumb",
+    "website": "https://kutumbapp.com/",
+    "registration": "U74994KA2020PTC136573"
+  },
+  {
+    "from": "respyr",
+    "to": "humors-tech",
+    "alias": "Respyr",
+    "website": "https://respyr.in/",
+    "registration": "U85300KA2021PTC198299"
+  },
+  {
+    "from": "sri-mandir-appsforbharat",
+    "to": "appsforbharat",
+    "alias": "Sri Mandir (AppsForBharat)",
+    "website": "https://www.srimandir.com",
+    "registration": "U72900KA2020PTC141630"
+  },
+  {
+    "from": "social-hardware",
+    "to": "integra-robotics",
+    "alias": "Social Hardware",
+    "website": "https://www.socialhardware.in/index.html",
+    "registration": "U74999KA2017PTC101445"
+  },
+  {
+    "from": "tuco-intelligent",
+    "to": "tuco-kids",
+    "alias": "Tuco Intelligent",
+    "website": "https://beintelligent.in/",
+    "registration": "U51909KA2022PTC159630"
+  },
+  {
+    "from": "indkal-technologies",
+    "to": "indkal",
+    "alias": "Indkal Technologies",
+    "website": "https://acertvindia.com/",
+    "registration": "U32100KA2018PTC116590"
+  },
+  {
+    "from": "circuit-house-technologies",
+    "to": "lumio",
+    "alias": "Circuit House Technologies",
+    "website": "https://circuithouse.tech/",
+    "registration": "U46593KA2024PTC186289"
+  },
+  {
+    "from": "olake",
+    "to": "datazip",
+    "alias": "OLake",
+    "website": "https://olake.io/",
+    "registration": "U62099KA2023FTC177172"
+  }
+]
