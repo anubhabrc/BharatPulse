@@ -12,6 +12,8 @@ const captures=read('data/investor-sources/portfolio-captures.json');
 const intake=read('data/research-intake.json');
 const archive=read('data/bwm-archive.json');
 const directory=read('data/company-directory.json');
+const merges=read('data/company-merges.json');
+const redirects=new Map(merges.map(merge=>[merge.from,merge.to]));
 
 const slugify=text=>text.normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const domainOf=url=>{try{return new URL(/^https?:/i.test(url)?url:`https://${url}`).hostname.toLowerCase().replace(/^www\d?\./,'');}catch{return null;}};
@@ -19,10 +21,20 @@ const normName=name=>slugify(name).replace(/-(private-limited|pvt-ltd|pvt|ltd|li
 
 // ---- catalog lookup (by website domain first, then normalized name) ----
 const companies=new Map();
-for(const c of archive.companies)companies.set(c.slug,{slug:c.slug,name:c.brand_name,website:c.website_url,city:c.city,sector:c.sector});
+for(const c of archive.companies)if(!redirects.has(c.slug))companies.set(c.slug,{slug:c.slug,name:c.brand_name,website:c.website_url,city:c.city,sector:c.sector});
 for(const c of directory.companies??[])if(!companies.has(c.slug))companies.set(c.slug,{slug:c.slug,name:c.brand_name??c.name,website:c.website_url,city:c.city??c.india_footprint?.[0]??null,sector:c.sector??null});
 const byDomain=new Map(),byName=new Map();
 for(const c of companies.values()){const d=c.website&&domainOf(c.website);if(d&&!byDomain.has(d))byDomain.set(d,c.slug);const n=normName(c.name??'');if(n&&!byName.has(n))byName.set(n,c.slug);}
+for(const {to,alias:aliasName,website} of merges){
+  const d=website&&domainOf(website);
+  if(d&&!byDomain.has(d))byDomain.set(d,to);
+  const n=normName(aliasName);
+  if(n&&!byName.has(n))byName.set(n,to);
+}
+const dealCompany=c=>{
+  const canonical=companies.get(redirects.get(c.slug)??c.slug);
+  return {company_slug:canonical.slug,company_name:canonical.name,city:c.city??canonical.city};
+};
 // Shared platforms and site builders: a link there says nothing about which company it is.
 const GENERIC=/(^|\.)(linkedin\.com|facebook\.com|instagram\.com|twitter\.com|x\.com|youtube\.com|medium\.com|notion\.site|notion\.so|google\.com|sites\.google\.com|wixsite\.com|vercel\.app|netlify\.app|github\.io|blogspot\.com|wordpress\.com|linktr\.ee|bit\.ly|play\.google\.com|apps\.apple\.com|wa\.me)$/;
 const PUBLISHER=/(^|\.)(entrackr\.com|inc42\.com|yourstory\.com|economictimes\.indiatimes\.com|techcrunch\.com|livemint\.com|moneycontrol\.com|vccircle\.com|business-standard\.com|thehindubusinessline\.com)$/;
@@ -103,7 +115,7 @@ for(const c of archive.companies)for(const [ri,round] of c.rounds.entries()){
   }
   for(const [id,{role,url}] of found){
     const inv=investors.get(id);dealCount++;roundsWithInvestor.add(`${c.slug}#${ri}`);
-    inv.deals.push({company_slug:c.slug,company_name:c.brand_name,city:c.city,stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role,article_url:url});
+    inv.deals.push({...dealCompany(c),stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role,article_url:url});
   }
 }
 // Firms named in at least two headlines but not yet in the registry get a minimal, clearly labelled entry.
@@ -120,7 +132,7 @@ for(const c of archive.companies)for(const [ri,round] of c.rounds.entries()){
     let phrase=m[2];const stop=phrase.search(STOP);if(stop>0)phrase=phrase.slice(0,stop);
     for(const part of `-${phrase}-`.split(/-and-|--/).map(p=>p.replace(/^-|-$/g,'')).filter(Boolean)){
       const id=alias.get(part);const inv=id&&investors.get(id);
-      if(inv&&inv.kind==='unclassified'&&!inv.deals.some(d=>d.article_url===url)){inv.deals.push({company_slug:c.slug,company_name:c.brand_name,city:c.city,stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role:/led-by/.test(m[1])?'lead':'participant',article_url:url});dealCount++;roundsWithInvestor.add(`${c.slug}#${ri}`);}
+      if(inv&&inv.kind==='unclassified'&&!inv.deals.some(d=>d.article_url===url)){inv.deals.push({...dealCompany(c),stage:round.stage??null,amount_usd:round.amount_usd??null,announced_on:round.announced_on??null,role:/led-by/.test(m[1])?'lead':'participant',article_url:url});dealCount++;roundsWithInvestor.add(`${c.slug}#${ri}`);}
     }
   }
 }

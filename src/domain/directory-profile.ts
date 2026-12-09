@@ -12,11 +12,20 @@ export const directoryEntrySchema=z.object({
   careers:z.object({url:sourceUrl,source_url:sourceUrl}).strict().nullable(),
   tags:z.array(z.object({label:z.string().min(2).max(45),source_url:sourceUrl,observed_on:z.iso.date()}).strict()).max(4),
   evidence:z.array(z.object({kind:z.enum(['curation','establishment','independent_coverage']),url:sourceUrl,note:z.string().min(10)}).strict()).min(1),
-  admission:z.object({status:z.literal('accepted'),basis:z.enum(['curated_and_established','established_product','editorial_exception','bengaluru_discovery_verified','bengaluru_independent_sources']),reason:z.string().min(30),checked_on:z.iso.date()}).strict(),
-  operating_status:z.object({kind:z.enum(['acquired','shut_down']),acquired_by:z.string().min(2).optional(),source_url:sourceUrl}).strict().optional(),
+  admission:z.object({status:z.literal('accepted'),basis:z.enum(['curated_and_established','established_product','editorial_exception','bengaluru_discovery_verified','bengaluru_independent_sources','bengaluru_registered_office']),reason:z.string().min(30),checked_on:z.iso.date()}).strict(),
+  legal_name:z.string().min(2).nullable().optional(),
+  incorporated:z.object({date:z.iso.date(),year:z.number().int(),id:z.string().min(2),id_type:z.enum(['CIN','LLPIN']),registry:z.string().min(2),legal_status:z.string().nullable()}).strict().optional(),
+  registry_check:z.literal('pending').optional(),
+  bengaluru_proof:z.object({kind:z.string().min(2),text:z.string().min(2),url:sourceUrl,source:z.string().min(2),registration:z.string().min(2).optional()}).strict().optional(),
+  bengaluru_proof_pending:z.literal(true).optional(),
+  operating_status:z.object({kind:z.enum(['acquired','shut_down','product_acquired']),acquired_by:z.string().min(2).optional(),source_url:sourceUrl}).strict().optional(),
 }).strict().superRefine((entry,ctx)=>{
   const basis=entry.admission.basis;
-  const bengaluruAdmission=basis==='bengaluru_discovery_verified'||basis==='bengaluru_independent_sources';
+  const bengaluruAdmission=basis==='bengaluru_discovery_verified'||basis==='bengaluru_independent_sources'||basis==='bengaluru_registered_office';
+  if(entry.registry_check&&entry.incorporated)
+    ctx.addIssue({code:'custom',message:'Pending registration must not include incorporation details'});
+  if(basis==='bengaluru_registered_office'&&(!entry.bengaluru_proof?.registration||entry.bengaluru_proof.kind!=='registered_office'))
+    ctx.addIssue({code:'custom',message:'Registered-office evidence needs an identified registration'});
   const kinds=new Set(entry.evidence.map(e=>e.kind));
   if(!bengaluruAdmission&&(!entry.description||!entry.sector))
     ctx.addIssue({code:'custom',message:'Directory inclusion needs a sourced description and sector'});
