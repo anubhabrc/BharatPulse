@@ -62,14 +62,15 @@ export default function OfficeMarkers({instance,companies,excluded,visible,onAct
     {stacks.map((stack,index)=>{
       const [lead]=stack.companies,count=stack.companies.length,place=lead.office!;
       const labels=count>1?`${lead.name} and ${count-1} more companies`:lead.name;
+      const periphery=stack.companies.some(company=>company.map_display==='periphery_highlight');
       const approximate=stack.companies.every(company=>company.office?.precision==='locality');
       const describe=()=>{
         const point=positions.current[index];
-        if(point)onHover({name:labels,label:(approximate?'Approximate · ':'')+place.place_name,...point});
+        if(point)onHover({name:labels,label:[periphery?'Edge of city':null,approximate?'Approximate':null,place.place_name].filter(Boolean).join(' · '),...point});
       };
       return <button type="button" className="office-coin" key={stack.key} data-key={stack.key}
-        data-company={lead.slug} data-count={count} data-approximate={approximate}
-        aria-label={count>1?`Show ${count} companies at ${place.place_name}, led by ${lead.name}`:`Explore ${lead.name}`}
+        data-company={lead.slug} data-count={count} data-approximate={approximate} data-map-display={periphery?'periphery_highlight':undefined}
+        aria-label={(count>1?`Show ${count} companies at ${place.place_name}, led by ${lead.name}`:`Explore ${lead.name}`)+(periphery?' · Edge of city':'')}
         title={labels} style={{zIndex:stacks.length-index}} tabIndex={-1} hidden
         onClick={event=>{event.stopPropagation();onActivate(stack);}} onMouseEnter={describe} onMouseLeave={()=>onHover(null)}
         onFocus={()=>{focused.current=stack.key;describe();}} onBlur={()=>onHover(null)}>

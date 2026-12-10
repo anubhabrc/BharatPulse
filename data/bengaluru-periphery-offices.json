@@ -1,0 +1,40 @@
+{
+  "offices": [
+    {
+      "id": "galaxeye-bengaluru-primary",
+      "company_slug": "galaxeye",
+      "entity_name": "Galaxeye Space Solutions Private Limited",
+      "address": "Plot 83, Survey 95/1, KIADB Hi-Tech Defence and Aerospace Park, Bengaluru 562149",
+      "address_source_url": "https://galaxeye.space/contact-us",
+      "city": "Bengaluru",
+      "kind": "corporate_office",
+      "place_name": "Hi-Tech Defence and Aerospace Park",
+      "precision": "campus",
+      "longitude": 77.771037,
+      "latitude": 13.222937,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/1076391783",
+      "coordinate_method": "osm_feature",
+      "checked_on": "2026-12-10",
+      "review_status": "accepted",
+      "review_note": "Company address names the KIADB aerospace park. The supplied point falls inside OSM way 1076391783, verified 10 December 2026. This is a shared campus point."
+    },
+    {
+      "id": "sedna-horeca-bengaluru-primary",
+      "company_slug": "sedna-horeca",
+      "entity_name": "Sedna Horeca Private Limited",
+      "address": "Plot No. 35, Hitech Defence & Aerospace Park, KIADB Industrial Area, Mahadevakodigehalli, Bengaluru North Taluk 562149",
+      "address_source_url": "https://sedna.in/contact-us.html",
+      "city": "Bengaluru",
+      "kind": "corporate_office",
+      "place_name": "Hi-Tech Defence and Aerospace Park",
+      "precision": "campus",
+      "longitude": 77.771037,
+      "latitude": 13.222937,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/1076391783",
+      "coordinate_method": "osm_feature",
+      "checked_on": "2026-12-10",
+      "review_status": "accepted",
+      "review_note": "Company address names the KIADB aerospace park. The supplied point falls inside OSM way 1076391783, verified 10 December 2026. This is a shared campus point."
+    }
+  ]
+}

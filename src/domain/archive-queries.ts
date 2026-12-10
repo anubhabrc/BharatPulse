@@ -2,11 +2,15 @@ import {z} from 'zod';
 import {cityLabel} from './city-names';
 import {matchesRules,parseFilterRules} from './discovery-filters';
 import {date} from './import-schema';
+import {operatingStatuses,type OperatingStatus} from './company-lifecycle';
+import type {BengaluruGeography} from './bengaluru-geo-scope';
 import {sumUsd,type ArchiveCompany,type ArchiveSnapshot} from './notion-archive';
 
 export const companyFiltersSchema=z.object({
   q:z.string().max(200).default(''),city:z.string().max(150).default('').transform(value=>cityLabel(value)??''),sector:z.string().max(300).default(''),
   stage:z.string().max(150).default(''),from:z.union([date,z.literal('')]).default(''),to:z.union([date,z.literal('')]).default(''),
+  geo_scope:z.enum(['','bengaluru_metro_periphery']).default(''),
+  status:z.enum(['',...operatingStatuses]).default(''),
   pin_precision:z.enum(['','precise','approximate']).default(''),
   view:z.enum(['all','mapped','reviewed']).default('all'),
   rules:z.string().max(12000).default('').refine(value=>!parseFilterRules(value).error,{message:'Invalid detailed filters'}),
@@ -21,6 +25,8 @@ export interface CompanyRow {
   flagged_event_count:number;
   description?:string;founders?:string[];tags?:string[];careers_url?:string;
   coverage?:'reviewed_directory'|'funding_archive';
+  geo_scope?:BengaluruGeography['geo_scope'];
+  operating_status?:Exclude<OperatingStatus,'active'>;
   latest_news?:{title:string;url:string;source_name:string;published_at:string};
   jobs?:{total:number;india:number;bengaluru:number;checked_at:string};
 }
@@ -45,6 +51,10 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
   for(const company of snapshot.companies) {
     const profile=company.directory_profile;
     if(filters.city&&company.excluded_city_cohorts?.includes(filters.city))continue;
+    const geoScope=company.bengaluru_geography?.geo_scope;
+    const operatingStatus=company.lifecycle?.status??company.directory_profile?.operating_status?.kind;
+    if(filters.geo_scope&&geoScope!==filters.geo_scope)continue;
+    if(filters.status&&(operatingStatus??'active')!==filters.status)continue;
     const companyOffices=officesByCompany.get(company.slug)??[];
     if(filters.view==='reviewed'&&!profile||filters.view==='mapped'&&!companyOffices.length)continue;
     if(filters.pin_precision&&!companyOffices.some(office=>
@@ -54,7 +64,8 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
     const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,company.facts?.description,...company.facts?.founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
     if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
     if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
-    if(filters.city&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!companyOffices.some(office=>cityLabel(office.city)===filters.city))continue;
+    const peripheryMatch=filters.city==='Bengaluru'&&geoScope==='bengaluru_metro_periphery';
+    if(filters.city&&!peripheryMatch&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!companyOffices.some(office=>cityLabel(office.city)===filters.city))continue;
     if(filters.sector&&company.sector!==filters.sector)continue;
     if(filters.tag==='profile'&&!profile||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
     const rounds=company.rounds.filter(r=>(!filters.stage||r.stage===filters.stage)&&(!filters.from||(r.announced_on!==null&&r.announced_on>=filters.from))&&(!filters.to||(r.announced_on!==null&&r.announced_on<=filters.to)));
@@ -66,6 +77,8 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       latest_announced_on:rounds.map(r=>r.announced_on).filter((v):v is string=>!!v&&v<=snapshot.retrieved_at.slice(0,10)).sort().at(-1)??null,
       flagged_event_count:rounds.filter(r=>r.quality_flags.length>0).length,
       coverage:profile?'reviewed_directory':'funding_archive',
+      ...(geoScope?{geo_scope:geoScope}:{}),
+      ...(operatingStatus?{operating_status:operatingStatus}:{}),
       ...(company.facts?{description:company.facts.description??undefined,founders:company.facts.founders}:{}),
       ...(profile?{description:profile.description?.text,founders:profile.founders.map(f=>f.name),tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
     });

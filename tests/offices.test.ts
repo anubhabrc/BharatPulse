@@ -6,6 +6,7 @@ import {buildStartupMap,type CompanyInfo} from '../src/domain/startup-map';
 import {companyFiltersSchema,queryArchive,filterArchiveRows} from '../src/domain/archive-queries';
 import type {ArchiveSnapshot} from '../src/domain/notion-archive';
 import data from '../data/bengaluru-offices.json';
+import peripheryOffices from '../data/bengaluru-periphery-offices.json';
 import review from '../data/office-review.json';
 import inventory from '../data/office-review-inventory.json';
 import exclusions from '../data/bengaluru-scope-exclusions.json';
@@ -15,10 +16,13 @@ import directory from '../data/company-directory.json';
 import {parseDirectoryEntries} from '../src/domain/directory-profile';
 import {composeCatalog} from '../src/domain/catalog';
 import {mapCompanyRow} from '../src/domain/map-directory';
+import geography from '../data/bengaluru-geo-scope.json';
+import {bengaluruPeriphery} from '../src/domain/bengaluru-geo-scope';
 const catalogue=composeCatalog(JSON.parse(await readFile('data/bwm-archive.json','utf8')) as ArchiveSnapshot,parseDirectoryEntries(directory.companies));
 const excluded=new Set(exclusions.records.map(record=>record.company_slug));
-const snapshot={...catalogue,companies:catalogue.companies.map(company=>excluded.has(company.slug)?{...company,excluded_city_cohorts:['Bengaluru']}:company)};
-const offices=parseOffices(data.offices);
+const periphery=bengaluruPeriphery(catalogue.companies,geography);
+const snapshot={...catalogue,companies:catalogue.companies.map(company=>({...company,excluded_city_cohorts:excluded.has(company.slug)?['Bengaluru']:undefined,bengaluru_geography:periphery.get(company.slug)}))};
+const offices=parseOffices([...data.offices,...peripheryOffices.offices]);
 const build=(filters={})=>buildStartupMap(snapshot,companyFiltersSchema.parse(filters),cities.cities,profiles.companies as CompanyInfo[],cities.source_url,offices);
 
 test('accepted office points belong to existing companies and retain address and coordinate provenance',()=>{
@@ -27,7 +31,8 @@ test('accepted office points belong to existing companies and retain address and
     assert.ok(snapshot.companies.some(company=>company.slug===office.company_slug));assert.equal(office.city,'Bengaluru');
     if(office.coordinate_method==='osm_feature')assert.notEqual(new URL(office.address_source_url).host,new URL(office.coordinate_source_url).host);
     else assert.equal(office.coordinate_method,'company_published_map_link');
-    assert.ok(!review.candidates.some(candidate=>candidate.company_slug===office.company_slug));
+    const earlier=review.candidates.find(candidate=>candidate.company_slug===office.company_slug);
+    if(earlier)assert.ok(office.checked_on>earlier.checked_on,'A newer check is required to resolve a historical hold');
     if(office.checked_on<=inventory.checked_on){
       const tracked=inventory.companies.find(company=>company.company_slug===office.company_slug);
       assert.equal(tracked?.status,'accepted');assert.equal(tracked?.accepted_office_id,office.id);
@@ -152,4 +157,34 @@ test('Bengaluru precision filters distinguish locality pins and preserve company
     assert.ok(!filterArchiveRows(snapshot,filters,offices).some(row=>row.slug===slug));
     assert.ok(filterArchiveRows(snapshot,companyFiltersSchema.parse({}),offices).some(row=>row.slug===slug));
   }
+});
+
+test('Bengaluru includes the two restored metro-edge records and preserves the outside-metro exclusions',()=>{
+  const cityRows=filterArchiveRows(snapshot,companyFiltersSchema.parse({city:'Bengaluru'}),offices);
+  for(const slug of ['difacto','tiea-connectors']){
+    assert.ok(!excluded.has(slug));
+    assert.equal(cityRows.find(row=>row.slug===slug)?.geo_scope,'bengaluru_metro_periphery');
+  }
+  for(const slug of ['make-in-the-box','bazaarnow']){
+    assert.ok(excluded.has(slug));
+    assert.ok(!cityRows.some(row=>row.slug===slug));
+    assert.ok(snapshot.companies.some(company=>company.slug===slug));
+  }
+});
+
+test('edge-of-city filtering includes all nine tagged companies and uses the two reviewed campus pins',()=>{
+  const filters=companyFiltersSchema.parse({city:'Bengaluru',geo_scope:'bengaluru_metro_periphery'});
+  const list=queryArchive(snapshot,filters,offices),map=build(filters);
+  assert.equal(list.total,9);
+  assert.equal(map.matched_companies,list.total);
+  assert.deepEqual(new Set(list.companies.map(row=>row.slug)),new Set(geography.map(row=>row.company_slug)));
+  assert.ok(list.companies.every(row=>row.geo_scope==='bengaluru_metro_periphery'));
+  assert.deepEqual(map.offices.map(c=>c.slug).sort(),['galaxeye','sedna-horeca']);
+  for(const office of map.offices){
+    assert.equal(office.map_display,'periphery_highlight');
+    assert.equal(office.office?.precision,'campus');
+    assert.equal(office.office?.coordinate_source_url,'https://www.openstreetmap.org/way/1076391783');
+    assert.equal(mapCompanyRow(office)?.geo_scope,'bengaluru_metro_periphery');
+  }
+  assert.ok(map.office_features.every(feature=>feature.properties?.map_display==='periphery_highlight'));
 });

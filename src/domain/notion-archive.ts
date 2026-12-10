@@ -1,6 +1,8 @@
 import {createHash} from 'node:crypto';
 import type {CompanyFacts} from './company-facts';
 import type {DirectoryEntry} from './directory-profile';
+import type {CompanyLifecycle} from './company-lifecycle';
+import type {BengaluruGeography} from './bengaluru-geo-scope';
 
 export const BWM_ROOT_ID='56051167-de46-4258-a6c5-8c144f30fdac';
 export const BWM_ROOT_URL='https://meadow-pillow-7fa.notion.site/Weekly-Funding-Updates-56051167de464258a6c58c144f30fdac';
@@ -24,6 +26,8 @@ export interface ArchiveCompany {
   directory_profile?:DirectoryEntry;
   facts?:CompanyFacts;
   excluded_city_cohorts?:readonly string[];
+  bengaluru_geography?:BengaluruGeography;
+  lifecycle?:CompanyLifecycle;
 }
 export interface ArchiveSnapshot {
   schema_version:1; source_name:string; source_url:string; retrieved_at:string;

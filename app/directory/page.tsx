@@ -10,6 +10,8 @@ import {factOptions} from '@/domain/discovery-filters';
 import {summarizeRows} from '@/domain/company-facts';
 import AdvancedFilters from '../components/advanced-filters';
 import SearchTools from '../components/search-tools';
+import DirectoryFeedback from '../components/directory-feedback';
+import {operatingStatuses,operatingStatusLabels} from '@/domain/company-lifecycle';
 import {offices} from '@/lib/offices';
 import {enrichDirectoryRows} from '@/lib/directory-signals';
 import {archiveOptions,companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
@@ -31,7 +33,7 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
   const results=directoryResults(rows,'',view,mapped,filters.offset,filters.limit,aliases);
   const pageUrl=(offset:number)=>{const params=new URLSearchParams();for(const [key,value] of Object.entries({...filters,view,offset}))if(value!==''||key==='city')params.set(key,String(value));return `/directory?${params}`;};
   return <><SiteHeader active="directory"/><main className="catalog-page">
-    <section className="catalog-intro"><div><p className="eyebrow">THE COMPANY FIELD GUIDE</p><h1>Companies, in detail.</h1><p>Search names, founders and what companies do. Explore the records beyond their place on the map.</p></div><div className="catalog-tally"><strong>{results.total.toLocaleString('en-IN')}</strong><span>matching company records</span><small>{universeSummary.companies.toLocaleString('en-IN')} across all locations</small></div></section>
+    <section className="catalog-intro"><div><p className="eyebrow">THE COMPANY FIELD GUIDE</p><h1>Companies, in detail.</h1><p>Search names, founders and what companies do. Explore the records beyond their place on the map.</p><p><DirectoryFeedback/> <small>via public GitHub issue</small></p></div><div className="catalog-tally"><strong>{results.total.toLocaleString('en-IN')}</strong><span>matching company records</span><small>{universeSummary.companies.toLocaleString('en-IN')} across all locations</small></div></section>
     <Form key={JSON.stringify({...filters,view})} className="catalog-filters" action="/directory" role="search">
       <div className="catalog-search"><label htmlFor="catalog-query">Search companies</label><div><Icon name="search" size={20}/><input id="catalog-query" name="q" type="search" placeholder="Name, founder or product…" defaultValue={filters.q}/><button type="submit">Search</button></div></div>
       <div className="catalog-filter-grid">
@@ -39,7 +41,11 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
         <label>Sector<SearchSelect><select name="sector" defaultValue={filters.sector}><option value="">All sectors</option>{options.sectors.map(sector=><option key={sector}>{sector}</option>)}</select></SearchSelect></label>
         <label>Coverage<SearchSelect><select name="view" defaultValue={view}><option value="all">All records</option><option value="reviewed">Reviewed</option><option value="mapped">Office mapped</option></select></SearchSelect></label>
         <label>Sort by<SearchSelect><select name="sort" defaultValue={filters.sort}><option value="name">Name · A–Z</option><option value="recent">Latest funding</option><option value="funding">Tracked funding amount</option></select></SearchSelect></label>
+        <label>Operating status<SearchSelect><select name="status" defaultValue={filters.status}><option value="">All statuses</option>{operatingStatuses.map(status=><option key={status} value={status}>{operatingStatusLabels[status]}</option>)}</select></SearchSelect></label>
+        <label className="directory-scope-toggle"><input type="checkbox" name="geo_scope" value="bengaluru_metro_periphery" defaultChecked={Boolean(filters.geo_scope)}/> Edge of city only</label>
       </div>
+      {filters.status==='active'&&<p className="muted">Includes records with no documented operating change. Current operations may be unconfirmed.</p>}
+      {filters.status==='shut_down'&&<p className="muted">Includes companies listed as inactive by their accelerator.</p>}
       <details className="catalog-more-filters" open={!!(filters.stage||filters.tag||filters.from||filters.to||filters.pin_precision)}><summary>More filters</summary><div className="catalog-filter-grid">
         <label>Map location precision<SearchSelect><select name="pin_precision" defaultValue={filters.pin_precision}><option value="">Any precision</option><option value="precise">Building and campus points</option><option value="approximate">Approximate localities</option></select></SearchSelect></label>
         <label>Company signal<SearchSelect><select name="tag" defaultValue={filters.tag}><option value="">Any signal</option><option value="careers">Sourced careers link</option><option value="bootstrapped">Bootstrapped · sourced</option><option value="profile">Reviewed admission</option></select></SearchSelect></label>
