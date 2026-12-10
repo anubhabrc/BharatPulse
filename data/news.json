@@ -1,8 +1,179 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T11:40:58.279Z",
+  "updated_at": "2026-12-10T03:19:38.287Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "d4777ab86d0edb48afa0130f",
+      "title": "Paytm’s Year Of Profits, YouTube’s Voice Police & More",
+      "url": "https://inc42.com/buzz/paytms-year-of-profits-youtubes-voice-police-more/",
+      "published_at": "2026-12-10T02:30:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "voice"
+      ],
+      "tags": []
+    },
+    {
+      "id": "88e669b0b2b0ec059ce2f624",
+      "title": "How Walmart took control of Flipkart’s board months before its CEO quit",
+      "url": "https://the-ken.com/story/how-walmart-took-control-of-flipkarts-board-months-before-its-ceo-quit/",
+      "published_at": "2026-12-10T02:30:10.000Z",
+      "source_id": "the-ken",
+      "source_name": "The Ken",
+      "company_slugs": [
+        "flipkart"
+      ],
+      "tags": []
+    },
+    {
+      "id": "21e6263d387151b36c1d35f2",
+      "title": "Haldiram’s, ITC & Co stare at a product overhaul to deal with warnings on sugar and salt",
+      "url": "https://the-ken.com/story/haldirams-itc-co-stare-at-a-product-overhaul-to-deal-with-warnings-on-sugar-salt-fats/",
+      "published_at": "2026-12-10T02:15:07.000Z",
+      "source_id": "the-ken",
+      "source_name": "The Ken",
+      "company_slugs": [
+        "salt"
+      ],
+      "tags": []
+    },
+    {
+      "id": "77eed8462ff82818006ce77e",
+      "title": "Razorpay gets leaner ahead of IPO; AI a key differentiator for SMB hiring: LinkedIn",
+      "url": "https://yourstory.com/2026/12/razorpay-gets-leaner-ahead-of-ipoai-a-key-differentiator-for-smb-hiring-linkedin",
+      "published_at": "2026-12-10T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "c36bae51cd00575bfedf9f10",
+      "title": "Unacademy’s Big Move In 2026: From The House Of Gaurav Munjal To upGrad",
+      "url": "https://inc42.com/features/unacademys-big-move-in-2026-from-the-house-of-gaurav-munjal-to-upgrad/",
+      "published_at": "2026-12-10T01:31:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "upgrad",
+        "unacademy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "856d52a5afacbd5ceca39487",
+      "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+      "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners",
+      "published_at": "2026-12-10T00:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "oolka"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "50cdc2dd302c183b3f657b31",
+      "title": "Accel Offloads ₹136 Cr Stake In BlackBuck Via Block Deal",
+      "url": "https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/",
+      "published_at": "2026-12-09T21:42:20.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "blackbuck"
+      ],
+      "tags": []
+    },
+    {
+      "id": "956cf6a17a5b1308db66ca39",
+      "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+      "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%e2%82%b9424-cr-from-anchor-investors/",
+      "published_at": "2026-12-09T18:58:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "74895b19fef86420a1f11073",
+      "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+      "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+      "published_at": "2026-12-09T15:00:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "548149e8e31e6049269619dd",
+      "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
+      "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners",
+      "published_at": "2026-12-09T15:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e9f8b96202d6e3d08b35fcbd",
+      "title": "Startup news and updates: Daily roundup (December 9, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-9-2026",
+      "published_at": "2026-12-09T12:37:19.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "cb48aec562740556020f549a",
+      "title": "[Update] InCred IPO: Issue Subscribed 50% On Day 1",
+      "url": "https://inc42.com/buzz/incred-ipo-issue-subscribed-3-on-day-1-so-far/",
+      "published_at": "2026-12-09T12:30:42.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "525c8114a105121d09698a5b",
+      "title": "India Inc's next challenge is finding investment opportunities, not funding: S&P",
+      "url": "https://yourstory.com/2026/12/india-incs-next-challenge-finding-investment-opportunities-not-funding-sp",
+      "published_at": "2026-12-09T12:08:56.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "f706a01d7d1ec621fc32fd07",
+      "title": "5 startup schemes and policy changes founders must know about in 2026",
+      "url": "https://yourstory.com/2026/12/five-major-startup-schemes-venture-capital-deeptech-innovation-research-fund-india",
+      "published_at": "2026-12-09T12:05:54.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
     {
       "id": "b31556b498f3dde74255d7e3",
       "title": "Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
@@ -40,18 +211,6 @@
       "source_name": "Inc42",
       "company_slugs": [],
       "tags": []
-    },
-    {
-      "id": "cb48aec562740556020f549a",
-      "title": "InCred IPO: Issue Subscribed 3% On Day 1 So Far",
-      "url": "https://inc42.com/buzz/incred-ipo-issue-subscribed-3-on-day-1-so-far/",
-      "published_at": "2026-12-09T09:57:42.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": [
-        "ipo"
-      ]
     },
     {
       "id": "15c3be9bd3c5db6e8f1932b8",
@@ -642,7 +801,9 @@
       "published_at": "2026-12-08T04:08:55.000Z",
       "source_id": "entrackr",
       "source_name": "Entrackr",
-      "company_slugs": [],
+      "company_slugs": [
+        "arkle-energy-solutions-pvt-ltd"
+      ],
       "tags": [
         "funding"
       ]
@@ -5324,9 +5485,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-09T11:40:58.279Z",
-      "last_success_at": "2026-12-09T11:40:58.279Z",
-      "latest_entry_at": "2026-12-09T10:17:55.000Z",
+      "checked_at": "2026-12-10T03:19:38.287Z",
+      "last_success_at": "2026-12-10T03:19:38.287Z",
+      "latest_entry_at": "2026-12-10T02:30:30.000Z",
       "item_count": 24,
       "error": null
     },
@@ -5335,8 +5496,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-09T11:40:58.279Z",
-      "last_success_at": "2026-12-09T11:40:58.279Z",
+      "checked_at": "2026-12-10T03:19:38.287Z",
+      "last_success_at": "2026-12-10T03:19:38.287Z",
       "latest_entry_at": "2026-12-09T10:50:00.000Z",
       "item_count": 50,
       "error": null
@@ -5346,9 +5507,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-09T11:40:58.279Z",
-      "last_success_at": "2026-12-09T11:40:58.279Z",
-      "latest_entry_at": "2026-12-09T10:28:32.000Z",
+      "checked_at": "2026-12-10T03:19:38.287Z",
+      "last_success_at": "2026-12-10T03:19:38.287Z",
+      "latest_entry_at": "2026-12-10T02:00:00.000Z",
       "item_count": 20,
       "error": null
     },
@@ -5357,9 +5518,9 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-09T11:40:58.279Z",
-      "last_success_at": "2026-12-09T11:40:58.279Z",
-      "latest_entry_at": "2026-12-09T02:30:59.000Z",
+      "checked_at": "2026-12-10T03:19:38.287Z",
+      "last_success_at": "2026-12-10T03:19:38.287Z",
+      "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
       "error": null
     },
@@ -5368,10 +5529,10 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-09T11:40:58.279Z",
-      "last_success_at": "2026-12-09T11:40:58.279Z",
+      "checked_at": "2026-12-10T03:19:38.287Z",
+      "last_success_at": "2026-12-10T03:19:38.287Z",
       "latest_entry_at": "2026-12-08T13:20:00.000Z",
-      "item_count": 50,
+      "item_count": 49,
       "error": null
     }
   ]
