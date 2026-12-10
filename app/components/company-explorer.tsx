@@ -1,6 +1,6 @@
 'use client';
 import SearchSelect from './search-select';
-import {useEffect,useRef,useState,useTransition,type FormEvent} from 'react';
+import {useEffect,useMemo,useRef,useState,useSyncExternalStore,useTransition,type FormEvent} from 'react';
 import {useRouter} from 'next/navigation';
 import Link from 'next/link';
 import StartupMap from './startup-map';
@@ -20,16 +20,27 @@ import {Icon} from './icons';
 import {selectedCompanySlug,companySelectionUrl} from '@/domain/selection-url';
 import type {AreaSummary} from '@/domain/area-summary';
 
+const mobileSearchLayout='(max-width:760px)';
+function subscribeToMobileLayout(update:()=>void){
+  const query=window.matchMedia(mobileSearchLayout);
+  query.addEventListener('change',update);
+  return ()=>query.removeEventListener('change',update);
+}
+
 export interface ExplorerProps {companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
 export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,active=true}:ExplorerProps & {active?:boolean}) {
   const filterDialog=useRef<HTMLDialogElement>(null);
+  const mobile=useSyncExternalStore(subscribeToMobileLayout,()=>window.matchMedia(mobileSearchLayout).matches,()=>false);
+  const [searchOpen,setSearchOpen]=useState<boolean|null>(null);
+  const panelOpen=searchOpen??!mobile;
+  const searchToggle=useRef<HTMLButtonElement>(null);
   const router=useRouter(),[pending,startTransition]=useTransition();
   const [selected,setSelected]=useState<MapCompany|null>(null);
   const [areaSummary,setAreaSummary]=useState<AreaSummary|null>(null),[areaReset,setAreaReset]=useState(0);
   function clearArea(){setAreaSummary(null);setAreaReset(value=>value+1);}
   const [locatedOnly,setLocatedOnly]=useState(Boolean(mapData)&&!filters.q&&!filters.tag&&!filters.rules);
-  const officeLookup=new Map(mapData?.offices.map(company=>[company.slug,company])??[]);
-  const officeRows=mapData?.offices.flatMap(company=>{const row=mapCompanyRow(company);return row?[row]:[];})??[];
+  const officeLookup=useMemo(()=>new Map(mapData?.offices.map(company=>[company.slug,company])??[]),[mapData]);
+  const officeRows=useMemo(()=>mapData?.offices.flatMap(company=>{const row=mapCompanyRow(company);return row?[row]:[];})??[],[mapData]);
   const areaSlugs=areaSummary?new Set(areaSummary.companies.map(c=>c.slug)):null;
   const visibleCompanies=areaSlugs?officeRows.filter(c=>areaSlugs.has(c.slug)):locatedOnly&&mapData?officeRows:companies,visibleTotal=areaSummary?areaSummary.companies.length:locatedOnly&&mapData?officeRows.length:total;
   const list=useRef<HTMLDivElement>(null),form=useRef<HTMLFormElement>(null);
@@ -41,7 +52,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
   const params=(patch:Partial<CompanyFilters>)=>{const query=new URLSearchParams();for(const [key,value] of Object.entries({...filters,...patch}))if(value!==''||key==='city')query.set(key,String(value));return `/?${query}`;};
   function search(form:HTMLFormElement,name?:string){const query=new URLSearchParams();for(const [key,value] of new FormData(form))if(String(value).trim()||key==='city')query.set(key,String(value).trim());if(name!==undefined){if(name)query.set('q',name);else query.delete('q');}startTransition(()=>router.push(`/?${query}`,{scroll:false}));}
   function submit(event:FormEvent<HTMLFormElement>){event.preventDefault();filterDialog.current?.close();search(event.currentTarget);}
-  function explore(row:CompanyRow){const known=mapData?.offices.find(c=>c.slug===row.slug)??mapData?.featured.find(c=>c.slug===row.slug),hub=mapData?.hubs.find(h=>!!row.city&&h.reported_cities.includes(row.city));selectCompany(known??{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:hub?.id??'',founders:row.founders??[],description:row.description??null});}
+  function explore(row:CompanyRow){if(mobile)setSearchOpen(false);const known=officeLookup.get(row.slug)??mapData?.featured.find(c=>c.slug===row.slug),hub=mapData?.hubs.find(h=>!!row.city&&h.reported_cities.includes(row.city));selectCompany(known??{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:hub?.id??'',founders:row.founders??[],description:row.description??null});}
   useEffect(()=>{if(!active||!selected||selectedCompanySlug(window.location.hash)!==selected.slug||!window.matchMedia('(max-width:760px)').matches)return;requestAnimationFrame(()=>{
     const panel=document.querySelector<HTMLElement>('.home-workspace:not([hidden]) .atlas-panel');
     if(!panel)return;
@@ -50,8 +61,12 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
     panel.querySelector<HTMLElement>('.map-inspector')?.focus({preventScroll:true});
   });},[active,selected?.slug]);
   const advanced=!!(filters.stage||filters.from||filters.to||filters.tag||filters.rules||filters.pin_precision);
-  return <><main className="discovery-workspace">
-    <section className="directory-panel" aria-label="Startup directory">
+  return <><main className="discovery-workspace" data-search-panel={panelOpen?'open':'closed'} onKeyDown={event=>{
+    if(event.key==='Escape'&&panelOpen&&mobile&&event.currentTarget.querySelector('#map-company-search')?.contains(document.activeElement)&&!filterDialog.current?.open){
+      setSearchOpen(false);searchToggle.current?.focus();
+    }
+  }}>
+    <section id="map-company-search" className="directory-panel" aria-label="Startup directory" inert={!panelOpen}>
       <div className="directory-heading"><p className="eyebrow">LISTED BHARAT · CITY GUIDE <span>BLR / 2026</span></p><h1>Bengaluru, mapped.<span className="heading-star" aria-hidden="true">✳</span></h1><p>A field guide to the city’s builders.</p></div>
       <form key={filterKey} ref={form} onSubmit={submit} role="search" className="directory-filters">
         <CompanySearch companies={searchCompanies} initialQuery={filters.q} filterCount={[filters.sector,filters.stage,filters.from,filters.to,filters.tag,filters.rules,filters.pin_precision].filter(Boolean).length} onOpenFilters={()=>filterDialog.current?.showModal()} onChoose={name=>{if(form.current)search(form.current,name);}}/>
@@ -84,13 +99,22 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
             {!!company.tags?.length&&<div className="company-tags">{company.tags.map(tag=><span key={tag}>{tag}</span>)}</div>}
             <div className="company-card-facts"><span><Icon name="pin" size={13}/>{officeLookup.get(company.slug)?.office?.city??company.city??'Location not reported'}<em hidden={locatedOnly} className={`office-badge${officeLookup.has(company.slug)?'':' is-city-only'}`}>{officeLookup.has(company.slug)?'Office located':'City only'}</em></span>{company.tracked_event_count>0&&<strong title={company.tracked_amount_usd?formatUsd(company.tracked_amount_usd):'Amount undisclosed'}>{compactUsd(company.tracked_amount_usd)}<span> tracked</span></strong>}</div>
             {locatedOnly&&officeLookup.get(company.slug)?.office&&<p className="directory-office-address">{officeLookup.get(company.slug)!.office!.place_name}<span>{officePrecisionLabel[officeLookup.get(company.slug)!.office!.precision]}</span></p>}
-          </button>{company.jobs&&company.jobs.india>0&&<Link className="card-job-signal" href={`/company/${company.slug}#jobs`}>{company.jobs.india} India job postings <span>{company.jobs.bengaluru} include Bengaluru</span></Link>}{company.latest_news&&<a className="card-news-update" href={company.latest_news.url} target="_blank" rel="noreferrer"><small>{company.latest_news.source_name} · {displayDate(company.latest_news.published_at)}</small><span>{company.latest_news.title}</span></a>}<div className="company-card-footer"><span>{company.tracked_event_count?`${company.tracked_event_count} funding ${company.tracked_event_count===1?'event':'events'} · ${displayDate(company.latest_announced_on)}`:'Funding history not tracked'}</span><div>{company.careers_url&&<a className="card-careers" href={company.careers_url} target="_blank" rel="noreferrer">Careers</a>}<Link href={`/company/${company.slug}`} aria-label={`${company.brand_name} full profile`}><Icon name="external" size={14}/></Link></div></div>
+          </button>{company.jobs&&company.jobs.india>0&&<Link prefetch={false} className="card-job-signal" href={`/company/${company.slug}#jobs`}>{company.jobs.india} India job postings <span>{company.jobs.bengaluru} include Bengaluru</span></Link>}{company.latest_news&&<a className="card-news-update" href={company.latest_news.url} target="_blank" rel="noreferrer"><small>{company.latest_news.source_name} · {displayDate(company.latest_news.published_at)}</small><span>{company.latest_news.title}</span></a>}<div className="company-card-footer"><span>{company.tracked_event_count?`${company.tracked_event_count} funding ${company.tracked_event_count===1?'event':'events'} · ${displayDate(company.latest_announced_on)}`:'Funding history not tracked'}</span><div>{company.careers_url&&<a className="card-careers" href={company.careers_url} target="_blank" rel="noreferrer">Careers</a>}<Link prefetch={false} href={`/company/${company.slug}`} aria-label={`${company.brand_name} full profile`}><Icon name="external" size={14}/></Link></div></div>
         </article>)}
         {!pending&&!visibleCompanies.length&&<div className="directory-empty"><Icon name="search" size={34}/><h2>{locatedOnly?'No sourced offices here yet':'No startups found'}</h2><p>{locatedOnly?'Company records may still be available. Their addresses have not been resolved for this view.':'Try another name or broaden your filters.'}</p>{locatedOnly?<button onClick={()=>{clearArea();setLocatedOnly(false);}}>Browse all company records</button>:<Link className="button-link" href="/">Reset filters</Link>}</div>}
         {!areaSummary&&!locatedOnly&&total>0&&<nav className="directory-pagination" aria-label="Company pages"><span>{Math.min(filters.offset+1,total)}–{Math.min(filters.offset+filters.limit,total)} of {total.toLocaleString('en-IN')}</span><div>{filters.offset>0&&<Link href={params({offset:Math.max(0,filters.offset-filters.limit)})} scroll={false}>Previous</Link>}{filters.offset+filters.limit<total&&<Link href={params({offset:filters.offset+filters.limit})} scroll={false}>Next</Link>}</div></nav>}
       </div>
     </section>
-    <section className="atlas-panel" aria-label="Bengaluru startup map">{mapData?<StartupMap visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(mapData.offices.find(c=>c.slug===company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
+    <section className="atlas-panel" aria-label="Bengaluru startup map"><button
+      type="button" ref={searchToggle} className="map-search-toggle"
+      aria-expanded={panelOpen} aria-controls="map-company-search"
+      aria-label={panelOpen?'Collapse company search':'Expand company search'}
+      title={panelOpen?'Collapse company search':'Expand company search'}
+      onClick={()=>{filterDialog.current?.close();setSearchOpen(!panelOpen);}}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14"/><path className="search-toggle-arrow" d="m16 9-3 3 3 3"/>
+      </svg>
+    </button>{mapData?<StartupMap visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(officeLookup.get(company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
   </main>
   <NewsTicker items={headlines}/>
   </>;

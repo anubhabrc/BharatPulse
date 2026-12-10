@@ -11,7 +11,7 @@ export default function DirectoryCards({companies,mappedSlugs}:{companies:Compan
  const [chosen,setChosen]=useState<CompanyRow[]>([]),[compareOpen,setCompareOpen]=useState(false);
  const [preview,setPreview]=useState<string|null>(null),mapped=new Set(mappedSlugs);
  return <><div className="comparison-toolbar"><span>Select up to 3 companies to compare recorded facts.</span>{!!chosen.length&&<><button type="button" disabled={chosen.length<2} onClick={()=>setCompareOpen(true)}>Compare ({chosen.length}/3)</button><button type="button" onClick={()=>setChosen([])}>Clear selection</button></>}</div><section className="catalog-grid" aria-label="Company results">{companies.map(company=><article className="catalog-card" key={company.slug}>
-  <Link className="catalog-card-main" href={`/company/${company.slug}`} aria-label={`Open ${company.brand_name} company profile`}>
+  <Link prefetch={false} className="catalog-card-main" href={`/company/${company.slug}`} aria-label={`Open ${company.brand_name} company profile`}>
    <div className="catalog-card-heading"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h3>{company.brand_name}</h3><p>{company.sector??'Sector not reported'}</p></div></div>
    <p className={`catalog-description${company.description?'':' is-unknown'}`}>{company.description??'A sourced company description has not been reviewed yet. Open the profile for available records.'}</p>
    {!!company.founders?.length&&<p className="catalog-founders"><span>Founders</span> {company.founders.slice(0,3).join(' · ')}{company.founders.length>3?' · more in profile':''}</p>}
