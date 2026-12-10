@@ -36,12 +36,14 @@ export default function CompanyLifecycleSection({company}:{company:ArchiveCompan
   const deals=lifecycle?.deals??[];
   const acquisitions=lifecycle?.acquisitions??[];
   const closure=lifecycle?.closure;
+  const productClosures=lifecycle?.product_closures??[];
   const legacyOnly=legacy&&!closure&&!deals.length;
   return <>
-    {(closure||deals.length>0||legacyOnly)&&<section className="repository">
+    {(closure||deals.length>0||productClosures.length>0||legacyOnly)&&<section className="repository">
       <h2>Operating history</h2>
       <ul className="company-lifecycle-events">
         {closure&&<li>{closure.kind==='inactive_listing'?'Listed as inactive':'Shut down'}<EventDate value={closure.date}/> · <Evidence url={closure.source_url}/></li>}
+        {productClosures.map(row=><li key={row.source_url}>{row.product} shut down<EventDate value={row.date}/> · <Evidence url={row.source_url}/></li>)}
         {deals.map(row=><li key={`${row.kind}:${row.source_url}`}>{row.confidence==='profile_only'?'Reported ':''}{row.confidence==='profile_only'?outgoing[row.kind].toLowerCase():outgoing[row.kind]} <Party party={row.acquirer}/><EventDate value={row.date}/> · <Evidence url={row.source_url} confidence={row.confidence}/></li>)}
         {legacyOnly&&<li>{legacy.kind==='shut_down'?'Reported shut down':legacy.kind==='product_acquired'?'Product acquired':'Reported acquired'}{legacy.acquired_by&&<> by {legacy.acquired_by}</>} · <Evidence url={legacy.source_url}/></li>}
       </ul>

@@ -38,3 +38,11 @@ test('evidence dates keep their supplied precision',()=>{
   assert.match(formatLifecycleDate('2025-01'),/^Jan\s+2025$/);
   assert.match(formatLifecycleDate('2020-11-23'),/^23\s+Nov\s+2020$/);
 });
+
+test('the sourced PicSee shutdown appears in product history without marking Billion Hearts shut down',()=>{
+  const history=companyLifecycle([company('billion-hearts')],{deals:[],closures:[],product_closures:reviewed.product_closures});
+  const row=history.get('billion-hearts');
+  assert.equal(row?.status,null);
+  assert.equal(row?.product_closures?.[0].product,'PicSee');
+  assert.equal(row?.product_closures?.[0].date,'2026-07');
+});

@@ -79,8 +79,9 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       coverage:profile?'reviewed_directory':'funding_archive',
       ...(geoScope?{geo_scope:geoScope}:{}),
       ...(operatingStatus?{operating_status:operatingStatus}:{}),
-      ...(company.facts?{description:company.facts.description??undefined,founders:company.facts.founders}:{}),
-      ...(profile?{description:profile.description?.text,founders:profile.founders.map(f=>f.name),tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
+      description:company.facts?.description??profile?.description?.text,
+      founders:company.facts?.founders??profile?.founders.map(founder=>founder.name),
+      ...(profile?{tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
     });
   }
   rows.sort((a,b)=>filters.sort==='funding'?compareAmounts(a.tracked_amount_usd,b.tracked_amount_usd)||a.brand_name.localeCompare(b.brand_name):

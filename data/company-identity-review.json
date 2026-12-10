@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-11",
   "records": [
     {
       "incoming_slug": "allo-health",
@@ -217,6 +217,19 @@
       "observed_destination": "https://www.vahan.ai:443/",
       "checked_on": "2026-12-01",
       "note": "HTTPS redirect is confirmed, but the destination domain is already present on another historical identity (vahan-ai). Hold this correction for explicit entity/funding-history deduplication; do not merge or overwrite either record."
+    },
+    {
+      "incoming_slug": "spense",
+      "canonical_slug": "spense",
+      "status": "accepted",
+      "proof": "misattributed_domain",
+      "previous_website_url": "https://spense.no/",
+      "canonical_website_url": "https://spense.tech/",
+      "alias_names": [],
+      "evidence_url": "https://entrackr.com/snippets/banking-infra-startup-spense-secures-28-mn-in-seed-funding-12123950",
+      "observed_destination": "https://spense.tech/",
+      "checked_on": "2026-12-11",
+      "note": "The archived website belongs to a Norwegian dealership-payments company. The Indian banking infrastructure company is linked from spense.money to spense.tech. Funding reports match the existing Bengaluru record."
     }
   ]
 }

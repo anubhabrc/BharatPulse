@@ -447,5 +447,13 @@
       "date": "2026",
       "source_url": "https://inc42.com/buzz/shark-tank-fame-medial-shuts-down-amid-mounting-cash-crunch/"
     }
+  ],
+  "product_closures": [
+    {
+      "company_slug": "billion-hearts",
+      "product": "PicSee",
+      "date": "2026-07",
+      "source_url": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/"
+    }
   ]
 }

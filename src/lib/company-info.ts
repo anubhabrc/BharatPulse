@@ -10,7 +10,7 @@ for(const entry of directoryEntries){
   const old=profiles.get(entry.slug),description=entry.description??old?.description;
   if(!description)continue;
   profiles.set(entry.slug,{slug:entry.slug,description,founders:entry.founders.length?entry.founders:old?.founders??[],
-    founded_year:entry.bengaluru_proof?entry.founded_year:entry.founded_year??old?.founded_year??null,checked_on:entry.admission.checked_on});
+    founded_year:entry.bengaluru_proof?entry.founded_year:entry.founded_year??old?.founded_year??null,checked_on:entry.description?entry.admission.checked_on:old?.checked_on??entry.admission.checked_on});
 }
 export const companyInfo=parseCompanyInfo([...profiles.values()],[...known]);
 export const findCompanyInfo=(slug:string)=>companyInfo.find(company=>company.slug===slug);
