@@ -1,0 +1,56 @@
+[
+  {
+    "company_slug": "galaxeye",
+    "area": "KIADB Hi-Tech Defence & Aerospace Park, Devanahalli taluk",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "sedna-horeca",
+    "area": "KIADB Hi-Tech Defence & Aerospace Park, Mahadevakodigehalli",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "vyomic",
+    "area": "Aerospace Park (Devanahalli)",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "unmannd",
+    "area": "Aerospace Park / Devanahalli",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "airbound",
+    "area": "Hoskote (Sompura village)",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "3ev-industries",
+    "area": "Doddaballapura",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "reput-ai",
+    "area": "Jigani",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "difacto",
+    "area": "Bidadi (Ramanagara district, BMRDA)",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "tiea-connectors",
+    "area": "Kanakapura (Ramanagara district, BMRDA)",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
+  }
+]

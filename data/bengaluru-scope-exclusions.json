@@ -120,15 +120,6 @@
       "lead_city": "Mysuru (Karnataka)"
     },
     {
-      "company_slug": "tiea-connectors",
-      "city": "Bengaluru",
-      "status": "exclude_from_city_cohort",
-      "source_url": "https://www.tieaconnectors.com/contact",
-      "reported_scope": "kanakapura_only",
-      "checked_on": "2026-12-07",
-      "lead_city": "Kanakapura (Ramanagara district, Karnataka)"
-    },
-    {
       "company_slug": "healthcred",
       "city": "Bengaluru",
       "status": "exclude_from_city_cohort",
@@ -136,15 +127,6 @@
       "reported_scope": "delhi_only",
       "checked_on": "2026-12-07",
       "lead_city": "Delhi"
-    },
-    {
-      "company_slug": "difacto",
-      "city": "Bengaluru",
-      "status": "exclude_from_city_cohort",
-      "source_url": "https://difacto.com/contact-us/",
-      "reported_scope": "bidadi_outside_bengaluru_city",
-      "checked_on": "2026-12-07",
-      "lead_city": "Bidadi (Ramanagara district)"
     }
   ]
 }

@@ -2290,3 +2290,14 @@ main.reference-page{padding:20px 24px 48px}
   .home-workspace .discovery-workspace{--search-motion:0ms}
   .search-toggle-arrow{transition:none}
 }
+
+/* Reviewed operating history and metro periphery. */
+.company-record-badges{display:flex;flex-wrap:wrap;gap:6px;margin-block:6px}
+.company-record-badge{display:inline-block;padding:2px 7px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--panel-2);font-size:11px;font-weight:700;line-height:1.5}
+.company-record-badge.is-periphery{background:#e8f3ef;border-color:#568478;color:#174c3e}
+label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;gap:7px;align-self:end;min-height:32px}
+.directory-scope-toggle input{width:16px;height:16px;min-height:0;flex:none;accent-color:#246852}
+.company-lifecycle-events{display:grid;gap:8px;padding-left:20px}
+.office-coin[data-map-display="periphery_highlight"] .office-coin-face{outline:2px solid #246852;outline-offset:2px}
+.office-coin[data-map-display="periphery_highlight"] .office-coin-back{background:#75a99a}
+.office-coin[data-map-display="periphery_highlight"] .office-coin-back::after{background:#d1e8e1}

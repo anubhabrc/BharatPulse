@@ -1,0 +1,451 @@
+{
+  "deals": [
+    {
+      "company": {
+        "name": "Amnic",
+        "slug": "amnic"
+      },
+      "acquirer": {
+        "name": "Bosch Mobility Platform & Solutions"
+      },
+      "kind": "asset_acquisition",
+      "date": "2026-10",
+      "source_url": "https://www.bosch-mps.com/blog/amnic-finops-platform-joins-the-bosch-mobility-platform-solutions-portfolio",
+      "confidence": "acquirer_stated"
+    },
+    {
+      "company": {
+        "name": "LotusPay",
+        "slug": "lotuspay"
+      },
+      "acquirer": {
+        "name": "Juspay",
+        "slug": "juspay"
+      },
+      "kind": "acquisition",
+      "date": "2024-02",
+      "source_url": "https://www.lotuspay.com/about-us",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Recko",
+        "slug": "recko"
+      },
+      "acquirer": {
+        "name": "Stripe"
+      },
+      "kind": "acquisition",
+      "date": "2021",
+      "source_url": "https://www.recko.io/company/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Zluri",
+        "slug": "zluri"
+      },
+      "acquirer": {
+        "name": "Infotech"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.zluri.com/our-story",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Kins"
+      },
+      "acquirer": {
+        "name": "Wysa",
+        "slug": "wysa"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.wysa.com/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Dabble"
+      },
+      "acquirer": {
+        "name": "Headout",
+        "slug": "headout"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.headout.com/about-us/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "DocsApp"
+      },
+      "acquirer": {
+        "name": "MediBuddy",
+        "slug": "medibuddy"
+      },
+      "kind": "merger",
+      "date": null,
+      "source_url": "https://www.medibuddy.in/",
+      "confidence": "inferred_from_redirect"
+    },
+    {
+      "company": {
+        "name": "FreshMenu",
+        "slug": "freshmenu"
+      },
+      "acquirer": {
+        "name": "Dil Foods",
+        "slug": "dil-foods"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://freshmenu.com/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Fyle",
+        "slug": "fyle"
+      },
+      "acquirer": {
+        "name": "Sage"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.fylehq.com/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Contlo",
+        "slug": "contlo"
+      },
+      "acquirer": {
+        "name": "QuestionPro"
+      },
+      "kind": "acquisition",
+      "date": "2026-11",
+      "source_url": "https://contlo.com/blog",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Locus",
+        "slug": "locus"
+      },
+      "acquirer": {
+        "name": "Ingka Group"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://locus.sh/about/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Fintellix",
+        "slug": "fintellix"
+      },
+      "acquirer": {
+        "name": "Stellex Capital Management"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://fintellix.com/resources/news/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Credit+"
+      },
+      "acquirer": {
+        "name": "Pine Labs",
+        "slug": "pine-labs"
+      },
+      "kind": "acquisition",
+      "date": "2025",
+      "source_url": "https://www.pinelabs.com/about",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Zivame",
+        "slug": "zivame"
+      },
+      "acquirer": {
+        "name": "Reliance Brands"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://startuptalky.com/zivame-success-story/",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Log9 Materials",
+        "slug": "log9-materials"
+      },
+      "acquirer": {
+        "name": "Jupiter Electric Mobility"
+      },
+      "kind": "acquisition",
+      "date": "2024-10",
+      "source_url": "https://www.cbinsights.com/investor/log-9-10",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Mad Street Den"
+      },
+      "acquirer": {
+        "name": "M2P Fintech",
+        "slug": "m2p-fintech"
+      },
+      "kind": "acquisition",
+      "date": "2025-03",
+      "source_url": "https://www.cbinsights.com/company/vueai-1/customers",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Kuvera",
+        "slug": "kuvera"
+      },
+      "acquirer": {
+        "name": "CRED",
+        "slug": "cred"
+      },
+      "kind": "acquisition",
+      "date": "2024-02",
+      "source_url": "https://techcrunch.com/2024/02/06/cred-acquires-mutual-fund-startup-kuvera-in-wealth-management-push/",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "BigBasket",
+        "slug": "bigbasket"
+      },
+      "acquirer": {
+        "name": "Tata Digital"
+      },
+      "kind": "majority_stake",
+      "date": "2021-05",
+      "source_url": "https://inc42.com/buzz/bigbasket-board-approves-acquisition-by-tata-group",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Portkey",
+        "slug": "portkey-ai"
+      },
+      "acquirer": {
+        "name": "Palo Alto Networks"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://tracxn.com/d/companies/portkey/__ZBFkMQ22qjERQNfNQH39gbt9Y3bf72VJNqiydQkp6qU",
+      "confidence": "profile_only"
+    },
+    {
+      "company": {
+        "name": "DoSelect",
+        "slug": "doselect"
+      },
+      "acquirer": {
+        "name": "Info Edge"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://inc42.com/company/doselect/",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Loco",
+        "slug": "loco"
+      },
+      "acquirer": {
+        "name": "Pocket Aces",
+        "slug": "pocket-aces"
+      },
+      "kind": "acquisition",
+      "date": "2018",
+      "source_url": "https://yourstory.com/2019/09/techie-tuesday-loco-sushil-kumar-gaming-live-startup",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Loco",
+        "slug": "loco"
+      },
+      "acquirer": {
+        "name": "Redwood (UAE)"
+      },
+      "kind": "majority_stake",
+      "date": null,
+      "source_url": "https://inc42.com/buzz/gaming-platform-loco-sells-its-majority-stake-to-uaes-redwood-in-overseas-push/",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Impartus",
+        "slug": "impartus"
+      },
+      "acquirer": {
+        "name": "upGrad",
+        "slug": "upgrad"
+      },
+      "kind": "acquisition",
+      "date": "2021-05",
+      "source_url": "https://www.businessinsider.in/business/news/online-higher-education-company-upgrad-acquires-learning-solutions-provider-impartus-for-150-crore-to-boost-its-growth/articleshow/82901096.cms",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Hansel.io",
+        "slug": "hansel-io"
+      },
+      "acquirer": {
+        "name": "Netcore Cloud"
+      },
+      "kind": "acquisition",
+      "date": "2020-11-23",
+      "source_url": "https://www.cbinsights.com/company/hanselio",
+      "confidence": "two_independent_profiles"
+    },
+    {
+      "company": {
+        "name": "Inferless",
+        "slug": "inferless-fka-peak-performer"
+      },
+      "acquirer": {
+        "name": "Baseten"
+      },
+      "kind": "acqui_hire",
+      "date": null,
+      "source_url": "https://baseten.co/blog/announcing-the-acquihire-of-inferless-by-baseten/",
+      "confidence": "acquirer_stated"
+    },
+    {
+      "company": {
+        "name": "Able",
+        "slug": "able"
+      },
+      "acquirer": {
+        "name": "Instawork"
+      },
+      "kind": "acquisition",
+      "date": "2024-08",
+      "source_url": "https://cwv.yourstory.com/2024/07/staffing-startup-instawork-acquires-yc-backed-able-jobs",
+      "confidence": "two_independent_sources"
+    },
+    {
+      "company": {
+        "name": "Flatheads",
+        "slug": "flatheads"
+      },
+      "acquirer": {
+        "name": "Styched"
+      },
+      "kind": "acquisition",
+      "date": "2023-07",
+      "source_url": "https://in.fashionnetwork.com/news/Styched-acquires-sneaker-brand-flatheads,1537247.html",
+      "confidence": "two_independent_sources"
+    },
+    {
+      "company": {
+        "name": "Urban Ladder",
+        "slug": "urban-ladder"
+      },
+      "acquirer": {
+        "name": "Reliance Retail"
+      },
+      "kind": "acquisition",
+      "date": "2020-11",
+      "source_url": "https://www.urbanladder.com/",
+      "confidence": "site_stated"
+    },
+    {
+      "company": {
+        "name": "Yoga Bar",
+        "slug": "yoga-bar"
+      },
+      "acquirer": {
+        "name": "ITC Limited"
+      },
+      "kind": "acquisition",
+      "date": "2026-09",
+      "source_url": "https://theprint.in/economy/itc-completes-100pc-acquisition-in-sproutlife-foods-for-rs-645-crore/3056184/",
+      "confidence": "filing_or_news"
+    }
+  ],
+  "closures": [
+    {
+      "company": {
+        "name": "Dunzo",
+        "slug": "dunzo"
+      },
+      "kind": "closure",
+      "date": "2025-01",
+      "source_url": "https://en.wikipedia.org/wiki/Dunzo"
+    },
+    {
+      "company": {
+        "name": "Onco",
+        "slug": "onco"
+      },
+      "kind": "closure",
+      "date": "2025-07",
+      "source_url": "https://www.cbinsights.com/company/oncocom"
+    },
+    {
+      "company": {
+        "name": "AntWalk",
+        "slug": "antwalk"
+      },
+      "kind": "inactive_listing",
+      "date": null,
+      "source_url": "https://ycombinator.com/companies/antwalk"
+    },
+    {
+      "company": {
+        "name": "AvairSense",
+        "slug": "avairsense"
+      },
+      "kind": "inactive_listing",
+      "date": null,
+      "source_url": "https://www.ycombinator.com/companies/avairsense"
+    },
+    {
+      "company": {
+        "name": "YourQuote",
+        "slug": "yourquote"
+      },
+      "kind": "inactive_listing",
+      "date": null,
+      "source_url": "https://www.ycombinator.com/companies/yourquote"
+    },
+    {
+      "company": {
+        "name": "BeepKart",
+        "slug": "beepkart"
+      },
+      "kind": "closure",
+      "date": "2025-08",
+      "source_url": "https://inc42.com/buzz/exclusive-stellaris-backed-beepkart-winds-down/"
+    },
+    {
+      "company": {
+        "name": "Medial",
+        "slug": "medial"
+      },
+      "kind": "closure",
+      "date": "2026",
+      "source_url": "https://inc42.com/buzz/shark-tank-fame-medial-shuts-down-amid-mounting-cash-crunch/"
+    }
+  ]
+}

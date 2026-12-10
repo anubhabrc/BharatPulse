@@ -1,5 +1,7 @@
 import SiteHeader from '../../components/site-header';
 import CompanyMark from '../../components/company-mark';
+import CompanyLifecycleSection from '../../components/company-lifecycle';
+import DirectoryFeedback from '../../components/directory-feedback';
 import logoAssets from '../../../data/company-logos.json';
 import Link from 'next/link';
 import NewsList from '../../components/news-list';
@@ -35,13 +37,11 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
   const founders=profile?.founders.length?profile.founders:info?.founders??[];
   const founded=profile?.bengaluru_proof?profile.founded_year:profile?.founded_year??info?.founded_year;
   const description=info?.description??profile?.description,proof=profile?.bengaluru_proof;
-  const incorporation=profile?.incorporated,status=profile?.operating_status;
-  const statusLabel=status?.kind==='product_acquired'?'Product acquired'+(status.acquired_by?' by '+status.acquired_by:'')
-    :status?.kind==='shut_down'?'Reported shut down':status?.acquired_by?'Acquired by '+status.acquired_by:'Reported acquired';
+  const incorporation=profile?.incorporated,geography=company.bengaluru_geography;
   const backers=[...investorsForCompany(slug).reduce((m,l)=>{const e=m.get(l.investor)??{...l,bases:new Set<string>(),latest:null as string|null,articles:[] as string[]};e.bases.add(l.basis);if(l.announced_on&&(!e.latest||l.announced_on>e.latest))e.latest=l.announced_on;if(l.article_url&&!e.articles.includes(l.article_url))e.articles.push(l.article_url);return m.set(l.investor,e);},new Map<string,ReturnType<typeof investorsForCompany>[number]&{bases:Set<string>;latest:string|null;articles:string[]}>()).values()];
   return <><SiteHeader active="company"/><main>
 
-    <section className="intro profile-intro"><p className="eyebrow">COMPANY FIELD GUIDE</p><div className="profile-brand-heading"><CompanyMark slug={company.slug} name={company.brand_name}/><h1>{company.brand_name}</h1></div><p>{profile?`India footprint: ${profile.india_presence.cities.join(', ')}`:company.city??'Location not provided'} · {company.sector??'Sector not provided'}</p>{(company.website_url||profile?.careers)&&<p className="profile-links">{company.website_url&&<a href={company.website_url} target="_blank" rel="noreferrer">Company website</a>}{profile?.careers&&<a href={profile.careers.url} target="_blank" rel="noreferrer">Careers</a>}</p>}</section>
+    <section className="intro profile-intro"><p className="eyebrow">COMPANY FIELD GUIDE</p><div className="profile-brand-heading"><CompanyMark slug={company.slug} name={company.brand_name}/><h1>{company.brand_name}</h1></div><p>{profile?`India footprint: ${profile.india_presence.cities.join(', ')}`:company.city??'Location not provided'} · {company.sector??'Sector not provided'}</p>{geography&&<p><span className="company-record-badge is-periphery">Edge of city</span> {geography.area}</p>}<p className="profile-links">{company.website_url&&<a href={company.website_url} target="_blank" rel="noreferrer">Company website</a>}{profile?.careers&&<a href={profile.careers.url} target="_blank" rel="noreferrer">Careers</a>}<DirectoryFeedback company={company}/></p></section>
     {company.rounds.length>0&&<section className="metrics profile-metrics" aria-label="Company funding summary"><div><span>Reported funding · USD</span><strong>{company.tracked_amount_usd?formatUsd(company.tracked_amount_usd):'Undisclosed'}</strong></div><div><span>Captured funding events</span><strong>{company.rounds.length}</strong></div><div><span>Latest announcement</span><strong>{day(company.latest_announced_on)}</strong></div><div><span>Undisclosed or excluded events</span><strong>{company.unpriced_event_count}</strong></div></section>}
     {identityReview&&<section className="repository identity-review"><h2>Identity notes</h2><p>{identityReview.note} Checked {day(identityReview.checked_on)}.</p>{identityReview.alias_names.length>0&&<p>Also listed as: {identityReview.alias_names.join(', ')}.</p>}<a href={identityReview.evidence_url} target="_blank" rel="noreferrer">Identity source</a></section>}
     {profile&&<section className="repository directory-evidence">
@@ -51,9 +51,9 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
         <p>{proof.text} <a href={proof.url} target="_blank" rel="noreferrer">{proof.source}</a>{proof.registration&&<> · {proof.registration}</>}</p>:
         <p>{profile.india_presence.note} <a href={profile.india_presence.source_url} target="_blank" rel="noreferrer">India footprint source</a></p>}
       {profile.headquarters&&<p>Global headquarters: {profile.headquarters.city}, {profile.headquarters.country}. <a href={profile.headquarters.source_url} target="_blank" rel="noreferrer">Source</a></p>}
-      {status&&<p>{statusLabel}. <a href={status.source_url} target="_blank" rel="noreferrer">Status source</a></p>}
       <details><summary>Directory inclusion & sources</summary><p>{profile.admission.reason}</p><ul>{profile.evidence.map(e=><li key={`${e.kind}:${e.url}`}><a href={e.url} target="_blank" rel="noreferrer">{e.kind.replaceAll('_',' ')}</a> — {e.note}</li>)}</ul></details>
     </section>}
+    <CompanyLifecycleSection company={company}/>
     {(description||founders.length>0||founded||profile?.legal_name||incorporation)&&<section className="repository company-facts">
       <div className="section-head"><h2>Company &amp; founders</h2><span>Checked {day(profile?.admission.checked_on??info?.checked_on??null)}</span></div>
       {description&&<p>{description.text} <a href={description.source_url} target="_blank" rel="noreferrer">Source</a></p>}
