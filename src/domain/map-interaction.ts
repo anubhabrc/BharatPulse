@@ -3,7 +3,6 @@
 // viewing extent, not an administrative boundary or inferred office position.
 export const BENGALURU_VIEW_BOUNDS:[number,number,number,number]=[77.34,12.695,77.94,13.30];
 export const BENGALURU_MIN_ZOOM=10.2;
-export const OFFICE_CLUSTER_OPTIONS={cluster:true,clusterRadius:36,clusterMaxZoom:22,maxzoom:24} as const;
 export interface ScreenPoint{x:number;y:number}
 export const bubbleSpreadRadius=(count:number)=>Math.max(50,Math.min(92,count*13));
 // Only screen positions are spread. Source GeoJSON and accepted coordinates stay intact.

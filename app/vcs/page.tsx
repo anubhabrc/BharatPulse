@@ -55,13 +55,13 @@ export default async function Page({searchParams}:{searchParams:Promise<Record<s
       {shown.map(i=>{
         const names=[...new Map([...i.deals.map(d=>[d.company_slug,d.company_name] as const),...i.portfolio.filter(p=>p.company_slug).map(p=>[p.company_slug!,p.company_name??p.name] as const)]).entries()].slice(0,4);
         return <div role="row" className="investor-row" key={i.slug}>
-          <span role="cell" className="investor-name"><Link href={`/vcs/${i.slug}`}>{i.name}</Link><small><span className={`kind-badge kind-${i.kind}`}>{KIND_LABELS[i.kind]}</span><span className={`origin-badge origin-${i.origin}`}>{ORIGIN_SHORT[i.origin]}</span></small></span>
+          <span role="cell" className="investor-name"><Link prefetch={false} href={`/vcs/${i.slug}`}>{i.name}</Link><small><span className={`kind-badge kind-${i.kind}`}>{KIND_LABELS[i.kind]}</span><span className={`origin-badge origin-${i.origin}`}>{ORIGIN_SHORT[i.origin]}</span></small></span>
           <span role="cell" className="investor-focus">{i.focus.slice(0,4).join(' · ')||<span className="muted">—</span>}</span>
           <span role="cell" className="num">{i.stats.portfolio?i.stats.portfolio.toLocaleString('en-IN'):'—'}</span>
           <span role="cell" className="num">{i.stats.companies_in_directory||'—'}</span>
           <span role="cell" className="num">{i.stats.deals?`${i.stats.deals} (${i.stats.lead_deals})`:'—'}</span>
           <span role="cell">{i.stats.latest_deal?displayDate(i.stats.latest_deal):'—'}</span>
-          <span role="cell" className="investor-backed">{names.length?names.map(([slug,name],n)=><span key={slug}>{n?', ':''}<Link href={`/company/${slug}`}>{name}</Link></span>):<span className="muted">None in directory yet</span>}</span>
+          <span role="cell" className="investor-backed">{names.length?names.map(([slug,name],n)=><span key={slug}>{n?', ':''}<Link prefetch={false} href={`/company/${slug}`}>{name}</Link></span>):<span className="muted">None in directory yet</span>}</span>
         </div>;})}
     </div>
     {!rows.length&&<p className="inline-notice">No investors match. Try a wider type or origin.</p>}
