@@ -2301,3 +2301,7 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 .office-coin[data-map-display="periphery_highlight"] .office-coin-face{outline:2px solid #246852;outline-offset:2px}
 .office-coin[data-map-display="periphery_highlight"] .office-coin-back{background:#75a99a}
 .office-coin[data-map-display="periphery_highlight"] .office-coin-back::after{background:#d1e8e1}
+
+/* Preserve the round mark in the expanded map stack. */
+.spread-company>.spread-company-mark{overflow:hidden}
+.spread-company-mark img,.hub-companies .mini-monogram img{padding:2px}

@@ -170,3 +170,11 @@ Ten domain/alias corrections use successful HTTPS destination equivalence or exa
 Bengaluru presence can be supported by a company address or office statement, independent coverage, or a Karnataka MCA company-master record identified by its registration number. Registered-office evidence does not create map points. Previously listed companies awaiting renewed evidence carry a proof-pending label. Incorporation uses the registry date and stays separate from a sourced founding year. Founder names link to the underlying sources.
 
 The #65 reconciliation excludes four previously published rows from the Bengaluru directory and preserves the 14 earlier admission holds. Nine reviewed aliases redirect to their canonical company profiles. Funding sources and event IDs remain in the historical archive. Lumio inherits the accepted Circuit House Technologies map point without changing its coordinates or evidence.
+
+## Bengaluru brand assets · 10 December 2026
+
+The four reviewed brand batches in decisions #67–#70 add 1,104 company marks. The public manifest records the source page, asset URL when it can be shared safely, both SHA-256 checksums, checked date and surface. Embedded assets and the asset with an expiring signed URL cite their public source pages. The new smallcase mark is its own published app icon, which supersedes the earlier rejected illustration.
+
+The 256 px PNGs in the two Bengaluru logo bundles are unpacked to the public logo directory before development or production build. A checksum test verifies the delivered bytes, and a compact index powers image lookup in map markers, stack members, cards and profiles. Missing and image-error cases use initials.
+
+The browser check confirmed Ola Electric’s wordmark in a 25 px round marker. In the Anjaneya Techno Park stack, KreditBee and Zoomcar show their logos and PlaySimple uses initials.
