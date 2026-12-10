@@ -20,6 +20,7 @@ export interface ArchiveRound {
 }
 export interface ArchiveCompany {
   slug:string; brand_name:string; website_url:string|null; city:string|null; sector:string|null;
+  website_status?:string;
   reported_names:string[]; reported_cities:string[]; reported_sectors:string[];
   rounds:ArchiveRound[]; tracked_amount_usd:string|null; unpriced_event_count:number;
   latest_announced_on:string|null;
