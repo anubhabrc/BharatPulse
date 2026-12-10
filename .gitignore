@@ -7,3 +7,6 @@ node_modules/
 .DS_Store
 coverage/
 work/
+
+/public/company-logos/2026-12-10/
+/data/.unpack-company-logos-*/

@@ -1,4 +1,6 @@
 import type {NextConfig} from 'next';
+import {PHASE_DEVELOPMENT_SERVER,PHASE_PRODUCTION_BUILD} from 'next/constants';
+import {prepareCompanyLogos} from './scripts/prepare-company-logos.mjs';
 import companyMerges from './data/company-merges.json';
 
 const config:NextConfig={
@@ -10,4 +12,7 @@ const config:NextConfig={
     })));
   },
 };
-export default config;
+export default function nextConfig(phase:string):NextConfig{
+  if(phase===PHASE_PRODUCTION_BUILD||phase===PHASE_DEVELOPMENT_SERVER)prepareCompanyLogos();
+  return config;
+}
