@@ -180,3 +180,7 @@ The four reviewed brand batches in decisions #67–#70 add 1,104 company marks. 
 The 256 px PNGs in the two Bengaluru logo bundles are unpacked to the public logo directory before development or production build. A checksum test verifies the delivered bytes, and a compact index powers image lookup in map markers, stack members, cards and profiles. Missing and image-error cases use initials.
 
 The browser check confirmed Ola Electric’s wordmark in a 25 px round marker. In the Anjaneya Techno Park stack, KreditBee and Zoomcar show their logos and PlaySimple uses initials.
+
+## Office coordinates from Google Maps — 11 December 2026
+
+Owner decision (#87): the project is non-commercial and community-run; a Google Maps marker for a company's own office is accepted as that office's location. Rules kept: the marker itself (`!3d/!4d`, `q=`, `ll=`), never a view centre or directions link; the address and the marker name the same branch; the address is the company's own operating office, not a retailer, residential or registered-only address. Points are labelled "Google Maps location" on profiles and credited on the map. Google's end-user terms restrict using Google Maps to build listing datasets; the owner accepted that and any takedown request would remove these points.

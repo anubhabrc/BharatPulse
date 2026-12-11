@@ -30,7 +30,7 @@ test('accepted office points belong to existing companies and retain address and
   for(const office of offices){
     assert.ok(snapshot.companies.some(company=>company.slug===office.company_slug));assert.equal(office.city,'Bengaluru');
     if(office.coordinate_method==='osm_feature')assert.notEqual(new URL(office.address_source_url).host,new URL(office.coordinate_source_url).host);
-    else assert.equal(office.coordinate_method,'company_published_map_link');
+    else assert.ok(['company_published_map_link','google_maps_marker'].includes(office.coordinate_method));
     const earlier=review.candidates.find(candidate=>candidate.company_slug===office.company_slug);
     if(earlier)assert.ok(office.checked_on>earlier.checked_on,'A newer check is required to resolve a historical hold');
     if(office.checked_on<=inventory.checked_on){
@@ -45,6 +45,11 @@ test('office schema rejects unreviewed, coarse, out-of-city, unsupported-provide
   assert.throws(()=>parseOffices([offices[0],offices[0]]),/one accepted primary/);
   const own=offices.find(o=>o.coordinate_method==='company_published_map_link')!;
   assert.ok(own);assert.throws(()=>parseOffices([{...own,coordinate_source_url:'https://unrelated.example/coordinates'}]));
+  const google={...offices[0],coordinate_method:'google_maps_marker',coordinate_source_url:'https://maps.app.goo.gl/KkRWW4cVA7KPH6SRA',precision:'building',filter_tags:[]};
+  assert.ok(parseOffices([google]));
+  for(const url of ['https://www.google.com/maps/place/X/@12.9,77.6,17z/data=!3d12.95!4d77.65','https://goo.gl/maps/19MsEZavTLxS6B4i7'])assert.ok(parseOffices([{...google,coordinate_source_url:url}]));
+  for(const url of ['https://unrelated.example/maps','https://www.google.com/search?q=x','https://goo.gl/abc'])assert.throws(()=>parseOffices([{...google,coordinate_source_url:url}]));
+  assert.throws(()=>parseOffices([{...google,precision:'locality',filter_tags:['approximate_locality']}]));
 });
 test('office layer covers the full filtered cohort independently of directory pagination, without changing coordinates or totals',()=>{
   const city=build({city:'Bengaluru',limit:1,offset:500});
