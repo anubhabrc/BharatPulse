@@ -1,4 +1,4 @@
-import {inCity} from './metros';
+import {inCity,metroByName} from './metros';
 import type {FeatureCollection,Point} from 'geojson';
 import {filterArchiveRows,type CompanyFilters} from './archive-queries';
 import type {ArchiveSnapshot} from './notion-archive';
@@ -29,11 +29,15 @@ export function buildStartupMap(snapshot:ArchiveSnapshot,filters:CompanyFilters,
   const infos=new Map(profiles.map(p=>[p.slug,p]));
   const officeLookup=new Map<string,OfficeLocation[]>();
   for(const office of offices){const list=officeLookup.get(office.company_slug);if(list)list.push(office);else officeLookup.set(office.company_slug,[office]);}
+  const selectedMetro=metroByName(filters.city)&&metroByName(filters.city)!.id!=='bengaluru'?metroByName(filters.city):undefined;
+  const metroCentre:CityCentre|undefined=selectedMetro&&{...(centres.find(c=>c.name===selectedMetro.name)??centres[0]),id:selectedMetro.id,name:selectedMetro.name,aliases:[],longitude:selectedMetro.view.center[0],latitude:selectedMetro.view.center[1]};
   const rows=filterArchiveRows(snapshot,filters,offices),groups=new Map<string,MapHub>(),allMapped=new Map<string,MapCompany>();
   let unmapped=0;
   for(const row of rows) {
     const known=officeLookup.get(row.slug)??[],office=known.find(o=>!filters.city||inCity(o.city,filters.city));
-    const city=office?.city??row.city,normal=city?key(city):'',centre=lookup.get(normal)??lookup.get(aliases[normal]??'');
+    const city=office?.city??row.city,normal=city?key(city):'';
+    // A selected metro shows as one hub at its own centre (#88), not one hub per member city.
+    const centre=selectedMetro&&city&&inCity(city,filters.city)?metroCentre:lookup.get(normal)??lookup.get(aliases[normal]??'');
     if(!city||!centre){unmapped++;continue;}
     let hub=groups.get(centre.id);
     if(!hub){hub={id:centre.id,name:centre.name,reported_cities:[],longitude:centre.longitude,latitude:centre.latitude,company_count:0,companies:[]};groups.set(centre.id,hub);}

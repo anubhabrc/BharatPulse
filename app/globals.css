@@ -2298,3 +2298,7 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 /* Preserve the round mark in the expanded map stack. */
 .spread-company>.spread-company-mark{overflow:hidden}
 .spread-company-mark img,.hub-companies .mini-monogram img{padding:2px}
+/* Metro switcher (#88): shown only when more than one metro has published offices. */
+.metro-switcher{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.metro-switcher a{font-size:13px;padding:4px 10px;border:1px solid var(--ink,#24212b);border-radius:999px;text-decoration:none;color:inherit;background:#fffefa}
+.metro-switcher a.is-active{background:var(--ink,#24212b);color:#fffefa}

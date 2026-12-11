@@ -29,8 +29,9 @@ function subscribeToMobileLayout(update:()=>void){
   return ()=>query.removeEventListener('change',update);
 }
 
-export interface ExplorerProps {companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
-export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,active=true}:ExplorerProps & {active?:boolean}) {
+export interface ExplorerProps {metro?:{id:string;name:string;short:string};metros?:{id:string;name:string;short:string;offices:number}[];companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
+export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,metro,metros,active=true}:ExplorerProps & {active?:boolean}) {
+  const metroInfo=metro??{id:'bengaluru',name:'Bengaluru',short:'BLR'};
   const filterDialog=useRef<HTMLDialogElement>(null);
   const mobile=useSyncExternalStore(subscribeToMobileLayout,()=>window.matchMedia(mobileSearchLayout).matches,()=>false);
   const [searchOpen,setSearchOpen]=useState<boolean|null>(null);
@@ -69,15 +70,15 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
     }
   }}>
     <section id="map-company-search" className="directory-panel" aria-label="Startup directory" inert={!panelOpen}>
-      <div className="directory-heading"><p className="eyebrow">LISTED BHARAT · CITY GUIDE <span>BLR / 2026</span></p><h1>Bengaluru, mapped.<span className="heading-star" aria-hidden="true">✳</span></h1><p>A field guide to the city’s builders.</p></div>
+      <div className="directory-heading"><p className="eyebrow">LISTED BHARAT · CITY GUIDE <span>{metroInfo.short} / 2026</span></p><h1>{metroInfo.name}, mapped.<span className="heading-star" aria-hidden="true">✳</span></h1><p>A field guide to the city’s builders.</p>{(metros?.length??0)>1&&<nav className="metro-switcher" aria-label="Choose a city">{metros!.map(m=><a key={m.id} href={m.id==='bengaluru'?'/':`/?metro=${m.id}`} aria-current={m.id===metroInfo.id?'page':undefined} className={m.id===metroInfo.id?'is-active':undefined}>{m.name}</a>)}</nav>}</div>
       <form key={filterKey} ref={form} onSubmit={submit} role="search" className="directory-filters">
         <CompanySearch companies={searchCompanies} initialQuery={filters.q} filterCount={[filters.sector,...advanced].filter(Boolean).length} onOpenFilters={()=>filterDialog.current?.showModal()} onChoose={name=>{if(form.current)search(form.current,name);}}/>
-        <input type="hidden" name="city" value="Bengaluru"/>{filters.status&&<input type="hidden" name="status" value={filters.status}/>}
+        {metroInfo.id!=='bengaluru'&&<input type="hidden" name="metro" value={metroInfo.id}/>}{filters.status&&<input type="hidden" name="status" value={filters.status}/>}
         <dialog ref={filterDialog} className="filter-dialog" aria-labelledby="filters-title" onClick={event=>{if(event.target===event.currentTarget){const box=event.currentTarget.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)event.currentTarget.close();}}}>
-          <div className="filter-dialog-heading"><div><span className="eyebrow">LISTED BHARAT · BENGALURU</span><h2 id="filters-title">Find your companies</h2></div><button type="button" className="icon-button" aria-label="Close filters" onClick={()=>filterDialog.current?.close()}><Icon name="close" size={18}/></button></div>
+          <div className="filter-dialog-heading"><div><span className="eyebrow">LISTED BHARAT · {metroInfo.name.toLocaleUpperCase('en')}</span><h2 id="filters-title">Find your companies</h2></div><button type="button" className="icon-button" aria-label="Close filters" onClick={()=>filterDialog.current?.close()}><Icon name="close" size={18}/></button></div>
           <div className="filter-dialog-grid">
             <div className="wide-field"><label htmlFor="office-view">Show</label><SearchSelect><select id="office-view" value={locatedOnly?'offices':'all'} onChange={event=>{clearArea();setLocatedOnly(event.target.value==='offices');}}><option value="offices">Sourced office locations</option><option value="all">All Bengaluru company records</option></select></SearchSelect></div>
-            <label className="wide-field directory-scope-toggle"><input type="checkbox" name="geo_scope" value="bengaluru_metro_periphery" defaultChecked={Boolean(filters.geo_scope)}/> Edge of city only</label>
+            {metroInfo.id==='bengaluru'&&<label className="wide-field directory-scope-toggle"><input type="checkbox" name="geo_scope" value="bengaluru_metro_periphery" defaultChecked={Boolean(filters.geo_scope)}/> Edge of city only</label>}
             <div className="wide-field"><label htmlFor="pin-precision">Map location precision</label><SearchSelect><select id="pin-precision" name="pin_precision" defaultValue={filters.pin_precision}><option value="">All sourced locations</option><option value="precise">Building and campus points</option><option value="approximate">Approximate localities</option></select></SearchSelect></div>
             <div><label htmlFor="sector">Sector</label><SearchSelect><select id="sector" name="sector" defaultValue={filters.sector}><option value="">All sectors</option>{options.sectors.map(sector=><option key={sector}>{sector}</option>)}</select></SearchSelect></div>
             <div><label htmlFor="directory-sort">Sort companies</label><SearchSelect><select id="directory-sort" name="sort" defaultValue={filters.sort}><option value="name">A–Z</option><option value="recent">Latest funding</option><option value="funding">Most funded</option></select></SearchSelect></div>
@@ -110,7 +111,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
         {!areaSummary&&!locatedOnly&&total>0&&<nav className="directory-pagination" aria-label="Company pages"><span>{Math.min(filters.offset+1,total)}–{Math.min(filters.offset+filters.limit,total)} of {total.toLocaleString('en-IN')}</span><div>{filters.offset>0&&<Link href={params({offset:Math.max(0,filters.offset-filters.limit)})} scroll={false}>Previous</Link>}{filters.offset+filters.limit<total&&<Link href={params({offset:filters.offset+filters.limit})} scroll={false}>Next</Link>}</div></nav>}
       </div>
     </section>
-    <section className="atlas-panel" aria-label="Bengaluru startup map"><button
+    <section className="atlas-panel" aria-label={`${metroInfo.name} startup map`}><button
       type="button" ref={searchToggle} className="map-search-toggle"
       aria-expanded={panelOpen} aria-controls="map-company-search"
       aria-label={panelOpen?'Collapse company search':'Expand company search'}

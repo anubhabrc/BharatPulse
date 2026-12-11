@@ -30,3 +30,11 @@ test('offices are checked against their own metro, and a company may hold one of
   assert.throws(()=>parseOffices([{...ncr,city:'Pune'}]));
   assert.throws(()=>parseOffices([ncr,{...ncr,id:'other'}]),/one accepted primary office per company per city/);
 });
+test('a selected metro maps as one hub at its own centre; Bengaluru keeps its city hub',async()=>{
+  const {buildStartupMap}=await import('../src/domain/startup-map');
+  const {companyFiltersSchema}=await import('../src/domain/archive-queries');
+  const snapshot={retrieved_at:'2026-12-11T00:00:00Z',companies:[{slug:'a',brand_name:'A',city:'Gurugram',reported_names:[],reported_cities:[],sector:null,rounds:[]},{slug:'b',brand_name:'B',city:'Noida',reported_names:[],reported_cities:[],sector:null,rounds:[]}]} as never;
+  const centres=[{id:'delhi',name:'Delhi',aliases:['Delhi'],longitude:77.2,latitude:28.6,region:null},{id:'gurgaon',name:'Gurgaon',aliases:['Gurgaon'],longitude:77.03,latitude:28.46,region:null}];
+  const map=buildStartupMap(snapshot,companyFiltersSchema.parse({city:'Delhi NCR'}),centres,[],'https://example.org');
+  assert.equal(map.hubs.length,1);assert.equal(map.hubs[0].id,'delhi-ncr');assert.equal(map.hubs[0].company_count,2);
+});
