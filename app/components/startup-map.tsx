@@ -1,5 +1,5 @@
 'use client';
-import SearchSelect from './search-select';
+import MapNeighbourhoodPicker from './map-neighbourhood-picker';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import Link from 'next/link';
 import type {Map as GLMap,GeoJSONSource,ExpressionSpecification} from 'maplibre-gl';
@@ -17,7 +17,6 @@ import {FixedDistanceScale,hoverMapCredits} from './map-controls';
 import {localBasemapRequest} from '@/domain/basemap';
 import {automaticBasemap,streetRoadColor} from '@/domain/map-palette';
 import {Icon} from './icons';
-import ViewEye from './view-eye';
 import MapCoverage from './map-coverage';
 import AreaExplorer from './area-explorer';
 import OfficeMarkers from './office-markers';
@@ -29,9 +28,17 @@ import {spreadCompanyBubbles,selectedOfficeGroup,bubbleSpreadRadius} from '@/dom
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 interface Props {visible?:boolean;areaReset:number;filters:CompanyFilters;onAreaSummary:(summary:AreaSummary|null)=>void;data:StartupMapPayload;selectedCompany:MapCompany|null;onSelectCompany:(company:MapCompany)=>void;onCloseCompany:()=>void}
-const STYLES={streets:{name:'Streets',url:'/api/basemap/styles/liberty'},dark:{name:'Night',url:'/api/basemap/styles/dark'}};
+const STYLES={streets:'/api/basemap/styles/liberty',dark:'/api/basemap/styles/dark'};
 type Basemap=keyof typeof STYLES;
-const areas=[{name:'Indiranagar',match:/indiranagar/i},{name:'Koramangala',match:/koramangala/i},{name:'HSR Layout',match:/\bhsr\b/i},{name:'Bellandur / ORR',match:/bellandur|kadubeesanahalli|devarabeesanahalli|marathahalli/i},{name:'Whitefield',match:/whitefield|itpl|hoodi|mahadevapura/i}];
+// Camera presets describe neighbourhood views. They do not change the selected companies or their office points.
+const areas:Record<string,{center:[number,number];zoom:number}>={
+  Indiranagar:{center:[77.640,12.975],zoom:14.15},
+  Koramangala:{center:[77.622,12.932],zoom:14.05},
+  'HSR Layout':{center:[77.640,12.913],zoom:14},
+  'Bellandur / ORR':{center:[77.683,12.931],zoom:13.35},
+  Whitefield:{center:[77.728,12.978],zoom:13.4},
+};
+const areaNames=Object.keys(areas);
 const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const duration=(value=650)=>reduced()?0:value;
 function fitOffices(instance:GLMap,companies:MapCompany[],animate=true){
@@ -59,10 +66,11 @@ function focusOffice(instance:GLMap,company:MapCompany,group:MapCompany[],animat
 }
 function sourceKey(payload:StartupMapPayload){return JSON.stringify([payload.features.map(f=>[f.id,f.geometry.coordinates,f.properties?.company_count]).sort(),payload.office_features.map(f=>[f.id,f.geometry.coordinates,f.properties]).sort()]);}
 export default function StartupMap({data,selectedCompany,onSelectCompany,onCloseCompany,filters,onAreaSummary,areaReset,visible=true}:Props){
-  activeView=(metroByName(filters?.city)??METROS[0]).view;
+  const activeMetro=metroByName(filters.city)??METROS[0];
+  activeView=activeMetro.view;
   const outer=useRef<HTMLDivElement>(null),container=useRef<HTMLDivElement>(null),map=useRef<GLMap|null>(null),body=useRef<HTMLDivElement>(null);
   const latest=useRef(data);latest.current=data;
-  const selectedFromMap=useRef<string|null>(null);
+  const selectedFromMap=useRef<string|null>(null),previousSelection=useRef<MapCompany|null>(null);
   const selectionGroup=useMemo(()=>selectedOfficeGroup(data.offices,selectedCompany),[data.offices,selectedCompany]);
   const selectionBubbles=selectionGroup.length>MAX_SPREAD_COMPANIES?selectionGroup.slice(0,1):selectionGroup;
   const callbacks=useRef({onCloseCompany,onSelectCompany});callbacks.current={onCloseCompany,onSelectCompany};
@@ -70,7 +78,6 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
   const [ready,setReady]=useState(false),[loaded,setLoaded]=useState(false),[error,setError]=useState('');
   const [basemap,setBasemap]=useState<Basemap>('streets'),styleRef=useRef<Basemap>('streets');
   const [view,setView]=useState({zoom:activeView.zoom,offices:0,street:true}),[tilted,setTilted]=useState(false),[help,setHelp]=useState(false),[area,setArea]=useState('');
-  const appearance=useRef<HTMLDetailsElement>(null);
   const [launcherTarget,setLauncherTarget]=useState<HTMLDivElement|null>(null);
   const [hub,setHub]=useState<MapHub|null>(null),[place,setPlace]=useState<MapCompany[]>([]);
   const [spread,setSpread]=useState<{companies:MapCompany[];anchor:[number,number]}|null>(null);
@@ -87,18 +94,18 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     loadMapLibrary().then(gl=>{
       if(disposed||!container.current)return;
       const currentClock=automaticBasemap();if(currentClock!==clockStyle){clockStyle=currentClock;styleRef.current=currentClock;setBasemap(currentClock);}
-      instance=new gl.Map({container:container.current,style:STYLES[styleRef.current].url,transformRequest:url=>({url:localBasemapRequest(url)}),center:activeView.center,zoom:activeView.zoom,minZoom:activeView.minZoom,maxBounds:activeView.bounds,renderWorldCopies:false,maxZoom:19,maxPitch:60,cooperativeGestures:false,keyboard:true,dragPan:{linearity:.3,deceleration:2500,maxSpeed:1400},fadeDuration:180,pixelRatio:Math.min(window.devicePixelRatio,2),maxTileCacheZoomLevels:4,attributionControl:{compact:true,customAttribution:'<a href="https://maplibre.org/" target="_blank">MapLibre</a> · Office points: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> , company-published sources and Google Maps office markers'}});
+      instance=new gl.Map({container:container.current,style:STYLES[styleRef.current],transformRequest:url=>({url:localBasemapRequest(url)}),center:activeView.center,zoom:activeView.zoom,minZoom:activeView.minZoom,maxBounds:activeView.bounds,renderWorldCopies:false,maxZoom:19,maxPitch:60,cooperativeGestures:false,keyboard:true,dragPan:{linearity:.3,deceleration:2500,maxSpeed:1400},fadeDuration:180,pixelRatio:Math.min(window.devicePixelRatio,2),maxTileCacheZoomLevels:4,attributionControl:{compact:true,customAttribution:'<a href="https://maplibre.org/" target="_blank">MapLibre</a> · Office points: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> , company-published sources and Google Maps office markers'}});
       map.current=instance;instance.scrollZoom.setWheelZoomRate(1/320);instance.scrollZoom.setZoomRate(1/85);
       instance.addControl(new gl.NavigationControl({showCompass:true,visualizePitch:true}),'top-right');
       if(outer.current)instance.addControl(new gl.FullscreenControl({container:outer.current}),'top-right');
       instance.addControl(new FixedDistanceScale(),'bottom-right');
       const credits=container.current.querySelector<HTMLDetailsElement>('.maplibregl-ctrl-attrib');if(credits)removeCredits=hoverMapCredits(credits);
       const canvas=instance.getCanvas();canvas.dataset.mapInstance=crypto.randomUUID();canvas.setAttribute('aria-label','Startup map. Arrow keys pan; plus and minus zoom. Press question mark for all controls.');canvas.setAttribute('aria-describedby','map-keyboard-help');
-      const keys=(event:KeyboardEvent)=>{if(drawing.current)return;if(event.key==='Home'){event.preventDefault();startView(instance!,latest.current,true);}else if(event.key==='0'){event.preventDefault();instance!.easeTo({bearing:0,pitch:0,duration:duration(350)});}else if(event.key==='?'){event.preventDefault();setHelp(value=>!value);}};
+      const keys=(event:KeyboardEvent)=>{if(drawing.current)return;if(event.key==='Home'){event.preventDefault();setArea('');startView(instance!,latest.current,true);}else if(event.key==='0'){event.preventDefault();instance!.easeTo({bearing:0,pitch:0,duration:duration(350)});}else if(event.key==='?'){event.preventDefault();setHelp(value=>!value);}};
       canvas.addEventListener('keydown',keys);removeKeys=()=>canvas.removeEventListener('keydown',keys);
       startView(instance,latest.current);lastFit.current=sourceKey(latest.current);
       const updateView=()=>{if(disposed||!instance)return;const n=latest.current.offices.filter(c=>c.office&&instance!.getBounds().contains([c.office.longitude,c.office.latitude])).length;setView({zoom:Number(instance.getZoom().toFixed(1)),offices:n,street:instance.getZoom()>=9&&n>0});setTilted(instance.getPitch()>15);};
-      instance.on('moveend',updateView);instance.on('movestart',()=>{setHover(null);setSpread(null);});updateView();
+      instance.on('moveend',updateView);instance.on('dragstart',()=>setArea(''));instance.on('movestart',()=>{setHover(null);setSpread(null);});updateView();
       observer=new ResizeObserver(()=>{
         if(container.current?.clientWidth&&container.current.clientHeight)instance?.resize();
       });observer.observe(container.current);
@@ -139,7 +146,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
         callbacks.current.onCloseCompany();setPlace([]);const located=latest.current.offices.filter(c=>c.hub_id===city.id);if(located.length){setHub(null);fitOffices(instance,located);}else setHub(city);
       });
       // Manual choices last until the next day/night boundary.
-      const syncClock=()=>{const next=automaticBasemap();if(disposed||!instance||drawing.current||next===clockStyle)return;clockStyle=next;styleRef.current=next;setBasemap(next);instance.setMaxZoom(19);instance.setMaxPitch(60);setReady(false);setLoaded(false);instance.setStyle(STYLES[next].url,{diff:false});};
+      const syncClock=()=>{const next=automaticBasemap();if(disposed||!instance||drawing.current||next===clockStyle)return;clockStyle=next;styleRef.current=next;setBasemap(next);instance.setMaxZoom(19);instance.setMaxPitch(60);setReady(false);setLoaded(false);instance.setStyle(STYLES[next],{diff:false});};
       const timer=setInterval(syncClock,60000);document.addEventListener('visibilitychange',syncClock);window.addEventListener('focus',syncClock);
       removeClock=()=>{clearInterval(timer);document.removeEventListener('visibilitychange',syncClock);window.removeEventListener('focus',syncClock);};
     }).catch(()=>{if(!disposed)setError('The interactive map could not start. Company profiles remain available in the directory.');});
@@ -154,7 +161,11 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     const instance=map.current;if(!ready||!instance)return;
     const office=selectedCompany?.office;if(selectedCompany){setHub(null);setPlace([]);setSpread(null);}
     (instance.getSource('selected-office') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:office?[{type:'Feature',geometry:{type:'Point',coordinates:[office.longitude,office.latitude]},properties:{}}]:[]});
-    if(office&&selectedFromMap.current!==selectedCompany.slug)focusOffice(instance,selectedCompany,selectionBubbles);
+    if(selectedCompany&&previousSelection.current!==selectedCompany){
+      setArea('');
+      if(office&&selectedFromMap.current!==selectedCompany.slug)focusOffice(instance,selectedCompany,selectionBubbles);
+    }
+    previousSelection.current=selectedCompany;
     selectedFromMap.current=null;
   },[selectedCompany,ready]);
   useEffect(()=>{
@@ -175,28 +186,54 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     else{setPlace([]);setSpread({companies:stack.companies,anchor:stack.coordinates});}
   }
   function dismiss(){onCloseCompany();setHub(null);setPlace([]);setSpread(null);setHover(null);}
-  useEffect(()=>{if(!visible)return;const close=(event:KeyboardEvent)=>{if(event.key==='Escape'){dismiss();setHelp(false);if(appearance.current)appearance.current.open=false;}};document.addEventListener('keydown',close);return()=>document.removeEventListener('keydown',close);},[onCloseCompany,visible]);
-  function changeStyle(next:Basemap){if(next===styleRef.current)return;setBasemap(next);styleRef.current=next;setReady(false);setLoaded(false);const instance=map.current;if(instance){instance.setStyle(STYLES[next].url,{diff:false});}}
-  function areaView(name:string){dismiss();setArea(name);if(!map.current)return;const chosen=areas.find(a=>a.name===name);if(chosen)fitOffices(map.current,data.offices.filter(c=>c.office&&chosen.match.test(c.office.address)));else startView(map.current,data,true);}
+  useEffect(()=>{if(!visible)return;const close=(event:KeyboardEvent)=>{if(event.key==='Escape'){dismiss();setHelp(false);}};document.addEventListener('keydown',close);return()=>document.removeEventListener('keydown',close);},[onCloseCompany,visible]);
+  function toggleBasemap(){
+    const instance=map.current;if(!instance)return;
+    const next=styleRef.current==='dark'?'streets':'dark';
+    styleRef.current=next;
+    setBasemap(next);setReady(false);setLoaded(false);
+    instance.setStyle(STYLES[next],{diff:false});
+  }
+  function areaView(name:string){
+    dismiss();
+    setArea(name);
+    const instance=map.current;
+    if(!instance)return;
+    const chosen=areas[name];
+    if(!chosen){startView(instance,data,true);return;}
+    const compact=instance.getContainer().clientWidth<550;
+    instance.easeTo({
+      center:chosen.center,zoom:chosen.zoom-(compact?0.35:0),bearing:0,pitch:0,
+      padding:{top:0,bottom:0,left:0,right:0},duration:duration(),
+    });
+  }
   const officeMode=view.street&&data.offices.length>0;
-  const availableAreas=areas.filter(a=>data.offices.some(c=>c.office&&a.match.test(c.office.address)));
   const spotlight=selectedCompany||hub||place.length>0;
   return <div ref={outer} className="startup-atlas atlas-v2" data-map-ready={loaded} data-map-zoom={view.zoom} data-office-view={officeMode} data-basemap={basemap}>
     <div ref={container} className="map-canvas"/>
     {ready&&map.current&&<OfficeMarkers instance={map.current} companies={data.offices} excluded={excluded} visible={visible&&!drawingActive} onActivate={openStack} onHover={setHover}/>}
     {!ready&&!error&&<div className="map-boot" role="status"><span className="boot-mark"><Icon name="globe" size={32}/></span><strong>Opening your city guide.</strong><span>Streets, neighbourhoods and the companies building here.</span></div>}
-    <div className="atlas-toolbar"><div className="atlas-location-tools">{availableAreas.length>0&&<label className="neighbourhood-control" htmlFor="map-area"><span>Explore the city</span><SearchSelect><select aria-label="Bengaluru neighbourhoods" id="map-area" value={area} onChange={e=>areaView(e.target.value)}><option value="">Bengaluru neighbourhoods</option>{availableAreas.map(a=><option key={a.name}>{a.name}</option>)}</select></SearchSelect></label>}</div></div>
-    <div className="atlas-action-stack"><button className="map-tool" aria-label="Fit all office locations" title="Fit all office locations" onClick={()=>{dismiss();setArea('');if(map.current){if(data.offices.length)fitOffices(map.current,data.offices);else startView(map.current,data,true);}}}><Icon name="reset" size={18}/><span>Fit</span></button><button className={`map-tool${tilted?' is-active':''}`} aria-label="Toggle 3D map view" aria-pressed={tilted} onClick={()=>map.current?.easeTo({pitch:tilted?0:45,duration:duration(450)})}><span className="map-tool-text">3D</span></button><button className={`map-tool${help?' is-active':''}`} aria-label="Map keyboard controls" aria-expanded={help} onClick={()=>setHelp(!help)}><span className="map-tool-text">?</span></button></div>
+    {activeMetro.id==='bengaluru'&&<div className="atlas-toolbar">
+      <MapNeighbourhoodPicker areas={areaNames} value={area} onChange={areaView} active={visible&&!drawingActive}/>
+    </div>}
+    <div className="atlas-action-stack">
+      <button type="button" className="map-tool" aria-label="Fit all office locations" title="Fit all office locations" onClick={()=>{dismiss();setArea('');if(map.current){if(data.offices.length)fitOffices(map.current,data.offices);else startView(map.current,data,true);}}}><Icon name="reset" size={18}/><span>Fit</span></button>
+      <button type="button" className={`map-tool${tilted?' is-active':''}`} aria-label="Toggle 3D map view" aria-pressed={tilted} onClick={()=>map.current?.easeTo({pitch:tilted?0:45,duration:duration(450)})}><span className="map-tool-text">3D</span></button>
+      <button type="button" className={`map-tool${basemap==='dark'?' is-active':''}`} aria-label="Night map" aria-pressed={basemap==='dark'} title={basemap==='dark'?'Switch to Streets':'Switch to Night'} disabled={!map.current||drawingActive} onClick={toggleBasemap}>
+        <Icon name={basemap==='dark'?'moon':'sun'} size={18}/>
+      </button>
+      <button type="button" className={`map-tool${help?' is-active':''}`} aria-label="Map keyboard controls" aria-expanded={help} onClick={()=>setHelp(!help)}><span className="map-tool-text">?</span></button>
+    </div>
     {hover&&!spotlight&&!spread&&<div className="map-hover-card" style={{left:Math.max(12,Math.min(hover.x-90,(container.current?.clientWidth??400)-215)),top:Math.max(75,hover.y-80)}}><strong>{hover.name}</strong><span>{hover.label}</span></div>}
     {selectionBubbles.length>0&&map.current&&ready&&<SelectedOfficeBubbles instance={map.current} companies={selectionBubbles} selectedSlug={selectedCompany!.slug} onSelect={selectVisibleOffice} onClose={dismiss}/>}
     {spread&&!selectedCompany&&map.current&&<CompanyBubbleSpread companies={spread.companies} anchor={map.current.project(spread.anchor)} width={container.current?.clientWidth??400} height={container.current?.clientHeight??400} onClose={()=>setSpread(null)} onSelect={company=>{setSpread(null);selectVisibleOffice(company);}}/>}
-    {error&&<div role="status" className="map-error"><p>{error}</p><button onClick={()=>{setError('');setReady(false);setLoaded(false);map.current?.setStyle(STYLES[basemap].url,{diff:false});}}>Retry basemap</button></div>}
+    {error&&<div role="status" className="map-error"><p>{error}</p><button onClick={()=>{setError('');setReady(false);setLoaded(false);map.current?.setStyle(STYLES[basemap],{diff:false});}}>Retry basemap</button></div>}
     {spotlight&&<section className="map-inspector" tabIndex={-1} aria-label={selectedCompany?`${selectedCompany.name} company details`:place.length?'Companies at this location':`${hub!.name} city hub`}><div className="inspector-heading"><span>{selectedCompany?'ON THE MAP':place.length?'SHARED MAP LOCATION':'CITY OVERVIEW'}</span><button className="icon-button" aria-label="Close map details" onClick={dismiss}><Icon name="close" size={16}/></button></div><div ref={body} className="inspector-content">{selectedCompany?<><div className="inspector-company"><CompanyMark slug={selectedCompany.slug} name={selectedCompany.name}/><div><h2>{selectedCompany.name}</h2><p><Icon name="pin" size={14}/>{selectedCompany.office?.city??selectedCompany.city}</p></div></div><span className="sector-badge" style={{borderColor:sectorStyle(selectedCompany.sector).color}}>{selectedCompany.sector??'Sector not reported'}</span>
-      {selectedCompany.description&&<p className="inspector-description">{selectedCompany.description}</p>}{selectedCompany.founders.length>0&&<div className="inspector-founders"><span>FOUNDERS</span><p>{selectedCompany.founders.join(' · ')}</p></div>}<InspectorSignals details={details?.slug===selectedCompany.slug?details:null}/>{selectedCompany.office?<div className="office-evidence"><span className="office-badge">{officeKindLabel[selectedCompany.office.kind]} · {officePrecisionLabel[selectedCompany.office.precision]}</span><h3>{selectedCompany.office.place_name}</h3><details className="inspector-office-details"><summary>Office address & sources</summary><p>{selectedCompany.office.address}</p><small>Source identifies {selectedCompany.office.entity_name}</small><small>Source checked {displayDate(selectedCompany.office.checked_on)}</small><p className="office-context">{officeAccuracyLabel(selectedCompany.office)}</p><div><a href={selectedCompany.office.address_source_url} target="_blank" rel="noreferrer">Address source</a><a href={selectedCompany.office.coordinate_source_url} target="_blank" rel="noreferrer">Location source</a></div>{selectedCompany.reported_city&&selectedCompany.reported_city!==selectedCompany.office.city&&<small>Funding archive HQ label: {selectedCompany.reported_city}. The office above is sourced separately.</small>}</details></div>:<p className="accuracy-note"><Icon name="pin" size={14}/>Office address not located yet. This record has a city label only and is not placed at a guessed street location.</p>}
-      {details?.slug===selectedCompany.slug?<>{details.directory_profile&&<div className="inspector-directory"><div className="company-tags">{details.directory_profile.tags.map(t=><a key={t.label} href={t.source_url} target="_blank" rel="noreferrer">{t.label}</a>)}</div>{details.directory_profile.headquarters&&<p>Global HQ: {details.directory_profile.headquarters.city}, {details.directory_profile.headquarters.country}</p>}{details.directory_profile.careers&&<a href={details.directory_profile.careers.url} target="_blank" rel="noreferrer">Explore careers</a>}</div>}{details.rounds.length?<><div className="inspector-funding"><div><span>Tracked funding</span><strong title={details.tracked_amount_usd?formatUsd(details.tracked_amount_usd):'Undisclosed'}>{compactUsd(details.tracked_amount_usd)}</strong></div><div><span>Events</span><strong>{details.rounds.length}</strong></div></div><p className="inspector-date">Latest announcement · {displayDate(details.latest_announced_on)}</p></>:<p className="inspector-date">Funding history is not tracked yet. This company was reviewed independently of funding.</p>}</>:<p className="inspector-date" role="status">{detailError?'Company summary unavailable. Open the profile for sources.':'Loading company details…'}</p>}</>:<><h2 className="city-inspector-title">{place.length?place[0].office?.place_name:hub!.name}</h2><p className="city-inspector-count"><strong>{place.length||hub!.company_count}</strong> companies{place.length?' at this location':' in this cohort'}</p><div className="hub-companies">{(place.length?place:hub!.companies).map(c=><button key={c.slug} onClick={()=>{setPlace([]);selectVisibleOffice(c);}}><CompanyMark slug={c.slug} name={c.name} className="mini-monogram"/><span>{c.name}<small>{c.office?officeKindLabel[c.office.kind]:c.sector??'City-level record'}</small></span><Icon name="pin" size={15}/></button>)}</div><p className="inspector-date">{place.length?'Companies share this map point. Check each location’s precision and sources.':'City totals describe the source cohort; they do not establish exact offices.'}</p></>}</div>{selectedCompany&&<div className="inspector-actions"><button type="button" className="map-share-link" onClick={async()=>{try{await navigator.clipboard.writeText(window.location.href);setShareMessage('Map link copied');}catch{setShareMessage('Copy the browser address to share');}}}>Share this view</button>{shareMessage&&<small role="status">{shareMessage}</small>}<Link href={`/company/${selectedCompany.slug}`} className="button-link">Company profile & sources</Link></div>}</section>}
-    <AreaExplorer launcherTarget={launcherTarget} active={visible} resetToken={areaReset} instance={ready&&loaded?map.current:null} filters={filters} obscured={Boolean(spotlight)} onOpen={()=>{dismiss();setHelp(false);if(appearance.current)appearance.current.open=false;}} onDrawing={value=>{drawing.current=value;setDrawingActive(value);}} onSummary={onAreaSummary}/>
-    <div className="map-footer-actions"><details ref={appearance} className="map-appearance"><summary aria-label="Map appearance"><ViewEye active={visible}/><span>{STYLES[basemap].name}</span><Icon name="chevron" size={13}/></summary><div className="appearance-options" role="group" aria-label="Map appearance">{(Object.keys(STYLES) as Basemap[]).map(style=><button key={style} className={basemap===style?'is-active':''} aria-pressed={basemap===style} onClick={()=>{changeStyle(style);if(appearance.current)appearance.current.open=false;}}><i className={`style-swatch ${style}`} aria-hidden="true"/>{STYLES[style].name}{basemap===style&&<Icon name="check" size={14}/>}</button>)}</div></details><div className="area-launch-slot" ref={setLauncherTarget}/></div>
-    <MapCoverage directoryHref={"/directory?"+new URLSearchParams(Object.entries({...filters,offset:0}).filter(([,v])=>v!=='').map(([k,v])=>[k,String(v)]))} inView={view.offices} approximate={data.offices.filter(company=>company.office?.precision==='locality').length} offices={data.offices.length} records={data.matched_companies} visible={visible} onFit={()=>{dismiss();setArea('');if(map.current&&data.offices.length)fitOffices(map.current,data.offices);}}/>
+      {selectedCompany.description&&<p className="inspector-description">{selectedCompany.description}</p>}{selectedCompany.founders.length>0&&<div className="inspector-founders"><span>FOUNDERS</span><p>{selectedCompany.founders.join(' · ')}</p></div>}<InspectorSignals details={details?.slug===selectedCompany.slug?details:null}/>{selectedCompany.office?<div className="office-evidence"><span className="office-badge">{officeKindLabel[selectedCompany.office.kind]} · {officePrecisionLabel[selectedCompany.office.precision]}</span><h3>{selectedCompany.office.place_name}</h3><details className="inspector-office-details"><summary>Office address & sources</summary><p>{selectedCompany.office.address}</p><small>Source identifies {selectedCompany.office.entity_name}</small><small>Source checked {displayDate(selectedCompany.office.checked_on)}</small><p className="office-context">{officeAccuracyLabel(selectedCompany.office)}</p><div className="inspector-office-links"><a href={selectedCompany.office.address_source_url} target="_blank" rel="noreferrer">Address source</a><a href={selectedCompany.office.coordinate_source_url} target="_blank" rel="noreferrer">Location source</a></div>{selectedCompany.reported_city&&selectedCompany.reported_city!==selectedCompany.office.city&&<small>Funding archive HQ label: {selectedCompany.reported_city}. The office above is sourced separately.</small>}</details></div>:<p className="accuracy-note"><Icon name="pin" size={14}/>Office address not located yet. This record has a city label only and is not placed at a guessed street location.</p>}
+      {details?.slug===selectedCompany.slug?<>{details.directory_profile&&<div className="inspector-directory"><div className="company-tags">{details.directory_profile.tags.map(t=><a key={t.label} href={t.source_url} target="_blank" rel="noreferrer">{t.label}</a>)}</div>{details.directory_profile.headquarters&&<p>Global HQ: {details.directory_profile.headquarters.city}, {details.directory_profile.headquarters.country}</p>}{details.directory_profile.careers&&<a href={details.directory_profile.careers.url} target="_blank" rel="noreferrer">Explore careers</a>}</div>}{details.rounds.length?<><div className="inspector-funding"><div><span>Tracked funding</span><strong title={details.tracked_amount_usd?formatUsd(details.tracked_amount_usd):'Undisclosed'}>{compactUsd(details.tracked_amount_usd)}</strong></div><div><span>Events</span><strong>{details.rounds.length}</strong></div></div><p className="inspector-date">Latest announcement · {displayDate(details.latest_announced_on)}</p></>:<p className="inspector-date">Funding history is not tracked yet. This company was reviewed independently of funding.</p>}</>:<p className="inspector-date" role="status">{detailError?'Company summary unavailable. Open the profile for sources.':'Loading company details…'}</p>}</>:<><h2 className="city-inspector-title">{place.length?place[0].office?.place_name:hub!.name}</h2><p className="city-inspector-count"><strong>{place.length||hub!.company_count}</strong> companies{place.length?' at this location':' in this cohort'}</p><div className="hub-companies">{(place.length?place:hub!.companies).map(c=><button key={c.slug} onClick={()=>{setPlace([]);selectVisibleOffice(c);}}><CompanyMark slug={c.slug} name={c.name} className="mini-monogram"/><span>{c.name}<small>{c.office?officeKindLabel[c.office.kind]:c.sector??'City-level record'}</small></span><Icon name="pin" size={15}/></button>)}</div><p className="inspector-date">{place.length?'Companies share this map point. Check each location’s precision and sources.':'City totals describe the source cohort; they do not establish exact offices.'}</p></>}</div>{selectedCompany&&<div className="inspector-actions"><button type="button" className="map-share-link" aria-label="Share this view" onClick={async()=>{try{await navigator.clipboard.writeText(window.location.href);setShareMessage('Map link copied');}catch{setShareMessage('Copy the browser address to share');}}}><Icon name="share" size={15}/>Share</button>{shareMessage&&<small role="status">{shareMessage}</small>}<Link href={`/company/${selectedCompany.slug}`} className="button-link">Company profile & sources</Link></div>}</section>}
+    <AreaExplorer launcherTarget={launcherTarget} active={visible} resetToken={areaReset} instance={ready&&loaded?map.current:null} filters={filters} obscured={Boolean(spotlight)} onOpen={()=>{dismiss();setHelp(false);}} onDrawing={value=>{drawing.current=value;setDrawingActive(value);}} onSummary={onAreaSummary}/>
+    <div className="map-footer-actions"><div className="area-launch-slot" ref={setLauncherTarget}/></div>
+    <MapCoverage inView={view.offices} visible={visible}/>
     <div id="map-keyboard-help" className={help?'map-keyboard-panel':'sr-only'}><strong>Make yourself at home.</strong><p>Click the map to focus it, then use:</p><dl><div><dt><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></dt><dd>Pan</dd></div><div><dt><kbd>+</kbd><kbd>−</kbd></dt><dd>Zoom</dd></div><div><dt><kbd>Shift</kbd> + arrows</dt><dd>Rotate / tilt</dd></div><div><dt><kbd>Home</kbd></dt><dd>City view</dd></div><div><dt><kbd>0</kbd></dt><dd>North up, flat</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Close details</dd></div></dl>{help&&<button onClick={()=>{setHelp(false);map.current?.getCanvas().focus();}}>Explore the map</button>}</div>
   </div>;
 }

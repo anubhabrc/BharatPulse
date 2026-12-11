@@ -1,6 +1,9 @@
 import type {CSSProperties} from 'react';
-export type IconName='search'|'pin'|'sliders'|'close'|'plus'|'minus'|'expand'|'reset'|'layers'|'chevron'|'external'|'globe'|'list'|'bolt'|'news'|'check'|'pen'|'circle'|'box';
+export type IconName='search'|'pin'|'sliders'|'close'|'plus'|'minus'|'expand'|'reset'|'layers'|'chevron'|'external'|'globe'|'list'|'bolt'|'news'|'check'|'pen'|'circle'|'box'|'sun'|'moon'|'share';
 const paths:Record<IconName,React.ReactNode>={
+  sun:<><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></>,
+  moon:<path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/>,
+  share:<><path d="M12 15V3m-4 4 4-4 4 4M6 10H4v11h16V10h-2"/></>,
   pen:<><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14l-1 7Z"/></>,
   circle:<circle cx="12" cy="12" r="8"/>,
   box:<rect x="4" y="4" width="16" height="16" rx="2"/>,
@@ -19,5 +22,4 @@ const paths:Record<IconName,React.ReactNode>={
 export function Icon({name,size=20,style}:{name:IconName;size?:number;style?:CSSProperties}){return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={style}>{paths[name]}</svg>;}
 export function PulseMark(){return <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 17h7l4-10 6 19 4-13 3 4h4" stroke="currentColor" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round"/></svg>;}
 
-export function AnimatedEye(){return <svg className="animated-eye" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="miter" aria-hidden="true"><g className="eye-open"><path d="m2 12 5-6h10l5 6-5 6H7Z"/><rect x="10" y="9" width="4" height="6"/></g><path className="eye-closed" d="M2 12h20m-16 0-2 3m8-3v4m6-4 2 3"/></svg>;}
 export function AnimatedDraw(){return <svg className="animated-draw" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="miter" aria-hidden="true"><g className="draw-pen"><path d="m15 3 6 6-11 11-7 1 1-7ZM13 5l6 6M4 15l5 5"/></g><g className="draw-lasso"><path d="M19 17c2-1 3-3 3-5 0-5-5-8-10-8S2 7 2 12s5 8 10 8h3" strokeDasharray="3 2"/><path d="m13 16 5 1 1 6m-1-6-3 4"/></g></svg>;}
