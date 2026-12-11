@@ -1,11 +1,9 @@
 import {basemapResource} from '@/domain/basemap';
-import {satelliteStyle} from '@/domain/satellite';
 
 export const runtime='nodejs';
 const MAX_BYTES=8*1024*1024;
 export async function GET(_request:Request,{params}:{params:Promise<{resource:string[]}>}) {
   const parts=(await params).resource;
-  if(parts.join('/')==='styles/satellite')return Response.json(satelliteStyle(),{headers:{'Cache-Control':'public, max-age=3600, s-maxage=3600','X-Content-Type-Options':'nosniff'}});
   const resource=basemapResource(parts);
   if(!resource)return new Response('Unknown map resource',{status:404});
   try {
