@@ -5,11 +5,11 @@ import {notFound} from 'next/navigation';
 import SiteHeader from '../../components/site-header';
 import {findInvestor,investorData,KIND_LABELS,ORIGIN_SHORT} from '@/lib/investors';
 import {compactUsd,displayDate} from '@/domain/presentation';
+import {publicWebsiteLink as safe} from '@/domain/company-website';
 export const dynamic='force-dynamic';
 const PAGE=60;
 const one=(v:string|string[]|undefined)=>typeof v==='string'?v.slice(0,120):'';
 const host=(url:string|null)=>{if(!url)return null;try{return new URL(url).hostname.replace(/^www\./,'');}catch{return null;}};
-const safe=(url:string|null)=>{if(!url)return null;try{const u=new URL(url);return /^https?:$/.test(u.protocol)&&!u.username?u.href:null;}catch{return null;}};
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{
   const investor=findInvestor((await params).slug);
   return investor?{title:investor.name,description:`${investor.name}: ${KIND_LABELS[investor.kind].toLowerCase()}, portfolio companies and reported deals on Listed Bharat.`}:{title:'Investor'};
