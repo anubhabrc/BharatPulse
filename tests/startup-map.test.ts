@@ -11,7 +11,11 @@ const snapshot=JSON.parse(await readFile('data/bwm-archive.json','utf8')) as Arc
 const build=(filters={})=>buildStartupMap(snapshot,companyFiltersSchema.parse(filters),cities.cities,info.companies as CompanyInfo[],cities.source_url);
 test('map covers the full filtered cohort regardless of table pagination, with explicit location precision',()=>{
   const payload=build({limit:1,offset:100});assert.equal(payload.matched_companies,snapshot.companies.length);assert.equal(payload.mapped_companies+payload.unmapped_companies,payload.matched_companies);
-  assert.equal(payload.hubs.reduce((n,h)=>n+h.company_count,0),payload.mapped_companies);assert.equal(payload.precision,'representative_city_centre');assert.ok(payload.unmapped_companies>0);assert.ok(payload.features.length<150);assert.ok(Buffer.byteLength(JSON.stringify(payload))<150000);
+  assert.equal(payload.hubs.reduce((n,h)=>n+h.company_count,0),payload.mapped_companies);assert.equal(payload.precision,'representative_city_centre');assert.ok(payload.unmapped_companies>0);assert.ok(payload.features.length<150);
+  // Keep the city layer compact while allowing the reviewed company list to grow.
+  const {featured,...cityLayer}=payload;
+  assert.ok(Buffer.byteLength(JSON.stringify(cityLayer))<60000);
+  assert.ok(Buffer.byteLength(JSON.stringify(featured))<2+featured.length*300);
 });
 test('popular company selection shares city filters and never invents a founder profile',()=>{
   const all=build(),filtered=build({q:'Zepto'});const slugs=new Set(snapshot.companies.map(company=>company.slug));assert.equal(all.featured.length,info.companies.filter(profile=>slugs.has(profile.slug)).length);assert.deepEqual(filtered.featured.map(c=>c.slug),['zepto']);assert.deepEqual(filtered.featured[0].founders,['Aadit Palicha','Kaivalya Vohra']);assert.equal(filtered.mapped_companies,1);
