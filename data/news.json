@@ -1,8 +1,467 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:04:41.125Z",
+  "updated_at": "2026-12-11T15:22:59.198Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "a5e6e74264c864c2ec340044",
+      "title": "PhonePe’s turn to profit in four charts",
+      "url": "https://thearcweb.com/article/phonepes-turn-to-profit-in-four-charts-DWL60SdRh9dSU4Js",
+      "published_at": "2026-12-12T14:09:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "37f215abb44db2b58327b74f",
+      "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
+      "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+      "published_at": "2026-12-11T14:40:56.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "6dce0639fd37be818ce2697a",
+      "title": "December’s New-Age Tech IPO Rush Tests Investor Appetite",
+      "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/",
+      "published_at": "2026-12-11T14:29:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "571a2fcfe89f4fa6477fd6a6",
+      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
+      "published_at": "2026-12-11T14:23:14.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "976fe325bc878986bef8cab4",
+      "title": "Table Space gets SEBI nod for Rs 800 Cr fresh issue",
+      "url": "https://entrackr.com/news/table-space-gets-sebi-nod-for-rs-800-cr-fresh-issue-12900154",
+      "published_at": "2026-12-11T14:21:13.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "table-space"
+      ],
+      "tags": []
+    },
+    {
+      "id": "263afb75f08ead787fcd4298",
+      "title": "ConfirmTkt founders to bootstrap new venture outside travel after ixigo exit",
+      "url": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit",
+      "published_at": "2026-12-11T14:16:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "758879bf64bbeec4036c0ec7",
+      "title": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
+      "url": "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108",
+      "published_at": "2026-12-11T14:11:50.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "8610ce0b9cb97938b90eb556",
+      "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+      "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/",
+      "published_at": "2026-12-11T13:56:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "5c0326142f48824cbfc4c50d",
+      "title": "[Update] Travelstack Tech Shares End Debut Session 3.9% Below IPO Price On BSE",
+      "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-lists-flat-at-%e2%82%b9175-on-bse/",
+      "published_at": "2026-12-11T13:35:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "adf1d9768d2bb720908dc442",
+      "title": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+      "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/",
+      "published_at": "2026-12-11T13:30:14.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "a998d9722c67d50b5d1313af",
+      "title": "Oyo IPO subscribed 40% on day one of bidding",
+      "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding",
+      "published_at": "2026-12-11T13:21:03.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "42671700f09d37fd515a60c8",
+      "title": "Navi Swings Into The Black In H1 FY27, Reports ₹131 Cr Profit",
+      "url": "https://inc42.com/buzz/navi-swings-to-the-black-in-h1-fy27-reports-%e2%82%b9131-cr-profit/",
+      "published_at": "2026-12-11T12:16:10.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "6ebe328520a2360f5d35d510",
+      "title": "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
+      "url": "https://inc42.com/buzz/sachin-bansal-challenges-fresh-ed-notice-over-flipkarts-myntra-acquisition/",
+      "published_at": "2026-12-11T12:13:18.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "flipkart",
+        "myntra"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "df09782fa1330eb0200af163",
+      "title": "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
+      "url": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
+      "published_at": "2026-12-11T11:58:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "1d27801b40823fa3ecf9d403",
+      "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+      "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+      "published_at": "2026-12-11T09:20:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "qpiai"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "8b288df8e61bd181fb1b251a",
+      "title": "Startup news and updates: daily roundup (December 11, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-11-2026",
+      "published_at": "2026-12-11T09:17:33.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "18ea3f27b244292d6dc94f9f",
+      "title": "Panchayat maker TVF’s consolidated profit rises 40% in FY26",
+      "url": "https://yourstory.com/2026/12/panchayat-maker-tvfs-consolidated-profit-rises-40-fy26",
+      "published_at": "2026-12-11T08:19:51.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "a0cd75f5392f0c71e465e473",
+      "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
+      "url": "https://yourstory.com/2026/12/sachin-bansal-retains-control-navi-81-percent-stake-ahead-of-ipo",
+      "published_at": "2026-12-11T08:16:18.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "b3106bc516a690e1c7563b29",
+      "title": "Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder",
+      "url": "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-",
+      "published_at": "2026-12-11T08:14:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "cbde55b51c6878e9e8db2fdd",
+      "title": "Consumer health brand Frido raises Rs 250 Cr from Claypond Capital, OrbiMed",
+      "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed",
+      "published_at": "2026-12-11T07:39:09.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "78913ed36c7f636c164b5a13",
+      "title": "The Year Of Neoclouds: India’s Data Centre In The AI Era",
+      "url": "https://inc42.com/features/the-year-of-neoclouds-indias-data-centre-in-the-ai-era/",
+      "published_at": "2026-12-11T07:11:38.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "000afdcc9c3bf1e2410da529",
+      "title": "Navi swings to Rs 131 Cr profit in H1 FY27, revenue doubles",
+      "url": "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265",
+      "published_at": "2026-12-11T06:59:13.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "af5a3d9608b0a55c282d4886",
+      "title": "Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles",
+      "url": "https://yourstory.com/2026/12/sachin-bansals-navi-turns-profitable-ahead-of-ipo-as-revenue-doubles",
+      "published_at": "2026-12-11T06:40:28.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo",
+        "financials"
+      ]
+    },
+    {
+      "id": "0f84e6992b824d0bbcdba655",
+      "title": "ZFunds raises Rs 50 Cr led by Elevation Capital",
+      "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+      "published_at": "2026-12-11T06:24:48.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zfunds"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c0847b6e22dc9ffdb7951b71",
+      "title": "AI Acquisition Playbook: Buy Time, Talent And A Shortcut To Customers",
+      "url": "https://inc42.com/features/ai-acquisition-playbook-buy-time-talent-and-a-shortcut-to-customers/",
+      "published_at": "2026-12-11T06:24:22.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "ac415e13aa059654927fe53d",
+      "title": "Ananya Birla-led Svatantra Microfin's Rs 2,115-cr IPO to open on Dec 16",
+      "url": "https://yourstory.com/2026/12/ananya-birla-led-svatantra-microfins-rs-2115-cr-ipo-to-open-on-dec-16",
+      "published_at": "2026-12-11T06:22:08.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "5cfe200c91a683a29ebb8e60",
+      "title": "Sachin Bansal's Navi files DRHP for Rs 3,000 Cr IPO",
+      "url": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo",
+      "published_at": "2026-12-11T06:13:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "1693bc24d52a330b1b57e729",
+      "title": "Navi files DRHP for Rs 3,000 Cr IPO; to infuse Rs 1,200 Cr into lending arm",
+      "url": "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996",
+      "published_at": "2026-12-11T05:55:00.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "833ece5b724fbc7d9acbed3f",
+      "title": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+      "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound",
+      "published_at": "2026-12-11T05:53:10.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "unbound"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "6568804987fad14ed7f7438d",
+      "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+      "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
+      "published_at": "2026-12-11T05:44:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "zfunds"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "6c7a87942d4256605ff497c6",
+      "title": "TBX (formerly TransBnk) raises $30 Mn in Series C round",
+      "url": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855",
+      "published_at": "2026-12-11T05:27:05.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "transbnk"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2559ded6e4d77da36b57c8d1",
+      "title": "AI applications are opening new doors. Is security ready for what's inside?",
+      "url": "https://yourstory.com/2026/12/ai-applications-opening-new-doors-is-security-ready-whats-inside",
+      "published_at": "2026-12-11T05:25:15.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "44ffc1d20063891c84ce9b98",
+      "title": "Elevation Capital leads Rs 50 Cr Series A round in wealthtech startup ZFunds",
+      "url": "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819",
+      "published_at": "2026-12-11T05:13:31.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "zfunds"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "da461920201e8fd7a5813e6e",
+      "title": "Sachin Bansal’s Navi Files DRHP For ₹3,000 Cr IPO",
+      "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/",
+      "published_at": "2026-12-11T05:13:08.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "2d46b9a8348a39972e56d295",
+      "title": "Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
+      "url": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/",
+      "published_at": "2026-12-11T05:12:17.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "ed277629de4d266d21933720",
+      "title": "Flipkart to invest Rs 57.28 Cr in Ninjacart at $700M valuation",
+      "url": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation",
+      "published_at": "2026-12-11T04:32:27.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "ninjacart",
+        "flipkart"
+      ],
+      "tags": []
+    },
     {
       "id": "734d8a9474c3f74352fd29ed",
       "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
@@ -5978,9 +6437,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-10T23:04:41.125Z",
-      "last_success_at": "2026-12-10T23:04:41.125Z",
-      "latest_entry_at": "2026-12-10T21:38:15.000Z",
+      "checked_at": "2026-12-11T15:22:59.198Z",
+      "last_success_at": "2026-12-11T15:22:59.198Z",
+      "latest_entry_at": "2026-12-11T14:40:56.000Z",
       "item_count": 24,
       "error": null
     },
@@ -5989,9 +6448,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-10T23:04:41.125Z",
-      "last_success_at": "2026-12-10T23:04:41.125Z",
-      "latest_entry_at": "2026-12-10T16:45:02.000Z",
+      "checked_at": "2026-12-11T15:22:59.198Z",
+      "last_success_at": "2026-12-11T15:22:59.198Z",
+      "latest_entry_at": "2026-12-11T14:21:13.000Z",
       "item_count": 50,
       "error": null
     },
@@ -6000,9 +6459,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-10T23:04:41.125Z",
-      "last_success_at": "2026-12-10T23:04:41.125Z",
-      "latest_entry_at": "2026-12-10T12:30:00.000Z",
+      "checked_at": "2026-12-11T15:22:59.198Z",
+      "last_success_at": "2026-12-11T15:22:59.198Z",
+      "latest_entry_at": "2026-12-11T14:23:14.000Z",
       "item_count": 20,
       "error": null
     },
@@ -6010,22 +6469,22 @@
       "source_id": "the-ken",
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
-      "status": "ok",
-      "checked_at": "2026-12-10T23:04:41.125Z",
+      "status": "error",
+      "checked_at": "2026-12-11T15:22:59.198Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "source_id": "the-arc",
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-10T23:04:41.125Z",
-      "last_success_at": "2026-12-10T23:04:41.125Z",
-      "latest_entry_at": "2026-12-08T13:20:00.000Z",
-      "item_count": 49,
+      "checked_at": "2026-12-11T15:22:59.198Z",
+      "last_success_at": "2026-12-11T15:22:59.198Z",
+      "latest_entry_at": "2026-12-12T14:09:00.000Z",
+      "item_count": 50,
       "error": null
     }
   ]
