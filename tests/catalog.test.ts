@@ -29,7 +29,7 @@ test('funding filters deliberately exclude no-event companies, while identity an
   assert.equal(ordinary.total,1);assert.equal(ordinary.companies[0].tracked_amount_usd,null);assert.equal(ordinary.companies[0].unpriced_event_count,0);
   assert.equal(queryArchive(pilot,companyFiltersSchema.parse({q:'Zerodha',from:'2024-01-01'}),offices).total,0);
   assert.equal(queryArchive(pilot,companyFiltersSchema.parse({tag:'bootstrapped'}),offices).total,2);
-  assert.equal(queryArchive(pilot,companyFiltersSchema.parse({tag:'profile'}),offices).total,entries.length);
+  assert.equal(queryArchive(pilot,companyFiltersSchema.parse({tag:'profile'}),offices).total,entries.filter(entry=>entry.description).length);
 });
 
 test('a reviewed company without funding events can appear in the Bengaluru directory and locality map',()=>{
@@ -38,7 +38,7 @@ test('a reviewed company without funding events can appear in the Bengaluru dire
   assert.ok(entry.evidence.some(source=>source.kind==='establishment'));
   assert.ok(!archive.companies.some(company=>company.slug===entry.slug));
 
-  const citySearch={city:'Bengaluru',q:'HealthPlix',view:'reviewed'};
+  const citySearch={city:'Bengaluru',q:'HealthPlix',has:'office'};
   const filters=companyFiltersSchema.parse(citySearch);
   const result=queryArchive(catalog,filters,offices);
   assert.equal(result.total,1);

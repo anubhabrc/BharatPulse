@@ -12,19 +12,21 @@ export const companyFiltersSchema=z.object({
   geo_scope:z.enum(['','bengaluru_metro_periphery']).default(''),
   status:z.enum(['',...operatingStatuses]).default(''),
   pin_precision:z.enum(['','precise','approximate']).default(''),
-  view:z.enum(['all','mapped','reviewed']).default('all'),
+  has:z.enum(['','description','office','logo','founders','legal_identity','funding']).optional(),
+  view:z.enum(['all','mapped','reviewed']).optional(),
   rules:z.string().max(12000).default('').refine(value=>!parseFilterRules(value).error,{message:'Invalid detailed filters'}),
   tag:z.enum(['','profile','bootstrapped','careers']).default(''),
   sort:z.enum(['recent','funding','name']).default('name'),
   limit:z.coerce.number().int().min(1).max(100).default(50),offset:z.coerce.number().int().min(0).max(100000).default(0)
-}).superRefine((v,ctx)=>{if(v.from&&v.to&&v.from>v.to)ctx.addIssue({code:'custom',message:'Start date must be before end date'});});
+}).superRefine((v,ctx)=>{if(v.from&&v.to&&v.from>v.to)ctx.addIssue({code:'custom',message:'Start date must be before end date'});})
+  .transform(({view,has,...filters})=>({...filters,has:has??(view==='mapped'?'office':view==='reviewed'?'description':'')}));
 export type CompanyFilters=z.infer<typeof companyFiltersSchema>;
 export interface CompanyRow {
   slug:string;brand_name:string;city:string|null;sector:string|null;tracked_event_count:number;
   tracked_amount_usd:string|null;unpriced_event_count:number;is_demo:boolean;latest_announced_on:string|null;
   flagged_event_count:number;
   description?:string;founders?:string[];tags?:string[];careers_url?:string;
-  coverage?:'reviewed_directory'|'funding_archive';
+  reported_city?:string;
   geo_scope?:BengaluruGeography['geo_scope'];
   operating_status?:Exclude<OperatingStatus,'active'>;
   latest_news?:{title:string;url:string;source_name:string;published_at:string};
@@ -56,31 +58,41 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
     if(filters.geo_scope&&geoScope!==filters.geo_scope)continue;
     if(filters.status&&(operatingStatus??'active')!==filters.status)continue;
     const companyOffices=officesByCompany.get(company.slug)??[];
-    if(filters.view==='reviewed'&&!profile||filters.view==='mapped'&&!companyOffices.length)continue;
+    const description=company.facts?.description??profile?.description?.text;
+    const founders=company.facts?.founders??profile?.founders.map(founder=>founder.name);
+    const has={
+      description:!!description,
+      office:companyOffices.some(office=>!filters.city||cityLabel(office.city)===filters.city),
+      logo:!!company.facts?.has_logo,
+      founders:!!founders?.length,
+      legal_identity:company.facts?.legal_identity??!!(profile?.legal_name||profile?.incorporated||profile?.bengaluru_proof?.registration),
+      funding:company.rounds.length>0,
+    };
+    if(filters.has&&!has[filters.has])continue;
     if(filters.pin_precision&&!companyOffices.some(office=>
       (!filters.city||cityLabel(office.city)===filters.city)&&
       (filters.pin_precision==='approximate'?office.precision==='locality':office.precision==='building'||office.precision==='campus')
     ))continue;
-    const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,company.facts?.description,...company.facts?.founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
+    const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,description,...founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
     if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
     if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
     const peripheryMatch=filters.city==='Bengaluru'&&geoScope==='bengaluru_metro_periphery';
     if(filters.city&&!peripheryMatch&&cityLabel(company.city)!==filters.city&&!company.facts?.cities.includes(filters.city)&&!profile?.india_presence.cities.some(city=>cityLabel(city)===filters.city)&&!companyOffices.some(office=>cityLabel(office.city)===filters.city))continue;
     if(filters.sector&&company.sector!==filters.sector)continue;
-    if(filters.tag==='profile'&&!profile||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
+    if(filters.tag==='profile'&&!description||filters.tag==='bootstrapped'&&!profile?.tags.some(t=>t.label==='Bootstrapped')||filters.tag==='careers'&&!profile?.careers)continue;
     const rounds=company.rounds.filter(r=>(!filters.stage||r.stage===filters.stage)&&(!filters.from||(r.announced_on!==null&&r.announced_on>=filters.from))&&(!filters.to||(r.announced_on!==null&&r.announced_on<=filters.to)));
     if(!rounds.length&&(filters.stage||filters.from||filters.to))continue;
     const city=profile&&filters.city&&profile.india_presence.cities.some(city=>cityLabel(city)===filters.city)?filters.city:cityLabel(company.city);
+    const reportedCity=company.reported_cities.length?cityLabel(company.city):null;
     rows.push({slug:company.slug,brand_name:company.brand_name,city,sector:company.sector,
       tracked_event_count:rounds.length,tracked_amount_usd:sumUsd(rounds.filter(r=>r.included_in_totals).map(r=>r.amount_usd)),
       unpriced_event_count:rounds.filter(r=>!r.amount_usd||!r.included_in_totals).length,is_demo:false,
       latest_announced_on:rounds.map(r=>r.announced_on).filter((v):v is string=>!!v&&v<=snapshot.retrieved_at.slice(0,10)).sort().at(-1)??null,
       flagged_event_count:rounds.filter(r=>r.quality_flags.length>0).length,
-      coverage:profile?'reviewed_directory':'funding_archive',
+      ...(reportedCity?{reported_city:reportedCity}:{}),
       ...(geoScope?{geo_scope:geoScope}:{}),
       ...(operatingStatus?{operating_status:operatingStatus}:{}),
-      description:company.facts?.description??profile?.description?.text,
-      founders:company.facts?.founders??profile?.founders.map(founder=>founder.name),
+      description,founders,
       ...(profile?{tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
     });
   }

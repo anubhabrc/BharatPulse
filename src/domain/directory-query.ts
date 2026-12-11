@@ -1,13 +1,7 @@
 import type {CompanyRow} from './archive-queries';
-export type DirectoryView='all'|'mapped'|'reviewed';
-/** Search enriched facts before pagination. Funding/source semantics belong to the shared query. */
-export function directoryResults(rows:CompanyRow[],query:string,view:DirectoryView,mapped:ReadonlySet<string>,offset:number,limit:number,aliases:ReadonlyMap<string,string>=new Map()){
-  const terms=query.trim().toLocaleLowerCase('en').split(/\s+/).filter(Boolean);
-  const matches=rows.filter(row=>{
-    if(view==='mapped'&&!mapped.has(row.slug)||view==='reviewed'&&row.coverage!=='reviewed_directory')return false;
-    const text=[row.brand_name,row.slug.replaceAll('-',' '),aliases.get(row.slug),row.description,...row.founders??[],...row.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
-    return terms.every(term=>text.includes(term));
-  });
-  const pageOffset=matches.length?Math.min(offset,Math.floor((matches.length-1)/limit)*limit):0;
-  return {companies:matches.slice(pageOffset,pageOffset+limit),total:matches.length,offset:pageOffset};
+
+/** Clamp saved page offsets after records or filters change. */
+export function directoryResults(rows:CompanyRow[],offset:number,limit:number){
+  const pageOffset=rows.length?Math.min(offset,Math.floor((rows.length-1)/limit)*limit):0;
+  return {companies:rows.slice(pageOffset,pageOffset+limit),total:rows.length,offset:pageOffset};
 }

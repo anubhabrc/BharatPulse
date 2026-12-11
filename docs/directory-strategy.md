@@ -13,7 +13,7 @@ Use either of these paths, recording the evidence and a short decision reason:
 
 Manual exceptions need an explicit reason. New entries start as candidates; merge only after checking domain, aliases, brand/legal-entity relationships, India footprint and duplication. Acquired and listed companies can remain if useful, with sourced dated status. Do not infer operational status from an investor's “active investment” or “exited” labels. Rejection means outside this directory's scope or insufficient evidence, not a claim about business quality.
 
-The existing BWM cohort is a historical funding archive, **not 1,905 newly reviewed directory admissions**. Preserve those records while building the separate catalog; do not silently delete historical companies or invent admission evidence for them. Provide a clear legacy coverage label during migration.
+The existing BWM cohort is a historical funding archive, **not 1,905 newly reviewed directory admissions**. Preserve those records while building the separate catalog; do not silently delete historical companies or invent admission evidence for them. Keep its original source attached to the funding facts in the company record.
 
 ## Primary sources checked
 
