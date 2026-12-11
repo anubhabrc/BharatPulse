@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "metro": "Mumbai",
+  "note": "Accepted office points for this metro (owner decision #88). Same schema and rules as bengaluru-offices.json.",
+  "offices": []
+}

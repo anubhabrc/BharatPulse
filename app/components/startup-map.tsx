@@ -24,7 +24,8 @@ import OfficeMarkers from './office-markers';
 import type {OfficeStack} from '@/domain/office-markers';
 import type {CompanyFilters} from '@/domain/archive-queries';
 import type {AreaSummary} from '@/domain/area-summary';
-import {BENGALURU_VIEW_BOUNDS,BENGALURU_MIN_ZOOM,spreadCompanyBubbles,selectedOfficeGroup,bubbleSpreadRadius} from '@/domain/map-interaction';
+import {METROS,metroByName,type Metro} from '@/domain/metros';
+import {spreadCompanyBubbles,selectedOfficeGroup,bubbleSpreadRadius} from '@/domain/map-interaction';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 interface Props {visible?:boolean;areaReset:number;filters:CompanyFilters;onAreaSummary:(summary:AreaSummary|null)=>void;data:StartupMapPayload;selectedCompany:MapCompany|null;onSelectCompany:(company:MapCompany)=>void;onCloseCompany:()=>void}
@@ -38,10 +39,12 @@ function fitOffices(instance:GLMap,companies:MapCompany[],animate=true){
   const short=instance.getContainer().clientHeight<450;
   instance.fitBounds([Math.min(...points.map(p=>p[0]))-.006,Math.min(...points.map(p=>p[1]))-.006,Math.max(...points.map(p=>p[0]))+.006,Math.max(...points.map(p=>p[1]))+.006],{absolutePadding:true,padding:{top:short?105:95,bottom:short?110:115,left:45,right:65},maxZoom:14,bearing:0,pitch:0,duration:animate?duration():0});
 }
+// The metro being shown (Bengaluru unless the filters select another supported metro, #88).
+let activeView:Metro['view']=METROS[0].view;
 function startView(instance:GLMap,payload:StartupMapPayload,animate=false){
   if(payload.hubs.length===1&&payload.offices.length){
     if(payload.matched_companies<10){fitOffices(instance,payload.offices,animate);return;}
-    instance.easeTo({center:[77.637,12.971],zoom:instance.getContainer().clientWidth<550?11.9:12.15,bearing:0,pitch:0,padding:{top:0,bottom:0,left:0,right:0},duration:animate?duration():0});return;
+    instance.easeTo({center:activeView.center,zoom:instance.getContainer().clientWidth<550?activeView.zoom-.25:activeView.zoom,bearing:0,pitch:0,padding:{top:0,bottom:0,left:0,right:0},duration:animate?duration():0});return;
   }
   if(payload.hubs.length===1){const h=payload.hubs[0];instance.easeTo({center:[h.longitude,h.latitude],zoom:10,padding:{top:0,bottom:0,left:0,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}
   const hubs=payload.hubs;
@@ -56,6 +59,7 @@ function focusOffice(instance:GLMap,company:MapCompany,group:MapCompany[],animat
 }
 function sourceKey(payload:StartupMapPayload){return JSON.stringify([payload.features.map(f=>[f.id,f.geometry.coordinates,f.properties?.company_count]).sort(),payload.office_features.map(f=>[f.id,f.geometry.coordinates,f.properties]).sort()]);}
 export default function StartupMap({data,selectedCompany,onSelectCompany,onCloseCompany,filters,onAreaSummary,areaReset,visible=true}:Props){
+  activeView=(metroByName(filters?.city)??METROS[0]).view;
   const outer=useRef<HTMLDivElement>(null),container=useRef<HTMLDivElement>(null),map=useRef<GLMap|null>(null),body=useRef<HTMLDivElement>(null);
   const latest=useRef(data);latest.current=data;
   const selectedFromMap=useRef<string|null>(null);
@@ -65,7 +69,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
   const lastFit=useRef(''),key=useMemo(()=>sourceKey(data),[data]);
   const [ready,setReady]=useState(false),[loaded,setLoaded]=useState(false),[error,setError]=useState('');
   const [basemap,setBasemap]=useState<Basemap>('streets'),styleRef=useRef<Basemap>('streets');
-  const [view,setView]=useState({zoom:12.15,offices:0,street:true}),[tilted,setTilted]=useState(false),[help,setHelp]=useState(false),[area,setArea]=useState('');
+  const [view,setView]=useState({zoom:activeView.zoom,offices:0,street:true}),[tilted,setTilted]=useState(false),[help,setHelp]=useState(false),[area,setArea]=useState('');
   const appearance=useRef<HTMLDetailsElement>(null);
   const [launcherTarget,setLauncherTarget]=useState<HTMLDivElement|null>(null);
   const [hub,setHub]=useState<MapHub|null>(null),[place,setPlace]=useState<MapCompany[]>([]);
@@ -83,7 +87,7 @@ export default function StartupMap({data,selectedCompany,onSelectCompany,onClose
     loadMapLibrary().then(gl=>{
       if(disposed||!container.current)return;
       const currentClock=automaticBasemap();if(currentClock!==clockStyle){clockStyle=currentClock;styleRef.current=currentClock;setBasemap(currentClock);}
-      instance=new gl.Map({container:container.current,style:STYLES[styleRef.current].url,transformRequest:url=>({url:localBasemapRequest(url)}),center:[77.637,12.971],zoom:12.15,minZoom:BENGALURU_MIN_ZOOM,maxBounds:BENGALURU_VIEW_BOUNDS,renderWorldCopies:false,maxZoom:19,maxPitch:60,cooperativeGestures:false,keyboard:true,dragPan:{linearity:.3,deceleration:2500,maxSpeed:1400},fadeDuration:180,pixelRatio:Math.min(window.devicePixelRatio,2),maxTileCacheZoomLevels:4,attributionControl:{compact:true,customAttribution:'<a href="https://maplibre.org/" target="_blank">MapLibre</a> · Office points: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> , company-published sources and Google Maps office markers'}});
+      instance=new gl.Map({container:container.current,style:STYLES[styleRef.current].url,transformRequest:url=>({url:localBasemapRequest(url)}),center:activeView.center,zoom:activeView.zoom,minZoom:activeView.minZoom,maxBounds:activeView.bounds,renderWorldCopies:false,maxZoom:19,maxPitch:60,cooperativeGestures:false,keyboard:true,dragPan:{linearity:.3,deceleration:2500,maxSpeed:1400},fadeDuration:180,pixelRatio:Math.min(window.devicePixelRatio,2),maxTileCacheZoomLevels:4,attributionControl:{compact:true,customAttribution:'<a href="https://maplibre.org/" target="_blank">MapLibre</a> · Office points: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> , company-published sources and Google Maps office markers'}});
       map.current=instance;instance.scrollZoom.setWheelZoomRate(1/320);instance.scrollZoom.setZoomRate(1/85);
       instance.addControl(new gl.NavigationControl({showCompass:true,visualizePitch:true}),'top-right');
       if(outer.current)instance.addControl(new gl.FullscreenControl({container:outer.current}),'top-right');

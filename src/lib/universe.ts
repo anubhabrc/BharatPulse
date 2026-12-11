@@ -17,7 +17,7 @@ import {companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
 import type {CompanySource} from '@/domain/notion-archive';
 
 const infoBySlug=new Map(companyInfo.map(info=>[info.slug,info]));
-const officeBySlug=new Map(offices.map(office=>[office.company_slug,office]));
+const officeBySlug=new Map<string,typeof offices[number]>();for(const office of offices)if(!officeBySlug.has(office.company_slug))officeBySlug.set(office.company_slug,office);
 const logoBySlug=new Map(logoManifest.logos.filter(logo=>publishedCompanyLogo(logo.company_slug)).map(logo=>[logo.company_slug,logo]));
 const edgeOfCity=bengaluruPeriphery(identities.companies,geography);
 const operatingHistory=companyLifecycle(identities.companies,lifecycle);

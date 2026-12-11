@@ -1,3 +1,4 @@
+import {inCity} from './metros';
 import type {FeatureCollection,Point} from 'geojson';
 import {filterArchiveRows,type CompanyFilters} from './archive-queries';
 import type {ArchiveSnapshot} from './notion-archive';
@@ -26,11 +27,12 @@ export function buildStartupMap(snapshot:ArchiveSnapshot,filters:CompanyFilters,
   const lookup=new Map<string,CityCentre>();
   for(const centre of centres)for(const name of [centre.name,...centre.aliases])lookup.set(key(name),centre);
   const infos=new Map(profiles.map(p=>[p.slug,p]));
-  const officeLookup=new Map(offices.map(office=>[office.company_slug,office]));
+  const officeLookup=new Map<string,OfficeLocation[]>();
+  for(const office of offices){const list=officeLookup.get(office.company_slug);if(list)list.push(office);else officeLookup.set(office.company_slug,[office]);}
   const rows=filterArchiveRows(snapshot,filters,offices),groups=new Map<string,MapHub>(),allMapped=new Map<string,MapCompany>();
   let unmapped=0;
   for(const row of rows) {
-    const knownOffice=officeLookup.get(row.slug),office=knownOffice&&(!filters.city||knownOffice.city===filters.city)?knownOffice:undefined;
+    const known=officeLookup.get(row.slug)??[],office=known.find(o=>!filters.city||inCity(o.city,filters.city));
     const city=office?.city??row.city,normal=city?key(city):'',centre=lookup.get(normal)??lookup.get(aliases[normal]??'');
     if(!city||!centre){unmapped++;continue;}
     let hub=groups.get(centre.id);

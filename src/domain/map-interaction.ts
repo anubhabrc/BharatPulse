@@ -1,8 +1,7 @@
-// A bounded viewing extent, not an administrative boundary or office evidence.
-// Includes the sourced Bengaluru Rural facility at Varadanahalli; this is a UI
-// viewing extent, not an administrative boundary or inferred office position.
-export const BENGALURU_VIEW_BOUNDS:[number,number,number,number]=[77.34,12.695,77.94,13.30];
-export const BENGALURU_MIN_ZOOM=10.2;
+// Viewing extents per metro live in metros.ts (#88). Kept for existing imports.
+import {METROS} from './metros';
+export const BENGALURU_VIEW_BOUNDS=[...METROS[0].view.bounds] as [number,number,number,number];
+export const BENGALURU_MIN_ZOOM=METROS[0].view.minZoom;
 export interface ScreenPoint{x:number;y:number}
 export const bubbleSpreadRadius=(count:number)=>Math.max(50,Math.min(92,count*13));
 // Only screen positions are spread. Source GeoJSON and accepted coordinates stay intact.

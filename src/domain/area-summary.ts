@@ -1,3 +1,4 @@
+import {inCity} from './metros';
 import {containsPoint,type AreaSelection} from './area-geometry';
 import {filterArchiveRows,type CompanyFilters} from './archive-queries';
 import {jobSummary} from './jobs';
@@ -6,7 +7,7 @@ import type {SpatialDataset} from './spatial-data';
 
 export function summarizeArea(data:SpatialDataset,selection:AreaSelection,filters:CompanyFilters,now=new Date()){
   const rows=filterArchiveRows(data.catalog,filters,data.offices),eligible=new Set(rows.map(c=>c.slug));
-  const located=data.offices.filter(o=>eligible.has(o.company_slug)&&(!filters.city||o.city===filters.city)&&o.checked_on<=now.toISOString().slice(0,10));
+  const located=data.offices.filter(o=>eligible.has(o.company_slug)&&(!filters.city||inCity(o.city,filters.city))&&o.checked_on<=now.toISOString().slice(0,10));
   const selected=located.filter(o=>containsPoint(selection,o.geometry.coordinates));
   const selectedSlugs=new Set(selected.map(o=>o.company_slug)),cohort=rows.filter(c=>selectedSlugs.has(c.slug));
   const sectors=new Map<string,number>();for(const c of cohort){const label=c.sector??'Sector not reported';sectors.set(label,(sectors.get(label)??0)+1);}

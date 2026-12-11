@@ -3,6 +3,7 @@ import {catalog} from '@/lib/universe';
 import {offices} from '@/lib/offices';
 import {companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
 import {csvCell} from '@/domain/discovery-export';
+import {inCity} from '@/domain/metros';
 import type {CompanySource} from '@/domain/notion-archive';
 export const dynamic='force-dynamic';
 
@@ -10,7 +11,7 @@ export async function GET(request:NextRequest){
   const parsed=companyFiltersSchema.safeParse(Object.fromEntries(request.nextUrl.searchParams));
   if(!parsed.success)return NextResponse.json({error:'Invalid export filters'},{status:400});
   const rows=filterArchiveRows(catalog,parsed.data,offices),companies=new Map(catalog.companies.map(company=>[company.slug,company]));
-  const locations=new Map(offices.map(office=>[office.company_slug,office]));
+  const locations=new Map<string,typeof offices[number]>();for(const office of offices)if(!locations.has(office.company_slug)||(parsed.data.city&&inCity(office.city,parsed.data.city)))locations.set(office.company_slug,office);
   const header=['Company','Stable ID','City','Reported city','Sector','Description','Description source',
     'Tracked funding USD','Captured events','Latest captured funding date','Founders','Founding year','Global HQ city','Global HQ country',
     'Accepted office','Office precision','Office kind','Office checked','Office address source','Office coordinate source',
