@@ -15,7 +15,8 @@ export const FILTER_FIELDS:FilterField[]=[
  {key:'funding_usd',label:'Tracked funding · USD',kind:'money',category:'Funding',help:'Disclosed, included amounts in captured events; not lifetime funding or valuation.'},
  {key:'funding_events',label:'Captured funding events',kind:'number',category:'Funding'}, {key:'stages',label:'Recorded funding stage',kind:'choice',category:'Funding'},
  {key:'transaction_types',label:'Recorded transaction type',kind:'choice',category:'Funding'},{key:'last_funding',label:'Latest captured funding date',kind:'date',category:'Funding'},
- {key:'coverage',label:'Catalog coverage',kind:'choice',category:'Evidence'}, {key:'has_profile',label:'Sourced product profile',kind:'boolean',category:'Evidence'},
+ {key:'has_logo',label:'Company logo',kind:'boolean',category:'Evidence'}, {key:'legal_identity',label:'Sourced legal name or registration',kind:'boolean',category:'Evidence'},
+ {key:'has_funding',label:'Recorded funding event',kind:'boolean',category:'Funding'},
  {key:'profile_checked',label:'Profile checked date',kind:'date',category:'Evidence'}, {key:'careers',label:'Sourced careers link',kind:'boolean',category:'Jobs & news'},
  {key:'jobs_india',label:'Fresh India job count',kind:'number',category:'Jobs & news'}, {key:'jobs_bengaluru',label:'Fresh Bengaluru job count',kind:'number',category:'Jobs & news'},
  {key:'job_titles',label:'Fresh job title',kind:'text',category:'Jobs & news'}, {key:'job_workplaces',label:'Fresh job workplace',kind:'choice',category:'Jobs & news'},
@@ -27,6 +28,19 @@ export const OPERATOR_LABELS:Record<FilterOperator,string>={is:'is',is_not:'is n
 export const emptyGroup=():FilterGroup=>({mode:'all',rules:[]});
 const isDate=(v:string)=>/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v;
 const fixed=(v:string)=>{const [whole,part='']=v.split('.');return BigInt(whole)*10000n+BigInt(part.padEnd(4,'0'));};
+// Existing saved source selections resolve to the closest factual field.
+function migrateCoverage(rule:unknown):FilterCondition|undefined{
+ if(!rule||typeof rule!=='object'||!('field' in rule)||rule.field!=='coverage'||!('op' in rule))return;
+ if(rule.op==='known'||rule.op==='unknown')return {field:'name',op:rule.op};
+ if(!['any_of','none_of','contains'].includes(String(rule.op))||!('value' in rule))return;
+ const values=Array.isArray(rule.value)?rule.value:[rule.value];
+ if(!values.length||values.length>100||values.some(value=>typeof value!=='string'||!value.trim()||value.length>500))return;
+ const matches=(label:string)=>values.some(value=>rule.op==='contains'?label.includes(value.toLowerCase()):label===value.toLowerCase());
+ const describes=matches('reviewed_directory'),funding=matches('funding_archive'),exclude=rule.op==='none_of';
+ if(describes===funding)return {field:'name',op:describes!==exclude?'known':'unknown'};
+ if(describes)return {field:'description',op:exclude?'unknown':'known'};
+ return {field:'has_funding',op:'is',value:String(!exclude)};
+}
 export function parseFilterRules(input:string):{tree:FilterGroup;error?:string}{
  if(!input)return {tree:emptyGroup()};
  try{
@@ -35,7 +49,9 @@ export function parseFilterRules(input:string):{tree:FilterGroup;error?:string}{
   function group(v:unknown,depth:number):v is FilterGroup{
    if(!v||typeof v!=='object'||depth>3)throw Error('Use no more than three nested filter levels.');
    const g=v as FilterGroup;if(!['all','any','exclude'].includes(g.mode)||!Array.isArray(g.rules)||g.rules.length>12)throw Error('Invalid filter group.');
-   for(const rule of g.rules){if(++count>36)throw Error('Use no more than 36 conditions and groups.');
+   for(const [index,original] of g.rules.entries()){
+    const rule=g.rules[index]=migrateCoverage(original)??original;
+    if(++count>36)throw Error('Use no more than 36 conditions and groups.');
     if(rule&&typeof rule==='object'&&'mode' in rule){group(rule,depth+1);continue;}
     const c=rule as FilterCondition,field=fieldLookup.get(c?.field);if(!field||!operatorsFor(field.kind).includes(c.op))throw Error('Unknown filter field or operator.');
     if(c.op==='known'||c.op==='unknown')continue;

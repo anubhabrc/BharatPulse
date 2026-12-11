@@ -37,7 +37,7 @@ export function buildStartupMap(snapshot:ArchiveSnapshot,filters:CompanyFilters,
     if(!hub){hub={id:centre.id,name:centre.name,reported_cities:[],longitude:centre.longitude,latitude:centre.latitude,company_count:0,companies:[]};groups.set(centre.id,hub);}
     hub.company_count++;
     if(!hub.reported_cities.includes(city))hub.reported_cities.push(city);
-    const info=infos.get(row.slug),company:MapCompany={slug:row.slug,name:row.brand_name,city,reported_city:row.coverage==='reviewed_directory'?null:row.city,sector:row.sector,hub_id:hub.id,founders:info?.founders.map(f=>f.name)??row.founders??[],description:info?.description.text??row.description??null,...(office?{office:mapOffice(office),directory_row:compactDirectoryRow(row),...(row.geo_scope?{map_display:'periphery_highlight' as const}:{})}:{})};
+    const info=infos.get(row.slug),company:MapCompany={slug:row.slug,name:row.brand_name,city,reported_city:row.reported_city,sector:row.sector,hub_id:hub.id,founders:info?.founders.map(f=>f.name)??row.founders??[],description:info?.description.text??row.description??null,...(office?{office:mapOffice(office),directory_row:compactDirectoryRow(row),...(row.geo_scope?{map_display:'periphery_highlight' as const}:{})}:{})};
     allMapped.set(company.slug,company);
     if(hub.companies.length<8)hub.companies.push(summary(company));
   }

@@ -1,7 +1,7 @@
 export const glossary=[
  ['company-record','Company record','Coverage','One company identity in the published catalog. It may come from the historical funding archive or a separately reviewed directory admission. A record does not guarantee that we know its office or its full funding history.'],
  ['source-observation','Research observation','Coverage','A fact or lead supplied by a source that we retain with its origin and review status. It is not automatically a new company or an accepted fact.'],
- ['reviewed-admission','Reviewed admission','Coverage','A company added beyond the original funding archive after checking its identity, product or activity and Indian operating footprint.'],
+ ['reviewed-admission','Company inclusion','Evidence','An editorial decision based on company identity, product or activity and an Indian operating footprint. Funding history is optional.'],
  ['profile','Sourced profile','Coverage','A company description or founder details with source links. Having a profile is different from having undergone the broader directory admission review.'],
  ['unknown','Unknown is not zero','Coverage','Missing information stays unknown. No tracked funding does not mean bootstrapped; no connected job board does not mean no vacancies.'],
  ['flagged','Flagged for review','Coverage','A record has a missing source, conflict or other issue. We preserve the evidence and record a decision instead of silently treating it as true or deleting it.'],

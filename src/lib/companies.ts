@@ -8,7 +8,7 @@ import {queryArchive,type CompanyFilters,type CompanyRow} from '@/domain/archive
 export async function listCompanies(filters:CompanyFilters) {
   const mode=dataMode();
   if(mode==='archive')return queryArchive(catalog,filters,offices);
-  if(filters.rules||filters.geo_scope||filters.status||filters.view!=='all')throw new Error('Detailed discovery filters require the published archive catalog.');
+  if(filters.rules||filters.geo_scope||filters.status||filters.has)throw new Error('Detailed discovery filters require the published archive catalog.');
   if(mode==='demo') {
     const all=[...new Map(fixture.records.map(r=>[r.company.slug,r.company])).values()]
       .filter(c=>c.brand_name.toLowerCase().includes(filters.q.toLowerCase()))

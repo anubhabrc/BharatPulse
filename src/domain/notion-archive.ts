@@ -18,6 +18,11 @@ export interface ArchiveRound {
   article_urls:string[]; notion_row_urls:string[]; week_urls:string[]; week_titles:string[];
   quality_flags:string[]; included_in_totals:boolean;
 }
+export interface CompanySource {
+  field:'funding'|'presence'|'description'|'office_address'|'office_point'|'logo'|'legal_identity';
+  url:string;
+  checked_on:string;
+}
 export interface ArchiveCompany {
   slug:string; brand_name:string; website_url:string|null; city:string|null; sector:string|null;
   website_status?:string;
@@ -26,6 +31,7 @@ export interface ArchiveCompany {
   latest_announced_on:string|null;
   directory_profile?:DirectoryEntry;
   facts?:CompanyFacts;
+  sources?:CompanySource[];
   excluded_city_cohorts?:readonly string[];
   bengaluru_geography?:BengaluruGeography;
   lifecycle?:CompanyLifecycle;

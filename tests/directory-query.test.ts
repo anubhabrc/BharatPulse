@@ -8,21 +8,11 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {prepareCompanyLogos} from '../scripts/prepare-company-logos.mjs';
 const row=(slug:string,extra:Partial<CompanyRow>={}):CompanyRow=>({slug,brand_name:slug,city:'Bengaluru',sector:null,tracked_event_count:0,tracked_amount_usd:null,unpriced_event_count:0,is_demo:false,latest_announced_on:null,flagged_event_count:0,...extra});
-test('directory searches sourced founders, descriptions and aliases before pagination without requiring funding or offices',()=>{
- const rows=[row('a'),row('b',{description:'Enterprise procurement tools',founders:['Harsha Kadimishetty']}),row('c')];
- const aliases=new Map([['b','Previous Brand']]);
- for(const q of ['Harsha','enterprise tools','Previous Brand']){
-  const result=directoryResults(rows,q,'all',new Set(),0,1,aliases);
-  assert.equal(result.total,1);assert.equal(result.companies[0].slug,'b');assert.equal(result.companies[0].tracked_amount_usd,null);
- }
- assert.equal(directoryResults(rows,'unknown','all',new Set(),500,24).offset,0);
-});
-test('mapped and reviewed coverage remain separate and page boundaries recover from stale offsets',()=>{
- const rows=[row('a'),row('b',{coverage:'reviewed_directory'}),row('c')];
- assert.deepEqual(directoryResults(rows,'','mapped',new Set(['c']),0,24).companies.map(c=>c.slug),['c']);
- assert.deepEqual(directoryResults(rows,'','reviewed',new Set(['c']),0,24).companies.map(c=>c.slug),['b']);
- assert.equal(directoryResults(rows,'','all',new Set(),999,2).offset,2);
- assert.deepEqual(directoryResults(rows,'','all',new Set(),0,2).companies.map(c=>c.slug),['a','b']);
+test('directory pagination recovers from stale offsets without changing the matched cohort',()=>{
+  const rows=[row('a'),row('b'),row('c')];
+  assert.deepEqual(directoryResults(rows,0,2).companies.map(company=>company.slug),['a','b']);
+  assert.deepEqual(directoryResults(rows,999,2),{companies:[rows[2]],offset:2,total:3});
+  assert.deepEqual(directoryResults([],500,24),{companies:[],offset:0,total:0});
 });
 test('published logo assets are exact static PNGs with provenance and current checksums',async()=>{
  prepareCompanyLogos();
