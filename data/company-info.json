@@ -2824,7 +2824,1277 @@
       "founders": [],
       "founded_year": null,
       "checked_on": "2026-12-01"
+    },
+    {
+      "slug": "adalat-ai",
+      "description": {
+        "text": "Builds AI tools for courts, including voice transcription.",
+        "source_url": "https://www.adalat.ai/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "aereo",
+      "description": {
+        "text": "Turns drone, LiDAR and on-ground survey readings into site intelligence for mining, construction and city teams.",
+        "source_url": "https://aereo.io/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "airbound",
+      "description": {
+        "text": "Builds aerial delivery craft that need no ground infrastructure.",
+        "source_url": "https://www.airbound.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "akshayakalpa-organic",
+      "description": {
+        "text": "Produces organic milk and other dairy products for home delivery.",
+        "source_url": "https://akshayakalpa.org/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "anveshan",
+      "description": {
+        "text": "Sells ghee, cold-pressed oils, flours, honey and other food staples.",
+        "source_url": "https://www.anveshan.farm/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "appsforbharat",
+      "description": {
+        "text": "Builds devotional and spiritual apps for people in India and abroad.",
+        "source_url": "https://www.appsforbharat.com/en/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "articulus-surgical",
+      "description": {
+        "text": "Makes surgical robots designed to fit into existing operating rooms.",
+        "source_url": "https://articulussurgical.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "august-ai",
+      "description": {
+        "text": "Offers an AI health companion that explains lab reports, symptoms and medications.",
+        "source_url": "https://www.meetaugust.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "aukera",
+      "description": {
+        "text": "Sells lab-grown diamond jewellery, including rings, earrings and solitaires.",
+        "source_url": "https://aukerajewellery.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "avanti-finance",
+      "description": {
+        "text": "Provides loans through partners that serve borrowers with limited access to formal credit.",
+        "source_url": "https://www.avantifinance.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "axio",
+      "description": {
+        "text": "Offers pay-later credit together with personal finance management tools.",
+        "source_url": "https://www.axio.co.in/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "bidso",
+      "description": {
+        "text": "Designs and manufactures consumer products for brands as a design-led contract manufacturer.",
+        "source_url": "https://www.bidso.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "bindbee",
+      "description": {
+        "text": "Provides a unified API for connecting software to HR, payroll and benefits systems.",
+        "source_url": "https://bindbee.dev/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "brightchamps",
+      "description": {
+        "text": "Runs online classes for children in coding, maths and other subjects.",
+        "source_url": "https://brightchamps.com/en-in"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "cardiac-design-labs",
+      "description": {
+        "text": "Builds devices and software for heart monitoring and diagnosis.",
+        "source_url": "https://www.cardiacdesignlabs.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "colive",
+      "description": {
+        "text": "Runs coliving homes and a rental platform for furnished shared accommodation.",
+        "source_url": "https://www.colive.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "companion-labs",
+      "description": {
+        "text": "Runs Bloom, an AI-supported online maths tutoring service for school students.",
+        "source_url": "https://cmpntech.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "coreel-technologies",
+      "description": {
+        "text": "Provides electronic system-level products, IP cores and system design services.",
+        "source_url": "https://coreel.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "cropin",
+      "description": {
+        "text": "Builds agriculture software that combines farm data, satellite images and AI for agribusinesses.",
+        "source_url": "https://www.cropin.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "cureskin",
+      "description": {
+        "text": "Offers an app with AI skin analysis and dermatologist-prescribed treatment plans for skin and hair.",
+        "source_url": "https://cureskin.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "cyware",
+      "description": {
+        "text": "Builds AI-driven threat intelligence software for security teams.",
+        "source_url": "https://www.cyware.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "dashtoon",
+      "description": {
+        "text": "Publishes comics using AI and runs a comics reading platform.",
+        "source_url": "https://dashtoon.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "disha-ai",
+      "description": {
+        "text": "Offers an AI tutor for UPSC civil services exam preparation.",
+        "source_url": "https://www.getdisha.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "drivex-mobility",
+      "description": {
+        "text": "Runs a marketplace for buying and selling used two-wheelers.",
+        "source_url": "https://www.drivex.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "escape-plan",
+      "description": {
+        "text": "Sells travel luggage and trolley bags through an online store.",
+        "source_url": "https://myescplan.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "ethereal-machines",
+      "description": {
+        "text": "Designs and builds its own CNC machines and offers precision five-axis manufacturing.",
+        "source_url": "https://etherealmachines.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "even-healthcare",
+      "description": {
+        "text": "Sells monthly health membership plans covering hospitalisation, surgeries, doctor consultations and health check-ups.",
+        "source_url": "https://even.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "exponent-energy",
+      "description": {
+        "text": "Builds fast-charging battery packs and chargers for electric vehicles.",
+        "source_url": "https://www.exponent.energy/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "fanon",
+      "description": {
+        "text": "Runs a social app for fan communities to share theories, memes and opinions.",
+        "source_url": "https://www.fanon.co/home"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "felicity-games",
+      "description": {
+        "text": "Develops free casual online games such as solitaire and puzzles.",
+        "source_url": "https://felicitygames.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "fingurus",
+      "description": {
+        "text": "Provides accounting, tax, company secretarial and virtual CFO services.",
+        "source_url": "https://fingurus.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "finny-club",
+      "description": {
+        "text": "Provides an app and access to advisers for managing investments and financial goals.",
+        "source_url": "https://www.finny.club/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "fixxly",
+      "description": {
+        "text": "Runs an app for tradespeople to order building supplies such as paint and plywood.",
+        "source_url": "https://fixxly.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "floworks",
+      "description": {
+        "text": "Builds AI sales agents that prospect, write emails and handle replies.",
+        "source_url": "https://www.floworks.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "furlenco",
+      "description": {
+        "text": "Rents and sells furniture online, with options to return items or sell them back.",
+        "source_url": "https://www.furlenco.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "gnani-ai",
+      "description": {
+        "text": "Builds speech and language models and AI agents for voice, WhatsApp and chat in Indian languages.",
+        "source_url": "https://www.gnani.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "gps-renewables",
+      "description": {
+        "text": "Engineers and builds biogas and clean-fuel plants, including compressed biogas, second-generation ethanol and sustainable aviation fuel.",
+        "source_url": "https://gpsrenewables.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "headfone",
+      "description": {
+        "text": "Runs an app for audio dramas and stories.",
+        "source_url": "https://www.headfone.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "healthify",
+      "description": {
+        "text": "Runs a health app with personalised meal plans, fitness coaching and AI-based food tracking.",
+        "source_url": "https://www.healthifyme.com:443/in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "hungerbox",
+      "description": {
+        "text": "Builds cafeteria management and food ordering software for offices and IT parks.",
+        "source_url": "https://www.hungerbox.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "infer",
+      "description": {
+        "text": "Builds AI agents that handle conversations and follow-up work for insurance agencies and insurers.",
+        "source_url": "https://www.infer.so/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "inprime-finserv",
+      "description": {
+        "text": "Offers business and personal loans to customers in India.",
+        "source_url": "https://www.inprime.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "intello-labs",
+      "description": {
+        "text": "Builds AI-powered machines that grade, sort and pack fruit and vegetables for retailers.",
+        "source_url": "https://www.intellolabs.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "iqgateway",
+      "description": {
+        "text": "Builds analytics and AI for banks and financial services.",
+        "source_url": "https://iqgateway.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "iqnext",
+      "description": {
+        "text": "Builds cloud software for building maintenance, device monitoring and energy tracking.",
+        "source_url": "https://www.iqnext.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "ivy-homes",
+      "description": {
+        "text": "Buys apartments directly from owners for quick sale.",
+        "source_url": "https://ivy.homes/sell"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "jivox",
+      "description": {
+        "text": "Builds software that helps brands get their products found and bought on AI platforms.",
+        "source_url": "https://davincicommerce.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "jumbotail",
+      "description": {
+        "text": "Runs a business-to-business wholesale marketplace and supply platform for neighbourhood grocery stores across India.",
+        "source_url": "https://jumbotail.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "jurisphere",
+      "description": {
+        "text": "Builds AI software for legal research and analysis.",
+        "source_url": "https://www.jurisphere.ai/about/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "karbon-card",
+      "description": {
+        "text": "Provides corporate cards and international payment services to businesses.",
+        "source_url": "https://www.karboncard.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "kazam",
+      "description": {
+        "text": "Makes electric vehicle chargers and charging-management software for operators and fleets.",
+        "source_url": "https://kazam.energy/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "krutrim-ai",
+      "description": {
+        "text": "Runs an AI-focused cloud platform built in India for developers and businesses.",
+        "source_url": "https://www.olakrutrim.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "kushal-s",
+      "description": {
+        "text": "Sells fashion and gold-plated artificial jewellery through its stores and online.",
+        "source_url": "https://www.kushals.com/pages/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "leap-finance",
+      "description": {
+        "text": "Provides loans and financial products to Indian students funding their education abroad.",
+        "source_url": "https://leapfinance.com/about?clickId=1"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "letstransport",
+      "description": {
+        "text": "Provides intra-city logistics and goods transport services to enterprises and e-commerce companies.",
+        "source_url": "https://letstransport.in/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "limechat",
+      "description": {
+        "text": "Builds AI agents for WhatsApp, chat and voice for financial, retail, hospitality and real estate businesses.",
+        "source_url": "https://www.limechat.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "lo-foods",
+      "description": {
+        "text": "Makes flours, snacks and other foods for specialised diets.",
+        "source_url": "https://lofoods.fit/pages/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "localhost-hq",
+      "description": {
+        "text": "Runs a lab that hosts emerging researchers, artists and founders working on unconventional ideas.",
+        "source_url": "https://www.localhosthq.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "locus",
+      "description": {
+        "text": "Builds logistics planning and delivery management software for enterprises.",
+        "source_url": "https://locus.sh/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "machaxi",
+      "description": {
+        "text": "Runs sports coaching, sports memberships and turf booking for players in Bengaluru.",
+        "source_url": "https://www.machaxi.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "marketfeed",
+      "description": {
+        "text": "Helps people lower loan repayments through balance transfers and debt consolidation.",
+        "source_url": "https://www.marketfeed.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "masai-school",
+      "description": {
+        "text": "Runs instructor-led online programmes that train people for tech jobs.",
+        "source_url": "https://www.masaischool.com/program/iit-roorkee/fde"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "material-depot",
+      "description": {
+        "text": "Runs an online store for interior design materials such as tiles, laminates and lighting.",
+        "source_url": "https://materialdepot.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "matiks",
+      "description": {
+        "text": "Runs a game app where players compete in mental maths duels and puzzles.",
+        "source_url": "https://matiks.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "matters-ai",
+      "description": {
+        "text": "Builds AI-based data security software that protects sensitive data across cloud, SaaS and devices.",
+        "source_url": "https://www.matters.ai/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "maxim-ai",
+      "description": {
+        "text": "Builds an open-source AI gateway for routing and governing calls to AI models and agents.",
+        "source_url": "https://www.getmaxim.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "milaap",
+      "description": {
+        "text": "Runs a crowdfunding platform for medical, education and social causes.",
+        "source_url": "https://milaap.org/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "mokobara",
+      "description": {
+        "text": "Designs and sells luggage, travel bags and backpacks.",
+        "source_url": "https://mokobara.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "myfi",
+      "description": {
+        "text": "Builds an app that analyses investments and helps plan financial goals.",
+        "source_url": "https://askmyfi.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "namma-yatri",
+      "description": {
+        "text": "Runs an open-source ride-hailing app that takes no commission from drivers.",
+        "source_url": "https://www.nammayatri.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "nava",
+      "description": {
+        "text": "Builds cloud infrastructure designed for running AI workloads.",
+        "source_url": "https://nava.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "nova-benefits",
+      "description": {
+        "text": "Helps companies buy health insurance and wellness benefits for employees.",
+        "source_url": "https://www.novabenefits.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "okcredit",
+      "description": {
+        "text": "Offers a digital ledger that helps shopkeepers track customer credit and repayments.",
+        "source_url": "https://okcredit.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "onarrival",
+      "description": {
+        "text": "Provides a travel API for booking flights, hotels, buses and experiences.",
+        "source_url": "https://www.onarrival.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "orange-health-labs",
+      "description": {
+        "text": "Offers diagnostic tests with home sample collection and digital reports.",
+        "source_url": "https://www.orangehealth.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "origin-fresh",
+      "description": {
+        "text": "Sources fresh produce directly from growers to improve traceability.",
+        "source_url": "https://originfresh.in/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "oto",
+      "description": {
+        "text": "Helps people buy two-wheelers on loan through a digital process.",
+        "source_url": "https://www.otocapital.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "pandorum-technologies",
+      "description": {
+        "text": "Develops tissue-engineered and regenerative therapies, including a bio-engineered cornea.",
+        "source_url": "https://pandorum.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "pepsales",
+      "description": {
+        "text": "Builds AI sales tools that automate outreach and analyse sales calls for software companies.",
+        "source_url": "https://www.pepsales.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "pixis",
+      "description": {
+        "text": "Builds AI marketing software for ad performance and creative.",
+        "source_url": "https://pixis.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "portea-medical",
+      "description": {
+        "text": "Provides healthcare services, including nursing and rehabilitation, in patients' homes.",
+        "source_url": "https://www.portea.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "powerup-money",
+      "description": {
+        "text": "Offers a mutual fund advisory app that helps investors choose, review and rebalance their funds.",
+        "source_url": "https://www.powerup.money/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "pratilipi",
+      "description": {
+        "text": "Runs a storytelling platform where people write and read stories in Indian languages.",
+        "source_url": "https://english.pratilipi.com/about/pratilipi"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "primus-senior-living",
+      "description": {
+        "text": "Builds and runs senior living homes with health monitoring and hospitality services.",
+        "source_url": "https://www.primuslife.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "pronto",
+      "description": {
+        "text": "Provides trained house help on demand for cleaning, laundry and kitchen prep, booked through an app.",
+        "source_url": "https://www.withpronto.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "propelld",
+      "description": {
+        "text": "Provides collateral-free education loans to students and their families in India.",
+        "source_url": "https://propelld.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "raven",
+      "description": {
+        "text": "Deploys AI for technical work in process plants across operations and maintenance.",
+        "source_url": "https://startraven.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "revspot",
+      "description": {
+        "text": "Builds an AI agent that plans and runs marketing campaigns.",
+        "source_url": "https://revspot.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "river",
+      "description": {
+        "text": "Designs and manufactures electric scooters, including the River Indie.",
+        "source_url": "https://www.rideriver.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "riverline-ai",
+      "description": {
+        "text": "Builds conversational WhatsApp experiences that connect to a company's product and CRM.",
+        "source_url": "https://riverline.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "rnr-fit-gymnastics-academy",
+      "description": {
+        "text": "Runs a gymnastics academy offering professional and recreational classes.",
+        "source_url": "https://rnrfit.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "robylon",
+      "description": {
+        "text": "Builds AI agents that answer and resolve customer support requests across channels.",
+        "source_url": "https://www.robylon.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "rocketium",
+      "description": {
+        "text": "Builds AI design software and services for producing marketing creatives at scale.",
+        "source_url": "https://rocketium.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "rocketsdr",
+      "description": {
+        "text": "Builds AI agents that find prospects and book sales meetings.",
+        "source_url": "https://www.rocketsdr.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "rupeeflo",
+      "description": {
+        "text": "Provides document notarisation and other financial services for non-resident Indians.",
+        "source_url": "https://www.rupeeflo.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "sandlogic-technologies",
+      "description": {
+        "text": "Builds AI chips, runtime software and language models.",
+        "source_url": "https://www.sandlogic.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "sarla-aviation",
+      "description": {
+        "text": "Develops electric vertical take-off and landing aircraft for urban air mobility.",
+        "source_url": "https://www.sarla-aviation.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "scimplify",
+      "description": {
+        "text": "Develops and manufactures specialty chemicals and advanced materials for pharma, agrochemical and other industries.",
+        "source_url": "https://www.scimplify.com/about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "seekho",
+      "description": {
+        "text": "Runs a learning app of short videos on technology, money, social media and other everyday skills.",
+        "source_url": "https://seekho.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "shopdeck",
+      "description": {
+        "text": "Provides a platform for direct-to-consumer brands to build and run their online stores.",
+        "source_url": "https://shopdeck.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "skydo",
+      "description": {
+        "text": "Helps businesses receive international payments and access records for their transactions.",
+        "source_url": "https://www.skydo.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "snitch",
+      "description": {
+        "text": "Sells men's fashion such as shirts and jeans under its own brand, mainly online.",
+        "source_url": "https://www.snitch.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "spense",
+      "description": {
+        "text": "Builds banking infrastructure for credit cards and credit lines backed by customer deposits and other assets.",
+        "source_url": "https://entrackr.com/snippets/banking-infra-startup-spense-secures-28-mn-in-seed-funding-12123950"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "spotdraft",
+      "description": {
+        "text": "Builds contract lifecycle management software that helps legal teams draft, review, sign and renew contracts.",
+        "source_url": "https://www.spotdraft.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "stan",
+      "description": {
+        "text": "Runs a social app where gamers and creators host communities and earn money from them.",
+        "source_url": "https://getstan.app/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "stockgro",
+      "description": {
+        "text": "Runs an app for stock market research and trade ideas.",
+        "source_url": "https://www.stockgro.club/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "sukino",
+      "description": {
+        "text": "Runs rehabilitation and post-hospital care centres for stroke, neurological and other chronic illness patients.",
+        "source_url": "https://sukino.com/about-sukino-healthcare/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "supertails",
+      "description": {
+        "text": "Runs an online store selling pet food, supplies and medicines for dogs and cats.",
+        "source_url": "https://supertails.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "swish",
+      "description": {
+        "text": "Prepares meals and delivers them through an app in Bengaluru.",
+        "source_url": "https://justswish.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "tonbo-imaging",
+      "description": {
+        "text": "Designs and makes electro-optic and infrared imaging and sensing systems for surveillance and defence.",
+        "source_url": "https://tonboimaging.com/main/#section_page-128"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "toonsutra",
+      "description": {
+        "text": "Publishes comics and graphic novels online and through its app.",
+        "source_url": "https://www.toonsutra.com:443/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "ultrahuman",
+      "description": {
+        "text": "Makes wearable health devices, including a smart ring that tracks sleep, recovery and heart data.",
+        "source_url": "https://www.ultrahuman.com/us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "vahan-ai",
+      "description": {
+        "text": "Uses voice AI to source, screen and onboard blue-collar workers for employers.",
+        "source_url": "https://www.vahan.ai:443/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "varthana",
+      "description": {
+        "text": "Lends to private schools for classrooms, equipment and other operating needs.",
+        "source_url": "https://varthana.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "vridhi-home-finance",
+      "description": {
+        "text": "Provides affordable home loans as a technology-enabled housing finance company.",
+        "source_url": "https://www.vridhihomefinance.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "vro-hospitality",
+      "description": {
+        "text": "Runs a Bengaluru-based chain of restaurants and food brands.",
+        "source_url": "https://vrohospitality.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "vyapar",
+      "description": {
+        "text": "Builds GST billing and accounting software for small businesses.",
+        "source_url": "https://vyaparapp.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "vyomic",
+      "description": {
+        "text": "Develops a satellite constellation for positioning, navigation and timing services.",
+        "source_url": "https://www.vyomic.space/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "wealthy",
+      "description": {
+        "text": "Provides technology, investment products and support to mutual fund distributors.",
+        "source_url": "https://www.wealthy.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "wework-india",
+      "description": {
+        "text": "Operates flexible workspaces in India, offering coworking desks, private offices and managed offices.",
+        "source_url": "https://wework.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "wint-wealth",
+      "description": {
+        "text": "Runs an online platform for individuals to invest in bonds.",
+        "source_url": "https://www.wintwealth.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "wrogn",
+      "description": {
+        "text": "Sells men's fashion and casual wear under its own brand.",
+        "source_url": "https://wrogn.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "wysa",
+      "description": {
+        "text": "Offers an AI chat app for mental wellbeing.",
+        "source_url": "https://www.wysa.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "yourstory",
+      "description": {
+        "text": "Publishes news and stories about startups and entrepreneurs.",
+        "source_url": "https://yourstory.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "zippserv",
+      "description": {
+        "text": "Provides real estate marketing and sales services for developers.",
+        "source_url": "https://zippserv.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "zoko",
+      "description": {
+        "text": "Builds a WhatsApp platform for online stores' sales, marketing and support.",
+        "source_url": "https://www.zoko.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "zolve",
+      "description": {
+        "text": "Offers US bank accounts, credit cards and money transfers to people moving from India to the United States.",
+        "source_url": "https://zolve.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-11"
     }
   ],
-  "checked_on": "2026-12-01"
+  "checked_on": "2026-12-11"
 }

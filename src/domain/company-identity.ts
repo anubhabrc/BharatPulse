@@ -3,7 +3,7 @@ import type {ArchiveSnapshot} from './notion-archive';
 const https=z.url().refine(value=>{const url=new URL(value);return url.protocol==='https:'&&!url.username&&!url.password;});
 const slug=z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 export const identityReviewSchema=z.object({
-  incoming_slug:slug,canonical_slug:slug,status:z.enum(['accepted','needs_review']),proof:z.enum(['redirect','same_domain']),
+  incoming_slug:slug,canonical_slug:slug,status:z.enum(['accepted','needs_review']),proof:z.enum(['redirect','same_domain','misattributed_domain']),
   previous_website_url:https,canonical_website_url:https.nullable(),alias_names:z.array(z.string().min(2)),
   evidence_url:https,observed_destination:https,checked_on:z.iso.date(),note:z.string().min(30),
 }).strict();

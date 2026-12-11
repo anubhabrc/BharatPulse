@@ -35,6 +35,27 @@
       "checked_on": "2026-12-10",
       "review_status": "accepted",
       "review_note": "Company address names the KIADB aerospace park. The supplied point falls inside OSM way 1076391783, verified 10 December 2026. This is a shared campus point."
+    },
+    {
+      "id": "id-fresh-food-bengaluru-2026-12-11",
+      "company_slug": "id-fresh-food",
+      "city": "Bengaluru",
+      "entity_name": "iD Fresh Food",
+      "kind": "registered_office",
+      "address": "Sy. Nos. 515/2, 515/3, 515/4, 516/2, 516/3, 516/4, 533, Madivala village, Kasaba Hobli, Attibele, Anekal Taluk, Bangalore -562107, Karnataka",
+      "place_name": "PIN 562107",
+      "precision": "locality",
+      "longitude": 77.7477662,
+      "latitude": 12.778721,
+      "address_source_url": "https://www.idfreshfood.com/terms-of-use/",
+      "coordinate_source_url": "https://www.openstreetmap.org/relation/17817387",
+      "coordinate_method": "osm_feature",
+      "checked_on": "2026-12-11",
+      "review_status": "accepted",
+      "filter_tags": [
+        "approximate_locality"
+      ],
+      "review_note": "The company identifies this Anekal address as its registered office and lists it as a plant. The pin is the OSM postcode-area centre for 562107."
     }
   ]
 }

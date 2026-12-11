@@ -3,6 +3,7 @@ import CompanyMark from '../../components/company-mark';
 import CompanyLifecycleSection from '../../components/company-lifecycle';
 import DirectoryFeedback from '../../components/directory-feedback';
 import logoAssets from '../../../data/company-logos.json';
+import {publishedCompanyLogo} from '@/domain/company-logo';
 import Link from 'next/link';
 import NewsList from '../../components/news-list';
 import CompanyJobs from '../../components/company-jobs';
@@ -31,7 +32,7 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
   const company=findArchiveCompany(catalog,slug);if(!company)notFound();
   const profile=company.directory_profile,research=researchForCompany(slug);
   const relatedQuery=new URLSearchParams({city:'',rules:JSON.stringify({mode:'all',rules:[{field:'sector_groups',op:'any_of',value:company.facts?.sector_groups??[]}]})});
-  const brandAsset=logoAssets.logos.find(asset=>asset.company_slug===slug);
+  const brandAsset=publishedCompanyLogo(slug)?logoAssets.logos.find(asset=>asset.company_slug===slug):undefined;
   const identityReview=identityReviews.find(review=>review.status==='accepted'&&review.canonical_slug===slug);
   const info=findCompanyInfo(slug),articles=companyNews(slug),office=findOffice(slug);
   const founders=profile?.founders.length?profile.founders:info?.founders??[];
@@ -55,7 +56,7 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
     </section>}
     <CompanyLifecycleSection company={company}/>
     {(description||founders.length>0||founded||profile?.legal_name||incorporation)&&<section className="repository company-facts">
-      <div className="section-head"><h2>Company &amp; founders</h2><span>Checked {day(profile?.admission.checked_on??info?.checked_on??null)}</span></div>
+      <div className="section-head"><h2>Company &amp; founders</h2><span>Checked {day(info?.checked_on??profile?.admission.checked_on??null)}</span></div>
       {description&&<p>{description.text} <a href={description.source_url} target="_blank" rel="noreferrer">Source</a></p>}
       {profile?.legal_name&&<p>Legal name · {profile.legal_name}</p>}
       {incorporation&&<p>Incorporated {day(incorporation.date)} · {incorporation.id_type} {incorporation.id} · <a href="https://mcacdm.nic.in/company-master-details" target="_blank" rel="noreferrer">{incorporation.registry}</a></p>}

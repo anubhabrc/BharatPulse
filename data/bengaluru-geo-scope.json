@@ -52,5 +52,11 @@
     "area": "Kanakapura (Ramanagara district, BMRDA)",
     "geo_scope": "bengaluru_metro_periphery",
     "map_display": "periphery_highlight"
+  },
+  {
+    "company_slug": "id-fresh-food",
+    "area": "Madivala, Anekal taluk",
+    "geo_scope": "bengaluru_metro_periphery",
+    "map_display": "periphery_highlight"
   }
 ]

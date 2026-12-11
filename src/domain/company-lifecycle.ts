@@ -20,7 +20,8 @@ const deal=z.object({
   date,source_url:source,confidence:z.enum(['site_stated','acquirer_stated','filing_or_news','two_independent_profiles','two_independent_sources','profile_only','inferred_from_redirect']),
 }).refine(row=>row.confidence!=='inferred_from_redirect'||row.kind==='merger','Redirect evidence supports a merger label only');
 const closure=z.object({company:party,kind:z.enum(['closure','inactive_listing']),date,source_url:source});
-const ledger=z.object({deals:z.array(deal),closures:z.array(closure)});
+const productClosure=z.object({company_slug:z.string().min(1),product:z.string().min(1),date,source_url:source});
+const ledger=z.object({deals:z.array(deal),closures:z.array(closure),product_closures:z.array(productClosure).default([])});
 
 export type CompanyParty=z.infer<typeof party>;
 export type CompanyDeal=z.infer<typeof deal>;
@@ -30,6 +31,7 @@ export interface CompanyLifecycle {
   deals:CompanyDeal[];
   acquisitions:CompanyDeal[];
   closure?:CompanyClosure;
+  product_closures?:z.infer<typeof productClosure>[];
 }
 
 const dealStatuses:Record<CompanyDeal['kind'],Exclude<OperatingStatus,'active'|'shut_down'>>={
@@ -43,7 +45,7 @@ const priority=['acquired','merged','product_acquired'] as const;
 
 /** Join only the reviewed slug pairs. Keep both parties and all retained source events. */
 export function companyLifecycle(companies:ArchiveCompany[],input:unknown):Map<string,CompanyLifecycle>{
-  const {deals,closures}=ledger.parse(input);
+  const {deals,closures,product_closures}=ledger.parse(input);
   const results=new Map<string,CompanyLifecycle>();
   const known=new Set(companies.map(company=>company.slug));
   function entry(slug:string):CompanyLifecycle {
@@ -57,6 +59,7 @@ export function companyLifecycle(companies:ArchiveCompany[],input:unknown):Map<s
     if(row.acquirer.slug&&row.acquirer.slug!==row.company.slug)entry(row.acquirer.slug).acquisitions.push(row);
   }
   for(const row of closures)if(row.company.slug)entry(row.company.slug).closure=row;
+  for(const row of product_closures)(entry(row.company_slug).product_closures??=[]).push(row);
   for(const company of companies){
     const legacy=company.directory_profile?.operating_status;
     const existing=results.get(company.slug);
