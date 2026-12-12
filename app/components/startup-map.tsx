@@ -51,6 +51,8 @@ let activeView:Metro['view']=METROS[0].view;
 function startView(instance:GLMap,payload:StartupMapPayload,animate=false){
   if(payload.hubs.length===1&&payload.offices.length){
     if(payload.matched_companies<10){fitOffices(instance,payload.offices,animate);return;}
+    // Owner-approved landing frame (12 Dec 2026): the same area shows on every screen size.
+    if(activeView.landing){const [w,s,e,n]=activeView.landing,mid=(w+e)/2,half=instance.getContainer().clientWidth<550?Math.min((e-w)/2,.075):(e-w)/2;instance.fitBounds([mid-half,s,mid+half,n],{padding:0,bearing:0,pitch:0,duration:animate?duration():0});return;}
     instance.easeTo({center:activeView.center,zoom:instance.getContainer().clientWidth<550?activeView.zoom-.25:activeView.zoom,bearing:0,pitch:0,padding:{top:0,bottom:0,left:0,right:0},duration:animate?duration():0});return;
   }
   if(payload.hubs.length===1){const h=payload.hubs[0];instance.easeTo({center:[h.longitude,h.latitude],zoom:10,padding:{top:0,bottom:0,left:0,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}

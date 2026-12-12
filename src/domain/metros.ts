@@ -5,13 +5,13 @@ import {cityLabel} from './city-names';
 // `view` is a UI viewing extent, not an administrative boundary or office evidence. `pinBox` bounds accepted office points.
 export interface Metro {
   id:string;name:string;short:string;members:string[];edge:string[];
-  view:{center:[number,number];zoom:number;minZoom:number;bounds:[number,number,number,number]};
+  view:{center:[number,number];zoom:number;minZoom:number;bounds:[number,number,number,number];landing?:[number,number,number,number]};
   pinBox:{lat:[number,number];lng:[number,number]};
 }
 export const METROS=[
   {id:'bengaluru',name:'Bengaluru',short:'BLR',members:['Bengaluru'],edge:[],
     // Includes the sourced Bengaluru Rural facility at Varadanahalli.
-    view:{center:[77.637,12.971],zoom:12.15,minZoom:10.2,bounds:[77.34,12.695,77.94,13.30]},pinBox:{lat:[12.7,13.3],lng:[77.3,77.9]}},
+    view:{center:[77.637,12.971],zoom:12.15,minZoom:10.2,bounds:[77.34,12.695,77.94,13.30],landing:[77.495,12.892,77.779,13.050]},pinBox:{lat:[12.7,13.3],lng:[77.3,77.9]}},
   {id:'delhi-ncr',name:'Delhi NCR',short:'NCR',members:['Delhi NCR','Delhi-NCR','Delhi','New Delhi','Gurugram','Noida','Greater Noida','Ghaziabad','Faridabad'],edge:['Manesar','Sonipat'],
     view:{center:[77.16,28.56],zoom:10.4,minZoom:8.8,bounds:[76.55,28.1,77.8,29.2]},pinBox:{lat:[28.15,29.15],lng:[76.7,77.7]}},
   {id:'mumbai',name:'Mumbai',short:'MMR',members:['Mumbai','Thane','Navi Mumbai'],edge:['Kalyan','Panvel'],

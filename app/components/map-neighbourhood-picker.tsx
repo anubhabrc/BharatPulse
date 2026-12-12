@@ -56,7 +56,7 @@ export default function MapNeighbourhoodPicker({areas,value,onChange,active}:{
     <button ref={trigger} type="button" className="map-neighbourhood-trigger"
       aria-label={value?`Bengaluru neighbourhoods: ${value}`:'Bengaluru neighbourhoods'}
       aria-expanded={expanded} aria-controls={id} onClick={()=>setOpen(!open)}>
-      <span>{value||'Bengaluru neighbourhoods'}</span><Icon name="chevron" size={15}/>
+      <Icon name="pin" size={15}/><span>{value||'Neighbourhoods'}</span><Icon name="chevron" size={15}/>
     </button>
     <div id={id} className="map-neighbourhood-options" role="group" aria-label="Bengaluru neighbourhoods" hidden={!expanded}>
       {['',...areas].map(area=><button key={area} type="button" aria-current={area===value?'true':undefined} onClick={()=>{
