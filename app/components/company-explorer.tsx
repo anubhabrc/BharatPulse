@@ -29,14 +29,18 @@ function subscribeToMobileLayout(update:()=>void){
   return ()=>query.removeEventListener('change',update);
 }
 
-export interface ExplorerProps {metro?:{id:string;name:string;short:string};metros?:{id:string;name:string;short:string;offices:number}[];companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
-export default function CompanyExplorer({companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,metro,metros,active=true}:ExplorerProps & {active?:boolean}) {
+export interface ExplorerProps {metro?:{id:string;name:string;short:string};metros?:{id:string;name:string;short:string;offices:number}[];companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;indiaPins?:number;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
+export default function CompanyExplorer({indiaPins,companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,metro,metros,active=true}:ExplorerProps & {active?:boolean}) {
   const metroInfo=metro??{id:'bengaluru',name:'Bengaluru',short:'BLR'};
   const filterDialog=useRef<HTMLDialogElement>(null);
   const mobile=useSyncExternalStore(subscribeToMobileLayout,()=>window.matchMedia(mobileSearchLayout).matches,()=>false);
   const [searchOpen,setSearchOpen]=useState<boolean|null>(null);
   const panelOpen=searchOpen??!mobile;
   const searchToggle=useRef<HTMLButtonElement>(null);
+  // On wider screens the search panel slides over the map instead of resizing it, so the map never re-lays out mid-animation.
+  const searchPanel=useRef<HTMLElement>(null),[panelWidth,setPanelWidth]=useState(0);
+  useEffect(()=>{const panel=searchPanel.current;if(!panel)return;const measure=()=>setPanelWidth(panel.offsetWidth);measure();const observer=new ResizeObserver(measure);observer.observe(panel);return()=>observer.disconnect();},[]);
+  const panelInset=panelOpen&&!mobile?panelWidth:0;
   const router=useRouter(),[pending,startTransition]=useTransition();
   const [selected,setSelected]=useState<MapCompany|null>(null);
   const [areaSummary,setAreaSummary]=useState<AreaSummary|null>(null),[areaReset,setAreaReset]=useState(0);
@@ -69,7 +73,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
       setSearchOpen(false);searchToggle.current?.focus();
     }
   }}>
-    <section id="map-company-search" className="directory-panel" aria-label="Startup directory" inert={!panelOpen}>
+    <section ref={searchPanel} id="map-company-search" className="directory-panel" aria-label="Startup directory" inert={!panelOpen}>
       <div className="directory-heading">
         <p className="directory-count" aria-hidden="true"><span>{metroInfo.name}</span><span>{visibleTotal.toLocaleString('en-IN')} {areaSummary?'in area':locatedOnly&&mapData?'on the map':visibleTotal===1?'company':'companies'}</span></p>
         <h1>Explore companies</h1>
@@ -124,7 +128,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14"/><path className="search-toggle-arrow" d="m16 9-3 3 3 3"/>
       </svg>
-    </button>{mapData?<StartupMap visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(officeLookup.get(company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
+    </button>{mapData?<StartupMap panelInset={panelInset} coverage={{metro:metroInfo.name,metroPins:metros?.find(m=>m.id===metroInfo.id)?.offices??mapData.offices.length,indiaPins:indiaPins??mapData.offices.length}} visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(officeLookup.get(company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
   </main>
   <NewsTicker items={headlines}/>
   </>;

@@ -1,4 +1,5 @@
 import SearchSelect from '../components/search-select';
+import MetroScopeInfo from '../components/metro-scope-info';
 import Link from 'next/link';
 import Form from 'next/form';
 import type {Metadata} from 'next';
@@ -36,7 +37,7 @@ export default async function DirectoryPage({searchParams}:{searchParams:Promise
     <Form key={JSON.stringify(filters)} className="catalog-filters" action="/directory" role="search">
       <div className="catalog-search"><label htmlFor="catalog-query">Search companies</label><div><Icon name="search" size={20}/><input id="catalog-query" name="q" type="search" placeholder="Name, founder or product…" defaultValue={filters.q}/><button type="submit">Search</button></div></div>
       <div className="catalog-filter-grid">
-        <label>Location<SearchSelect><select name="city" defaultValue={filters.city}><option value="">All locations</option>{options.cities.map(city=><option key={city}>{city}</option>)}</select></SearchSelect></label>
+        <label><span className="label-with-info">Location<MetroScopeInfo/></span><SearchSelect><select name="city" defaultValue={filters.city}><option value="">All locations</option>{options.cities.map(city=><option key={city}>{city}</option>)}</select></SearchSelect></label>
         <label>Sector<SearchSelect><select name="sector" defaultValue={filters.sector}><option value="">All sectors</option>{options.sectors.map(sector=><option key={sector}>{sector}</option>)}</select></SearchSelect></label>
         <label>Has information<SearchSelect><select name="has" defaultValue={filters.has}><option value="">Any field</option>{Object.entries(companyFieldLabels).map(([key,label])=><option key={key} value={key}>{label}</option>)}</select></SearchSelect></label>
         <label>Sort by<SearchSelect><select name="sort" defaultValue={filters.sort}><option value="name">Name · A–Z</option><option value="recent">Latest funding</option><option value="funding">Tracked funding amount</option></select></SearchSelect></label>

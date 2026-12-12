@@ -2,7 +2,9 @@
 
 import {useEffect,useRef} from 'react';
 
-export default function MapCoverage({inView,visible}:{inView:number;visible:boolean}){
+const n=(value:number)=>value.toLocaleString('en-IN');
+
+export default function MapCoverage({inView,visible,area,metro,metroPins,indiaPins}:{inView:number;visible:boolean;area?:string;metro:string;metroPins:number;indiaPins:number}){
   const root=useRef<HTMLDetailsElement>(null);
   useEffect(()=>{
     function closeOnOutsideClick(event:PointerEvent){
@@ -26,9 +28,13 @@ export default function MapCoverage({inView,visible}:{inView:number;visible:bool
         root.current.open=false;
       }
     }}>
-    <summary onClick={event=>{event.preventDefault();show();}}><strong>{inView.toLocaleString('en-IN')}</strong> in view</summary>
+    <summary onClick={event=>{event.preventDefault();show();}}><strong>{n(inView)}</strong> in view</summary>
     <div className="map-coverage-panel">
-      <p>Office pins in this view. Zoom in to separate groups.</p>
+      <dl className="map-coverage-metrics">
+        {area&&<div><dt>{area}</dt><dd>{n(inView)}</dd></div>}
+        <div><dt>{metro}</dt><dd>{n(metroPins)}</dd></div>
+        <div><dt>All India</dt><dd>{n(indiaPins)}</dd></div>
+      </dl>
       <ul className="map-pin-legend" aria-label="Pin key">
         <li><i className="pin-swatch" aria-hidden="true"/>Building or campus</li>
         <li><i className="pin-swatch is-approximate" aria-hidden="true"/>Locality only (approximate)</li>
