@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:22:59.198Z",
+  "updated_at": "2026-12-12T09:45:57.292Z",
   "retention_days": 90,
   "items": [
     {
@@ -16,6 +16,104 @@
       "tags": [
         "financials"
       ]
+    },
+    {
+      "id": "2842538fb43847efd51b9ddf",
+      "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
+      "url": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
+      "published_at": "2026-12-12T09:00:38.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "452c418ef379a05bf6435574",
+      "title": "Meesho’s Year Of New Tricks",
+      "url": "https://inc42.com/features/meeshos-year-of-new-tricks/",
+      "published_at": "2026-12-12T08:31:02.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "a311c40fe06360ce6dbf5774",
+      "title": "Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403",
+      "published_at": "2026-12-12T06:16:48.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "9158dfae78936a143f6cbee8",
+      "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+      "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+      "published_at": "2026-12-12T05:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "razorpay"
+      ],
+      "tags": []
+    },
+    {
+      "id": "dd5812d634ea494a3b04cbbf",
+      "title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+      "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+      "published_at": "2026-12-12T03:30:14.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "76954d90b3495ff742e585ce",
+      "title": "Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%",
+      "url": "https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control",
+      "published_at": "2026-12-12T03:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo",
+        "financials"
+      ]
+    },
+    {
+      "id": "19d6419772f4632cbf88e640",
+      "title": "Why DeepTech needs a different investment playbook: What VCs look for beyond revenue and valuations",
+      "url": "https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations",
+      "published_at": "2026-12-12T02:35:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "1616780d7af72e0f5956f81d",
+      "title": "Facing WhatsApp Restrictions, Instinct Takes Its AI Assistant To Android And iOS",
+      "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
+      "published_at": "2026-12-11T21:33:05.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
     },
     {
       "id": "37f215abb44db2b58327b74f",
@@ -1937,16 +2035,6 @@
       "tags": [
         "funding"
       ]
-    },
-    {
-      "id": "2842538fb43847efd51b9ddf",
-      "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-      "url": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
-      "published_at": "2026-12-07T12:10:38.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": []
     },
     {
       "id": "f003e0a91925a38fce2f35f2",
@@ -6437,9 +6525,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-11T15:22:59.198Z",
-      "last_success_at": "2026-12-11T15:22:59.198Z",
-      "latest_entry_at": "2026-12-11T14:40:56.000Z",
+      "checked_at": "2026-12-12T09:45:57.292Z",
+      "last_success_at": "2026-12-12T09:45:57.292Z",
+      "latest_entry_at": "2026-12-12T09:00:38.000Z",
       "item_count": 24,
       "error": null
     },
@@ -6448,9 +6536,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-11T15:22:59.198Z",
-      "last_success_at": "2026-12-11T15:22:59.198Z",
-      "latest_entry_at": "2026-12-11T14:21:13.000Z",
+      "checked_at": "2026-12-12T09:45:57.292Z",
+      "last_success_at": "2026-12-12T09:45:57.292Z",
+      "latest_entry_at": "2026-12-12T06:16:48.000Z",
       "item_count": 50,
       "error": null
     },
@@ -6459,9 +6547,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-11T15:22:59.198Z",
-      "last_success_at": "2026-12-11T15:22:59.198Z",
-      "latest_entry_at": "2026-12-11T14:23:14.000Z",
+      "checked_at": "2026-12-12T09:45:57.292Z",
+      "last_success_at": "2026-12-12T09:45:57.292Z",
+      "latest_entry_at": "2026-12-12T05:30:00.000Z",
       "item_count": 20,
       "error": null
     },
@@ -6470,7 +6558,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-11T15:22:59.198Z",
+      "checked_at": "2026-12-12T09:45:57.292Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -6481,8 +6569,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-11T15:22:59.198Z",
-      "last_success_at": "2026-12-11T15:22:59.198Z",
+      "checked_at": "2026-12-12T09:45:57.292Z",
+      "last_success_at": "2026-12-12T09:45:57.292Z",
       "latest_entry_at": "2026-12-12T14:09:00.000Z",
       "item_count": 50,
       "error": null
