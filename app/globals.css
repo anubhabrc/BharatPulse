@@ -2652,3 +2652,4 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
   .home-workspace *,.field-info-panel{animation:none!important;scroll-behavior:auto!important}
   .office-coin .office-coin-face,.home-workspace .directory-card{transition:none}
 }
+.company-bubble-spread .spread-company,.map-hover-card{touch-action:none}
