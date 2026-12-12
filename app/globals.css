@@ -2573,3 +2573,82 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
   .home-workspace :is(.map-search-toggle,.map-neighbourhood-trigger,.area-launch){transition:none}
 }
 .home-workspace .atlas-v2 .atlas-action-stack .map-tool:is(.is-active,[aria-pressed="true"],[aria-expanded="true"]):is(*,:hover){background:var(--purple)!important}
+
+/* ==========================================================================
+   Map motion pass (12 Dec 2026): calmer frame, smoother panel, small purposeful animation.
+   ========================================================================== */
+/* 1. The headline ribbon sits quietly under the map: same soft line and paper as the header. */
+.news-ticker{border-top:1px solid var(--line-strong)!important;background:var(--panel)!important}
+
+/* 7a. Desktop: the search panel slides over the map instead of resizing it (no WebGL re-layout per frame).
+   The camera shifts with it (padding eased in startup-map.tsx), so what you were looking at stays in view. */
+@media(min-width:761px){
+  .home-workspace .discovery-workspace{
+    --search-motion:340ms cubic-bezier(.22,1,.36,1);
+    --map-left:var(--search-width);
+    grid-template-columns:minmax(0,1fr)!important;transition:none;
+  }
+  .home-workspace .discovery-workspace[data-search-panel="closed"]{--map-left:0px}
+  .home-workspace .discovery-workspace>.directory-panel{
+    position:absolute;inset:0 auto 0 0;z-index:8;
+    transition:transform var(--search-motion),visibility var(--search-motion),box-shadow var(--search-motion);
+  }
+  .home-workspace [data-search-panel="open"]>.directory-panel{box-shadow:6px 0 22px rgba(42,39,35,.10)}
+  .home-workspace .discovery-workspace>.atlas-panel{grid-column:1;grid-row:1}
+  .home-workspace .map-search-toggle{left:calc(var(--map-left) + var(--map-inset));transition:left var(--search-motion),transform .12s ease,box-shadow .12s ease}
+  .home-workspace .atlas-panel .atlas-toolbar{left:calc(var(--map-left) + var(--map-inset) + var(--map-ctl) + var(--map-gap));transition:left var(--search-motion)}
+  .home-workspace .map-footer-actions{left:calc(var(--map-left) + var(--map-inset));transition:left var(--search-motion)}
+  .home-workspace .atlas-v2 .atlas-status.map-coverage{left:calc(50% + var(--map-left) / 2);transition:left var(--search-motion)}
+}
+
+/* 2. Fanned-out companies: the name sits on the side facing away from the shared point. */
+.spread-company[data-label="above"]{flex-direction:column-reverse}
+
+/* 3. Pin metrics in the in-view disclosure. */
+.map-coverage-metrics{display:grid;gap:3px;margin:0 0 7px}
+.map-coverage-metrics>div{display:flex;justify-content:space-between;gap:12px;font-size:12px}
+.map-coverage-metrics dt{color:var(--muted)}
+.map-coverage-metrics dd{margin:0;font:700 12px/1.4 var(--mono);color:var(--ink)}
+
+/* 6. Discreet info tip beside a field label. */
+.label-with-info{display:inline-flex;align-items:center;gap:6px}
+.field-info{position:relative;display:inline-block}
+.field-info>summary{list-style:none;display:grid;place-items:center;width:16px;height:16px;border:1px solid var(--line-strong);border-radius:50%;font:700 10px/1 var(--mono);color:var(--muted);cursor:pointer;background:var(--panel)}
+.field-info>summary::-webkit-details-marker{display:none}
+.field-info>summary:hover,.field-info[open]>summary{border-color:var(--ink);color:var(--ink)}
+.field-info-panel{position:absolute;z-index:30;top:calc(100% + 6px);left:-8px;width:min(300px,80vw);padding:9px 11px;background:var(--panel);border:1px solid var(--ink);border-radius:var(--radius-lg);box-shadow:0 10px 30px rgba(42,39,35,.18);font-size:12px;font-weight:400;line-height:1.45;color:var(--ink);text-transform:none;letter-spacing:0}
+.field-info-panel p{margin:0 0 5px}.field-info-panel p:last-child{margin:0;color:var(--muted)}
+
+/* 7b. Motion vocabulary: short, eased, and only where something appears or responds. */
+@keyframes lb-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes lb-slide-in{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+@keyframes lb-menu{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes lb-pop-centre{from{opacity:0;transform:translateX(-50%) translateY(4px)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes lb-bubble{from{opacity:0;transform:translate(-50%,-50%) scale(.35)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes lb-fade{from{opacity:0}to{opacity:1}}
+.home-workspace .atlas-v2 :is(.map-inspector,.area-panel){animation:lb-slide-in 240ms cubic-bezier(.22,1,.36,1) both}
+.home-workspace .atlas-v2 .map-keyboard-panel{animation:lb-rise 220ms cubic-bezier(.22,1,.36,1) both}
+.home-workspace .map-neighbourhood-options:not([hidden]){transform-origin:top left;animation:lb-menu 170ms cubic-bezier(.22,1,.36,1) both}
+.home-workspace .map-coverage[open] .map-coverage-panel{animation:lb-pop-centre 170ms cubic-bezier(.22,1,.36,1) both}
+.field-info[open] .field-info-panel{animation:lb-menu 160ms cubic-bezier(.22,1,.36,1) both}
+.spread-company{animation:lb-bubble 300ms cubic-bezier(.34,1.45,.64,1) both}
+.spread-company:nth-child(3){animation-delay:30ms}.spread-company:nth-child(4){animation-delay:60ms}.spread-company:nth-child(5){animation-delay:90ms}
+.spread-company:nth-child(6){animation-delay:120ms}.spread-company:nth-child(7){animation-delay:150ms}.spread-company:nth-child(n+8){animation-delay:180ms}
+.bubble-legs{animation:lb-fade 260ms ease both}
+.map-hover-card{animation:lb-fade 120ms ease both}
+.office-coin .office-coin-face{transition:transform 160ms cubic-bezier(.34,1.45,.64,1),box-shadow 160ms ease}
+.office-coin:is(:hover,:focus-visible) .office-coin-face{transform:scale(1.14)}
+/* Search list: cards ease in after each search, and respond gently to hover and selection. */
+.home-workspace .directory-scroll{scroll-behavior:smooth}
+.home-workspace .directory-scroll>.directory-card{animation:lb-rise 280ms cubic-bezier(.22,1,.36,1) both}
+.home-workspace .directory-scroll>.directory-card:nth-child(2){animation-delay:25ms}.home-workspace .directory-scroll>.directory-card:nth-child(3){animation-delay:50ms}
+.home-workspace .directory-scroll>.directory-card:nth-child(4){animation-delay:75ms}.home-workspace .directory-scroll>.directory-card:nth-child(5){animation-delay:100ms}
+.home-workspace .directory-scroll>.directory-card:nth-child(6){animation-delay:125ms}.home-workspace .directory-scroll>.directory-card:nth-child(n+7){animation-delay:150ms}
+.home-workspace .directory-card{transition:border-color .16s ease,box-shadow .2s ease,background-color .2s ease,transform .2s cubic-bezier(.22,1,.36,1)}
+.home-workspace .directory-card:not(.is-selected):hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(42,39,35,.10)}
+.home-workspace .directory-scroll.is-pending{transition:opacity .2s ease}
+.home-workspace .card-news-update,.home-workspace .card-locate{transition:background-color .15s ease,color .15s ease}
+@media(prefers-reduced-motion:reduce){
+  .home-workspace *,.field-info-panel{animation:none!important;scroll-behavior:auto!important}
+  .office-coin .office-coin-face,.home-workspace .directory-card{transition:none}
+}
