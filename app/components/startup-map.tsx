@@ -189,7 +189,7 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
   useEffect(()=>{
     const instance=map.current;if(!ready||!instance)return;
     const office=selectedCompany?.office;if(selectedCompany){setHub(null);setPlace([]);setSpread(null);}
-    (instance.getSource('selected-office') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:office?[{type:'Feature',geometry:{type:'Point',coordinates:[office.longitude,office.latitude]},properties:{}}]:[]});
+    (instance.getSource('selected-office') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:office&&selectionBubbles.length!==1?[{type:'Feature',geometry:{type:'Point',coordinates:[office.longitude,office.latitude]},properties:{}}]:[]});
     if(selectedCompany&&previousSelection.current!==selectedCompany){
       setArea('');
       if(office&&selectedFromMap.current!==selectedCompany.slug)focusOffice(instance,selectedCompany,selectionBubbles);

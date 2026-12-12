@@ -2653,3 +2653,8 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
   .office-coin .office-coin-face,.home-workspace .directory-card{transition:none}
 }
 .company-bubble-spread .spread-company,.map-hover-card{touch-action:none}
+
+/* Selected / fanned-out bubbles: the logo (34px) sits exactly on its point, with the name above or below it. */
+.spread-company,.spread-company:hover,.spread-company:active{--bubble-y:-17px;transform:translate(-50%,var(--bubble-y))}
+.spread-company[data-label="above"],.spread-company[data-label="above"]:hover,.spread-company[data-label="above"]:active{--bubble-y:calc(-100% + 17px)}
+@keyframes lb-bubble{from{opacity:0;transform:translate(-50%,var(--bubble-y)) scale(.35)}to{opacity:1;transform:translate(-50%,var(--bubble-y)) scale(1)}}
