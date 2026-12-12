@@ -94,7 +94,7 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
   const [drawingActive,setDrawingActive]=useState(false);
   const excluded=useMemo(()=>new Set((spread?.companies??selectionGroup).map(company=>company.slug)),[spread,selectionGroup]);
   useEffect(()=>{
-    let disposed=false,instance:GLMap|undefined,observer:ResizeObserver|undefined,removeKeys:(()=>void)|undefined,removeClock:(()=>void)|undefined,removeCredits:(()=>void)|undefined;
+    let disposed=false,removePinch:(()=>void)|undefined,instance:GLMap|undefined,observer:ResizeObserver|undefined,removeKeys:(()=>void)|undefined,removeClock:(()=>void)|undefined,removeCredits:(()=>void)|undefined;
     let clockStyle=automaticBasemap();styleRef.current=clockStyle;setBasemap(clockStyle);
     loadMapLibrary().then(gl=>{
       if(disposed||!container.current)return;
@@ -105,6 +105,23 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
       if(outer.current)instance.addControl(new gl.FullscreenControl({container:outer.current}),'top-right');
       instance.addControl(new FixedDistanceScale(),'bottom-right');
       const credits=container.current.querySelector<HTMLDetailsElement>('.maplibregl-ctrl-attrib');if(credits)removeCredits=hoverMapCredits(credits);
+      // Trackpad pinch arrives as ctrl+wheel. Over overlays that sit outside MapLibre's own layer (fanned-out bubbles, hover card),
+      // the browser would zoom the whole page and leave the user stuck; send those gestures to the map instead, and never let a
+      // pinch over panels or controls zoom the page. Safari's gesture events get the same treatment.
+      const canvasBox=instance.getCanvasContainer(),atlas=outer.current;
+      const forwardWheel=(event:WheelEvent)=>{
+        if(!(event.target instanceof Element)||canvasBox.contains(event.target))return;
+        if(event.target.closest('.company-bubble-spread,.map-hover-card')){
+          event.preventDefault();
+          canvasBox.dispatchEvent(new WheelEvent('wheel',{deltaX:event.deltaX,deltaY:event.deltaY,deltaZ:event.deltaZ,deltaMode:event.deltaMode,clientX:event.clientX,clientY:event.clientY,screenX:event.screenX,screenY:event.screenY,ctrlKey:event.ctrlKey,shiftKey:event.shiftKey,altKey:event.altKey,metaKey:event.metaKey,bubbles:true,cancelable:true}));
+          return;
+        }
+        if(event.ctrlKey)event.preventDefault();
+      };
+      const stopGesture=(event:Event)=>event.preventDefault();
+      atlas?.addEventListener('wheel',forwardWheel,{passive:false});
+      for(const type of ['gesturestart','gesturechange'])atlas?.addEventListener(type,stopGesture,{passive:false});
+      removePinch=()=>{atlas?.removeEventListener('wheel',forwardWheel);for(const type of ['gesturestart','gesturechange'])atlas?.removeEventListener(type,stopGesture);};
       const canvas=instance.getCanvas();canvas.dataset.mapInstance=crypto.randomUUID();canvas.setAttribute('aria-label','Startup map. Arrow keys pan; plus and minus zoom. Press question mark for all controls.');canvas.setAttribute('aria-describedby','map-keyboard-help');
       const keys=(event:KeyboardEvent)=>{if(drawing.current)return;if(event.key==='Home'){event.preventDefault();setArea('');startView(instance!,latest.current,true);}else if(event.key==='0'){event.preventDefault();instance!.easeTo({bearing:0,pitch:0,duration:duration(350)});}else if(event.key==='?'){event.preventDefault();setHelp(value=>!value);}};
       canvas.addEventListener('keydown',keys);removeKeys=()=>canvas.removeEventListener('keydown',keys);
@@ -155,7 +172,7 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
       const timer=setInterval(syncClock,60000);document.addEventListener('visibilitychange',syncClock);window.addEventListener('focus',syncClock);
       removeClock=()=>{clearInterval(timer);document.removeEventListener('visibilitychange',syncClock);window.removeEventListener('focus',syncClock);};
     }).catch(()=>{if(!disposed)setError('The interactive map could not start. Company profiles remain available in the directory.');});
-    return()=>{disposed=true;removeClock?.();removeCredits?.();removeKeys?.();observer?.disconnect();map.current=null;instance?.remove();};
+    return()=>{disposed=true;removePinch?.();removeClock?.();removeCredits?.();removeKeys?.();observer?.disconnect();map.current=null;instance?.remove();};
   },[]);
   useEffect(()=>{
     const instance=map.current,previous=leftInset;leftInset=panelInset;
