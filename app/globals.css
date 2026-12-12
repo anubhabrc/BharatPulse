@@ -2234,10 +2234,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   .investors-head h1,.investor-profile-head h1{font-size:24px}
 }
 
-/* Density refresh: map overlays (lighter chrome so the map shows through) */
-.startup-atlas .maplibregl-ctrl-group,.atlas-v2 .maplibregl-ctrl-group{border:1px solid var(--line-strong)!important;box-shadow:var(--shadow)!important;border-radius:var(--radius)!important}
-.map-tool,.atlas-status,.area-launch,.map-error{border:1px solid var(--line-strong)!important;box-shadow:var(--shadow)!important;border-radius:var(--radius)}
-.atlas-v2 .map-tool:not(:disabled):hover,.atlas-v2 .maplibregl-ctrl-group button:hover{box-shadow:0 2px 8px rgba(42,39,35,.16)!important}
+/* Density refresh: map overlay chrome now lives in the "Map workspace chrome" block at the end of this file. */
 /* Density refresh: generic pages */
 .intro{padding:18px 0 12px}
 .intro h1,.reference-page .intro h1,.catalog-intro h1,.reference-page>h1{font-size:30px;line-height:1.1;margin-bottom:6px}
@@ -2437,3 +2434,142 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 }
 .home-workspace .metro-switcher {gap:4px;margin-top:5px}
 .home-workspace .metro-switcher a {padding:2px 7px;font-size:11px}
+
+/* ==========================================================================
+   Map workspace chrome (Dec 2026): the map follows the directory page's rules.
+   - Pressable things get a 1px ink edge and a 2px hard shadow; nothing else does.
+   - Floating panels get a crisp ink edge with a soft lift, so they read over a busy map.
+   - Every control on the map is one size (32px) and lines up on a 12px inset.
+   ========================================================================== */
+.home-workspace{--map-ctl:32px;--map-inset:12px;--map-gap:8px;--map-lift:2px 2px 0 var(--ink);--map-panel-lift:0 10px 30px rgba(42,39,35,.18),0 1px 2px rgba(42,39,35,.08)}
+
+/* One look for single pressable controls. */
+.home-workspace :is(.map-search-toggle,.map-neighbourhood-trigger,.area-launch){
+  height:var(--map-ctl)!important;min-height:var(--map-ctl)!important;
+  color:var(--ink);background:var(--panel)!important;
+  border:1px solid var(--ink)!important;border-radius:var(--radius)!important;
+  box-shadow:var(--map-lift)!important;
+  transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease;
+}
+.home-workspace :is(.map-search-toggle,.map-neighbourhood-trigger,.area-launch):not(:disabled):hover{
+  background:var(--panel)!important;transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)!important;
+}
+.home-workspace :is(.map-search-toggle,.map-neighbourhood-trigger,.area-launch):not(:disabled):active{
+  transform:translate(1px,1px);box-shadow:0 0 0 var(--ink)!important;
+}
+.home-workspace .map-search-toggle{top:var(--map-inset);left:var(--map-inset);width:var(--map-ctl)}
+.home-workspace .atlas-panel .atlas-toolbar{top:var(--map-inset);left:calc(var(--map-inset) + var(--map-ctl) + var(--map-gap))}
+.home-workspace .map-neighbourhood-picker{width:auto;min-width:168px}
+.home-workspace .map-neighbourhood-trigger{justify-content:flex-start;gap:7px;padding:0 9px;font-weight:600}
+.home-workspace .map-neighbourhood-trigger>span{flex:1}
+.home-workspace .map-neighbourhood-trigger>svg:first-child{color:var(--accent)}
+.home-workspace .map-neighbourhood-picker .map-neighbourhood-trigger[aria-expanded="true"]:is(*,:hover){background:var(--purple)!important}
+.home-workspace .map-neighbourhood-trigger[aria-expanded="true"]>svg:first-child{transform:none}
+.home-workspace .map-neighbourhood-options{top:calc(100% + 6px);border:1px solid var(--ink);border-radius:var(--radius-lg);box-shadow:var(--map-panel-lift);min-width:100%}
+
+/* Right rail: joined groups. The group carries the edge and shadow; buttons inside only change fill. */
+.home-workspace .atlas-v2 .maplibregl-ctrl-top-right{top:var(--map-inset);right:var(--map-inset)}
+.home-workspace .atlas-v2 .maplibregl-ctrl-top-right .maplibregl-ctrl{margin:0 0 var(--map-gap)!important}
+.home-workspace .atlas-v2 .maplibregl-ctrl-group,
+.home-workspace .atlas-v2 .atlas-action-stack{
+  background:var(--panel)!important;border:1px solid var(--ink)!important;border-radius:var(--radius)!important;
+  box-shadow:var(--map-lift)!important;overflow:hidden;
+}
+.home-workspace .atlas-v2 .maplibregl-ctrl-group button,
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool{
+  width:calc(var(--map-ctl) - 2px)!important;height:calc(var(--map-ctl) - 2px)!important;min-height:0!important;
+  margin:0;padding:0;border:0!important;border-radius:0!important;box-shadow:none!important;
+  background:transparent!important;color:var(--ink);transform:none!important;
+}
+.home-workspace .atlas-v2 .maplibregl-ctrl-group button+button,
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool+.map-tool{border-top:1px solid var(--line-strong)!important}
+.home-workspace .atlas-v2 :is(.maplibregl-ctrl-group button,.atlas-action-stack .map-tool):not(:disabled):hover{background:var(--panel-2)!important}
+.home-workspace .atlas-v2 :is(.maplibregl-ctrl-group button,.atlas-action-stack .map-tool):not(:disabled):active{background:#e6e1d8!important}
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool.is-active,
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool[aria-pressed="true"],
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool[aria-expanded="true"]{background:var(--purple)!important}
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool>span:not(.map-tool-text){display:none}
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool-text{font-size:12px;font-weight:700;letter-spacing:.2px}
+/* Zoom (3 buttons, 92px) + gap + fullscreen (32px) + gap. */
+.home-workspace .atlas-v2 .atlas-action-stack{
+  top:calc(var(--map-inset) + 3 * (var(--map-ctl) - 2px) + 2px + var(--map-gap) + var(--map-ctl) + var(--map-gap));
+  right:var(--map-inset);gap:0;display:flex;flex-direction:column;
+}
+
+/* Bottom row: three 32px items on one baseline. */
+.home-workspace .map-footer-actions{left:var(--map-inset);bottom:var(--map-inset)}
+.home-workspace .map-footer-actions .area-launch{padding:0 10px;gap:6px;font-size:13px;font-weight:600}
+.home-workspace .atlas-v2 .atlas-status.map-coverage{
+  bottom:var(--map-inset);min-height:var(--map-ctl);
+  background:var(--panel);border:1px solid var(--ink);border-radius:var(--radius);box-shadow:var(--map-lift);
+}
+.home-workspace .map-coverage>summary{min-height:calc(var(--map-ctl) - 2px);padding:0 11px;display:flex;align-items:center;gap:5px;font-size:12px;font-weight:500;color:var(--muted)}
+.home-workspace .map-coverage>summary strong{font:700 13px/1 var(--mono);color:var(--ink)}
+.home-workspace .map-coverage[open]>summary{background:var(--panel-2)}
+.home-workspace .atlas-v2 .maplibregl-ctrl-bottom-right{
+  right:var(--map-inset);bottom:var(--map-inset);height:var(--map-ctl);min-height:var(--map-ctl);
+  background:var(--panel);border:1px solid var(--ink);border-radius:var(--radius);box-shadow:var(--map-lift);
+}
+
+/* Floating panels: crisp edge, soft lift, larger radius (matches the directory's filter panel). */
+.home-workspace .map-coverage-panel{
+  bottom:calc(100% + 8px);width:min(250px,calc(100cqw - 24px));padding:9px 11px;text-align:left;
+  border:1px solid var(--ink);border-radius:var(--radius-lg);box-shadow:var(--map-panel-lift);
+}
+.home-workspace .map-coverage-panel>p{margin:0 0 7px;color:var(--muted)}
+.map-pin-legend{display:grid;gap:5px;margin:0;padding:7px 0 0;list-style:none;border-top:1px solid var(--line)}
+.map-pin-legend li{display:flex;align-items:center;gap:9px;font-size:12px}
+.pin-swatch{position:relative;flex:none;width:15px;height:15px;border-radius:50%;background:#fff;border:1.5px solid #fff;box-shadow:0 0 0 1px #25242c}
+.pin-swatch.is-approximate{outline:1px dashed #35323c;outline-offset:2px}
+.pin-swatch.is-stack{background:#ebe5f4;box-shadow:0 0 0 1px #25242c,3px 2px 0 -1px #d3c9ea,3px 2px 0 0 #25242c}
+.pin-swatch.is-periphery{outline:2px solid #246852;outline-offset:2px}
+.home-workspace .atlas-v2 .map-inspector,
+.home-workspace .atlas-v2 .area-panel,
+.home-workspace .atlas-v2 .map-keyboard-panel{
+  border:1px solid var(--ink);border-radius:var(--radius-lg);box-shadow:var(--map-panel-lift);background:var(--panel);overflow:hidden;
+}
+.home-workspace .atlas-v2 .map-keyboard-panel{overflow:auto}
+.home-workspace .atlas-v2 .inspector-heading{background:var(--panel-2);border-bottom:1px solid var(--line-strong);font:600 10.5px/1.4 var(--mono);letter-spacing:.8px;color:var(--muted)}
+.home-workspace .atlas-v2 .map-hover-card{border:1px solid var(--ink);border-radius:var(--radius);box-shadow:var(--map-panel-lift);padding:7px 10px}
+.home-workspace .atlas-v2 .inspector-actions .button-link{background:var(--mint);border-color:var(--ink);box-shadow:var(--map-lift);font-weight:700}
+.home-workspace .atlas-v2 .inspector-actions .button-link:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+
+/* Search column: same warm paper and white cards as the Directory page. */
+.home-workspace .directory-panel,
+.home-workspace .directory-heading,
+.home-workspace .directory-filters,
+.home-workspace .directory-scroll{background:var(--bg)}
+.home-workspace .directory-filters{border-bottom:1px solid var(--line-strong)}
+.home-workspace .directory-heading{padding:10px 10px 4px}
+.home-workspace .directory-count{display:flex;justify-content:space-between;gap:8px;margin:0 0 3px;font:600 10.5px/1.4 var(--mono);letter-spacing:.8px;text-transform:uppercase;color:var(--muted)}
+.home-workspace .directory-count>span:last-child{color:var(--ink)}
+.home-workspace .directory-scroll{padding:10px 10px 14px 10px}
+.home-workspace .directory-card{
+  margin:0 3px 9px 0;background:#fff;border:1px solid var(--line-strong);border-radius:var(--radius-lg);
+  box-shadow:var(--shadow);transition:border-color .12s,box-shadow .12s,transform .12s;
+}
+.home-workspace .directory-card:hover{transform:none;border-color:var(--ink);box-shadow:var(--shadow)}
+.home-workspace .directory-card:has(.company-card-select:focus-visible){box-shadow:3px 3px 0 #9472d2}
+.home-workspace .directory-card.is-selected{background:#f3eeff;border-color:#5e3e9c;box-shadow:3px 3px 0 #5e3e9c}
+.home-workspace .company-card-select{padding:9px 10px 8px}
+.home-workspace .company-card-select:focus-visible{outline:none}
+.home-workspace .company-card-top .company-monogram,.home-workspace .company-card-top .company-mark{border-radius:var(--radius)}
+.home-workspace .company-card-top h2{font-size:14.5px;letter-spacing:-.35px}
+.home-workspace .company-card-facts{padding-top:6px;border-top:1px dashed var(--line-strong);margin-top:7px}
+.home-workspace .card-news-update{padding:6px 10px 7px;background:transparent;border-top:1px solid var(--line)}
+.home-workspace .card-news-update:hover{background:var(--panel-2)}
+.home-workspace .card-news-update small{font:600 10px/1.4 var(--mono);letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+.home-workspace .card-news-update>span{font-size:12.5px;line-height:1.35}
+.home-workspace .company-card-footer{padding:4px 10px;border-top:1px solid var(--line);background:transparent;font-size:11px;color:var(--muted)}
+
+/* Narrow screens: keep the same system, just closer to the edges. */
+@media(max-width:760px){
+  .home-workspace{--map-inset:10px;--map-gap:6px}
+  .home-workspace .atlas-v2 .atlas-action-stack{top:calc(var(--map-inset) + 2 * (var(--map-ctl) - 2px) + 2px + var(--map-gap) + var(--map-ctl) + var(--map-gap))}
+  .home-workspace .map-neighbourhood-picker{min-width:0}
+  .home-workspace [data-search-panel="open"] .map-search-toggle{left:calc(var(--search-width) + 5px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-workspace :is(.map-search-toggle,.map-neighbourhood-trigger,.area-launch){transition:none}
+}
+.home-workspace .atlas-v2 .atlas-action-stack .map-tool:is(.is-active,[aria-pressed="true"],[aria-expanded="true"]):is(*,:hover){background:var(--purple)!important}

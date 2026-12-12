@@ -26,7 +26,15 @@ export default function MapCoverage({inView,visible}:{inView:number;visible:bool
         root.current.open=false;
       }
     }}>
-    <summary onClick={event=>{event.preventDefault();show();}}>{inView.toLocaleString('en-IN')} in view</summary>
-    <p className="map-coverage-panel">Office pins in this view. Zoom in to separate groups.</p>
+    <summary onClick={event=>{event.preventDefault();show();}}><strong>{inView.toLocaleString('en-IN')}</strong> in view</summary>
+    <div className="map-coverage-panel">
+      <p>Office pins in this view. Zoom in to separate groups.</p>
+      <ul className="map-pin-legend" aria-label="Pin key">
+        <li><i className="pin-swatch" aria-hidden="true"/>Building or campus</li>
+        <li><i className="pin-swatch is-approximate" aria-hidden="true"/>Locality only (approximate)</li>
+        <li><i className="pin-swatch is-stack" aria-hidden="true"/>Several companies</li>
+        <li><i className="pin-swatch is-periphery" aria-hidden="true"/>Edge of city</li>
+      </ul>
+    </div>
   </details>;
 }

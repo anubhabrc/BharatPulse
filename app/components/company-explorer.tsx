@@ -71,6 +71,7 @@ export default function CompanyExplorer({companies,total,filters,options,mapData
   }}>
     <section id="map-company-search" className="directory-panel" aria-label="Startup directory" inert={!panelOpen}>
       <div className="directory-heading">
+        <p className="directory-count" aria-hidden="true"><span>{metroInfo.name}</span><span>{visibleTotal.toLocaleString('en-IN')} {areaSummary?'in area':locatedOnly&&mapData?'on the map':visibleTotal===1?'company':'companies'}</span></p>
         <h1>Explore companies</h1>
         {(metros?.length??0)>1&&<nav className="metro-switcher" aria-label="Choose a city">{metros!.map(m=><a key={m.id} href={m.id==='bengaluru'?'/':`/?metro=${m.id}`} aria-current={m.id===metroInfo.id?'page':undefined} className={m.id===metroInfo.id?'is-active':undefined}>{m.name}</a>)}</nav>}
       </div>
