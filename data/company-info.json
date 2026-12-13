@@ -13154,6 +13154,266 @@
       "founders": [],
       "founded_year": null,
       "checked_on": "2026-12-11"
+    },
+    {
+      "slug": "greencell-mobility",
+      "description": {
+        "text": "Operates electric buses for city transit and, through its NueGo brand, intercity electric coach services.",
+        "source_url": "https://greencellmobility.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "blacksoil",
+      "description": {
+        "text": "Lends flexible credit to growing businesses as a registered non-bank finance company, now merged with Caspian Debt.",
+        "source_url": "https://blacksoil.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "showroom-b2b",
+      "description": {
+        "text": "Runs a sourcing platform and physical sample hubs where apparel retailers in smaller cities place bulk orders.",
+        "source_url": "https://showroomb2b.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "skye-air",
+      "description": {
+        "text": "Delivers parcels by autonomous drone for hyperlocal orders in Delhi NCR and Bengaluru.",
+        "source_url": "https://skyeair.tech/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "finz-finance",
+      "description": {
+        "text": "Runs a digital lending platform that offers loans to customers online in India.",
+        "source_url": "https://finz.club/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "1-india-family-mart",
+      "description": {
+        "text": "Runs department stores selling apparel, footwear and household essentials to families across several Indian states.",
+        "source_url": "https://1indiafamilymart.com/#/home-main/dashboard"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "urja-mobility",
+      "description": {
+        "text": "Builds battery packs and energy systems for electric vehicles, homes and industrial use.",
+        "source_url": "https://urjamobility.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "hyugalife",
+      "description": {
+        "text": "Sells genuine health supplements from many brands through its online store, sourcing directly from the makers.",
+        "source_url": "https://hyugalife.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "seeds-fincap",
+      "description": {
+        "text": "Lends to micro, small and medium businesses as a Gurugram-based non-bank finance company using data-led credit checks.",
+        "source_url": "https://seedsfincap.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "groyyo",
+      "description": {
+        "text": "Runs a business-to-business apparel manufacturing and sourcing platform covering design, factory tracking and delivery for brands.",
+        "source_url": "https://groyyo.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "legends-league-cricket",
+      "description": {
+        "text": "Organises Legends League Cricket, a professional short-format cricket tournament, and publishes its match schedule and ticketing.",
+        "source_url": "https://llct20.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "evera-cabs",
+      "description": {
+        "text": "Runs an all-electric cab service in Delhi NCR that riders book through its app or by phone.",
+        "source_url": "https://www.everacabs.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "medulance",
+      "description": {
+        "text": "Dispatches emergency ambulances around the clock so patients get medical help quickly.",
+        "source_url": "https://medulance.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "ecoil",
+      "description": {
+        "text": "Collects used cooking oil from homes and businesses and recycles it into energy products.",
+        "source_url": "https://ecoil.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "bharatrohan",
+      "description": {
+        "text": "Uses drone-based crop monitoring and advisory services to improve the agricultural value chain for farmers.",
+        "source_url": "https://bharatrohan.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "edt",
+      "description": {
+        "text": "Makes the Care-Dryer, a smart dryer designed to adjust itself while it dries.",
+        "source_url": "https://edtworld.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "triple-tap-games",
+      "description": {
+        "text": "Develops casual mobile games played worldwide, including titles such as Soap Cutting and Acrylic Nails.",
+        "source_url": "https://tripletapgames.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "prithu",
+      "description": {
+        "text": "Generates carbon credits from farms, using satellite data, AI measurement and on-ground checks to verify climate impact.",
+        "source_url": "https://prithu.earth/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "beyobo",
+      "description": {
+        "text": "Offers a software platform for suppliers, buyers and marketplaces to source, sell and grow across borders.",
+        "source_url": "https://beyobo.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "elefant",
+      "description": {
+        "text": "Rents sanitised toys and books to families with young children through an online subscription that allows regular swaps.",
+        "source_url": "https://www.theelefant.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "fifth-sense",
+      "description": {
+        "text": "Sells fragrances and helps customers find scents that suit their personality.",
+        "source_url": "https://itsfifthsense.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "ctpl",
+      "description": {
+        "text": "Handles student recruitment, counselling and enrolment for universities that run online degree programmes.",
+        "source_url": "https://ctpl.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "fireai",
+      "description": {
+        "text": "Offers a no-code AI analytics tool that explains why business metrics change and sends alerts.",
+        "source_url": "https://fireai.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "opigo",
+      "description": {
+        "text": "Ran a marketplace connecting retail investors with SEBI-registered market experts; now part of ET Now after the Times Group bought it.",
+        "source_url": "https://opigo.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "goodlives",
+      "description": {
+        "text": "Offers an app that supports people working on their mental well-being.",
+        "source_url": "https://app.goodlives.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "gainhub-ai",
+      "description": {
+        "text": "Provides a cloud platform that automates business operations and brings analytics into one AI-driven system.",
+        "source_url": "https://gainhub.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-13"
     }
   ],
   "checked_on": "2026-12-11"

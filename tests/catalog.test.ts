@@ -48,7 +48,7 @@ test('a reviewed company without funding events can appear in the Bengaluru dire
   const map=buildStartupMap(catalog,filters,cities.cities,profiles.companies as CompanyInfo[],cities.source_url,offices);
   assert.equal(map.matched_companies,result.total);
   assert.equal(map.offices[0]?.slug,entry.slug);
-  assert.equal(map.offices[0]?.office?.precision,'locality');
+  assert.equal(map.offices[0]?.office?.precision,'building');assert.equal(map.offices[0]?.office?.coordinate_method,'google_maps_marker');
   assert.equal(queryArchive(catalog,companyFiltersSchema.parse({...citySearch,from:'2024-01-01'}),offices).total,0);
 });
 test('list and map agree on reviewed India office cities without turning a global office into an Indian HQ',()=>{
