@@ -6,6 +6,8 @@ import SiteHeader from '../../components/site-header';
 import {findInvestor,investorData,KIND_LABELS,ORIGIN_SHORT} from '@/lib/investors';
 import {compactUsd,displayDate} from '@/domain/presentation';
 import {publicWebsiteLink as safe} from '@/domain/company-website';
+import {rankSearch} from '@/domain/search';
+import {portfolioSearchDoc} from '@/lib/investor-search';
 export const dynamic='force-dynamic';
 const PAGE=60;
 const one=(v:string|string[]|undefined)=>typeof v==='string'?v.slice(0,120):'';
@@ -16,9 +18,10 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 }
 export default async function InvestorPage({params,searchParams}:{params:Promise<{slug:string}>;searchParams:Promise<Record<string,string|string[]|undefined>>}){
   const investor=findInvestor((await params).slug);if(!investor)notFound();
-  const raw=await searchParams,pq=one(raw.pq).trim().toLowerCase(),only=one(raw.only),page=Math.max(1,Number.parseInt(one(raw.page)||'1',10)||1);
+  const raw=await searchParams,pq=one(raw.pq).trim(),only=one(raw.only),page=Math.max(1,Number.parseInt(one(raw.page)||'1',10)||1);
   const {origins}=investorData(),i=investor,s=i.stats;
-  const portfolio=i.portfolio.filter(p=>(!pq||[p.name,p.programme??'',p.location??''].join(' ').toLowerCase().includes(pq))&&(only!=='directory'||p.company_slug))
+  const listed=i.portfolio.filter(p=>only!=='directory'||p.company_slug);
+  const portfolio=pq?rankSearch(listed,portfolioSearchDoc,pq).map(r=>r.item):listed
     .sort((a,b)=>Number(!!b.company_slug)-Number(!!a.company_slug)||a.name.localeCompare(b.name));
   const pages=Math.max(1,Math.ceil(portfolio.length/PAGE)),rows=portfolio.slice((page-1)*PAGE,page*PAGE);
   const pageHref=(p:number)=>{const q=new URLSearchParams();if(pq)q.set('pq',pq);if(only)q.set('only',only);if(p>1)q.set('page',String(p));const t=q.toString();return `/vcs/${i.slug}${t?`?${t}`:''}#portfolio`;};
