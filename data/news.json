@@ -1,8 +1,66 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:45:57.292Z",
+  "updated_at": "2026-12-13T04:39:41.474Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "63ee90aa0528779c9612ded8",
+      "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/12/finance-ai-health-business-creativity-entrepreneur-quiz",
+      "published_at": "2026-12-13T02:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "5021d18895fcdcd9e328d327",
+      "title": "How Basil grew to Rs 80 Cr revenue building a kids’ brand",
+      "url": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
+      "published_at": "2026-12-13T02:15:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "basil"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "a96034e3b308d93a13b36912",
+      "title": "Indian Startup IPO Tracker 2026",
+      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "published_at": "2026-12-13T00:48:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "a098de88aa7e42c4b4325660",
+      "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+      "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+      "published_at": "2026-12-12T19:30:01.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "11da0775e893245d283c84ad",
+      "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+      "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+      "published_at": "2026-12-12T15:22:32.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": []
+    },
     {
       "id": "a5e6e74264c864c2ec340044",
       "title": "PhonePe’s turn to profit in four charts",
@@ -16,6 +74,103 @@
       "tags": [
         "financials"
       ]
+    },
+    {
+      "id": "aec96db8107adb12948a160f",
+      "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
+      "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
+      "published_at": "2026-12-12T13:57:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "e8957028d2dc936788995a50",
+      "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
+      "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+      "published_at": "2026-12-12T13:07:13.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "82b665370aa818c2a85da2ad",
+      "title": "Marriott joins OYO parent PRISM’s IPO with Rs 50 Cr investment",
+      "url": "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527",
+      "published_at": "2026-12-12T12:23:30.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "07e38b488747f006cf75e73c",
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+      "published_at": "2026-12-12T12:21:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "a678b3b4baa8c2ba57617158",
+      "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
+      "url": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/",
+      "published_at": "2026-12-12T12:20:39.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "financials"
+      ]
+    },
+    {
+      "id": "ebeeb8588f3a5cf64ce9e7ab",
+      "title": "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
+      "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
+      "published_at": "2026-12-12T10:13:29.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "4372e84de58b1efa49645eaa",
+      "title": "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
+      "url": "https://inc42.com/buzz/insurancedekho-invokes-arbitration-against-go-digit-seeks-%e2%82%b9204-cr-in-dues/",
+      "published_at": "2026-12-12T09:47:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "insurancedekho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "9214a5ba2afb0c683240a979",
+      "title": "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
+      "url": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/",
+      "published_at": "2026-12-12T09:30:44.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
     },
     {
       "id": "2842538fb43847efd51b9ddf",
@@ -2486,18 +2641,6 @@
       ]
     },
     {
-      "id": "a96034e3b308d93a13b36912",
-      "title": "Indian Startup IPO Tracker 2026",
-      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-      "published_at": "2026-12-06T15:34:54.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": [
-        "ipo"
-      ]
-    },
-    {
       "id": "ba4f29be52927957b4802d40",
       "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
       "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
@@ -2618,18 +2761,6 @@
         "groww"
       ],
       "tags": []
-    },
-    {
-      "id": "07e38b488747f006cf75e73c",
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-      "published_at": "2026-12-05T11:25:59.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
-      "tags": [
-        "financials"
-      ]
     },
     {
       "id": "084aab5d8b8f06661ddb9298",
@@ -6525,9 +6656,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-12T09:45:57.292Z",
-      "last_success_at": "2026-12-12T09:45:57.292Z",
-      "latest_entry_at": "2026-12-12T09:00:38.000Z",
+      "checked_at": "2026-12-13T04:39:41.474Z",
+      "last_success_at": "2026-12-13T04:39:41.474Z",
+      "latest_entry_at": "2026-12-13T00:48:54.000Z",
       "item_count": 24,
       "error": null
     },
@@ -6536,9 +6667,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-12T09:45:57.292Z",
-      "last_success_at": "2026-12-12T09:45:57.292Z",
-      "latest_entry_at": "2026-12-12T06:16:48.000Z",
+      "checked_at": "2026-12-13T04:39:41.474Z",
+      "last_success_at": "2026-12-13T04:39:41.474Z",
+      "latest_entry_at": "2026-12-12T12:23:30.000Z",
       "item_count": 50,
       "error": null
     },
@@ -6547,9 +6678,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-12T09:45:57.292Z",
-      "last_success_at": "2026-12-12T09:45:57.292Z",
-      "latest_entry_at": "2026-12-12T05:30:00.000Z",
+      "checked_at": "2026-12-13T04:39:41.474Z",
+      "last_success_at": "2026-12-13T04:39:41.474Z",
+      "latest_entry_at": "2026-12-13T02:30:00.000Z",
       "item_count": 20,
       "error": null
     },
@@ -6558,7 +6689,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-12T09:45:57.292Z",
+      "checked_at": "2026-12-13T04:39:41.474Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -6569,8 +6700,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-12T09:45:57.292Z",
-      "last_success_at": "2026-12-12T09:45:57.292Z",
+      "checked_at": "2026-12-13T04:39:41.474Z",
+      "last_success_at": "2026-12-13T04:39:41.474Z",
       "latest_entry_at": "2026-12-12T14:09:00.000Z",
       "item_count": 50,
       "error": null
