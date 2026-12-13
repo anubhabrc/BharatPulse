@@ -77,6 +77,63 @@
         "approximate_locality"
       ],
       "review_note": "The company’s Talaguppe industrial address is in PIN 562109. OSM confirms the Bidadi postal boundary. Retain the existing Bengaluru metro-periphery tag."
+    },
+    {
+      "id": "reput-ai-bengaluru-gmaps-7b7f69",
+      "company_slug": "reput-ai",
+      "city": "Bengaluru",
+      "entity_name": "Reput.ai",
+      "kind": "business_office",
+      "address": "Ittina Nagar, Industrial Area, Jigani, Karnataka 560105",
+      "place_name": "Reput.ai",
+      "precision": "building",
+      "longitude": 77.6412579,
+      "latitude": 12.7791829,
+      "address_source_url": "https://www.google.com/maps/place/Reput.ai/data=!3m1!4b1!4m6!3m5!1s0x3bae6900438eab33:0xb3cf16abd2e9dc64!8m2!3d12.7791829!4d77.6412579",
+      "coordinate_source_url": "https://www.google.com/maps/place/Reput.ai/data=!3m1!4b1!4m6!3m5!1s0x3bae6900438eab33:0xb3cf16abd2e9dc64!8m2!3d12.7791829!4d77.6412579",
+      "coordinate_method": "google_maps_marker",
+      "checked_on": "2026-12-13",
+      "review_status": "accepted",
+      "review_note": "Own Google Maps listing \"Reput.ai\" (Corporate office); website domain matches the company Marker point; office role checked.",
+      "filter_tags": []
+    },
+    {
+      "id": "unmannd-bengaluru-gmaps-1b4d72",
+      "company_slug": "unmannd",
+      "city": "Bengaluru",
+      "entity_name": "Unmannd",
+      "kind": "business_office",
+      "address": "Plot 57, Hi-tech, Defence and Aerospace Park (IT Sector), Arebinnamangala, Jala Hobli, Yelahanka, Bengaluru, Karnataka 562149",
+      "place_name": "UNMANND AUTONOMY",
+      "precision": "building",
+      "longitude": 77.7106068,
+      "latitude": 13.1569542,
+      "address_source_url": "https://www.google.com/maps/place/UNMANND+AUTONOMY/data=!4m7!3m6!1s0x3bae1d0044419439:0x53da21e9ae938945!8m2!3d13.1569542!4d77.7106068",
+      "coordinate_source_url": "https://www.google.com/maps/place/UNMANND+AUTONOMY/data=!4m7!3m6!1s0x3bae1d0044419439:0x53da21e9ae938945!8m2!3d13.1569542!4d77.7106068",
+      "coordinate_method": "google_maps_marker",
+      "checked_on": "2026-12-13",
+      "review_status": "accepted",
+      "review_note": "Own Google Maps listing \"UNMANND AUTONOMY\" (Corporate office); website domain matches the company Marker point; office role checked.",
+      "filter_tags": []
+    },
+    {
+      "id": "vyomic-bengaluru-gmaps-e7ed38",
+      "company_slug": "vyomic",
+      "city": "Bengaluru",
+      "entity_name": "VyomIC",
+      "kind": "business_office",
+      "address": "3rd Block, SL Complex, 1, New BEL Rd, Amarjyothi Layout, R.M.V. 2nd Stage, Sanjayanagara, Bengaluru, Karnataka 560094",
+      "place_name": "VyomIC",
+      "precision": "building",
+      "longitude": 77.5671882,
+      "latitude": 13.0358784,
+      "address_source_url": "https://www.google.com/maps/place/VyomIC/data=!3m1!4b1!4m6!3m5!1s0x3bae17667897daab:0x814c484a3e8ad3a6!8m2!3d13.0358784!4d77.5671882",
+      "coordinate_source_url": "https://www.google.com/maps/place/VyomIC/data=!3m1!4b1!4m6!3m5!1s0x3bae17667897daab:0x814c484a3e8ad3a6!8m2!3d13.0358784!4d77.5671882",
+      "coordinate_method": "google_maps_marker",
+      "checked_on": "2026-12-13",
+      "review_status": "accepted",
+      "review_note": "Own Google Maps listing \"VyomIC\" (Aerospace company); website domain matches the company Marker point; office role checked.",
+      "filter_tags": []
     }
   ]
 }

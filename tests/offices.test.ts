@@ -184,7 +184,8 @@ test('edge-of-city filtering includes all tagged companies and preserves campus 
   assert.equal(map.matched_companies,list.total);
   assert.deepEqual(new Set(list.companies.map(row=>row.slug)),new Set(geography.map(row=>row.company_slug)));
   assert.ok(list.companies.every(row=>row.geo_scope==='bengaluru_metro_periphery'));
-  assert.deepEqual(map.offices.map(c=>c.slug).sort(),['difacto','galaxeye','id-fresh-food','sedna-horeca']);
+  assert.deepEqual(map.offices.map(c=>c.slug).sort(),['difacto','galaxeye','id-fresh-food','reput-ai','sedna-horeca','unmannd','vyomic']);
+  const googleMarkers=new Set(['reput-ai','unmannd','vyomic']);
   const localityEvidence=new Map([
     ['difacto',{kind:'business_office',osmId:'17817381'}],
     ['id-fresh-food',{kind:'registered_office',osmId:'17817387'}],
@@ -197,6 +198,10 @@ test('edge-of-city filtering includes all tagged companies and preserves campus 
       assert.equal(office.office?.kind,locality.kind);
       assert.ok(office.office?.filter_tags?.includes('approximate_locality'));
       assert.equal(office.office?.coordinate_source_url,`https://www.openstreetmap.org/relation/${locality.osmId}`);
+    }else if(googleMarkers.has(office.slug)){
+      assert.equal(office.office?.precision,'building');
+      assert.equal(office.office?.coordinate_method,'google_maps_marker');
+      assert.ok(office.office?.coordinate_source_url.startsWith('https://www.google.com/maps/place/'));
     }else{
       assert.equal(office.office?.precision,'campus');
       assert.equal(office.office?.coordinate_source_url,'https://www.openstreetmap.org/way/1076391783');
