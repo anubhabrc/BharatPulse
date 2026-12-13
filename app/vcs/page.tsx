@@ -5,6 +5,8 @@ import SiteHeader from '../components/site-header';
 import SearchSelect from '../components/search-select';
 import {investorData,KIND_LABELS,ORIGIN_SHORT,type Investor,type InvestorKind,type InvestorOrigin} from '@/lib/investors';
 import {displayDate} from '@/domain/presentation';
+import {rankSearch} from '@/domain/search';
+import {investorSearchDoc} from '@/lib/investor-search';
 export const metadata:Metadata={title:'Investors & incubators',description:'Indian and foreign investors, accelerators and incubators, with the Indian companies they back.'};
 export const dynamic='force-dynamic';
 const PAGE=40;
@@ -19,11 +21,12 @@ export default async function Page({searchParams}:{searchParams:Promise<Record<s
   const raw=await searchParams,q=one(raw.q).trim(),kind=one(raw.kind),origin=one(raw.origin),focus=one(raw.focus),group=one(raw.group),sort=(one(raw.sort) in SORTS?one(raw.sort):'activity') as Sort;
   const page=Math.max(1,Number.parseInt(one(raw.page)||'1',10)||1);
   const {investors,coverage,origins}=investorData();
-  const needle=q.toLowerCase();
-  const rows=investors.filter(i=>(!kind||i.kind===kind)&&(!origin||i.origin===origin)&&(!focus||i.focus.includes(focus))&&(!group||GROUPS.find(g=>g.id===group)?.kinds.includes(i.kind))
-    &&(!needle||[i.name,i.description??'',...i.focus].join(' ').toLowerCase().includes(needle)||i.portfolio.some(p=>p.name.toLowerCase().includes(needle))||i.deals.some(d=>d.company_name.toLowerCase().includes(needle))))
-    .sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):sort==='deals'?b.stats.deals-a.stats.deals||a.name.localeCompare(b.name):sort==='portfolio'?b.stats.portfolio-a.stats.portfolio||a.name.localeCompare(b.name)
-      :sort==='recent'?(b.stats.latest_deal??'').localeCompare(a.stats.latest_deal??'')||a.name.localeCompare(b.name):b.stats.companies_in_directory-a.stats.companies_in_directory||b.stats.deals-a.stats.deals||a.name.localeCompare(b.name));
+  const filtered=investors.filter(i=>(!kind||i.kind===kind)&&(!origin||i.origin===origin)&&(!focus||i.focus.includes(focus))&&(!group||GROUPS.find(g=>g.id===group)?.kinds.includes(i.kind)));
+  const bySort=(a:Investor,b:Investor)=>sort==='name'?a.name.localeCompare(b.name):sort==='deals'?b.stats.deals-a.stats.deals||a.name.localeCompare(b.name):sort==='portfolio'?b.stats.portfolio-a.stats.portfolio||a.name.localeCompare(b.name)
+      :sort==='recent'?(b.stats.latest_deal??'').localeCompare(a.stats.latest_deal??'')||a.name.localeCompare(b.name):b.stats.companies_in_directory-a.stats.companies_in_directory||b.stats.deals-a.stats.deals||a.name.localeCompare(b.name);
+  // A search ranks by relevance (firm name, focus, then portfolio companies by name, brand, sector or what they do) unless a sort is chosen.
+  const ranked=q?rankSearch(filtered,investorSearchDoc,q):null;
+  const rows=ranked?(one(raw.sort)?ranked.map(r=>r.item).sort(bySort):ranked.map(r=>r.item)):filtered.sort(bySort);
   const pages=Math.max(1,Math.ceil(rows.length/PAGE)),shown=rows.slice((page-1)*PAGE,page*PAGE);
   const counts=(key:(i:Investor)=>string)=>investors.reduce((m,i)=>m.set(key(i),(m.get(key(i))??0)+1),new Map<string,number>());
   const kinds=counts(i=>i.kind),originCounts=counts(i=>i.origin);
@@ -41,7 +44,7 @@ export default async function Page({searchParams}:{searchParams:Promise<Record<s
       </dl>
     </header>
     <Form action="/vcs" className="investor-filters" role="search">
-      <label className="investor-search">Search<input type="search" name="q" defaultValue={q} placeholder="Firm, focus or a portfolio company…"/></label>
+      <label className="investor-search">Search<input type="search" name="q" defaultValue={q} placeholder="Firm, focus, sector or a portfolio company or brand…"/></label>
       <label>Type<SearchSelect><select name="kind" defaultValue={kind}><option value="">All types</option>{Object.entries(KIND_LABELS).filter(([k])=>kinds.get(k)).map(([k,l])=><option key={k} value={k}>{l} ({kinds.get(k)})</option>)}</select></SearchSelect></label>
       <label>Origin<SearchSelect><select name="origin" defaultValue={origin}><option value="">Indian and foreign</option>{(Object.keys(origins) as InvestorOrigin[]).filter(o=>originCounts.get(o)).map(o=><option key={o} value={o}>{origins[o]} ({originCounts.get(o)})</option>)}</select></SearchSelect></label>
       <label>Focus<SearchSelect><select name="focus" defaultValue={focus}><option value="">Any focus</option>{focuses.map(([f,n])=><option key={f} value={f}>{f} ({n})</option>)}</select></SearchSelect></label>

@@ -5,6 +5,8 @@ import {date} from './import-schema';
 import {operatingStatuses,type OperatingStatus} from './company-lifecycle';
 import type {BengaluruGeography} from './bengaluru-geo-scope';
 import {inCity} from './metros';
+import {buildSearchDoc,parseQuery,scoreSearch,WEIGHT,type SearchDoc,type SearchField,type SearchHit} from './search';
+import {companyMerges} from './company-merges';
 import {sumUsd,type ArchiveCompany,type ArchiveSnapshot} from './notion-archive';
 
 export const companyFiltersSchema=z.object({
@@ -32,6 +34,8 @@ export interface CompanyRow {
   operating_status?:Exclude<OperatingStatus,'active'>;
   latest_news?:{title:string;url:string;source_name:string;published_at:string};
   jobs?:{total:number;india:number;bengaluru:number;checked_at:string};
+  /** The brand, alias or legal name the search matched when it is not the listed name (e.g. "Naukri" for Info Edge). */
+  matched_name?:string;
 }
 function compareAmounts(a:string|null,b:string|null):number {
   const fixed=(value:string|null)=>{if(!value)return -1n;const [w,f='']=value.split('.');return BigInt(w)*10000n+BigInt(f.padEnd(4,'0'));};
@@ -42,9 +46,36 @@ export function archiveOptions(snapshot:ArchiveSnapshot) {
   return {cities:unique(snapshot.companies.flatMap(c=>c.facts?.cities??[c.city,...c.directory_profile?.india_presence.cities??[]].map(cityLabel))),sectors:unique(snapshot.companies.map(c=>c.sector)),stages:unique(snapshot.companies.flatMap(c=>c.rounds.map(r=>r.stage)))};
 }
 type QueryOffice={company_slug:string;city:string;precision?:'building'|'campus'|'locality'};
+const mergedAliases=new Map<string,string[]>();
+for(const merge of companyMerges)mergedAliases.set(merge.to,[...(mergedAliases.get(merge.to)??[]),merge.alias]);
+const docCache=new WeakMap<ArchiveCompany,SearchDoc>();
+const host=(url:string|null|undefined)=>{try{return url?new URL(url).hostname.replace(/^www\./,'').replace(/\.(co\.in|com|in|io|ai|co|app|org|net|tech|club|money|so|xyz)$/,''):null;}catch{return null;}};
+/** Everything a person might type to find this company: names, brands, legal entity, domain, people, sector, what it does, where it is. */
+export function companySearchDoc(company:ArchiveCompany):SearchDoc {
+  const cached=docCache.get(company);if(cached)return cached;
+  const doc=buildSearchDoc(companySearchFields(company));docCache.set(company,doc);return doc;
+}
+export function companySearchFields(company:ArchiveCompany):SearchField[] {
+  const profile=company.directory_profile,facts=company.facts;
+  const aliases=[...new Set([...company.reported_names,...facts?.aliases??[],...profile?.aliases??[],...mergedAliases.get(company.slug)??[]])].filter(name=>name!==company.brand_name);
+  return [
+    {text:company.brand_name,weight:WEIGHT.name},
+    ...aliases.map(alias=>({text:alias,weight:WEIGHT.alias,label:alias})),
+    {text:company.slug.replaceAll('-',' '),weight:WEIGHT.alias},
+    {text:profile?.legal_name,weight:WEIGHT.legal,label:profile?.legal_name??undefined},
+    {text:host(profile?.website_url??(company as {website_url?:string|null}).website_url),weight:WEIGHT.domain},
+    ...(facts?.founders??profile?.founders.map(founder=>founder.name)??[]).map(name=>({text:name,weight:WEIGHT.founder})),
+    {text:company.sector,weight:WEIGHT.sector},...(facts?.sector_groups??[]).map(group=>({text:group,weight:WEIGHT.sector})),
+    ...(company.reported_sectors??[]).map(sector=>({text:sector,weight:WEIGHT.sector})),
+    ...(facts?.tags??profile?.tags.map(tag=>tag.label)??[]).map(tag=>({text:tag,weight:WEIGHT.tag})),
+    {text:facts?.description??profile?.description?.text,weight:WEIGHT.description},
+    ...[company.city,...facts?.cities??[],...profile?.india_presence.cities??[],...facts?.areas??[]].map(place=>({text:place,weight:WEIGHT.place})),
+  ];
+}
+const normalizeLabel=(value:string)=>value.toLocaleLowerCase('en').replace(/[^a-z0-9]/g,'');
 export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilters,offices:QueryOffice[]=[]):CompanyRow[] {
-  const query=filters.q.trim().toLocaleLowerCase('en');
-  const rows:CompanyRow[]=[];
+  const query=parseQuery(filters.q);
+  const rows:CompanyRow[]=[],partial:CompanyRow[]=[],scores=new Map<string,SearchHit>();
   const officesByCompany=new Map<string,QueryOffice[]>();
   for(const office of offices){
     const group=officesByCompany.get(office.company_slug);
@@ -74,8 +105,13 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       (!filters.city||inCity(office.city,filters.city))&&
       (filters.pin_precision==='approximate'?office.precision==='locality':office.precision==='building'||office.precision==='campus')
     ))continue;
-    const text=[company.brand_name,company.slug.replaceAll('-',' '),...company.reported_names,description,...founders??[],...company.facts?.tags??[]].filter(Boolean).join(' ').toLocaleLowerCase('en');
-    if(query&&!query.split(/\s+/).every(term=>text.includes(term)))continue;
+    let hit:SearchHit|null=null,partialMatch=false;
+    if(query.terms.length){
+      hit=scoreSearch(companySearchDoc(company),query);
+      if(!hit){hit=query.terms.length>1?scoreSearch(companySearchDoc(company),query,0.6):null;partialMatch=true;}
+      if(!hit)continue;
+      scores.set(company.slug,hit);
+    }
     if(rules.rules.length&&(!company.facts||!matchesRules(company.facts,rules)))continue;
     const peripheryMatch=filters.city==='Bengaluru'&&geoScope==='bengaluru_metro_periphery';
     if(filters.city&&!peripheryMatch&&!inCity(company.city,filters.city)&&!company.facts?.cities.some(city=>inCity(city,filters.city))&&!profile?.india_presence.cities.some(city=>inCity(city,filters.city))&&!companyOffices.some(office=>inCity(office.city,filters.city)))continue;
@@ -85,7 +121,7 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
     if(!rounds.length&&(filters.stage||filters.from||filters.to))continue;
     const city=profile&&filters.city&&profile.india_presence.cities.some(city=>inCity(city,filters.city))?filters.city:cityLabel(company.city);
     const reportedCity=company.reported_cities.length?cityLabel(company.city):null;
-    rows.push({slug:company.slug,brand_name:company.brand_name,city,sector:company.sector,
+    (partialMatch?partial:rows).push({slug:company.slug,brand_name:company.brand_name,city,sector:company.sector,
       tracked_event_count:rounds.length,tracked_amount_usd:sumUsd(rounds.filter(r=>r.included_in_totals).map(r=>r.amount_usd)),
       unpriced_event_count:rounds.filter(r=>!r.amount_usd||!r.included_in_totals).length,is_demo:false,
       latest_announced_on:rounds.map(r=>r.announced_on).filter((v):v is string=>!!v&&v<=snapshot.retrieved_at.slice(0,10)).sort().at(-1)??null,
@@ -95,7 +131,14 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       ...(operatingStatus?{operating_status:operatingStatus}:{}),
       description,founders,
       ...(profile?{tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
+      ...(hit?.label&&normalizeLabel(hit.label)!==normalizeLabel(company.brand_name)?{matched_name:hit.label}:{}),
     });
+  }
+  // Nothing matched every word: show the closest matches (most words matched) instead of an empty page.
+  if(!rows.length&&partial.length)rows.push(...partial);
+  if(query.terms.length&&filters.sort==='name'){
+    rows.sort((a,b)=>(scores.get(b.slug)?.score??0)-(scores.get(a.slug)?.score??0)||a.brand_name.localeCompare(b.brand_name));
+    return rows;
   }
   rows.sort((a,b)=>filters.sort==='funding'?compareAmounts(a.tracked_amount_usd,b.tracked_amount_usd)||a.brand_name.localeCompare(b.brand_name):
     filters.sort==='recent'?(b.latest_announced_on??'').localeCompare(a.latest_announced_on??'')||a.brand_name.localeCompare(b.brand_name):a.brand_name.localeCompare(b.brand_name));

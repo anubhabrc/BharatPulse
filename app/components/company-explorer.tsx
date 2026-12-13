@@ -106,7 +106,7 @@ export default function CompanyExplorer({indiaPins,companies,total,filters,optio
         {error&&<div role="alert" className="inline-notice">{error}</div>}{mode==='demo'&&<div className="inline-notice">Synthetic test mode · fictional companies</div>}
         {visibleCompanies.map(company=><article key={company.slug} className={`directory-card${selected?.slug===company.slug?' is-selected':''}`}>
           <button className="company-card-select" type="button" data-sound="interaction.tap" aria-label={`Explore ${company.brand_name}`} aria-pressed={selected?.slug===company.slug} onClick={()=>explore(company)}>
-            <div className="company-card-top"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h2>{company.brand_name}</h2><p>{company.sector??'Sector not reported'}</p></div><span className="card-locate"><Icon name="pin" size={17}/></span></div>
+            <div className="company-card-top"><CompanyMark slug={company.slug} name={company.brand_name}/><div><h2>{company.brand_name}</h2>{company.matched_name&&<p className="matched-name">Matched “{company.matched_name}”</p>}<p>{company.sector??'Sector not reported'}</p></div><span className="card-locate"><Icon name="pin" size={17}/></span></div>
             {company.description&&<p className="directory-description">{company.description}</p>}
             {!!company.founders?.length&&<p className="directory-founders"><span>Founded by</span> {company.founders.slice(0,2).join(' · ')}{company.founders.length>2?` +${company.founders.length-2}`:''}</p>}
             {!!company.tags?.length&&<div className="company-tags">{company.tags.map(tag=><span key={tag}>{tag}</span>)}</div>}

@@ -5,11 +5,14 @@ import Form from 'next/form';
 import SiteHeader from '../components/site-header';
 import {researchIntake} from '@/lib/research';
 import {POOL_LABELS,researchText,issueLabel,decisionLabel} from '@/domain/research-records';
+import {buildSearchDoc,rankSearch,WEIGHT,type SearchDoc} from '@/domain/search';
+const researchDocs=new WeakMap<object,SearchDoc>();
+const researchDoc=(row:Parameters<typeof researchText>[0])=>{let doc=researchDocs.get(row);if(!doc){doc=buildSearchDoc([{text:researchText(row),weight:WEIGHT.tag}]);researchDocs.set(row,doc);}return doc;};
 export const metadata:Metadata={title:'Research intake',description:'Incoming source claims awaiting review.'};
 export const dynamic='force-dynamic';
 export default async function ResearchPage({searchParams}:{searchParams:Promise<Record<string,string|string[]|undefined>>}){
  const raw=await searchParams,get=(key:string)=>typeof raw[key]==='string'?raw[key] as string:'',q=get('q').slice(0,200).trim(),pool=get('pool'),status=get('status'),issue=get('issue'),data=researchIntake();
- const rows=data.observations.filter(row=>(!pool||row.pool===pool)&&(!status||row.identity.status===status)&&(!issue||row.issues.includes(issue))&&q.toLocaleLowerCase('en').split(/\s+/).every(term=>researchText(row).includes(term)));
+ const filtered=data.observations.filter(row=>(!pool||row.pool===pool)&&(!status||row.identity.status===status)&&(!issue||row.issues.includes(issue))),rows=q?rankSearch(filtered,researchDoc,q).map(hit=>hit.item):filtered;
  const page=Math.min(Math.max(1,Number.parseInt(get('page')||'1',10)||1),Math.max(1,Math.ceil(rows.length/24))),issues=[...new Set(data.observations.flatMap(row=>row.issues))].sort();
  const href=(page:number)=>'/research?'+new URLSearchParams({q,pool,status,issue,page:String(page)});
  return <><SiteHeader active="sources"/><main className="reference-page research-page"><p className="eyebrow">SOURCE OBSERVATIONS, WITH DECISIONS</p><h1>Nothing lost. Nothing assumed.</h1><p className="reference-lead">Incoming evidence is kept here with its origin and review state. These entries are research observations, not additional published companies.</p><div className="reference-links"><Link href="/sources">Sources & methods</Link><Link href="/glossary#source-observation">Understand the labels</Link><Link href="/vcs">Investor leads</Link></div>
