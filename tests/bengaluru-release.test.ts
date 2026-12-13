@@ -18,7 +18,9 @@ const companies=new Map(catalog.companies.map(company=>[company.slug,company]));
 const entry=(slug:string)=>companies.get(slug)?.directory_profile;
 
 test('Bengaluru reconciliation preserves unresolved listings and omits only the four audited removals',()=>{
-  for(const slug of ['menler','kaigentic','wingit','flourishing-panckosha-pvt-ltd','mu-sigma','koo'])
+  // Wingit re-admitted 13 Dec (#100): its own privacy page now names an Indiranagar office, the new source the 9 Dec audit lacked.
+  // Mu Sigma was admitted on 11 Dec (#90) after this audit list was written.
+  for(const slug of ['menler','kaigentic','flourishing-panckosha-pvt-ltd','koo'])
     assert(!companies.has(slug),slug);
   for(const slug of ['delhivery','truecaller','pine-labs'])assert.equal(entry(slug)?.bengaluru_proof_pending,true);
   assert.equal(entries.filter(profile=>profile.bengaluru_proof_pending).length,45);

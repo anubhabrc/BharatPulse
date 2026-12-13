@@ -2159,6 +2159,62 @@
       "longitude": 88.369126,
       "latitude": 22.569579,
       "region": "West Bengal"
+    },
+    {
+      "id": "osm-relation-18814682",
+      "name": "Noida",
+      "aliases": [
+        "Noida"
+      ],
+      "longitude": 77.3272147,
+      "latitude": 28.5706333,
+      "region": "Uttar Pradesh",
+      "source_url": "https://www.openstreetmap.org/relation/18814682"
+    },
+    {
+      "id": "osm-node-712869911",
+      "name": "Greater Noida",
+      "aliases": [
+        "Greater Noida"
+      ],
+      "longitude": 77.5137649,
+      "latitude": 28.4670734,
+      "region": "Uttar Pradesh",
+      "source_url": "https://www.openstreetmap.org/node/712869911"
+    },
+    {
+      "id": "osm-relation-7120000",
+      "name": "Thane",
+      "aliases": [
+        "Thane"
+      ],
+      "longitude": 72.9701779,
+      "latitude": 19.1943294,
+      "region": "Maharashtra",
+      "source_url": "https://www.openstreetmap.org/relation/7120000"
+    },
+    {
+      "id": "osm-relation-13180880",
+      "name": "Navi Mumbai",
+      "aliases": [
+        "Navi Mumbai"
+      ],
+      "longitude": 73.0198537,
+      "latitude": 19.0308262,
+      "region": "Maharashtra",
+      "source_url": "https://www.openstreetmap.org/relation/13180880"
+    },
+    {
+      "id": "osm-relation-3631133",
+      "name": "Manesar",
+      "aliases": [
+        "Manesar"
+      ],
+      "longitude": 76.9402153,
+      "latitude": 28.3617283,
+      "region": "Haryana",
+      "source_url": "https://www.openstreetmap.org/relation/3631133"
     }
-  ]
+  ],
+  "supplement": "Natural Earth has no point for Noida, Greater Noida, Thane, Navi Mumbai or Manesar; those five come from OpenStreetMap (ODbL), each with its own source_url (Nominatim lookup 13 Dec 2026)."
 }

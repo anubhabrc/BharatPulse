@@ -64,8 +64,9 @@ test('office layer covers the full filtered cohort independently of directory pa
   }
   const all=build();assert.equal(all.matched_companies,snapshot.companies.length);
   assert.equal(all.hubs.reduce((n,hub)=>n+hub.company_count,0),all.mapped_companies);
-  // Fixed city-discovery overhead plus a per-office budget scales with accepted coverage.
-  assert.ok(Buffer.byteLength(JSON.stringify(all))<60000+offices.length*1300);
+  // Fixed city-discovery overhead plus per-entity budgets that scale with accepted coverage: each office point and each
+  // described company shown without an office (featured) adds a bounded amount; a regression in per-item size still fails.
+  assert.ok(Buffer.byteLength(JSON.stringify(all))<60000+offices.length*1300+all.featured.length*250);
 });
 test('geographical office filtering preserves a different source-reported HQ and keeps list/map totals consistent',()=>{
   const filters=companyFiltersSchema.parse({city:'Bengaluru',q:'Zepto'}),list=queryArchive(snapshot,filters,offices),map=build({city:'Bengaluru',q:'Zepto'});

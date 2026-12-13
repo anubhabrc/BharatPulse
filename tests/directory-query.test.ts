@@ -19,7 +19,7 @@ test('published logo assets are exact static PNGs with provenance and current ch
  assert.ok(assets.logos.length>=20);assert.equal(new Set(assets.logos.map(l=>l.company_slug)).size,assets.logos.length);
  assert.equal(assets.logos.find(l=>l.company_slug==='smallcase')?.asset_url,'https://www.smallcase.com/static/favicon/apple-icon-180x180.png');
  for(const logo of assets.logos){
-  assert.match(logo.src,/^\/company-logos\/(?:2026-12-10\/)?[a-z0-9-]+-[a-f0-9]{12}\.png$/);
+  assert.match(logo.src,/^\/company-logos\/(?:\d{4}-\d{2}-\d{2}(?:-[a-z0-9]+)*\/)?[a-z0-9-]+-[a-f0-9]{12}\.png$/);
   const bytes=await readFile('public'+logo.src);
   assert.deepEqual([...bytes.subarray(0,8)],[137,80,78,71,13,10,26,10]);
   assert.equal(createHash('sha256').update(bytes).digest('hex'),logo.sha256);
