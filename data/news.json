@@ -1,8 +1,361 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:39:41.474Z",
+  "updated_at": "2026-12-14T14:29:14.575Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "b04da50803e81297a75a961e",
+      "title": "[Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity",
+      "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+      "published_at": "2026-12-14T14:13:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "cloud"
+      ],
+      "tags": []
+    },
+    {
+      "id": "6c403551cd2cc148b39a21b2",
+      "title": "PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed",
+      "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/",
+      "published_at": "2026-12-14T14:04:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "4111fc92f5add4778e7130fc",
+      "title": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
+      "url": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore",
+      "published_at": "2026-12-14T13:43:44.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "86cbd555519a3b1794cc8f64",
+      "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
+      "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+      "published_at": "2026-12-14T13:15:45.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "0645e7709c7eafcb8eb5ea53",
+      "title": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr",
+      "url": "https://yourstory.com/2026/12/carlsberg-india-ipo-priced-at-404-425-per-share-aim-to-raise-rs-3673-cr",
+      "published_at": "2026-12-14T12:37:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "a2a848677ebc95457c5bbc07",
+      "title": "Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing",
+      "url": "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing",
+      "published_at": "2026-12-14T12:16:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": []
+    },
+    {
+      "id": "18a40a9d54c2960c462549ce",
+      "title": "Deeptech startup Sciverse bags two patents in microscopy, blood diagnostics",
+      "url": "https://yourstory.com/2026/12/deeptech-startup-sciverse-bags-two-patents-microscopy-blood-diagnostics",
+      "published_at": "2026-12-14T11:36:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "ff726b4bfe04c298b300356c",
+      "title": "Beyond the outage: What India's startups and businesses must learn about tech dependence and digital resilience",
+      "url": "https://yourstory.com/2026/12/beyond-the-outage-what-startups-must-learn-tech-dependence-digital-resilience",
+      "published_at": "2026-12-14T10:55:12.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "453ac97d99069c5fe6bb36f7",
+      "title": "AI can write code, but engineering still matters: Zoho's Gautam Varma",
+      "url": "https://yourstory.com/2026/12/devsparks-delhi-ai-can-write-code-but-engineering-still-matters-zoho-gautam-varma",
+      "published_at": "2026-12-14T10:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b4bf21291ae42a15b7e95438",
+      "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+      "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/",
+      "published_at": "2026-12-14T10:22:53.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "610ab6e620a665776a02e819",
+      "title": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+      "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180",
+      "published_at": "2026-12-14T09:51:52.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c5072d4f3efb3c11df5c6804",
+      "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
+      "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
+      "published_at": "2026-12-14T09:23:26.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "df960006e8299b42dc1a4e2e",
+      "title": "Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
+      "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest",
+      "published_at": "2026-12-14T09:14:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2638d7ca54ce60cc5bd65f06",
+      "title": "Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far",
+      "url": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
+      "published_at": "2026-12-14T09:03:32.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "e5a60b3abae48e4a2ee72576",
+      "title": "Carlsberg India fixes IPO price band at Rs 404-425, eyes Rs 24,485 Cr valuation",
+      "url": "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861",
+      "published_at": "2026-12-14T08:38:17.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "3254a85b72430d91e52f5ad0",
+      "title": "Constl raises $60M in equity from 360 One Asset",
+      "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset",
+      "published_at": "2026-12-14T08:16:56.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "fe494169c9bc2db42087f813",
+      "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+      "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+      "published_at": "2026-12-14T08:11:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "13c7061acfdbcde46c07e074",
+      "title": "Melento acquires enterprise AI startup OneCap",
+      "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729",
+      "published_at": "2026-12-14T08:03:26.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "718d57516d19257c55acf8ed",
+      "title": "Startup news and updates: daily roundup (December 14, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-14-2026",
+      "published_at": "2026-12-14T07:55:53.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "01efc5ef0a2b89981643dad7",
+      "title": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
+      "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+      "published_at": "2026-12-14T07:21:07.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "0457f1ea5ea30b2e8746f668",
+      "title": "Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26",
+      "url": "https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/",
+      "published_at": "2026-12-14T07:08:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "99d3480af17770f10e550488",
+      "title": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+      "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
+      "published_at": "2026-12-14T06:12:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "9edcc351dbdcb20a144f5cd7",
+      "title": "Decoding: EloElo founder retains 16.07% stake as valuation jumps 4.4X to $490 Mn in Series C",
+      "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
+      "published_at": "2026-12-14T05:10:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "eloelo"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "bf6c65c4daec71126d8f572b",
+      "title": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+      "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998",
+      "published_at": "2026-12-14T04:37:56.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e804a3581d47d29bfdc83bda",
+      "title": "How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
+      "url": "https://inc42.com/buzz/how-meesho-got-going-feuds-and-fallouts-of-2026-more/",
+      "published_at": "2026-12-14T02:30:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "00f66f0be9517be2b99cd269",
+      "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
+      "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m",
+      "published_at": "2026-12-14T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e4e44dc3e3655b7143085d63",
+      "title": "PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
+      "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/",
+      "published_at": "2026-12-13T13:30:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "67c5ffb02820194b724068c5",
+      "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
+      "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
+      "published_at": "2026-12-13T13:21:18.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "23281cb0d1e924316de9bacb",
+      "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+      "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+      "published_at": "2026-12-13T05:30:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "firstclub"
+      ],
+      "tags": []
+    },
     {
       "id": "63ee90aa0528779c9612ded8",
       "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
@@ -6656,9 +7009,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-13T00:48:54.000Z",
+      "checked_at": "2026-12-14T14:29:14.575Z",
+      "last_success_at": "2026-12-14T14:29:14.575Z",
+      "latest_entry_at": "2026-12-14T14:16:52.000Z",
       "item_count": 24,
       "error": null
     },
@@ -6667,9 +7020,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-12T12:23:30.000Z",
+      "checked_at": "2026-12-14T14:29:14.575Z",
+      "last_success_at": "2026-12-14T14:29:14.575Z",
+      "latest_entry_at": "2026-12-14T09:51:52.000Z",
       "item_count": 50,
       "error": null
     },
@@ -6678,9 +7031,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-13T02:30:00.000Z",
+      "checked_at": "2026-12-14T14:29:14.575Z",
+      "last_success_at": "2026-12-14T14:29:14.575Z",
+      "latest_entry_at": "2026-12-14T13:43:44.000Z",
       "item_count": 20,
       "error": null
     },
@@ -6689,7 +7042,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-13T04:39:41.474Z",
+      "checked_at": "2026-12-14T14:29:14.575Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -6700,8 +7053,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
+      "checked_at": "2026-12-14T14:29:14.575Z",
+      "last_success_at": "2026-12-14T14:29:14.575Z",
       "latest_entry_at": "2026-12-12T14:09:00.000Z",
       "item_count": 50,
       "error": null
