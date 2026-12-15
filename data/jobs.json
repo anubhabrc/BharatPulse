@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T22:09:03.531Z",
+  "updated_at": "2026-12-15T20:00:04.015Z",
   "stale_after_hours": 72,
   "sources": [
     {
@@ -13,9 +13,9 @@
       "listing_url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-12-02T22:09:03.531Z",
-      "last_success_at": "2026-12-02T22:09:03.531Z",
-      "job_count": 23,
+      "checked_at": "2026-12-15T20:00:04.015Z",
+      "last_success_at": "2026-12-15T20:00:04.015Z",
+      "job_count": 25,
       "error": null
     },
     {
@@ -28,72 +28,25 @@
       "listing_url": "https://api.smartrecruiters.com/v1/companies/PHONEPELIMITED/postings",
       "checked_on": "2026-11-26",
       "status": "ok",
-      "checked_at": "2026-12-02T22:09:03.531Z",
-      "last_success_at": "2026-12-02T22:09:03.531Z",
-      "job_count": 173,
+      "checked_at": "2026-12-15T20:00:04.015Z",
+      "last_success_at": "2026-12-15T20:00:04.015Z",
+      "job_count": 184,
       "error": null
     }
   ],
   "items": [
     {
-      "id": "4759109005",
+      "id": "4753012005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Analyst, Business Operations",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
+      "title": "Associate Director, Partnerships",
+      "location": "USA",
+      "cities": [],
+      "country": null,
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759109005",
-      "published_at": "2026-12-02T11:11:59.000Z",
-      "updated_at": "2026-12-02T11:12:19.000Z"
-    },
-    {
-      "id": "4753866005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Associate Director, Risk Management",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753866005",
-      "published_at": "2026-11-19T09:43:26.000Z",
-      "updated_at": "2026-11-19T09:43:26.000Z"
-    },
-    {
-      "id": "4756321005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Associate Manager, Emerging Business (Key Accounts)",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756321005",
-      "published_at": "2026-11-20T09:12:48.000Z",
-      "updated_at": "2026-11-20T09:23:32.000Z"
-    },
-    {
-      "id": "4741281005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Cluster Manager, Enterprise Sales - Bank & Direct",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741281005",
-      "published_at": "2026-10-12T12:09:03.000Z",
-      "updated_at": "2026-11-20T07:26:33.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753012005",
+      "published_at": "2026-12-11T09:56:20.000Z",
+      "updated_at": "2026-12-11T09:56:20.000Z"
     },
     {
       "id": "4754926005",
@@ -124,19 +77,19 @@
       "updated_at": "2026-09-28T11:02:10.000Z"
     },
     {
-      "id": "4746944005",
+      "id": "4761661005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Engineering Manager",
+      "title": "Executive, Group Compliance",
       "location": "Bengaluru",
       "cities": [
         "Bengaluru"
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746944005",
-      "published_at": "2026-11-05T10:48:45.000Z",
-      "updated_at": "2026-11-05T10:48:45.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
+      "published_at": "2026-12-08T12:54:18.000Z",
+      "updated_at": "2026-12-08T12:54:18.000Z"
     },
     {
       "id": "4741222005",
@@ -169,6 +122,51 @@
       "updated_at": "2026-10-19T09:20:50.000Z"
     },
     {
+      "id": "4764674005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Lead Software Development Engineer",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+      "published_at": "2026-12-15T13:37:39.000Z",
+      "updated_at": "2026-12-15T13:37:39.000Z"
+    },
+    {
+      "id": "4746961005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Lead Software Development Engineer",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+      "published_at": "2026-10-23T10:21:53.000Z",
+      "updated_at": "2026-12-15T06:53:02.000Z"
+    },
+    {
+      "id": "4762060005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Lead Software Development Engineer",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+      "published_at": "2026-12-14T07:25:25.000Z",
+      "updated_at": "2026-12-14T07:25:25.000Z"
+    },
+    {
       "id": "4749790005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
@@ -182,34 +180,19 @@
       "updated_at": "2026-12-02T06:57:50.000Z"
     },
     {
-      "id": "4759451005",
+      "id": "4760744005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Manager, Key Accounts",
+      "title": "Manager,Growth Marketing",
       "location": "Bengaluru",
       "cities": [
         "Bengaluru"
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759451005",
-      "published_at": "2026-12-01T06:17:23.000Z",
-      "updated_at": "2026-12-01T06:17:23.000Z"
-    },
-    {
-      "id": "4758202005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Manager, Product Marketing",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4758202005",
-      "published_at": "2026-11-25T05:36:57.000Z",
-      "updated_at": "2026-11-25T05:36:57.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760744005",
+      "published_at": "2026-12-10T09:27:38.000Z",
+      "updated_at": "2026-12-10T09:27:38.000Z"
     },
     {
       "id": "4753870005",
@@ -225,7 +208,7 @@
       "updated_at": "2026-11-16T10:01:59.000Z"
     },
     {
-      "id": "4751768005",
+      "id": "4759463005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
       "title": "Product Manager II",
@@ -235,24 +218,9 @@
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005",
-      "published_at": "2026-11-10T05:29:02.000Z",
-      "updated_at": "2026-11-25T11:20:39.000Z"
-    },
-    {
-      "id": "4729533005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Product Manager II - Ads",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4729533005",
-      "published_at": "2026-09-01T16:10:49.000Z",
-      "updated_at": "2026-10-29T06:18:10.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "published_at": "2026-12-10T09:20:06.000Z",
+      "updated_at": "2026-12-10T09:21:11.000Z"
     },
     {
       "id": "4750360005",
@@ -270,19 +238,49 @@
       "updated_at": "2026-11-25T11:34:37.000Z"
     },
     {
-      "id": "4741230005",
+      "id": "4727236005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Regional Manager, Enterprise Sales - Bank & Direct",
-      "location": "Mumbai",
+      "title": "Product Manager II - Payment Methods",
+      "location": "Bengaluru",
       "cities": [
-        "Mumbai"
+        "Bengaluru"
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741230005",
-      "published_at": "2026-10-12T12:07:08.000Z",
-      "updated_at": "2026-11-23T20:10:24.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
+      "published_at": "2026-11-04T09:43:08.000Z",
+      "updated_at": "2026-12-10T09:24:11.000Z"
+    },
+    {
+      "id": "4715389005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Product Manager II - POS",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+      "published_at": "2026-09-07T09:29:58.000Z",
+      "updated_at": "2026-12-10T09:19:23.000Z"
+    },
+    {
+      "id": "4749803005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Product Marketing Manager",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749803005",
+      "published_at": "2026-11-02T08:58:20.000Z",
+      "updated_at": "2026-12-10T12:28:40.000Z"
     },
     {
       "id": "4725604005",
@@ -300,7 +298,7 @@
       "updated_at": "2026-10-28T09:16:57.000Z"
     },
     {
-      "id": "4759467005",
+      "id": "4759906005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
       "title": "Senior Associate, Emerging Business",
@@ -310,12 +308,12 @@
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759467005",
-      "published_at": "2026-12-02T06:53:07.000Z",
-      "updated_at": "2026-12-02T06:57:03.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005",
+      "published_at": "2026-12-07T08:53:14.000Z",
+      "updated_at": "2026-12-09T11:25:47.000Z"
     },
     {
-      "id": "4759910005",
+      "id": "4759912005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
       "title": "Senior Associate, Emerging Business",
@@ -325,24 +323,9 @@
       ],
       "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759910005",
-      "published_at": "2026-12-02T06:59:20.000Z",
-      "updated_at": "2026-12-02T09:29:34.000Z"
-    },
-    {
-      "id": "4757682005",
-      "company_slug": "razorpay",
-      "source_id": "razorpay-greenhouse",
-      "title": "Senior Associate, New Initiatives Sales",
-      "location": "Bengaluru",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757682005",
-      "published_at": "2026-11-30T08:31:05.000Z",
-      "updated_at": "2026-12-01T07:13:13.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005",
+      "published_at": "2026-12-04T13:00:13.000Z",
+      "updated_at": "2026-12-04T13:00:13.000Z"
     },
     {
       "id": "4742859005",
@@ -358,17 +341,697 @@
       "updated_at": "2026-10-14T02:42:41.000Z"
     },
     {
-      "id": "4721391005",
+      "id": "4761656005",
       "company_slug": "razorpay",
       "source_id": "razorpay-greenhouse",
-      "title": "Solutions Consultant",
-      "location": "Malaysia",
-      "cities": [],
-      "country": null,
+      "title": "Senior Manager, Key Accounts",
+      "location": "Mumbai",
+      "cities": [
+        "Mumbai"
+      ],
+      "country": "IN",
       "workplace": "unknown",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4721391005",
-      "published_at": "2026-08-06T06:20:46.000Z",
-      "updated_at": "2026-09-28T11:02:10.000Z"
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
+      "published_at": "2026-12-08T15:10:24.000Z",
+      "updated_at": "2026-12-11T07:46:46.000Z"
+    },
+    {
+      "id": "4749337005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Product Manager",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+      "published_at": "2026-11-10T03:35:55.000Z",
+      "updated_at": "2026-12-14T11:45:13.000Z"
+    },
+    {
+      "id": "4749341005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Product Manager",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+      "published_at": "2026-11-10T13:18:41.000Z",
+      "updated_at": "2026-12-08T06:21:50.000Z"
+    },
+    {
+      "id": "4762418005",
+      "company_slug": "razorpay",
+      "source_id": "razorpay-greenhouse",
+      "title": "Senior Product Marketing Manager",
+      "location": "Bengaluru",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "unknown",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005",
+      "published_at": "2026-12-15T09:42:40.000Z",
+      "updated_at": "2026-12-15T09:42:40.000Z"
+    },
+    {
+      "id": "1000000000008693",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster manager",
+      "location": "Tirupati, Andhra Pradesh, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008693",
+      "published_at": "2026-12-15T10:13:47.085Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008667",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Senior Executive, Process Designer",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008667",
+      "published_at": "2026-12-15T08:19:31.486Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008622",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Senior Manager, Category Management",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008622",
+      "published_at": "2026-12-14T11:28:58.101Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008594",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Data Scientist (ML) - 3 to 5 years",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008594",
+      "published_at": "2026-12-14T10:26:39.321Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008588",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer (1 to 3 Years) - Pune",
+      "location": "Pune, Maharashtra, India",
+      "cities": [
+        "Pune"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008588",
+      "published_at": "2026-12-14T10:22:48.916Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008562",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Senior Manager, Technology Audit",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008562",
+      "published_at": "2026-12-14T05:57:09.580Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008540",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Senior Manager, Consumer Payments Compliance",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008540",
+      "published_at": "2026-12-11T09:00:35.022Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008530",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Product Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008530",
+      "published_at": "2026-12-11T06:03:55.699Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008455",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager - Warangal (Telangana)",
+      "location": "Hyderabad, Telangana, India",
+      "cities": [
+        "Hyderabad"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008455",
+      "published_at": "2026-12-10T10:39:24.195Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008442",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Business Analyst (1 to 3 Years) - Merchant",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008442",
+      "published_at": "2026-12-10T09:02:04.603Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008419",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Telecalling Site Manager - Sales - Pune",
+      "location": "Pune, Maharashtra, India",
+      "cities": [
+        "Pune"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008419",
+      "published_at": "2026-12-10T08:56:45.224Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008396",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Partnership Manager",
+      "location": "New Delhi, Delhi, India",
+      "cities": [
+        "Delhi"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008396",
+      "published_at": "2026-12-10T08:40:18.740Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008373",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Manager, Business Compliance - Online Merchants",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008373",
+      "published_at": "2026-12-10T07:50:19.988Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008319",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager- Meerut (UP)",
+      "location": "Meerut, Uttar Pradesh, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008319",
+      "published_at": "2026-12-09T11:05:16.928Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008296",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager- Dehradun",
+      "location": "Dehradun, Uttarakhand, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008296",
+      "published_at": "2026-12-09T11:02:21.557Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008270",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager- West Bengal (Durgapur)",
+      "location": "Siliguri, West Bengal, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008270",
+      "published_at": "2026-12-09T10:58:39.507Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008247",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Cluster Collections Manager- Barpeta (Assam)",
+      "location": "Guwahati, Assam, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008247",
+      "published_at": "2026-12-09T10:49:01.729Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008239",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Enterprise Cluster Manager - Rajkot",
+      "location": "Rajkot, Gujarat, India",
+      "cities": [],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008239",
+      "published_at": "2026-12-09T07:56:08.626Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008233",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Senior Product Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008233",
+      "published_at": "2026-12-09T07:23:04.354Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008187",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "HR Business Partner",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008187",
+      "published_at": "2026-12-09T06:36:02.074Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008144",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144",
+      "published_at": "2026-12-08T09:31:22.389Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008138",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138",
+      "published_at": "2026-12-08T09:29:40.324Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008132",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Software Engineer (2 to 4 Years) - SRE Tools",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008132",
+      "published_at": "2026-12-08T07:11:43.337Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008126",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer - 4 to 8 years",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008126",
+      "published_at": "2026-12-08T06:33:46.067Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008047",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008047",
+      "published_at": "2026-12-07T06:35:48.460Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008041",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008041",
+      "published_at": "2026-12-07T06:35:42.195Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008030",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Business Analyst (2 to 4 Years) - Consumer",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008030",
+      "published_at": "2026-12-07T06:12:48.852Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008024",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Business Analyst (2 to 4 Years) - Merchant",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008024",
+      "published_at": "2026-12-07T06:12:31.472Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000008008",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Business Analyst (2 to 4 Years) Ads",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008008",
+      "published_at": "2026-12-07T06:11:55.000Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007968",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Technical Project Manager (3 - 5 years)",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007968",
+      "published_at": "2026-12-04T15:29:59.737Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007945",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Associate Manager, Ethics Investigations",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007945",
+      "published_at": "2026-12-04T11:43:28.806Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007939",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Business Analyst (4 to 6 Years) - Merchant",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007939",
+      "published_at": "2026-12-04T11:40:51.968Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007916",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Associate Manager - AML & Surveillance (Stockbroking)",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007916",
+      "published_at": "2026-12-04T11:40:46.660Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007828",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Events Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007828",
+      "published_at": "2026-12-04T10:34:16.624Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007822",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Product Solution Engineer, BFSI",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007822",
+      "published_at": "2026-12-04T05:40:59.029Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007750",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Software Engineer - iOS",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750",
+      "published_at": "2026-12-03T17:33:42.782Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007727",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Media Planning Manager - Content & Creator Partnership",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007727",
+      "published_at": "2026-12-03T12:09:59.018Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007659",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Financial Content Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007659",
+      "published_at": "2026-12-03T10:54:11.269Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007631",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Digital Marketing Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007631",
+      "published_at": "2026-12-03T10:49:45.853Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007608",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Marketing Operations Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007608",
+      "published_at": "2026-12-03T10:48:56.431Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007534",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Solutions Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007534",
+      "published_at": "2026-12-03T09:37:19.765Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007465",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "Manager, Business Finance",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007465",
+      "published_at": "2026-12-03T08:59:25.771Z",
+      "updated_at": null
+    },
+    {
+      "id": "1000000000007419",
+      "company_slug": "phonepe",
+      "source_id": "phonepe-smartrecruiters",
+      "title": "CA Industrial Trainee: Corporate Finance",
+      "location": "Bengaluru, Karnataka, India",
+      "cities": [
+        "Bengaluru"
+      ],
+      "country": "IN",
+      "workplace": "onsite",
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007419",
+      "published_at": "2026-12-03T08:57:02.211Z",
+      "updated_at": null
     },
     {
       "id": "1000000000007322",
@@ -512,36 +1175,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007102",
       "published_at": "2026-12-01T06:47:18.080Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000007078",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Events Manager",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007078",
-      "published_at": "2026-12-01T06:39:26.843Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000007021",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Analyst (2 to 4 Years) - Merchant",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007021",
-      "published_at": "2026-11-30T10:03:27.670Z",
       "updated_at": null
     },
     {
@@ -693,21 +1326,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000006783",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Digital Marketing Manager (SEO)",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006783",
-      "published_at": "2026-11-25T11:01:32.477Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000006778",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -735,21 +1353,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006750",
       "published_at": "2026-11-25T08:57:22.252Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000006700",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Lead Illustrator",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006700",
-      "published_at": "2026-11-24T14:00:25.718Z",
       "updated_at": null
     },
     {
@@ -858,21 +1461,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000006494",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Manager - Content and Creator Partnerships",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006494",
-      "published_at": "2026-11-20T07:55:48.148Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000006489",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -883,36 +1471,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006489",
       "published_at": "2026-11-20T07:10:01.623Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000006443",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Senior Manager, Category Management",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006443",
-      "published_at": "2026-11-19T14:45:52.345Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000006370",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Customer Experience Specialist • Operations | Lending",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006370",
-      "published_at": "2026-11-19T04:24:41.892Z",
       "updated_at": null
     },
     {
@@ -928,21 +1486,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006364",
       "published_at": "2026-11-18T14:46:21.931Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000006341",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Markets CRM Manager (Investor Communication)",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006341",
-      "published_at": "2026-11-18T11:13:32.374Z",
       "updated_at": null
     },
     {
@@ -1034,21 +1577,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000006115",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Cluster Manager - Mangalore",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006115",
-      "published_at": "2026-11-13T10:49:56.556Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000006072",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -1122,66 +1650,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000005998",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Brand Marketing Manager - Corporate",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005998",
-      "published_at": "2026-11-12T06:58:00.407Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005975",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Marketing Operations Analyst",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005975",
-      "published_at": "2026-11-12T06:14:10.324Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005947",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Associate Manager- CRM",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005947",
-      "published_at": "2026-11-12T05:55:57.284Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005941",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Software Engineer, Backend (3-5 years)",
-      "location": "Pune, Maharashtra, India",
-      "cities": [
-        "Pune"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005941",
-      "published_at": "2026-11-12T05:40:01.793Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000005896",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -1237,21 +1705,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005821",
       "published_at": "2026-11-11T05:45:38.992Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005814",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Senior System Engineer",
-      "location": "Mumbai, Maharashtra, India",
-      "cities": [
-        "Mumbai"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005814",
-      "published_at": "2026-11-11T05:42:47.831Z",
       "updated_at": null
     },
     {
@@ -1323,21 +1776,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005557",
       "published_at": "2026-11-05T10:01:10.272Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005517",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Analyst (2 to 4 Years) Ads",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005517",
-      "published_at": "2026-11-05T07:59:14.278Z",
       "updated_at": null
     },
     {
@@ -1690,21 +2128,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000005167",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Technical Project Manager (3 - 5 years)",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005167",
-      "published_at": "2026-10-29T15:52:48.825Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000005116",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -1732,21 +2155,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005111",
       "published_at": "2026-10-28T09:33:06.757Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000005047",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Analyst (2 to 4 Years) - Merchant",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000005047",
-      "published_at": "2026-10-27T09:07:16.093Z",
       "updated_at": null
     },
     {
@@ -1792,51 +2200,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004942",
       "published_at": "2026-10-22T14:11:04.784Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004913",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Intelligence Engineer (1-3 Years)",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004913",
-      "published_at": "2026-10-22T09:22:04.707Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004641",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Analyst (4 to 6 Years) - Merchant",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004641",
-      "published_at": "2026-10-22T07:18:38.054Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004629",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Business Analyst (1 to 3 Years) - Merchant",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004629",
-      "published_at": "2026-10-22T07:13:50.017Z",
       "updated_at": null
     },
     {
@@ -1915,21 +2278,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000004535",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Senior Solutions Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004535",
-      "published_at": "2026-10-22T05:50:01.610Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000004504",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -2005,21 +2353,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000004386",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Senior Technical Account Manager",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004386",
-      "published_at": "2026-10-16T13:57:34.060Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000004363",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -2032,21 +2365,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004363",
       "published_at": "2026-10-16T13:55:14.722Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004358",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "BBPS - Customer Experience Specialist",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004358",
-      "published_at": "2026-10-16T09:27:58.513Z",
       "updated_at": null
     },
     {
@@ -2108,36 +2426,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000004266",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Video Editor & Motion Specialist",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004266",
-      "published_at": "2026-10-16T06:53:19.837Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004189",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Creative - Lottie Creator (App Experience)",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "hybrid",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004189",
-      "published_at": "2026-10-15T06:42:23.798Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000004138",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -2153,21 +2441,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000004131",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Lead Product Designer",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004131",
-      "published_at": "2026-10-14T11:17:37.073Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000004102",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -2180,21 +2453,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004102",
       "published_at": "2026-10-14T09:44:54.022Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000004073",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Manager/Senior Manager, Anti Corruption Compliance",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004073",
-      "published_at": "2026-10-13T12:07:41.885Z",
       "updated_at": null
     },
     {
@@ -2315,21 +2573,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003667",
       "published_at": "2026-10-06T05:14:39.689Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000003644",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Head Branded Content and Education",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003644",
-      "published_at": "2026-10-05T14:41:26.003Z",
       "updated_at": null
     },
     {
@@ -2463,21 +2706,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003058",
       "published_at": "2026-09-25T06:33:59.291Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000003026",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Senior Product Manager, Insurance",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003026",
-      "published_at": "2026-09-24T08:10:37.312Z",
       "updated_at": null
     },
     {
@@ -2674,21 +2902,6 @@
       "updated_at": null
     },
     {
-      "id": "1000000000001854",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Telecalling Collections Site Lead - Pune",
-      "location": "Pune, Maharashtra, India",
-      "cities": [
-        "Pune"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001854",
-      "published_at": "2026-09-08T09:28:06.600Z",
-      "updated_at": null
-    },
-    {
       "id": "1000000000001812",
       "company_slug": "phonepe",
       "source_id": "phonepe-smartrecruiters",
@@ -2776,21 +2989,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001604",
       "published_at": "2026-09-04T07:36:47.048Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000001558",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "ServiceNow Senior Analyst",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001558",
-      "published_at": "2026-09-04T07:30:38.100Z",
       "updated_at": null
     },
     {
@@ -2892,21 +3090,6 @@
       "workplace": "onsite",
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000001173",
       "published_at": "2026-08-31T12:07:00.642Z",
-      "updated_at": null
-    },
-    {
-      "id": "1000000000000942",
-      "company_slug": "phonepe",
-      "source_id": "phonepe-smartrecruiters",
-      "title": "Product Design Manager - UX, Product Design",
-      "location": "Bengaluru, Karnataka, India",
-      "cities": [
-        "Bengaluru"
-      ],
-      "country": "IN",
-      "workplace": "onsite",
-      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000000942",
-      "published_at": "2026-08-28T11:16:19.887Z",
       "updated_at": null
     }
   ]
