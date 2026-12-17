@@ -1,8 +1,158 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T06:05:52.538Z",
+  "updated_at": "2026-12-17T13:25:45.122Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "3df276fcf0f4ec5e6deb4f8c",
+      "title": "Exclusive: Aakrit Vaish, Miten Sampat’s Peercheque Hits Pause On New Investments After 34 Startup Bets",
+      "url": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/",
+      "published_at": "2026-12-17T12:35:03.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2cace30a7aa736891a259cd2",
+      "title": "[Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
+      "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/",
+      "published_at": "2026-12-17T12:10:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "9720ed5231703708020e136b",
+      "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+      "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+      "published_at": "2026-12-17T12:00:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "422426ac4bee68b05e04ba62",
+      "title": "How Shiprocket Is Embedding AI Across Its Business And Merchant Ecosystem",
+      "url": "https://inc42.com/startups/how-shiprocket-is-embedding-ai-across-its-business-and-merchant-ecosystem/",
+      "published_at": "2026-12-17T11:30:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "36f33340337aa1cac0d1d5fe",
+      "title": "PhonePe retains lead with 11.1 Bn UPI transactions in Nov; G-Pay records 7.76 Bn",
+      "url": "https://entrackr.com/news/phonepe-retains-lead-with-111-bn-upi-transactions-in-nov-g-pay-records-776-bn-12918440",
+      "published_at": "2026-12-17T11:24:18.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "03c16809cc81368cba356492",
+      "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+      "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+      "published_at": "2026-12-17T11:19:16.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "863c172484e613e50c2f3c1e",
+      "title": "Ather Energy Touches All-Time High As JP Morgan Sees 22% Upside",
+      "url": "https://inc42.com/buzz/ather-energy-touches-all-time-high-as-jp-morgan-sees-22-upside/",
+      "published_at": "2026-12-17T11:11:39.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "ather-energy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "74d28663dbfe3e90ec3ea96c",
+      "title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
+      "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/",
+      "published_at": "2026-12-17T10:34:24.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "5ecb13bd21f84eed56fb8f7f",
+      "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+      "url": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/",
+      "published_at": "2026-12-17T10:25:37.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "53677cce7d34bf2a0085ac12",
+      "title": "YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
+      "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
+      "published_at": "2026-12-17T08:41:18.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "80280c8195cb1696b002f6f4",
+      "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
+      "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+      "published_at": "2026-12-17T08:19:59.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "rio-innobev"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "5269080e627fc04e68085dad",
+      "title": "Artha Venture Fund II closes at Rs 619 Cr",
+      "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
+      "published_at": "2026-12-17T06:23:44.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2cd2863e5333cb4ad2e9fa32",
+      "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+      "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+      "published_at": "2026-12-17T06:11:12.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
     {
       "id": "c94a05483f19c1176cbb3ae5",
       "title": "Fibe shares list at discount to IPO price on NSE and BSE",
@@ -44,18 +194,6 @@
       "tags": [
         "funding"
       ]
-    },
-    {
-      "id": "2cace30a7aa736891a259cd2",
-      "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
-      "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/",
-      "published_at": "2026-12-17T04:34:51.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [
-        "fibe"
-      ],
-      "tags": []
     },
     {
       "id": "410c63aeafb2ed3c224da60c",
@@ -8243,9 +8381,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-17T06:05:52.538Z",
-      "last_success_at": "2026-12-17T06:05:52.538Z",
-      "latest_entry_at": "2026-12-17T05:00:51.000Z",
+      "checked_at": "2026-12-17T13:25:45.122Z",
+      "last_success_at": "2026-12-17T13:25:45.122Z",
+      "latest_entry_at": "2026-12-17T13:14:56.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8254,9 +8392,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-17T06:05:52.538Z",
-      "last_success_at": "2026-12-17T06:05:52.538Z",
-      "latest_entry_at": "2026-12-17T05:37:06.000Z",
+      "checked_at": "2026-12-17T13:25:45.122Z",
+      "last_success_at": "2026-12-17T13:25:45.122Z",
+      "latest_entry_at": "2026-12-17T11:24:18.000Z",
       "item_count": 50,
       "error": null
     },
@@ -8264,19 +8402,19 @@
       "source_id": "yourstory",
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
-      "status": "ok",
-      "checked_at": "2026-12-17T06:05:52.538Z",
+      "status": "error",
+      "checked_at": "2026-12-17T13:25:45.122Z",
       "last_success_at": "2026-12-17T06:05:52.538Z",
       "latest_entry_at": "2026-12-17T05:40:34.000Z",
       "item_count": 20,
-      "error": null
+      "error": "Unsupported or oversized XML feed"
     },
     {
       "source_id": "the-ken",
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-17T06:05:52.538Z",
+      "checked_at": "2026-12-17T13:25:45.122Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8287,10 +8425,10 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-17T06:05:52.538Z",
-      "last_success_at": "2026-12-17T06:05:52.538Z",
+      "checked_at": "2026-12-17T13:25:45.122Z",
+      "last_success_at": "2026-12-17T13:25:45.122Z",
       "latest_entry_at": "2026-12-16T14:25:00.000Z",
-      "item_count": 50,
+      "item_count": 49,
       "error": null
     }
   ]
