@@ -1,8 +1,78 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:25:45.122Z",
+  "updated_at": "2026-12-17T22:14:37.662Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "edf88c81487551babd776535",
+      "title": "Fibe's discount debut: Will its zero-cost customer pitch win over public investors?",
+      "url": "https://thearcweb.com/article/fibes-discount-debut-will-its-zerocost-customer-pitch-win-over-public-investors-gRpxTC0CQJeS2BO2",
+      "published_at": "2026-12-18T17:26:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f4da72cd1460df69f8117937",
+      "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+      "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+      "published_at": "2026-12-17T20:52:44.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "servify"
+      ],
+      "tags": []
+    },
+    {
+      "id": "c78b3fe2b7c95055dc9421bc",
+      "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
+      "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
+      "published_at": "2026-12-17T16:39:47.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f3347c9722d4b0cedd29982a",
+      "title": "Dream11 To Begin New Innings With AI Platform For Sports Fans",
+      "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
+      "published_at": "2026-12-17T14:19:16.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "8f79a9437037868489699cd2",
+      "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
+      "url": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
+      "published_at": "2026-12-17T13:38:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "kapiva"
+      ],
+      "tags": []
+    },
+    {
+      "id": "a9e13f251634348d6bdf4693",
+      "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000",
+      "url": "https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/",
+      "published_at": "2026-12-17T13:29:03.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
     {
       "id": "3df276fcf0f4ec5e6deb4f8c",
       "title": "Exclusive: Aakrit Vaish, Miten Sampat’s Peercheque Hits Pause On New Investments After 34 Startup Bets",
@@ -8363,16 +8433,6 @@
         "swiggy"
       ],
       "tags": []
-    },
-    {
-      "id": "e92f0bbc9d8a70ff4aa38157",
-      "title": "What Activate will back in Indian AI and what it won’t",
-      "url": "https://thearcweb.com/article/activate-aakrit-vaish-venture-AI-india-sarvam-wispr-R58c2oRaIQpTeMws",
-      "published_at": "2026-09-18T14:20:00.000Z",
-      "source_id": "the-arc",
-      "source_name": "The Arc",
-      "company_slugs": [],
-      "tags": []
     }
   ],
   "feeds": [
@@ -8381,9 +8441,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-17T13:25:45.122Z",
-      "last_success_at": "2026-12-17T13:25:45.122Z",
-      "latest_entry_at": "2026-12-17T13:14:56.000Z",
+      "checked_at": "2026-12-17T22:14:37.662Z",
+      "last_success_at": "2026-12-17T22:14:37.662Z",
+      "latest_entry_at": "2026-12-17T20:52:44.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8392,8 +8452,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-17T13:25:45.122Z",
-      "last_success_at": "2026-12-17T13:25:45.122Z",
+      "checked_at": "2026-12-17T22:14:37.662Z",
+      "last_success_at": "2026-12-17T22:14:37.662Z",
       "latest_entry_at": "2026-12-17T11:24:18.000Z",
       "item_count": 50,
       "error": null
@@ -8403,7 +8463,7 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "error",
-      "checked_at": "2026-12-17T13:25:45.122Z",
+      "checked_at": "2026-12-17T22:14:37.662Z",
       "last_success_at": "2026-12-17T06:05:52.538Z",
       "latest_entry_at": "2026-12-17T05:40:34.000Z",
       "item_count": 20,
@@ -8414,7 +8474,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-17T13:25:45.122Z",
+      "checked_at": "2026-12-17T22:14:37.662Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8425,10 +8485,10 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-17T13:25:45.122Z",
-      "last_success_at": "2026-12-17T13:25:45.122Z",
-      "latest_entry_at": "2026-12-16T14:25:00.000Z",
-      "item_count": 49,
+      "checked_at": "2026-12-17T22:14:37.662Z",
+      "last_success_at": "2026-12-17T22:14:37.662Z",
+      "latest_entry_at": "2026-12-18T17:26:00.000Z",
+      "item_count": 50,
       "error": null
     }
   ]
