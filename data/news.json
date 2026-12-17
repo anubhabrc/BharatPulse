@@ -1,8 +1,136 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T21:13:25.647Z",
+  "updated_at": "2026-12-17T06:05:52.538Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "c94a05483f19c1176cbb3ae5",
+      "title": "Fibe shares list at discount to IPO price on NSE and BSE",
+      "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
+      "published_at": "2026-12-17T05:37:06.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "866b6a2b8b684c072f936332",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
+      "url": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
+      "published_at": "2026-12-17T05:14:43.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "8187886f45a48a84999a3412",
+      "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+      "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+      "published_at": "2026-12-17T05:00:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "jewelbox"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2cace30a7aa736891a259cd2",
+      "title": "Fibe Parent Social Worth Technologies Lists At 2.18% Discount On BSE",
+      "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/",
+      "published_at": "2026-12-17T04:34:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "410c63aeafb2ed3c224da60c",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "url": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
+      "published_at": "2026-12-17T03:55:38.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "7ca92e35e1538d474ea31fb0",
+      "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
+      "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
+      "published_at": "2026-12-17T03:30:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "jewelbox"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "f57cc730650a5d7c75e48cb2",
+      "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
+      "url": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/",
+      "published_at": "2026-12-17T02:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "fc39d144853618f6a269c609",
+      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
+      "url": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
+      "published_at": "2026-12-17T02:15:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "cd4ce593d75624eff80f7d34",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "published_at": "2026-12-17T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "511100145b3e030850fffdee",
+      "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
+      "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
+      "published_at": "2026-12-16T21:22:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": []
+    },
     {
       "id": "e8916a90cc178712624c9ccc",
       "title": "Fibe Takes Its Unsecured Lending Bet To Dalal Street",
@@ -8115,9 +8243,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-16T21:13:25.647Z",
-      "last_success_at": "2026-12-16T21:13:25.647Z",
-      "latest_entry_at": "2026-12-16T18:55:20.000Z",
+      "checked_at": "2026-12-17T06:05:52.538Z",
+      "last_success_at": "2026-12-17T06:05:52.538Z",
+      "latest_entry_at": "2026-12-17T05:00:51.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8126,9 +8254,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-16T21:13:25.647Z",
-      "last_success_at": "2026-12-16T21:13:25.647Z",
-      "latest_entry_at": "2026-12-16T13:16:02.000Z",
+      "checked_at": "2026-12-17T06:05:52.538Z",
+      "last_success_at": "2026-12-17T06:05:52.538Z",
+      "latest_entry_at": "2026-12-17T05:37:06.000Z",
       "item_count": 50,
       "error": null
     },
@@ -8137,9 +8265,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-16T21:13:25.647Z",
-      "last_success_at": "2026-12-16T21:13:25.647Z",
-      "latest_entry_at": "2026-12-16T15:33:42.000Z",
+      "checked_at": "2026-12-17T06:05:52.538Z",
+      "last_success_at": "2026-12-17T06:05:52.538Z",
+      "latest_entry_at": "2026-12-17T05:40:34.000Z",
       "item_count": 20,
       "error": null
     },
@@ -8148,7 +8276,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-16T21:13:25.647Z",
+      "checked_at": "2026-12-17T06:05:52.538Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8159,8 +8287,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-16T21:13:25.647Z",
-      "last_success_at": "2026-12-16T21:13:25.647Z",
+      "checked_at": "2026-12-17T06:05:52.538Z",
+      "last_success_at": "2026-12-17T06:05:52.538Z",
       "latest_entry_at": "2026-12-16T14:25:00.000Z",
       "item_count": 50,
       "error": null
