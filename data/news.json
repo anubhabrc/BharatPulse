@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T12:59:22.947Z",
+  "updated_at": "2026-12-18T22:10:10.956Z",
   "retention_days": 90,
   "items": [
     {
@@ -13,6 +13,50 @@
       "company_slugs": [
         "fibe"
       ],
+      "tags": []
+    },
+    {
+      "id": "de4c72d1d9b540b97041c12f",
+      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+      "published_at": "2026-12-18T15:44:24.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e09bbbb575550d62a6b52da8",
+      "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+      "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+      "published_at": "2026-12-18T14:35:10.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": []
+    },
+    {
+      "id": "aa809d010e2db8d7d1e0af62",
+      "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+      "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+      "published_at": "2026-12-18T13:58:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "7ca9a58c679afb29fb376ae7",
+      "title": "How Will Indian Fintechs Make Money In 2027?",
+      "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+      "published_at": "2026-12-18T13:55:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
       "tags": []
     },
     {
@@ -8820,9 +8864,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-18T12:59:22.947Z",
-      "last_success_at": "2026-12-18T12:59:22.947Z",
-      "latest_entry_at": "2026-12-18T11:46:04.000Z",
+      "checked_at": "2026-12-18T22:10:10.956Z",
+      "last_success_at": "2026-12-18T22:10:10.956Z",
+      "latest_entry_at": "2026-12-18T20:09:50.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8831,8 +8875,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-18T12:59:22.947Z",
-      "last_success_at": "2026-12-18T12:59:22.947Z",
+      "checked_at": "2026-12-18T22:10:10.956Z",
+      "last_success_at": "2026-12-18T22:10:10.956Z",
       "latest_entry_at": "2026-12-18T09:23:12.000Z",
       "item_count": 50,
       "error": null
@@ -8842,9 +8886,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-18T12:59:22.947Z",
-      "last_success_at": "2026-12-18T12:59:22.947Z",
-      "latest_entry_at": "2026-12-18T12:30:00.000Z",
+      "checked_at": "2026-12-18T22:10:10.956Z",
+      "last_success_at": "2026-12-18T22:10:10.956Z",
+      "latest_entry_at": "2026-12-18T15:44:24.000Z",
       "item_count": 20,
       "error": null
     },
@@ -8853,7 +8897,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-18T12:59:22.947Z",
+      "checked_at": "2026-12-18T22:10:10.956Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8864,8 +8908,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-18T12:59:22.947Z",
-      "last_success_at": "2026-12-18T12:59:22.947Z",
+      "checked_at": "2026-12-18T22:10:10.956Z",
+      "last_success_at": "2026-12-18T22:10:10.956Z",
       "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
