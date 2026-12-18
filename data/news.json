@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:14:37.662Z",
+  "updated_at": "2026-12-18T05:37:01.751Z",
   "retention_days": 90,
   "items": [
     {
@@ -14,6 +14,106 @@
         "fibe"
       ],
       "tags": []
+    },
+    {
+      "id": "3446c6d419f396702e08e4cc",
+      "title": "Construction supplies: Can HomeRun win contractors’ orders without credit?",
+      "url": "https://thearcweb.com/article/b2b-construction-materials-quick-commerce-homerun-fixxly-XbCm5kE85RV2hq5p",
+      "published_at": "2026-12-18T06:30:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "homerun"
+      ],
+      "tags": []
+    },
+    {
+      "id": "1a635fa11fe909f373469bf9",
+      "title": "OYO parent PRISM shares list at 3.85% premium to IPO price",
+      "url": "https://entrackr.com/news/oyo-parent-prism-shares-list-at-385-premium-to-ipo-price-12920550",
+      "published_at": "2026-12-18T05:35:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "d5b220ca151892f1d24c4c46",
+      "title": "Atomberg shares list at 31% premium to IPO price",
+      "url": "https://entrackr.com/news/atomberg-shares-list-at-31-premium-to-ipo-price-12920543",
+      "published_at": "2026-12-18T05:33:24.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "8682d8571da34428db6116ef",
+      "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
+      "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+      "published_at": "2026-12-18T05:28:09.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cfb37289a2d560b5858c39bf",
+      "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+      "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+      "published_at": "2026-12-18T05:08:41.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "sugar-fit"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "413d2e752da15dae611e05db",
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+      "published_at": "2026-12-18T04:59:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "sugar-fit"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "1ec102f95d98aafddb4622be",
+      "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+      "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+      "published_at": "2026-12-18T04:30:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "be6c0b2fb05ff70e271308f7",
+      "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+      "published_at": "2026-12-18T04:30:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
     },
     {
       "id": "f4da72cd1460df69f8117937",
@@ -8441,9 +8541,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-17T22:14:37.662Z",
-      "last_success_at": "2026-12-17T22:14:37.662Z",
-      "latest_entry_at": "2026-12-17T20:52:44.000Z",
+      "checked_at": "2026-12-18T05:37:01.751Z",
+      "last_success_at": "2026-12-18T05:37:01.751Z",
+      "latest_entry_at": "2026-12-18T04:59:43.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8452,9 +8552,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-17T22:14:37.662Z",
-      "last_success_at": "2026-12-17T22:14:37.662Z",
-      "latest_entry_at": "2026-12-17T11:24:18.000Z",
+      "checked_at": "2026-12-18T05:37:01.751Z",
+      "last_success_at": "2026-12-18T05:37:01.751Z",
+      "latest_entry_at": "2026-12-18T05:35:21.000Z",
       "item_count": 50,
       "error": null
     },
@@ -8463,7 +8563,7 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "error",
-      "checked_at": "2026-12-17T22:14:37.662Z",
+      "checked_at": "2026-12-18T05:37:01.751Z",
       "last_success_at": "2026-12-17T06:05:52.538Z",
       "latest_entry_at": "2026-12-17T05:40:34.000Z",
       "item_count": 20,
@@ -8474,7 +8574,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-17T22:14:37.662Z",
+      "checked_at": "2026-12-18T05:37:01.751Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8485,8 +8585,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-17T22:14:37.662Z",
-      "last_success_at": "2026-12-17T22:14:37.662Z",
+      "checked_at": "2026-12-18T05:37:01.751Z",
+      "last_success_at": "2026-12-18T05:37:01.751Z",
       "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
