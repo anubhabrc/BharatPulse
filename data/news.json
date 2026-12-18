@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:37:01.751Z",
+  "updated_at": "2026-12-18T12:59:22.947Z",
   "retention_days": 90,
   "items": [
     {
@@ -16,6 +16,243 @@
       "tags": []
     },
     {
+      "id": "c017129337271a4c2270ffca",
+      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+      "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+      "published_at": "2026-12-18T12:22:19.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "5fb38d62abb7639f25fd9b32",
+      "title": "Aditya Birla Group-led consortium completes acquisition of RCB; Aryaman Birla named chairman",
+      "url": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
+      "published_at": "2026-12-18T11:54:37.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "7bf5e1d180b97b7025b40aa6",
+      "title": "Startup news and updates: daily roundup (December 18, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
+      "published_at": "2026-12-18T11:46:25.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "0a7cbc3d8fab75292d6892c1",
+      "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+      "url": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/",
+      "published_at": "2026-12-18T11:46:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "tuco-kids"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "1ec102f95d98aafddb4622be",
+      "title": "[Update] Atomberg Shares Skyrocket Over 40% Above IPO Price On Listing Day",
+      "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+      "published_at": "2026-12-18T11:32:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "be6c0b2fb05ff70e271308f7",
+      "title": "[Update] PRISM Ends Debut Session 13.2% Above IPO Price On BSE",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+      "published_at": "2026-12-18T11:23:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "b4998d607fa7bea64ef6cba7",
+      "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+      "published_at": "2026-12-18T11:00:28.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "6686de41b0bb184bdc0a698e",
+      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
+      "url": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
+      "published_at": "2026-12-18T10:51:39.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "704df60d0758365ba0dcb262",
+      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
+      "url": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu",
+      "published_at": "2026-12-18T10:08:11.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "voice"
+      ],
+      "tags": []
+    },
+    {
+      "id": "ad73efdaa90b76de67a9e048",
+      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+      "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+      "published_at": "2026-12-18T10:05:48.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "087d275c2559cadff2b2127d",
+      "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
+      "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+      "published_at": "2026-12-18T09:32:55.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "691ee4335e9652c003b8b031",
+      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+      "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+      "published_at": "2026-12-18T09:23:12.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "5f888588c8e3e721f84f62df",
+      "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
+      "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+      "published_at": "2026-12-18T08:49:23.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "7925cdca5771e6d6d1904d21",
+      "title": "CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
+      "url": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+      "published_at": "2026-12-18T08:36:53.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "24465ac25a2ef482cb07844d",
+      "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+      "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+      "published_at": "2026-12-18T08:31:14.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "voice",
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "ae00d9d600faf6ebb4b780e7",
+      "title": "Purplle nears Rs 2,000 Cr revenue threshold in FY26; losses widen 41%",
+      "url": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139",
+      "published_at": "2026-12-18T07:58:52.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "purplle"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "7307aa48e4955872b43d7966",
+      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+      "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+      "published_at": "2026-12-18T07:28:32.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c09571b22b26bf75c20fa799",
+      "title": "CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%",
+      "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/",
+      "published_at": "2026-12-18T07:28:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "491b70b1aa97684343dbf549",
+      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+      "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+      "published_at": "2026-12-18T06:31:11.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
       "id": "3446c6d419f396702e08e4cc",
       "title": "Construction supplies: Can HomeRun win contractors’ orders without credit?",
       "url": "https://thearcweb.com/article/b2b-construction-materials-quick-commerce-homerun-fixxly-XbCm5kE85RV2hq5p",
@@ -25,6 +262,26 @@
       "company_slugs": [
         "homerun"
       ],
+      "tags": []
+    },
+    {
+      "id": "f0c75c26aeee23737deedfff",
+      "title": "Jungle Ventures' Atomberg bet delivers 3.34X return; partner Arpit Beri explains the bet",
+      "url": "https://entrackr.com/interview/jungle-ventures-atomberg-bet-delivers-334x-return-partner-arpit-beri-explains-the-bet-12920657",
+      "published_at": "2026-12-18T06:08:43.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "b8f061b64bff8b233e944189",
+      "title": "Blume Ventures closes fifth fund at $260 Mn",
+      "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+      "published_at": "2026-12-18T05:48:30.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
       "tags": []
     },
     {
@@ -64,6 +321,18 @@
       ]
     },
     {
+      "id": "69764ffbad2c55b20a92e33d",
+      "title": "‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
+      "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/",
+      "published_at": "2026-12-18T05:23:37.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
       "id": "cfb37289a2d560b5858c39bf",
       "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
       "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
@@ -92,28 +361,28 @@
       ]
     },
     {
-      "id": "1ec102f95d98aafddb4622be",
-      "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
-      "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
-      "published_at": "2026-12-18T04:30:33.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
-      "company_slugs": [],
+      "id": "9d1ae4ef2ded095d9958b69c",
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+      "published_at": "2026-12-18T04:30:30.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "sugar-fit"
+      ],
       "tags": [
-        "ipo"
+        "funding"
       ]
     },
     {
-      "id": "be6c0b2fb05ff70e271308f7",
-      "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
-      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
-      "published_at": "2026-12-18T04:30:31.000Z",
-      "source_id": "inc42",
-      "source_name": "Inc42",
+      "id": "a93acd4a48fac37fc761e794",
+      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+      "url": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+      "published_at": "2026-12-18T03:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
       "company_slugs": [],
-      "tags": [
-        "ipo"
-      ]
+      "tags": []
     },
     {
       "id": "f4da72cd1460df69f8117937",
@@ -137,6 +406,16 @@
       "company_slugs": [
         "groww"
       ],
+      "tags": []
+    },
+    {
+      "id": "d300ee9a2e337417d18693c1",
+      "title": "Dream11 to relaunch as AI-powered sports platform in January",
+      "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+      "published_at": "2026-12-17T15:01:50.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
       "tags": []
     },
     {
@@ -8541,9 +8820,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-18T05:37:01.751Z",
-      "last_success_at": "2026-12-18T05:37:01.751Z",
-      "latest_entry_at": "2026-12-18T04:59:43.000Z",
+      "checked_at": "2026-12-18T12:59:22.947Z",
+      "last_success_at": "2026-12-18T12:59:22.947Z",
+      "latest_entry_at": "2026-12-18T11:46:04.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8552,9 +8831,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-18T05:37:01.751Z",
-      "last_success_at": "2026-12-18T05:37:01.751Z",
-      "latest_entry_at": "2026-12-18T05:35:21.000Z",
+      "checked_at": "2026-12-18T12:59:22.947Z",
+      "last_success_at": "2026-12-18T12:59:22.947Z",
+      "latest_entry_at": "2026-12-18T09:23:12.000Z",
       "item_count": 50,
       "error": null
     },
@@ -8562,19 +8841,19 @@
       "source_id": "yourstory",
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
-      "status": "error",
-      "checked_at": "2026-12-18T05:37:01.751Z",
-      "last_success_at": "2026-12-17T06:05:52.538Z",
-      "latest_entry_at": "2026-12-17T05:40:34.000Z",
+      "status": "ok",
+      "checked_at": "2026-12-18T12:59:22.947Z",
+      "last_success_at": "2026-12-18T12:59:22.947Z",
+      "latest_entry_at": "2026-12-18T12:30:00.000Z",
       "item_count": 20,
-      "error": "Unsupported or oversized XML feed"
+      "error": null
     },
     {
       "source_id": "the-ken",
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-18T05:37:01.751Z",
+      "checked_at": "2026-12-18T12:59:22.947Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8585,8 +8864,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-18T05:37:01.751Z",
-      "last_success_at": "2026-12-18T05:37:01.751Z",
+      "checked_at": "2026-12-18T12:59:22.947Z",
+      "last_success_at": "2026-12-18T12:59:22.947Z",
       "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
