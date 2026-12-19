@@ -8,6 +8,7 @@ const BUNDLES={
   '2026-12-11-ncr-mmr':['data/ncr-mmr-logos-2026-12-11.tar.gz'],
   '2026-12-11-discovery':['data/discovery-logos-2026-12-11.tar.gz'],
   '2026-12-13-wave3':['data/wave3-logos-2026-12-13.tar.gz'],
+  '2026-12-15-hg2':['data/hg2-logos-2026-12-15.tar.gz'],
 };
 
 export function prepareCompanyLogos(){
