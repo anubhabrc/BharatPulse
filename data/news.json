@@ -1,8 +1,2366 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:39:41.474Z",
+  "updated_at": "2026-12-19T12:30:08.541Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "3fc201a92322dfc9d28a3942",
+      "title": "‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants",
+      "url": "https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/",
+      "published_at": "2026-12-19T10:30:53.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "4f04f3c71e9a92b693593102",
+      "title": "IPO-Bound Battery Smart Reports 50.5% Employee Attrition In FY26",
+      "url": "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26/",
+      "published_at": "2026-12-19T09:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "c46ec4036049a4b25be819ec",
+      "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19]",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+      "published_at": "2026-12-19T07:26:03.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0c7cbff8c68d646530181957",
+      "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
+      "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+      "published_at": "2026-12-19T07:07:11.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "b3b4568e4725d19d36f9f3c7",
+      "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+      "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+      "published_at": "2026-12-19T06:12:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cce0de1598a275af1ae854d6",
+      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+      "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo",
+      "published_at": "2026-12-19T05:57:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "6ca21c5ff5c2208a94e4715d",
+      "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
+      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+      "published_at": "2026-12-19T05:45:24.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d882b5527f2f972da1b25f1e",
+      "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+      "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+      "published_at": "2026-12-19T05:40:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "20e25faa7729d5dc8d64f141",
+      "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+      "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+      "published_at": "2026-12-19T03:30:39.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "country-delight"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "dd2f815e7856fcb77bafa28d",
+      "title": "Why deep work is becoming more important in the age of AI",
+      "url": "https://yourstory.com/2026/12/deepwork-times-ai",
+      "published_at": "2026-12-19T03:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d0f41fe06fc998b6d44f3d59",
+      "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "url": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
+      "published_at": "2026-12-19T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "edf88c81487551babd776535",
+      "title": "Fibe's discount debut: Will its zero-cost customer pitch win over public investors?",
+      "url": "https://thearcweb.com/article/fibes-discount-debut-will-its-zerocost-customer-pitch-win-over-public-investors-gRpxTC0CQJeS2BO2",
+      "published_at": "2026-12-18T17:26:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "de4c72d1d9b540b97041c12f",
+      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+      "published_at": "2026-12-18T15:44:24.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e09bbbb575550d62a6b52da8",
+      "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+      "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+      "published_at": "2026-12-18T14:35:10.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": []
+    },
+    {
+      "id": "aa809d010e2db8d7d1e0af62",
+      "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+      "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+      "published_at": "2026-12-18T13:58:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "7ca9a58c679afb29fb376ae7",
+      "title": "How Will Indian Fintechs Make Money In 2027?",
+      "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+      "published_at": "2026-12-18T13:55:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "c017129337271a4c2270ffca",
+      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+      "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+      "published_at": "2026-12-18T12:22:19.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "5fb38d62abb7639f25fd9b32",
+      "title": "Aditya Birla Group-led consortium completes acquisition of RCB; Aryaman Birla named chairman",
+      "url": "https://yourstory.com/2026/12/-aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-",
+      "published_at": "2026-12-18T11:54:37.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "7bf5e1d180b97b7025b40aa6",
+      "title": "Startup news and updates: daily roundup (December 18, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026",
+      "published_at": "2026-12-18T11:46:25.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "0a7cbc3d8fab75292d6892c1",
+      "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+      "url": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/",
+      "published_at": "2026-12-18T11:46:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "tuco-kids"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "1ec102f95d98aafddb4622be",
+      "title": "[Update] Atomberg Shares Skyrocket Over 40% Above IPO Price On Listing Day",
+      "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+      "published_at": "2026-12-18T11:32:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "be6c0b2fb05ff70e271308f7",
+      "title": "[Update] PRISM Ends Debut Session 13.2% Above IPO Price On BSE",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+      "published_at": "2026-12-18T11:23:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "b4998d607fa7bea64ef6cba7",
+      "title": "Blume Ventures closes Fund V at Rs 2,400 Cr",
+      "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore",
+      "published_at": "2026-12-18T11:00:28.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "6686de41b0bb184bdc0a698e",
+      "title": "CRED narrows operating loss to Rs 159 Cr in FY26",
+      "url": "https://yourstory.com/2026/12/cred-narrows-operating-loss-to-rs-159-cr-in-fy26-revenue-up-4-to-rs-2846-cr",
+      "published_at": "2026-12-18T10:51:39.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "704df60d0758365ba0dcb262",
+      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
+      "url": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu",
+      "published_at": "2026-12-18T10:08:11.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "voice"
+      ],
+      "tags": []
+    },
+    {
+      "id": "ad73efdaa90b76de67a9e048",
+      "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+      "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+      "published_at": "2026-12-18T10:05:48.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "087d275c2559cadff2b2127d",
+      "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
+      "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+      "published_at": "2026-12-18T09:32:55.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "691ee4335e9652c003b8b031",
+      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+      "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+      "published_at": "2026-12-18T09:23:12.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "5f888588c8e3e721f84f62df",
+      "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
+      "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+      "published_at": "2026-12-18T08:49:23.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "7925cdca5771e6d6d1904d21",
+      "title": "CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
+      "url": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+      "published_at": "2026-12-18T08:36:53.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "24465ac25a2ef482cb07844d",
+      "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+      "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+      "published_at": "2026-12-18T08:31:14.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "voice",
+        "truecaller"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "ae00d9d600faf6ebb4b780e7",
+      "title": "Purplle nears Rs 2,000 Cr revenue threshold in FY26; losses widen 41%",
+      "url": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139",
+      "published_at": "2026-12-18T07:58:52.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "purplle"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "7307aa48e4955872b43d7966",
+      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+      "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+      "published_at": "2026-12-18T07:28:32.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c09571b22b26bf75c20fa799",
+      "title": "CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%",
+      "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/",
+      "published_at": "2026-12-18T07:28:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "cred"
+      ],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "491b70b1aa97684343dbf549",
+      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+      "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+      "published_at": "2026-12-18T06:31:11.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "3446c6d419f396702e08e4cc",
+      "title": "Construction supplies: Can HomeRun win contractors’ orders without credit?",
+      "url": "https://thearcweb.com/article/b2b-construction-materials-quick-commerce-homerun-fixxly-XbCm5kE85RV2hq5p",
+      "published_at": "2026-12-18T06:30:00.000Z",
+      "source_id": "the-arc",
+      "source_name": "The Arc",
+      "company_slugs": [
+        "homerun"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f0c75c26aeee23737deedfff",
+      "title": "Jungle Ventures' Atomberg bet delivers 3.34X return; partner Arpit Beri explains the bet",
+      "url": "https://entrackr.com/interview/jungle-ventures-atomberg-bet-delivers-334x-return-partner-arpit-beri-explains-the-bet-12920657",
+      "published_at": "2026-12-18T06:08:43.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "b8f061b64bff8b233e944189",
+      "title": "Blume Ventures closes fifth fund at $260 Mn",
+      "url": "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601",
+      "published_at": "2026-12-18T05:48:30.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "1a635fa11fe909f373469bf9",
+      "title": "OYO parent PRISM shares list at 3.85% premium to IPO price",
+      "url": "https://entrackr.com/news/oyo-parent-prism-shares-list-at-385-premium-to-ipo-price-12920550",
+      "published_at": "2026-12-18T05:35:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "d5b220ca151892f1d24c4c46",
+      "title": "Atomberg shares list at 31% premium to IPO price",
+      "url": "https://entrackr.com/news/atomberg-shares-list-at-31-premium-to-ipo-price-12920543",
+      "published_at": "2026-12-18T05:33:24.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "8682d8571da34428db6116ef",
+      "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
+      "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+      "published_at": "2026-12-18T05:28:09.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "69764ffbad2c55b20a92e33d",
+      "title": "‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
+      "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/",
+      "published_at": "2026-12-18T05:23:37.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "cfb37289a2d560b5858c39bf",
+      "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+      "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+      "published_at": "2026-12-18T05:08:41.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "sugar-fit"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "413d2e752da15dae611e05db",
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+      "published_at": "2026-12-18T04:59:43.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "sugar-fit"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "9d1ae4ef2ded095d9958b69c",
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+      "published_at": "2026-12-18T04:30:30.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "sugar-fit"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "a93acd4a48fac37fc761e794",
+      "title": "OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown",
+      "url": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+      "published_at": "2026-12-18T03:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "f4da72cd1460df69f8117937",
+      "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+      "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+      "published_at": "2026-12-17T20:52:44.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "servify"
+      ],
+      "tags": []
+    },
+    {
+      "id": "c78b3fe2b7c95055dc9421bc",
+      "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
+      "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/",
+      "published_at": "2026-12-17T16:39:47.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "groww"
+      ],
+      "tags": []
+    },
+    {
+      "id": "d300ee9a2e337417d18693c1",
+      "title": "Dream11 to relaunch as AI-powered sports platform in January",
+      "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+      "published_at": "2026-12-17T15:01:50.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "f3347c9722d4b0cedd29982a",
+      "title": "Dream11 To Begin New Innings With AI Platform For Sports Fans",
+      "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
+      "published_at": "2026-12-17T14:19:16.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "8f79a9437037868489699cd2",
+      "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
+      "url": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
+      "published_at": "2026-12-17T13:38:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "kapiva"
+      ],
+      "tags": []
+    },
+    {
+      "id": "a9e13f251634348d6bdf4693",
+      "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000",
+      "url": "https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/",
+      "published_at": "2026-12-17T13:29:03.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "3df276fcf0f4ec5e6deb4f8c",
+      "title": "Exclusive: Aakrit Vaish, Miten Sampat’s Peercheque Hits Pause On New Investments After 34 Startup Bets",
+      "url": "https://inc42.com/buzz/aakrit-vaish-miten-sampats-peercheque-hits-pause-on-new-investments-after-34-startup-bets/",
+      "published_at": "2026-12-17T12:35:03.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2cace30a7aa736891a259cd2",
+      "title": "[Update] Fibe Ends Debut Session 8% Above IPO Price On NSE",
+      "url": "https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/",
+      "published_at": "2026-12-17T12:10:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "9720ed5231703708020e136b",
+      "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+      "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+      "published_at": "2026-12-17T12:00:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "422426ac4bee68b05e04ba62",
+      "title": "How Shiprocket Is Embedding AI Across Its Business And Merchant Ecosystem",
+      "url": "https://inc42.com/startups/how-shiprocket-is-embedding-ai-across-its-business-and-merchant-ecosystem/",
+      "published_at": "2026-12-17T11:30:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "36f33340337aa1cac0d1d5fe",
+      "title": "PhonePe retains lead with 11.1 Bn UPI transactions in Nov; G-Pay records 7.76 Bn",
+      "url": "https://entrackr.com/news/phonepe-retains-lead-with-111-bn-upi-transactions-in-nov-g-pay-records-776-bn-12918440",
+      "published_at": "2026-12-17T11:24:18.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "03c16809cc81368cba356492",
+      "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+      "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+      "published_at": "2026-12-17T11:19:16.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "863c172484e613e50c2f3c1e",
+      "title": "Ather Energy Touches All-Time High As JP Morgan Sees 22% Upside",
+      "url": "https://inc42.com/buzz/ather-energy-touches-all-time-high-as-jp-morgan-sees-22-upside/",
+      "published_at": "2026-12-17T11:11:39.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "ather-energy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "74d28663dbfe3e90ec3ea96c",
+      "title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
+      "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr/",
+      "published_at": "2026-12-17T10:34:24.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "5ecb13bd21f84eed56fb8f7f",
+      "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+      "url": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/",
+      "published_at": "2026-12-17T10:25:37.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "53677cce7d34bf2a0085ac12",
+      "title": "YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
+      "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
+      "published_at": "2026-12-17T08:41:18.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "80280c8195cb1696b002f6f4",
+      "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
+      "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+      "published_at": "2026-12-17T08:19:59.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "rio-innobev"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "5269080e627fc04e68085dad",
+      "title": "Artha Venture Fund II closes at Rs 619 Cr",
+      "url": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
+      "published_at": "2026-12-17T06:23:44.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "2cd2863e5333cb4ad2e9fa32",
+      "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+      "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+      "published_at": "2026-12-17T06:11:12.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c94a05483f19c1176cbb3ae5",
+      "title": "Fibe shares list at discount to IPO price on NSE and BSE",
+      "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
+      "published_at": "2026-12-17T05:37:06.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "866b6a2b8b684c072f936332",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
+      "url": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
+      "published_at": "2026-12-17T05:14:43.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "8187886f45a48a84999a3412",
+      "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+      "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+      "published_at": "2026-12-17T05:00:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "jewelbox"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "410c63aeafb2ed3c224da60c",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "url": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
+      "published_at": "2026-12-17T03:55:38.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "7ca92e35e1538d474ea31fb0",
+      "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
+      "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
+      "published_at": "2026-12-17T03:30:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "jewelbox"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "f57cc730650a5d7c75e48cb2",
+      "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
+      "url": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/",
+      "published_at": "2026-12-17T02:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "fc39d144853618f6a269c609",
+      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
+      "url": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up",
+      "published_at": "2026-12-17T02:15:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "cd4ce593d75624eff80f7d34",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "published_at": "2026-12-17T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "511100145b3e030850fffdee",
+      "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
+      "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
+      "published_at": "2026-12-16T21:22:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "go-zero"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e8916a90cc178712624c9ccc",
+      "title": "Fibe Takes Its Unsecured Lending Bet To Dalal Street",
+      "url": "https://inc42.com/buzz/fibe-takes-its-unsecured-lending-bet-to-dalal-street/",
+      "published_at": "2026-12-16T18:55:20.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "d29b137741dbbefceabd4115",
+      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
+      "url": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
+      "published_at": "2026-12-16T15:33:42.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "461ca5cbdace43ee9364cbc4",
+      "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+      "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
+      "published_at": "2026-12-16T14:05:50.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "4c2baa03d70fd64595727399",
+      "title": "2026: When Rapido Declared War On Swiggy & Zomato",
+      "url": "https://inc42.com/features/2026-when-rapido-declared-war-on-swiggy-zomato/",
+      "published_at": "2026-12-16T13:51:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "rapido",
+        "swiggy"
+      ],
+      "tags": []
+    },
+    {
+      "id": "015e7eec8064495a09cea30e",
+      "title": "[Update] InCred Shares End Debut Session 8.53% Above IPO Price On NSE",
+      "url": "https://inc42.com/buzz/incred-holdings-shares-list-at-0-77-discount-on-bse/",
+      "published_at": "2026-12-16T13:51:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "236728309429ce23c7b70221",
+      "title": "Ahead of IPO, PhonePe's costs fall as in-house servers and AI kick in",
+      "url": "https://yourstory.com/2026/12/phonepe-operating-leverage-ai-automation-house-servers",
+      "published_at": "2026-12-16T13:44:01.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "fdcc4c1c1dc29dcf641fd98e",
+      "title": "India tops globally in AI talent pool: CBRE",
+      "url": "https://yourstory.com/2026/12/india-tops-globally-in-ai-talent-pool-cbre",
+      "published_at": "2026-12-16T13:24:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "5b089d66a45bed493f91e287",
+      "title": "CoinDCX appoints Mridul Gupta as CEO, Sumit Gupta steps back from daily operations",
+      "url": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856",
+      "published_at": "2026-12-16T13:16:02.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "coindcx"
+      ],
+      "tags": []
+    },
+    {
+      "id": "4b934da0f1f8f95dcc6b7161",
+      "title": "Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns",
+      "url": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%e2%82%b9210-cr-chiratae-fetches-10-1x-returns/",
+      "published_at": "2026-12-16T13:14:38.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "cd8b410780aa8c207062fcbf",
+      "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+      "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+      "published_at": "2026-12-16T12:57:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "vyomic"
+      ],
+      "tags": []
+    },
+    {
+      "id": "391ab997c1da7f42ca888360",
+      "title": "Quick Commerce’s 2027 Mantra: Not Just Quick Delivery, Quick Profit Too",
+      "url": "https://inc42.com/features/quick-commerces-2027-mantra-not-just-quick-delivery-quick-profit-too/",
+      "published_at": "2026-12-16T12:45:13.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "18d44a3d02452ec58e8129bc",
+      "title": "Rapido's Ownly enters seven new cities, onboards one lakh restaurants",
+      "url": "https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants",
+      "published_at": "2026-12-16T12:31:32.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "rapido"
+      ],
+      "tags": []
+    },
+    {
+      "id": "3bb1df009f0bac6399c23411",
+      "title": "What it takes for Indian AI startups to build foundation models and compete globally",
+      "url": "https://yourstory.com/2026/12/what-takes-indian-ai-startups-build-foundation-models-compete-globally",
+      "published_at": "2026-12-16T12:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "debc8731c86929442ee46c4e",
+      "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+      "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network",
+      "published_at": "2026-12-16T11:30:17.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "vyomic"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "dbf6a2a9722fb1a6a2ba9fdd",
+      "title": "CoinDCX Elevates COO Mridul Gupta To CEO, Sumit Gupta Retains Board Role",
+      "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/",
+      "published_at": "2026-12-16T11:27:47.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "coindcx"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e5323fcdb5549f9ac212e86b",
+      "title": "Startup news and updates: daily roundup (December 16, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-16-2026",
+      "published_at": "2026-12-16T11:26:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "46b314ac91ec026ea5d39230",
+      "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+      "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
+      "published_at": "2026-12-16T10:46:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "genworks-health"
+      ],
+      "tags": []
+    },
+    {
+      "id": "cdfbab49729398c81ffeb9ec",
+      "title": "Decoding: Green Aero’s valuation surges nearly 6X to Rs 575 Cr in Series A; founder stake falls below 50%",
+      "url": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
+      "published_at": "2026-12-16T10:30:01.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "green-aero"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2a670aee677ce4d19d793018",
+      "title": "CoinDCX elevates Mridul Gupta as CEO",
+      "url": "https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside",
+      "published_at": "2026-12-16T10:18:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "coindcx"
+      ],
+      "tags": []
+    },
+    {
+      "id": "532fc5ccefe1b7a4ec57e275",
+      "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
+      "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
+      "published_at": "2026-12-16T09:29:34.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "genworks-health"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c4144416d80d9a8167143fa3",
+      "title": "GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund",
+      "url": "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund",
+      "published_at": "2026-12-16T09:07:26.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "e790e8facc3ddd41408133be",
+      "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+      "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+      "published_at": "2026-12-16T08:31:46.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "a07e02a4a6ca3cfc178fc1a7",
+      "title": "Aktoria Robotics raises $6M in seed round led by Accel",
+      "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
+      "published_at": "2026-12-16T08:18:33.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "b869f39bbdb7c064ec2aa769",
+      "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+      "published_at": "2026-12-16T07:54:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "8e06bcd7b7ef2e6503e014d7",
+      "title": "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund",
+      "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
+      "published_at": "2026-12-16T07:51:40.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "7c50a59b30379454b39bc202",
+      "title": "Nykaa acquires 55% stake in Deepika Padukone’s startup for Rs 40.4 Cr",
+      "url": "https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore",
+      "published_at": "2026-12-16T07:37:45.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "044ca8abdb04ede9d054f404",
+      "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
+      "url": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/",
+      "published_at": "2026-12-16T07:07:07.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "probus"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "eb6c48c20222aeb0d7a564d3",
+      "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
+      "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
+      "published_at": "2026-12-16T06:46:46.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "904390e2568906abd673613d",
+      "title": "How Leverage Edu Is Using AI To Overhaul The Talent Mobility Business",
+      "url": "https://inc42.com/startups/how-leverage-edu-is-using-ai-to-overhaul-the-talent-mobility-business/",
+      "published_at": "2026-12-16T06:29:40.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d8aa3fb8fa4ffddf07206573",
+      "title": "Dynolt raises $5 Mn in pre-Series A round led by Transition VC",
+      "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
+      "published_at": "2026-12-16T06:27:49.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "30dc2f1fb60539412b637143",
+      "title": "Exclusive: VyomIC set to raise Rs 106 Cr led by Rainmatter at Rs 560 Cr valuation",
+      "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128",
+      "published_at": "2026-12-16T06:27:11.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "vyomic"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "8d033a5ff8751ef119e7a3e9",
+      "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
+      "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/",
+      "published_at": "2026-12-16T05:50:01.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "4ad2ef28ce7785ac5164ead5",
+      "title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+      "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
+      "published_at": "2026-12-16T05:47:06.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "74c2a3a15977c31dfb87de1f",
+      "title": "GrowthCap Ventures Launches ₹1,000 Cr Fund II To Back Deeptech, AI & Fintech Startups",
+      "url": "https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/",
+      "published_at": "2026-12-16T05:40:38.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d18303958dbb16ad559fca1b",
+      "title": "AI Startups Bet Beyond The Core",
+      "url": "https://inc42.com/features/ai-startups-bet-beyond-the-core/",
+      "published_at": "2026-12-16T05:30:22.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "core"
+      ],
+      "tags": []
+    },
+    {
+      "id": "77dcf04000aeca3f876e80fc",
+      "title": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity Partners",
+      "url": "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity",
+      "published_at": "2026-12-16T05:24:59.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "genworks-health"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "766ff82ac0146333f231fc35",
+      "title": "Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello",
+      "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
+      "published_at": "2026-12-16T05:20:33.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "kello"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "49dbe14362392f0f18bb7ca0",
+      "title": "InCred shares debut at near-issue price after 4.41X IPO subscription",
+      "url": "https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435",
+      "published_at": "2026-12-16T04:56:01.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "9b36c40634005ad502375411",
+      "title": "GrowthCap Ventures launches Rs 1,000 Cr Fund II to back deeptech, AI and fintech startups",
+      "url": "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417",
+      "published_at": "2026-12-16T04:51:14.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "f79515b7649aa2b94dba2bc0",
+      "title": "Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr",
+      "url": "https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/",
+      "published_at": "2026-12-16T04:35:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "6e4616455a1007d20f85dd9f",
+      "title": "Compute, customers, and policy: What India’s AI startups need to grow",
+      "url": "https://yourstory.com/2026/12/compute-customers-policy-ai-indias-startups-need-grow",
+      "published_at": "2026-12-16T04:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "6e9cd279ebd7bb14cc8a3744",
+      "title": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
+      "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/",
+      "published_at": "2026-12-16T03:30:16.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "kello"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b4b386dece796360c7f715e3",
+      "title": "PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More",
+      "url": "https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/",
+      "published_at": "2026-12-16T02:30:42.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "phonepe",
+        "flipkart"
+      ],
+      "tags": []
+    },
+    {
+      "id": "95f58daf82f00242bfa543c9",
+      "title": "What the India-US trade deal means for Indian businesses; ixigo to acquire controlling stake in Yatra Online",
+      "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra",
+      "published_at": "2026-12-16T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "126f4a25e2d2501bcae19d2b",
+      "title": "Nykaa acquires 55% stake in Deepika Padukone’s 82°E for Rs 40.4 Cr",
+      "url": "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280",
+      "published_at": "2026-12-15T19:41:38.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "3cc083d97ec654960f9dba0e",
+      "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+      "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+      "published_at": "2026-12-15T19:20:42.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "da462da5658734ff1058b501",
+      "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
+      "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/",
+      "published_at": "2026-12-15T18:27:54.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "d4b3c06efd4155cc43f5e9f3",
+      "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
+      "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
+      "published_at": "2026-12-15T16:45:50.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "flipkart"
+      ],
+      "tags": []
+    },
+    {
+      "id": "f1c43be2aa84d74f77b5ada5",
+      "title": "PhonePe’s New Tune: How Lending Stole The Spotlight From UPI",
+      "url": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/",
+      "published_at": "2026-12-15T16:09:13.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "phonepe"
+      ],
+      "tags": []
+    },
+    {
+      "id": "0925c29a3332107ee513e95c",
+      "title": "Plush Miles raises seed round led by Climate Angels",
+      "url": "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426",
+      "published_at": "2026-12-15T15:14:07.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "plush"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e044de183c59ed121d0fd30d",
+      "title": "[Update] OYO Parent PRISM’s IPO Closes With 1.74X Subscription",
+      "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
+      "published_at": "2026-12-15T14:50:27.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "467e11a8b4ba1bebf2eecd86",
+      "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
+      "url": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/",
+      "published_at": "2026-12-15T14:37:40.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "myntra"
+      ],
+      "tags": []
+    },
+    {
+      "id": "0bc45a164b027a2915187869",
+      "title": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
+      "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
+      "published_at": "2026-12-15T14:16:35.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "03e01df7ce6d00ed3b6946e5",
+      "title": "Beyond HOKA: Agilitas Eyes ₹1,500 Cr Revenue With Its Sportswear Ecosystem",
+      "url": "https://inc42.com/features/beyond-hoka-agilitas-eyes-%e2%82%b91500-cr-revenue-with-its-sportswear-ecosystem/",
+      "published_at": "2026-12-15T14:06:35.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "8ee2383170f9a5138d3077bc",
+      "title": "IVS Group acquires 76% in i4T for $5M",
+      "url": "https://yourstory.com/2026/12/ivs-group-acquires-76-in-i4t-for-usd-5m",
+      "published_at": "2026-12-15T13:36:39.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "3aa0a72519a95b82f94aa96c",
+      "title": "Yatra to delist from Nasdaq following acquisition by ixigo",
+      "url": "https://yourstory.com/2026/12/yatra-to-delist-nasdaq-following-acquisition-by-ixigo",
+      "published_at": "2026-12-15T12:36:40.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "3b853433488329d38343a223",
+      "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
+      "url": "https://inc42.com/buzz/incred-holdings-ipo-kkr-books-loss-other-investors-fetch-up-to-4-72x-returns/",
+      "published_at": "2026-12-15T12:23:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "fed60effd140fa8cb9b03f19",
+      "title": "Small issues, big debuts: Startup IPOs of 2026",
+      "url": "https://yourstory.com/2026/11/india-startup-ipos-2026",
+      "published_at": "2026-12-15T12:15:52.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "4f10267aff0630a783d0fd5d",
+      "title": "Atomberg IPO subscribed over 132 times on final day",
+      "url": "https://entrackr.com/news/atomberg-ipo-subscribed-over-132-times-on-final-day-12911983",
+      "published_at": "2026-12-15T12:11:02.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "f6be1e64ce55b4939909a459",
+      "title": "Spyne CTO Jatin Jain steps down after a year, stays on as investor",
+      "url": "https://yourstory.com/2026/12/spyne-cto-jatin-jain-steps-down-after-a-year-stays-on-as-investor",
+      "published_at": "2026-12-15T11:55:13.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "spyne"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2e86f98eaf8d89687586edc4",
+      "title": "Actor Janhvi Kapoor Partners Purplle To Launch Beauty Brand Jahn",
+      "url": "https://inc42.com/buzz/actor-janhvi-kapoor-partners-purplle-to-launch-beauty-brand-jahn/",
+      "published_at": "2026-12-15T11:43:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "purplle"
+      ],
+      "tags": []
+    },
+    {
+      "id": "460df6adc1ed0cfed6e06958",
+      "title": "Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business",
+      "url": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/",
+      "published_at": "2026-12-15T10:24:03.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "country-delight"
+      ],
+      "tags": []
+    },
+    {
+      "id": "49e1499236bb0d486b727b78",
+      "title": "Country Delight raises $25M from existing investor Temasek",
+      "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek",
+      "published_at": "2026-12-15T09:51:49.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "country-delight"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2e75326b7d41f1cb5e4f8160",
+      "title": "Kotak Mahindra Bank Plans Bigger Cybersecurity Allocation Amid AI Threats",
+      "url": "https://inc42.com/buzz/kotak-mahindra-bank-plans-bigger-cybersecurity-allocation-amid-ai-threats/",
+      "published_at": "2026-12-15T09:50:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "627ee360303614fbf41e0b7c",
+      "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+      "url": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital",
+      "published_at": "2026-12-15T09:39:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "probus"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "407e51dec104a2904b22e77a",
+      "title": "Why PRISM’s ₹13 IPO Price Doesn’t Tell The Full Story",
+      "url": "https://inc42.com/buzz/why-prisms-%e2%82%b913-ipo-price-doesnt-tell-the-full-story/",
+      "published_at": "2026-12-15T09:37:46.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "8bb8be0bd3b43d925bf36d38",
+      "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+      "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "published_at": "2026-12-15T09:34:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c7ac86504e3964218dd10d10",
+      "title": "Startup news and updates: daily roundup (December 15, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-15-2026",
+      "published_at": "2026-12-15T09:28:23.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "24b87cbcbf2ec4a1e842d833",
+      "title": "Exclusive: Unmannd raises Rs 48 Cr in seed round at 6X valuation premium",
+      "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282",
+      "published_at": "2026-12-15T09:24:19.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "unmannd"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2fea4ee661dd1a0277d9bb9b",
+      "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech",
+      "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
+      "published_at": "2026-12-15T09:23:55.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "bf716cf7fc502f7f9ca21850",
+      "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+      "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "published_at": "2026-12-15T08:13:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "d919a2ec72eb1ceb4b1ec2de",
+      "title": "Insurtech startup Probus raises Rs 65 Cr from Pentara Capital",
+      "url": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875",
+      "published_at": "2026-12-15T08:05:06.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "probus"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "3a6827edccbc06744a955189",
+      "title": "Recovery readiness: What cloud-native businesses test and what they miss",
+      "url": "https://yourstory.com/2026/12/recovery-readiness-what-cloud-native-businesses-test-what-they-miss",
+      "published_at": "2026-12-15T08:03:07.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "cloud"
+      ],
+      "tags": []
+    },
+    {
+      "id": "aa638989d038ba168edd595c",
+      "title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+      "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817",
+      "published_at": "2026-12-15T07:34:01.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "5c7f0a2ec53c39da87a76b7b",
+      "title": "IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline",
+      "url": "https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/",
+      "published_at": "2026-12-15T07:33:49.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "529a8268a312d5248442186e",
+      "title": "IAN Alpha Fund invests Rs 25 Cr in enterprise AI startup humanizetech.ai",
+      "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822",
+      "published_at": "2026-12-15T07:33:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "98c0ec99e48f5e5617d5837d",
+      "title": "Country Delight raises $25 Mn from Temasek",
+      "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
+      "published_at": "2026-12-15T07:07:57.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "country-delight"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e7ca660b288fc0ac47e3a910",
+      "title": "Y Combinator-backed Kara raises $8.2 Mn seed funding from Initialized Capital",
+      "url": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554",
+      "published_at": "2026-12-15T06:47:10.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "de5e7a06325a77cfbb430ba1",
+      "title": "Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital",
+      "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital",
+      "published_at": "2026-12-15T06:28:10.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "0a623e66fc166df57c7e650f",
+      "title": "India is becoming a leader in AI applications, says Google’s Wilson White",
+      "url": "https://yourstory.com/2026/12/india-becoming-ai-laboratory-world-says-googles-wilson-white",
+      "published_at": "2026-12-15T06:05:34.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d2f7af032360e083c106f807",
+      "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+      "url": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/",
+      "published_at": "2026-12-15T05:36:59.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "744847da6d9ce08c5a8edb46",
+      "title": "Navi Gains UPI Market Share In November, Google Pay And Paytm Slip",
+      "url": "https://inc42.com/buzz/navi-gains-upi-market-share-in-november-google-pay-and-paytm-slip/",
+      "published_at": "2026-12-15T05:34:12.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "navi"
+      ],
+      "tags": []
+    },
+    {
+      "id": "1e1252c6a656698d9c73a237",
+      "title": "Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
+      "url": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175",
+      "published_at": "2026-12-15T05:19:20.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "delhivery"
+      ],
+      "tags": []
+    },
+    {
+      "id": "3d5c3f8fc23bbea24663917d",
+      "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+      "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+      "published_at": "2026-12-15T05:17:34.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e4125ded9b326507b500bb0f",
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+      "url": "https://yourstory.com/2026/12/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine",
+      "published_at": "2026-12-15T05:15:16.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "439f8395525b44711036a66c",
+      "title": "Digital India’s day of disruptions; Free AI for all citizens?",
+      "url": "https://yourstory.com/2026/12/digital-indias-day-of-disruptions",
+      "published_at": "2026-12-15T03:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "a8be76f10aaf85bdbe6af622",
+      "title": "The Year Enterprise AI Moved From Copilots To Agents",
+      "url": "https://inc42.com/features/the-year-enterprise-ai-moved-from-copilots-to-agents/",
+      "published_at": "2026-12-15T02:57:34.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "dd6a96d61f97aca4f4bac110",
+      "title": "Sharrp Ventures leads $5 Mn Series A round in dessert brand Creme Castle",
+      "url": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512",
+      "published_at": "2026-12-15T00:30:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "127309a7b306fcecde740f6a",
+      "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
+      "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+      "published_at": "2026-12-14T19:08:36.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0b72bff304511400472f1326",
+      "title": "ixigo to acquire controlling stake in Yatra Online for Up to Rs 1,081 Cr",
+      "url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473",
+      "published_at": "2026-12-14T18:37:25.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "ee694052db450aca01412ce4",
+      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+      "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+      "published_at": "2026-12-14T17:35:25.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "24a93e058c27d1f159ff0d49",
+      "title": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
+      "url": "https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/",
+      "published_at": "2026-12-14T14:56:12.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "delhivery"
+      ],
+      "tags": []
+    },
+    {
+      "id": "3dff8192b4f7794dc188a945",
+      "title": "ED Alleges FDI Violations By Tiger Global, Accel In Myntra Case",
+      "url": "https://inc42.com/buzz/ed-alleges-fdi-violations-by-tiger-global-accel-in-myntra-case/",
+      "published_at": "2026-12-14T14:48:30.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "myntra"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b04da50803e81297a75a961e",
+      "title": "[Update] Kotak Mahindra Bank Restores Services After Suspicious Cloud Activity",
+      "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+      "published_at": "2026-12-14T14:13:33.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "cloud"
+      ],
+      "tags": []
+    },
+    {
+      "id": "6c403551cd2cc148b39a21b2",
+      "title": "PRISM IPO: Issue Subscribed 80% On Day 2, Retail Quota Oversubscribed",
+      "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/",
+      "published_at": "2026-12-14T14:04:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "4111fc92f5add4778e7130fc",
+      "title": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
+      "url": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore",
+      "published_at": "2026-12-14T13:43:44.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "86cbd555519a3b1794cc8f64",
+      "title": "[Update] Atomberg IPO: Issue Subscribed 16.79X On Day 2, NIIs Lead Demand",
+      "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+      "published_at": "2026-12-14T13:15:45.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "0645e7709c7eafcb8eb5ea53",
+      "title": "Carlsberg India IPO priced at 404-425 per share; aim to raise Rs 3,673 cr",
+      "url": "https://yourstory.com/2026/12/carlsberg-india-ipo-priced-at-404-425-per-share-aim-to-raise-rs-3673-cr",
+      "published_at": "2026-12-14T12:37:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "a2a848677ebc95457c5bbc07",
+      "title": "Nabhdrishti Aerospace bags Rs 77 Cr to scale indigenous jet engine manufacturing",
+      "url": "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing",
+      "published_at": "2026-12-14T12:16:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": []
+    },
+    {
+      "id": "18a40a9d54c2960c462549ce",
+      "title": "Deeptech startup Sciverse bags two patents in microscopy, blood diagnostics",
+      "url": "https://yourstory.com/2026/12/deeptech-startup-sciverse-bags-two-patents-microscopy-blood-diagnostics",
+      "published_at": "2026-12-14T11:36:04.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "ff726b4bfe04c298b300356c",
+      "title": "Beyond the outage: What India's startups and businesses must learn about tech dependence and digital resilience",
+      "url": "https://yourstory.com/2026/12/beyond-the-outage-what-startups-must-learn-tech-dependence-digital-resilience",
+      "published_at": "2026-12-14T10:55:12.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "453ac97d99069c5fe6bb36f7",
+      "title": "AI can write code, but engineering still matters: Zoho's Gautam Varma",
+      "url": "https://yourstory.com/2026/12/devsparks-delhi-ai-can-write-code-but-engineering-still-matters-zoho-gautam-varma",
+      "published_at": "2026-12-14T10:30:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b4bf21291ae42a15b7e95438",
+      "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+      "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/",
+      "published_at": "2026-12-14T10:22:53.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "610ab6e620a665776a02e819",
+      "title": "FreeFly raises $2.2 Mn in pre-seed round led by OTP Ventures, Centre Court Capital",
+      "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180",
+      "published_at": "2026-12-14T09:51:52.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "c5072d4f3efb3c11df5c6804",
+      "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
+      "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
+      "published_at": "2026-12-14T09:23:26.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "df960006e8299b42dc1a4e2e",
+      "title": "Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
+      "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest",
+      "published_at": "2026-12-14T09:14:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "2638d7ca54ce60cc5bd65f06",
+      "title": "Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far",
+      "url": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
+      "published_at": "2026-12-14T09:03:32.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "fibe"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "e5a60b3abae48e4a2ee72576",
+      "title": "Carlsberg India fixes IPO price band at Rs 404-425, eyes Rs 24,485 Cr valuation",
+      "url": "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861",
+      "published_at": "2026-12-14T08:38:17.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "3254a85b72430d91e52f5ad0",
+      "title": "Constl raises $60M in equity from 360 One Asset",
+      "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset",
+      "published_at": "2026-12-14T08:16:56.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "fe494169c9bc2db42087f813",
+      "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+      "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+      "published_at": "2026-12-14T08:11:00.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "13c7061acfdbcde46c07e074",
+      "title": "Melento acquires enterprise AI startup OneCap",
+      "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729",
+      "published_at": "2026-12-14T08:03:26.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "acquisition"
+      ]
+    },
+    {
+      "id": "718d57516d19257c55acf8ed",
+      "title": "Startup news and updates: daily roundup (December 14, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-14-2026",
+      "published_at": "2026-12-14T07:55:53.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "01efc5ef0a2b89981643dad7",
+      "title": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
+      "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+      "published_at": "2026-12-14T07:21:07.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "swiggy"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "0457f1ea5ea30b2e8746f668",
+      "title": "Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26",
+      "url": "https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/",
+      "published_at": "2026-12-14T07:08:21.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "financials"
+      ]
+    },
+    {
+      "id": "99d3480af17770f10e550488",
+      "title": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+      "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
+      "published_at": "2026-12-14T06:12:21.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "9edcc351dbdcb20a144f5cd7",
+      "title": "Decoding: EloElo founder retains 16.07% stake as valuation jumps 4.4X to $490 Mn in Series C",
+      "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
+      "published_at": "2026-12-14T05:10:37.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "eloelo"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "bf6c65c4daec71126d8f572b",
+      "title": "Nabhdrishti Aerospace raises Rs 77 Cr from 35North, Ronnie Screwvala and others",
+      "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998",
+      "published_at": "2026-12-14T04:37:56.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "nabhdrishti-aerospace"
+      ],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e804a3581d47d29bfdc83bda",
+      "title": "How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
+      "url": "https://inc42.com/buzz/how-meesho-got-going-feuds-and-fallouts-of-2026-more/",
+      "published_at": "2026-12-14T02:30:51.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "meesho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "00f66f0be9517be2b99cd269",
+      "title": "What December lull? Startups raise $403M; Empowering 5,000 women artisans in Kashmir",
+      "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m",
+      "published_at": "2026-12-14T02:00:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "e4e44dc3e3655b7143085d63",
+      "title": "PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
+      "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/",
+      "published_at": "2026-12-13T13:30:31.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "67c5ffb02820194b724068c5",
+      "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
+      "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
+      "published_at": "2026-12-13T13:21:18.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "23281cb0d1e924316de9bacb",
+      "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+      "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+      "published_at": "2026-12-13T05:30:15.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "firstclub"
+      ],
+      "tags": []
+    },
     {
       "id": "63ee90aa0528779c9612ded8",
       "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
@@ -6638,16 +8996,6 @@
         "swiggy"
       ],
       "tags": []
-    },
-    {
-      "id": "e92f0bbc9d8a70ff4aa38157",
-      "title": "What Activate will back in Indian AI and what it won’t",
-      "url": "https://thearcweb.com/article/activate-aakrit-vaish-venture-AI-india-sarvam-wispr-R58c2oRaIQpTeMws",
-      "published_at": "2026-09-18T14:20:00.000Z",
-      "source_id": "the-arc",
-      "source_name": "The Arc",
-      "company_slugs": [],
-      "tags": []
     }
   ],
   "feeds": [
@@ -6656,9 +9004,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-13T00:48:54.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T11:12:39.000Z",
       "item_count": 24,
       "error": null
     },
@@ -6667,9 +9015,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-12T12:23:30.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T07:26:03.000Z",
       "item_count": 50,
       "error": null
     },
@@ -6678,9 +9026,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-13T02:30:00.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T11:02:35.000Z",
       "item_count": 20,
       "error": null
     },
@@ -6689,7 +9037,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-13T04:39:41.474Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -6700,9 +9048,9 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-13T04:39:41.474Z",
-      "last_success_at": "2026-12-13T04:39:41.474Z",
-      "latest_entry_at": "2026-12-12T14:09:00.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
     }
