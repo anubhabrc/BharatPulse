@@ -15,6 +15,8 @@ Status: `[x]` shipped and checked, `[ ]` pending. Work in this change is marked 
 - [ ] R06 Better coarse sector baskets while preserving every original source label. Free deterministic taxonomy first; editable review later.
 - [ ] R07 CSV exports with coverage, source links and amount units.
 
+- [ ] R57 Change the Listed Bharat pulse mark and browser icon to the purple accent with a white pulse for contrast. Investor index rebuilt; all 139 tests, TypeScript and production build passed on 19 Dec 2026. Local release branch; publication pending.
+
 ## Difficulty 2 Bounded ingestion and presentation
 
 - [x] R08 Repeatable public Notion import, cursor traversal, transient HTTP retries, cached recovery and atomic snapshot replacement.

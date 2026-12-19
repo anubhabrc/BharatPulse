@@ -191,7 +191,8 @@ small {
   place-items: center;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  background: var(--yellow);
+  background: var(--accent);
+  color: #fff;
   box-shadow: var(--shadow);
 }
 .brand-mark svg {
