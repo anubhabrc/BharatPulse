@@ -38,3 +38,33 @@ test('a selected metro maps as one hub at its own centre; Bengaluru keeps its ci
   const map=buildStartupMap(snapshot,companyFiltersSchema.parse({city:'Delhi NCR'}),centres,[],'https://example.org');
   assert.equal(map.hubs.length,1);assert.equal(map.hubs[0].id,'delhi-ncr');assert.equal(map.hubs[0].company_count,2);
 });
+test('every metro has a zoom-out lock below its landing view and area presets inside its bounds (#108)',async()=>{
+  const {placeOnMap}=await import('../src/domain/metros');
+  for(const metro of METROS){
+    const view=metro.view as {minZoom:number;zoom:number;bounds:[number,number,number,number];landing?:[number,number,number,number]};
+    assert.ok(view.minZoom<view.zoom,metro.name);
+    assert.ok(view.landing,`${metro.name} has an owner-style landing frame`);
+    const [w,s,e,n]=view.bounds;
+    for(const area of metro.areas){const [x,y]=area.center;assert.ok(w<x&&x<e&&s<y&&y<n,`${metro.name} / ${area.name}`);assert.ok(area.zoom>view.minZoom);}
+    for(const label of [...metro.members,...metro.edge])assert.equal(placeOnMap(label)?.metro.id,metro.id,label);
+  }
+  assert.equal(placeOnMap('Gurgaon')?.area?.name,'Gurugram');
+  assert.equal(placeOnMap('New Delhi')?.area?.name,'Delhi');
+  assert.equal(placeOnMap('Koramangala')?.metro.id,'bengaluru');
+  assert.equal(placeOnMap('Mumbai')?.metro.id,'mumbai');assert.equal(placeOnMap('Mumbai')?.area,undefined);
+  assert.equal(placeOnMap('Pune'),undefined);
+});
+test('the city search finds metros, granular cities, old names and directory-only cities (#108)',async()=>{
+  const {searchPlaces}=await import('../src/domain/place-search');
+  const metros=[{id:'bengaluru',name:'Bengaluru',short:'BLR',offices:10},{id:'delhi-ncr',name:'Delhi NCR',short:'NCR',offices:5},{id:'mumbai',name:'Mumbai',short:'MMR',offices:4}];
+  const cities=[{name:'Pune',count:79},{name:'Hyderabad',count:87}];
+  const keys=(q:string)=>searchPlaces(q,metros,cities).map(c=>c.key);
+  assert.deepEqual(keys(''),['m:bengaluru','m:delhi-ncr','m:mumbai']);
+  assert.ok(keys('gurg').includes('a:delhi-ncr:Gurugram'));
+  assert.ok(keys('noida').includes('a:delhi-ncr:Noida'));
+  assert.ok(keys('bomb').includes('m:mumbai'));
+  assert.ok(keys('bangal').includes('m:bengaluru'));
+  assert.ok(keys('powai').includes('a:mumbai:Powai / Vikhroli'));
+  assert.deepEqual(keys('pun'),['d:Pune']);
+  assert.deepEqual(keys('zzz'),[]);
+});

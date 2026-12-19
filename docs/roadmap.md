@@ -15,7 +15,8 @@ Status: `[x]` shipped and checked, `[ ]` pending. Work in this change is marked 
 - [ ] R06 Better coarse sector baskets while preserving every original source label. Free deterministic taxonomy first; editable review later.
 - [ ] R07 CSV exports with coverage, source links and amount units.
 
-- [ ] R57 Change the Listed Bharat pulse mark and browser icon to the purple accent with a white pulse for contrast. Investor index rebuilt; all 139 tests, TypeScript and production build passed on 19 Dec 2026. Local release branch; publication pending.
+- [x] R58 City dropdown on the map (owner, 19 Dec 2026, #108): a city menu left of the area menu is the only way to change city. Bengaluru, Delhi NCR and Mumbai MMR each show what they cover and their pin count; the menu's search resolves single cities, areas and old names (Gurgaon, Bombay) to their metro and area, and links cities not yet on the map to the directory. Every metro keeps a Bengaluru-style zoom-out lock (minZoom about 1.2 below its landing frame, plus bounds); changing city flies there and re-locks. The area menu lists each metro's cities and business districts; `?metro=` and `?area=` links open a city and area. Company profiles list every office under its own city and link to that city's map. Validation: 141 tests, TypeScript and production build pass; desktop and phone checks of the menus, the search, city switches in both directions and the zoom lock (19 Dec 2026).
+- [x] R57 Change the Listed Bharat pulse mark and browser icon to the purple accent with a white pulse for contrast. Investor index rebuilt; all 139 tests, TypeScript and production build passed on 19 Dec 2026. Shipped with the 19 Dec 2026 release.
 
 ## Difficulty 2 Bounded ingestion and presentation
 
@@ -99,6 +100,8 @@ N01 released83e4c77 (Vercel97ozZnqtgHbMx5xGencpJb8kv4up): live206offices/655reco
 Every feature change updates the relevant IDs above. Mark an automated refresh shipped only after its GitHub workflow is enabled and a real run is checked. Record validation and material limitations in the change log below; keep future work unchecked. Never promote old model claims into verified source facts.
 
 ### Change log
+
+- 19 December 2026 · Release to main (owner, #108): R57 purple mark; R58 city dropdown and per-city zoom lock; Delhi NCR and Mumbai data from the 14-19 Dec review (Codex's 218 approved metro offices, Claude's one-pass #87 re-decision of 281 held markers: 121 accepted, 160 kept off the map; 16 newly verified points; 124 reviewed company admissions; 128 HG2 logos). Trade-fair exhibitor admissions (HMB4, 80) are stored and flagged for later, not published. Map: Bengaluru 1,074, Delhi NCR 267, Mumbai 200 companies with pins. Validation: 141 tests, typecheck and production build.
 
 - 14 December 2026 · Release branch `release/listed-bharat-next` (owner #100: every publishable change goes to this one branch, merged to main when the owner says). Not merged; publishing on hold. Contents: R56 smart search; Bengaluru wave-3 Google Maps pins (1,067 Bengaluru office points, 252 locality pins upgraded to building); 421 admitted companies (Delhi NCR, Mumbai and Bengaluru discovery, Info Edge with its brands); Delhi NCR 371 and Mumbai 241 office points; 680 descriptions; 1,206 new logos in three reviewed batches (bundles unpacked by `scripts/prepare-company-logos.mjs`); OpenStreetMap city centres for Noida, Greater Noida, Thane, Navi Mumbai and Manesar (Natural Earth has none). Validation: 139/139 tests, typecheck and production build pass locally.
 

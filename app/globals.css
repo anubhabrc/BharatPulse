@@ -2354,10 +2354,6 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 /* Preserve the round mark in the expanded map stack. */
 .spread-company>.spread-company-mark{overflow:hidden}
 .spread-company-mark img,.hub-companies .mini-monogram img{padding:2px}
-/* Metro switcher (#88): shown only when more than one metro has published offices. */
-.metro-switcher{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.metro-switcher a{font-size:13px;padding:4px 10px;border:1px solid var(--ink,#24212b);border-radius:999px;text-decoration:none;color:inherit;background:#fffefa}
-.metro-switcher a.is-active{background:var(--ink,#24212b);color:#fffefa}
 
 /* Map neighbourhood menu and inspector actions follow the compact directory controls. */
 .atlas-panel .atlas-toolbar {z-index:6;max-width:calc(100% - 112px)}
@@ -2433,8 +2429,6 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 @container map-controls (max-width:680px) {
   .atlas-v2 .map-inspector {bottom:56px;max-height:calc(100% - 120px)}
 }
-.home-workspace .metro-switcher {gap:4px;margin-top:5px}
-.home-workspace .metro-switcher a {padding:2px 7px;font-size:11px}
 
 /* ==========================================================================
    Map workspace chrome (Dec 2026): the map follows the directory page's rules.
@@ -2662,3 +2656,44 @@ label.directory-scope-toggle{display:flex;flex-direction:row;align-items:center;
 
 .search-suggestions .suggestion-via{font-weight:400;opacity:.68;font-size:.86em}
 .matched-name{font-size:12px;opacity:.7;margin:0}
+
+/* City dropdown (19 Dec 2026, #108): left of the area dropdown; the only way to change city. Same control language as the
+   area menu; the open panel searches cities and areas and links directory-only cities. */
+.atlas-pickers{display:flex;align-items:flex-start;gap:var(--map-gap,8px);pointer-events:none;max-width:100%}
+.map-city-picker{position:relative;pointer-events:auto;flex:none}
+.map-city-trigger{display:flex;align-items:center;gap:7px;padding:0 9px;font-size:13px;font-weight:700;line-height:1.3;text-align:left;white-space:nowrap}
+.map-city-trigger>svg:first-child{color:var(--accent)}
+.map-city-trigger>svg:last-child{color:var(--muted);transition:transform .18s ease}
+.map-city-trigger[aria-expanded="true"]>svg:last-child{transform:rotate(180deg)}
+.home-workspace .map-city-trigger{height:var(--map-ctl)!important;min-height:var(--map-ctl)!important;color:var(--ink);background:var(--panel)!important;border:1px solid var(--ink)!important;border-radius:var(--radius)!important;box-shadow:var(--map-lift)!important;transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease}
+.home-workspace .map-city-trigger:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)!important}
+.home-workspace .map-city-trigger:active{transform:translate(1px,1px);box-shadow:0 0 0 var(--ink)!important}
+.home-workspace .map-city-trigger[aria-expanded="true"]:is(*,:hover){background:var(--purple)!important}
+.map-city-options{position:absolute;top:calc(100% + 6px);left:0;width:min(360px,calc(100vw - 72px));max-height:min(470px,calc(100vh - 220px));overflow:auto;display:grid;gap:2px;padding:6px;background:var(--panel);border:1px solid var(--ink);border-radius:var(--radius-lg);box-shadow:var(--map-panel-lift,var(--shadow));transform-origin:top left;animation:city-menu-in .16s ease-out}
+.map-city-options[hidden]{display:none}
+@keyframes city-menu-in{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.map-city-options{animation:none}}
+.map-city-search{display:flex;align-items:center;gap:7px;margin:0 0 4px;padding:0 9px;height:34px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--panel-2);color:var(--muted)}
+.map-city-search input{flex:1;min-width:0;height:100%;padding:0;border:0;background:transparent;font:inherit;font-size:13px;color:var(--ink);outline:none;box-shadow:none}
+.map-city-search:focus-within{outline:2px solid var(--control-focus);outline-offset:-1px}
+.map-city-options :is(button,a){display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:7px 9px;border:0;border-radius:var(--radius);background:transparent;box-shadow:none;color:var(--ink);text-align:left;text-decoration:none;font-size:13px;line-height:1.3;cursor:pointer}
+.map-city-options :is(button,a):is(:hover,:focus-visible){background:var(--panel-2);transform:none;box-shadow:none}
+.map-city-options :is(button,a):focus-visible{outline:2px solid var(--control-focus);outline-offset:-2px}
+.map-city-options button[aria-current="true"]{background:var(--purple)}
+.map-city-options :is(button,a)>svg{flex:none;color:var(--muted)}
+.map-city-name{display:grid;gap:2px;flex:1;min-width:0}
+.map-city-name strong{font-weight:700}
+.map-city-name strong em{font-style:normal;font-weight:500;color:var(--muted)}
+.map-city-name small{color:var(--muted);font-size:11.5px;line-height:1.35}
+.map-city-count{display:grid;justify-items:end;font-weight:700;font-variant-numeric:tabular-nums}
+.map-city-count small{font-size:10px;font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.map-city-group,.map-area-group{margin:6px 9px 2px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.map-city-empty{margin:6px 9px;color:var(--muted);font-size:12.5px;line-height:1.45}
+.map-neighbourhood-options{max-height:min(430px,calc(100vh - 220px));overflow:auto;min-width:220px!important}
+.map-neighbourhood-options button>span{white-space:nowrap}
+.map-neighbourhood-options button small{color:var(--muted);font-weight:500}
+@media(max-width:760px){
+  .atlas-pickers{gap:6px}
+  .map-city-trigger>span{max-width:88px;overflow:hidden;text-overflow:ellipsis}
+  .home-workspace .atlas-pickers .map-neighbourhood-picker{min-width:0;flex:1}
+}

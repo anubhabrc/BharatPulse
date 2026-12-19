@@ -7,7 +7,10 @@ import {publishedCompanyLogo} from '@/domain/company-logo';
 import Link from 'next/link';
 import NewsList from '../../components/news-list';
 import CompanyJobs from '../../components/company-jobs';
-import {findOffice} from '@/lib/offices';
+import {officesFor} from '@/lib/offices';
+import {metroByName} from '@/domain/metros';
+// Each accepted office opens its own metro's map (#108); Bengaluru is the home view.
+const metroHome=(city:string)=>{const metro=metroByName(city);return !metro||metro.id==='bengaluru'?'/':`/?metro=${metro.id}`;};
 import {officeKindLabel,officeAccuracyLabel,officePrecisionLabel,officeCoordinateSource,officeCoordinateCredit} from '@/domain/office-labels';
 import {findCompanyInfo} from '@/lib/company-info';
 import {companyNews} from '@/lib/news';
@@ -34,7 +37,7 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
   const relatedQuery=new URLSearchParams({city:'',rules:JSON.stringify({mode:'all',rules:[{field:'sector_groups',op:'any_of',value:company.facts?.sector_groups??[]}]})});
   const brandAsset=publishedCompanyLogo(slug)?logoAssets.logos.find(asset=>asset.company_slug===slug):undefined;
   const identityReview=identityReviews.find(review=>review.status==='accepted'&&review.canonical_slug===slug);
-  const info=findCompanyInfo(slug),articles=companyNews(slug),office=findOffice(slug);
+  const info=findCompanyInfo(slug),articles=companyNews(slug),companyOffices=officesFor(slug);
   const founders=profile?.founders.length?profile.founders:info?.founders??[];
   const founded=profile?.bengaluru_proof?profile.founded_year:profile?.founded_year??info?.founded_year;
   const description=info?.description??profile?.description,proof=profile?.bengaluru_proof;
@@ -63,7 +66,7 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
       {founded&&<p>Founded {founded.value} · <a href={founded.source_url} target="_blank" rel="noreferrer">Source</a></p>}
       {!!founders.length&&<div className="founder-grid">{founders.map(founder=><div key={founder.name}><span className="muted">Founder</span><h3>{founder.name}</h3><a href={founder.source_url} target="_blank" rel="noreferrer">Profile source</a></div>)}</div>}
     </section>}
-    {office&&<section className="repository company-office"><div className="section-head"><h2>Bengaluru office</h2><span>Source checked {day(office.checked_on)}</span></div><span className="office-badge">{officeKindLabel[office.kind]} · {officePrecisionLabel[office.precision]}</span><h3>{office.place_name}</h3><p>{office.address}</p><p className="muted">Source identifies {office.entity_name}. {officeAccuracyLabel(office)} Address and coordinate evidence are linked below.</p><details className="office-review-notes"><summary>Location review notes</summary><p>{office.review_note}</p></details><div className="evidence-links"><a href={office.address_source_url} target="_blank" rel="noreferrer">Address source</a><a href={office.coordinate_source_url} target="_blank" rel="noreferrer">{office.coordinate_method&&officeCoordinateSource[office.coordinate_method]}</a><Link href={`/?city=Bengaluru&q=${encodeURIComponent(company.brand_name)}#company=${slug}`}>Show this office on map</Link></div><small>{office.coordinate_method&&officeCoordinateCredit[office.coordinate_method]}</small></section>}
+    {companyOffices.map(office=><section key={office.id} className="repository company-office"><div className="section-head"><h2>{office.city} office</h2><span>Source checked {day(office.checked_on)}</span></div><span className="office-badge">{officeKindLabel[office.kind]} · {officePrecisionLabel[office.precision]}</span><h3>{office.place_name}</h3><p>{office.address}</p><p className="muted">Source identifies {office.entity_name}. {officeAccuracyLabel(office)} Address and coordinate evidence are linked below.</p><details className="office-review-notes"><summary>Location review notes</summary><p>{office.review_note}</p></details><div className="evidence-links"><a href={office.address_source_url} target="_blank" rel="noreferrer">Address source</a><a href={office.coordinate_source_url} target="_blank" rel="noreferrer">{office.coordinate_method&&officeCoordinateSource[office.coordinate_method]}</a><Link href={`${metroHome(office.city)}#company=${slug}`}>Show this office on map</Link></div><small>{office.coordinate_method&&officeCoordinateCredit[office.coordinate_method]}</small></section>)}
     {brandAsset&&<p className="logo-provenance">Brand mark · <a href={brandAsset.source_url} target="_blank" rel="noreferrer">Asset source</a> · checked {day(brandAsset.checked_on)}</p>}
     <CompanyJobs slug={slug}/>
     {!!company.facts?.sector_groups.length&&<section className="repository"><h2>Related companies</h2><p>Explore companies with similar recorded sector labels. This does not establish a competitive relationship.</p><Link href={"/directory?"+relatedQuery}>Explore {company.facts.sector_groups.join(" / ")} →</Link></section>}

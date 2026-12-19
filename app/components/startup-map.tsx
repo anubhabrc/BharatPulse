@@ -1,5 +1,6 @@
 'use client';
 import MapNeighbourhoodPicker from './map-neighbourhood-picker';
+import MapCityPicker,{type PickerMetro,type DirectoryCity} from './map-city-picker';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import Link from 'next/link';
 import type {Map as GLMap,GeoJSONSource,ExpressionSpecification} from 'maplibre-gl';
@@ -27,18 +28,10 @@ import {METROS,metroByName,type Metro} from '@/domain/metros';
 import {spreadCompanyBubbles,selectedOfficeGroup,bubbleSpreadRadius} from '@/domain/map-interaction';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
-interface Props {panelInset?:number;coverage?:{metro:string;metroPins:number;indiaPins:number};visible?:boolean;areaReset:number;filters:CompanyFilters;onAreaSummary:(summary:AreaSummary|null)=>void;data:StartupMapPayload;selectedCompany:MapCompany|null;onSelectCompany:(company:MapCompany)=>void;onCloseCompany:()=>void}
+interface Props {metros?:readonly PickerMetro[];directoryCities?:readonly DirectoryCity[];onChooseMetro?:(metroId:string,area?:string)=>void;panelInset?:number;coverage?:{metro:string;metroPins:number;indiaPins:number};visible?:boolean;areaReset:number;filters:CompanyFilters;onAreaSummary:(summary:AreaSummary|null)=>void;data:StartupMapPayload;selectedCompany:MapCompany|null;onSelectCompany:(company:MapCompany)=>void;onCloseCompany:()=>void}
 const STYLES={streets:'/api/basemap/styles/liberty',dark:'/api/basemap/styles/dark'};
 type Basemap=keyof typeof STYLES;
-// Camera presets describe neighbourhood views. They do not change the selected companies or their office points.
-const areas:Record<string,{center:[number,number];zoom:number}>={
-  Indiranagar:{center:[77.640,12.975],zoom:14.15},
-  Koramangala:{center:[77.622,12.932],zoom:14.05},
-  'HSR Layout':{center:[77.640,12.913],zoom:14},
-  'Bellandur / ORR':{center:[77.683,12.931],zoom:13.35},
-  Whitefield:{center:[77.728,12.978],zoom:13.4},
-};
-const areaNames=Object.keys(areas);
+// Area camera presets live with each metro (src/domain/metros.ts). They do not change the selected companies or their office points.
 const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const duration=(value=650)=>reduced()?0:value;
 function fitOffices(instance:GLMap,companies:MapCompany[],animate=true){
@@ -54,12 +47,29 @@ function startView(instance:GLMap,payload:StartupMapPayload,animate=false){
   if(payload.hubs.length===1&&payload.offices.length){
     if(payload.matched_companies<10){fitOffices(instance,payload.offices,animate);return;}
     // Owner-approved landing frame (12 Dec 2026): the same area shows on every screen size.
-    if(activeView.landing){const [w,s,e,n]=activeView.landing,mid=(w+e)/2,half=instance.getContainer().clientWidth-leftInset<550?Math.min((e-w)/2,.075):(e-w)/2;instance.fitBounds([mid-half,s,mid+half,n],{padding:{top:0,bottom:0,left:leftInset,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}
+    const frame=landingFrame(instance);if(frame){instance.fitBounds(frame,{padding:{top:0,bottom:0,left:leftInset,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}
     instance.easeTo({center:activeView.center,zoom:instance.getContainer().clientWidth<550?activeView.zoom-.25:activeView.zoom,bearing:0,pitch:0,padding:{top:0,bottom:0,left:leftInset,right:0},duration:animate?duration():0});return;
   }
   if(payload.hubs.length===1){const h=payload.hubs[0];instance.easeTo({center:[h.longitude,h.latitude],zoom:10,padding:{top:0,bottom:0,left:leftInset,right:0},bearing:0,pitch:0,duration:animate?duration():0});return;}
   const hubs=payload.hubs;
   instance.fitBounds(hubs.length?[Math.min(...hubs.map(h=>h.longitude))-1,Math.min(...hubs.map(h=>h.latitude))-.7,Math.max(...hubs.map(h=>h.longitude))+1,Math.max(...hubs.map(h=>h.latitude))+.7]:[68,7,97,35],{absolutePadding:true,padding:{top:80,bottom:110,left:35+leftInset,right:60},maxZoom:5,bearing:0,pitch:0,duration:animate?duration():0});
+}
+function landingFrame(instance:GLMap):[number,number,number,number]|null{
+  if(!activeView.landing)return null;
+  const [w,s,e,n]=activeView.landing,narrow=instance.getContainer().clientWidth-leftInset<550,mid=narrow&&activeView.narrowCenter?activeView.narrowCenter:(w+e)/2,half=narrow?Math.min((e-w)/2,(e-w)*.27):(e-w)/2;
+  return [mid-half,s,mid+half,n];
+}
+/** Changing city (#108): lift the old city's zoom-out lock, fly to the new city's landing frame, then lock the new city.
+ * There is no free zoom-out: the flight is the only time the camera leaves a city's bounds. */
+let flying=false;
+function flyToMetro(instance:GLMap,view:Metro['view'],then:()=>void){
+  instance.stop();flying=true;instance.setMaxBounds(null);instance.setMinZoom(0);
+  const frame=landingFrame(instance),padding={top:0,bottom:0,left:leftInset,right:0};
+  const lock=()=>{flying=false;instance.setMinZoom(view.minZoom);instance.setMaxBounds(view.bounds);then();};
+  instance.once('moveend',lock);
+  // fitBounds with linear:false is a flyTo: zoom out, travel, zoom in. Reduced motion jumps straight there.
+  if(frame)instance.fitBounds(frame,{padding,bearing:0,pitch:0,linear:false,speed:1.2,curve:1.5,maxDuration:2400,essential:true,duration:reduced()?0:undefined});
+  else instance.flyTo({center:view.center,zoom:view.zoom,bearing:0,pitch:0,padding,speed:1.2,curve:1.5,maxDuration:2400,essential:true,duration:reduced()?0:undefined});
 }
 const MAX_SPREAD_COMPANIES=8;
 function focusOffice(instance:GLMap,company:MapCompany,group:MapCompany[],animate=true){
@@ -69,9 +79,12 @@ function focusOffice(instance:GLMap,company:MapCompany,group:MapCompany[],animat
   instance.flyTo({center:[office.longitude,office.latitude],zoom:Math.min(instance.getMaxZoom(),Math.max(14,Math.min(instance.getZoom(),17))),padding:{top:60,bottom:compact?Math.max(60,height+60-2*anchorY):70,left:35+leftInset,right:compact?35:345},duration:animate?duration(750):0,essential:false});
 }
 function sourceKey(payload:StartupMapPayload){return JSON.stringify([payload.features.map(f=>[f.id,f.geometry.coordinates,f.properties?.company_count]).sort(),payload.office_features.map(f=>[f.id,f.geometry.coordinates,f.properties]).sort()]);}
-export default function StartupMap({panelInset=0,coverage,data,selectedCompany,onSelectCompany,onCloseCompany,filters,onAreaSummary,areaReset,visible=true}:Props){
-  const activeMetro=metroByName(filters.city)??METROS[0];
+export default function StartupMap({metros,directoryCities,onChooseMetro,panelInset=0,coverage,data,selectedCompany,onSelectCompany,onCloseCompany,filters,onAreaSummary,areaReset,visible=true}:Props){
+  const activeMetro:Metro=metroByName(filters.city)??METROS[0];
   activeView=activeMetro.view;
+  const areas=activeMetro.areas;
+  // The metro whose bounds the camera is locked to, and an area to open once a city change lands (?area= or the city search).
+  const lockedMetro=useRef(activeMetro.id),pendingArea=useRef<string|null>(null),cameraHandled=useRef(false);
   const firstInset=useRef(true);if(firstInset.current){leftInset=panelInset;}
   const outer=useRef<HTMLDivElement>(null),container=useRef<HTMLDivElement>(null),map=useRef<GLMap|null>(null),body=useRef<HTMLDivElement>(null);
   const latest=useRef(data);latest.current=data;
@@ -126,6 +139,8 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
       const keys=(event:KeyboardEvent)=>{if(drawing.current)return;if(event.key==='Home'){event.preventDefault();setArea('');startView(instance!,latest.current,true);}else if(event.key==='0'){event.preventDefault();instance!.easeTo({bearing:0,pitch:0,duration:duration(350)});}else if(event.key==='?'){event.preventDefault();setHelp(value=>!value);}};
       canvas.addEventListener('keydown',keys);removeKeys=()=>canvas.removeEventListener('keydown',keys);
       startView(instance,latest.current);lastFit.current=sourceKey(latest.current);
+      const linkedArea=new URLSearchParams(window.location.search).get('area');
+      if(linkedArea)instance.once('load',()=>{if(!disposed)openAreaRef.current(linkedArea);});
       const updateView=()=>{if(disposed||!instance)return;const n=latest.current.offices.filter(c=>c.office&&instance!.getBounds().contains([c.office.longitude,c.office.latitude])).length;setView({zoom:Number(instance.getZoom().toFixed(1)),offices:n,street:instance.getZoom()>=9&&n>0});setTilted(instance.getPitch()>15);};
       instance.on('moveend',updateView);instance.on('dragstart',()=>setArea(''));instance.on('movestart',()=>{setHover(null);setSpread(null);});updateView();
       observer=new ResizeObserver(()=>{
@@ -184,7 +199,16 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
   useEffect(()=>{
     const instance=map.current;if(!ready||!instance)return;
     (instance.getSource('startups') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:data.features});
-    if(lastFit.current!==key){setHub(null);setPlace([]);setSpread(null);setArea('');startView(instance,data,true);lastFit.current=key;}
+    if(lastFit.current!==key){
+      setHub(null);setPlace([]);setSpread(null);lastFit.current=key;
+      // A city chosen on the map already flew the camera (and maybe opened an area); the data that follows must not move it.
+      if(cameraHandled.current&&lockedMetro.current===activeMetro.id){cameraHandled.current=false;return;}
+      setArea('');
+      if(lockedMetro.current!==activeMetro.id){
+        lockedMetro.current=activeMetro.id;
+        flyToMetro(instance,activeMetro.view,()=>{const name=pendingArea.current;pendingArea.current=null;if(name)openAreaRef.current(name);});
+      }else if(!flying)startView(instance,data,true);
+    }
   },[key,ready,data]);
   useEffect(()=>{
     const instance=map.current;if(!ready||!instance)return;
@@ -225,10 +249,15 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
   }
   function areaView(name:string){
     dismiss();
-    setArea(name);
     const instance=map.current;
+    const metroAreas=(METROS as readonly Metro[]).find(metro=>metro.id===lockedMetro.current)?.areas??areas;
+    const chosen=metroAreas.find(area=>area.name===name);
+    setArea(chosen?name:'');
+    if(visible&&window.location.pathname==='/'){
+      const url=new URL(window.location.href);if(chosen)url.searchParams.set('area',name);else url.searchParams.delete('area');
+      window.history.replaceState(window.history.state,'',url.pathname+url.search+url.hash);
+    }
     if(!instance)return;
-    const chosen=areas[name];
     if(!chosen){startView(instance,data,true);return;}
     const compact=instance.getContainer().clientWidth<550;
     instance.easeTo({
@@ -236,15 +265,24 @@ export default function StartupMap({panelInset=0,coverage,data,selectedCompany,o
       padding:{top:0,bottom:0,left:leftInset,right:0},duration:duration(),
     });
   }
+  const openAreaRef=useRef(areaView);openAreaRef.current=areaView;
+  function chooseCity(metroId:string,name?:string){
+    if(metroId===activeMetro.id){if(name)areaView(name);else areaView('');return;}
+    dismiss();pendingArea.current=name??null;onChooseMetro?.(metroId,name);
+    // Fly at once; the new city's companies arrive while the camera travels and the city's lock applies on landing.
+    const target=(METROS as readonly Metro[]).find(metro=>metro.id===metroId),instance=map.current;
+    if(target&&instance){lockedMetro.current=target.id;cameraHandled.current=true;activeView=target.view;flyToMetro(instance,target.view,()=>{const area=pendingArea.current;pendingArea.current=null;if(area)openAreaRef.current(area);});}
+  }
   const officeMode=view.street&&data.offices.length>0;
   const spotlight=selectedCompany||hub||place.length>0;
   return <div ref={outer} className="startup-atlas atlas-v2" data-map-ready={loaded} data-map-zoom={view.zoom} data-office-view={officeMode} data-basemap={basemap}>
     <div ref={container} className="map-canvas"/>
     {ready&&map.current&&<OfficeMarkers instance={map.current} companies={data.offices} excluded={excluded} visible={visible&&!drawingActive} onActivate={openStack} onHover={setHover}/>}
     {!ready&&!error&&<div className="map-boot" role="status"><span className="boot-mark"><Icon name="globe" size={32}/></span><strong>Opening your city guide.</strong><span>Streets, neighbourhoods and the companies building here.</span></div>}
-    {activeMetro.id==='bengaluru'&&<div className="atlas-toolbar">
-      <MapNeighbourhoodPicker areas={areaNames} value={area} onChange={areaView} active={visible&&!drawingActive}/>
-    </div>}
+    <div className="atlas-toolbar"><div className="atlas-pickers">
+      {metros&&onChooseMetro&&<MapCityPicker metros={metros} cities={directoryCities??[]} current={activeMetro} onChoose={chooseCity} active={visible&&!drawingActive}/>}
+      <MapNeighbourhoodPicker metro={activeMetro.name} areas={areas} value={area} onChange={areaView} active={visible&&!drawingActive}/>
+    </div></div>
     <div className="atlas-action-stack">
       <button type="button" className="map-tool" aria-label="Fit all office locations" title="Fit all office locations" onClick={()=>{dismiss();setArea('');if(map.current){if(data.offices.length)fitOffices(map.current,data.offices);else startView(map.current,data,true);}}}><Icon name="reset" size={18}/><span>Fit</span></button>
       <button type="button" className={`map-tool${tilted?' is-active':''}`} aria-label="Toggle 3D map view" aria-pressed={tilted} onClick={()=>map.current?.easeTo({pitch:tilted?0:45,duration:duration(450)})}><span className="map-tool-text">3D</span></button>

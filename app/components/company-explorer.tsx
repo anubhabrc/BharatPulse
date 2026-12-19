@@ -29,8 +29,10 @@ function subscribeToMobileLayout(update:()=>void){
   return ()=>query.removeEventListener('change',update);
 }
 
-export interface ExplorerProps {metro?:{id:string;name:string;short:string};metros?:{id:string;name:string;short:string;offices:number}[];companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;indiaPins?:number;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
-export default function CompanyExplorer({indiaPins,companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,metro,metros,active=true}:ExplorerProps & {active?:boolean}) {
+export interface ExplorerProps {metro?:{id:string;name:string;short:string};metros?:{id:string;name:string;short:string;offices:number}[];directoryCities?:{name:string;count:number}[];companies:CompanyRow[];total:number;filters:CompanyFilters;options:{cities:string[];sectors:string[];stages:string[];facts?:Record<string,{value:string;count:number}[]>};mapData:StartupMapPayload|null;indiaPins?:number;headlines:NewsItem[];searchCompanies:SearchCompany[];mode:string;error:string|null}
+// URL of the full page load that mounted the workspace (see chooseMetro).
+let documentUrl:string|null=null;
+export default function CompanyExplorer({directoryCities,indiaPins,companies,total,filters,options,mapData,headlines,searchCompanies,mode,error,metro,metros,active=true}:ExplorerProps & {active?:boolean}) {
   const metroInfo=metro??{id:'bengaluru',name:'Bengaluru',short:'BLR'};
   const filterDialog=useRef<HTMLDialogElement>(null);
   const mobile=useSyncExternalStore(subscribeToMobileLayout,()=>window.matchMedia(mobileSearchLayout).matches,()=>false);
@@ -42,6 +44,7 @@ export default function CompanyExplorer({indiaPins,companies,total,filters,optio
   useEffect(()=>{const panel=searchPanel.current;if(!panel)return;const measure=()=>setPanelWidth(panel.offsetWidth);measure();const observer=new ResizeObserver(measure);observer.observe(panel);return()=>observer.disconnect();},[]);
   const panelInset=panelOpen&&!mobile?panelWidth:0;
   const router=useRouter(),[pending,startTransition]=useTransition();
+  useEffect(()=>{if(documentUrl===null)documentUrl=window.location.pathname+window.location.search;},[]);
   const [selected,setSelected]=useState<MapCompany|null>(null);
   const [areaSummary,setAreaSummary]=useState<AreaSummary|null>(null),[areaReset,setAreaReset]=useState(0);
   function clearArea(){setAreaSummary(null);setAreaReset(value=>value+1);}
@@ -58,6 +61,15 @@ export default function CompanyExplorer({indiaPins,companies,total,filters,optio
   useEffect(()=>{if(!active)return;const restore=()=>{const slug=selectedCompanySlug(window.location.hash),known=mapData?.offices.find(c=>c.slug===slug)??mapData?.featured.find(c=>c.slug===slug),row=companies.find(c=>c.slug===slug);setSelected(known??(row?{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:'',founders:row.founders??[],description:row.description??null}:null));};restore();window.addEventListener('popstate',restore);window.addEventListener('hashchange',restore);return()=>{window.removeEventListener('popstate',restore);window.removeEventListener('hashchange',restore);};},[active,filterKey,mapData,companies]);
   const params=(patch:Partial<CompanyFilters>)=>{const query=new URLSearchParams();for(const [key,value] of Object.entries({...filters,...patch}))if(value!==''||key==='city')query.set(key,String(value));return `/?${query}`;};
   function search(form:HTMLFormElement,name?:string){const query=new URLSearchParams();for(const [key,value] of new FormData(form))if(String(value).trim()||key==='city')query.set(key,String(value).trim());if(name!==undefined){if(name)query.set('q',name);else query.delete('q');}startTransition(()=>router.push(`/?${query}`,{scroll:false}));}
+  // The city dropdown on the map is the only way to change city (#108). The camera flies there; filters start fresh.
+  function chooseMetro(metroId:string,area?:string){
+    const query=new URLSearchParams({metro:metroId});if(area)query.set('area',area);
+    // The first page load's URL keeps an empty page payload in the router cache (its data came with the document), so a
+    // city switch must never land on exactly that URL: add the (server-ignored) city label to make it distinct.
+    if(`/?${query}`===documentUrl||(metroId==='bengaluru'&&!area&&documentUrl==='/'))query.set('city',metros?.find(m=>m.id===metroId)?.name??metroId);
+    clearArea();setLocatedOnly(true);
+    startTransition(()=>router.push(`/?${query}`,{scroll:false}));
+  }
   function submit(event:FormEvent<HTMLFormElement>){event.preventDefault();filterDialog.current?.close();search(event.currentTarget);}
   function explore(row:CompanyRow){if(mobile)setSearchOpen(false);const known=officeLookup.get(row.slug)??mapData?.featured.find(c=>c.slug===row.slug),hub=mapData?.hubs.find(h=>!!row.city&&h.reported_cities.includes(row.city));selectCompany(known??{slug:row.slug,name:row.brand_name,city:row.city??'Location not reported',sector:row.sector,hub_id:hub?.id??'',founders:row.founders??[],description:row.description??null});}
   useEffect(()=>{if(!active||!selected||selectedCompanySlug(window.location.hash)!==selected.slug||!window.matchMedia('(max-width:760px)').matches)return;requestAnimationFrame(()=>{
@@ -77,7 +89,6 @@ export default function CompanyExplorer({indiaPins,companies,total,filters,optio
       <div className="directory-heading">
         <p className="directory-count" aria-hidden="true"><span>{metroInfo.name}</span><span>{visibleTotal.toLocaleString('en-IN')} {areaSummary?'in area':locatedOnly&&mapData?'on the map':visibleTotal===1?'company':'companies'}</span></p>
         <h1>Explore companies</h1>
-        {(metros?.length??0)>1&&<nav className="metro-switcher" aria-label="Choose a city">{metros!.map(m=><a key={m.id} href={m.id==='bengaluru'?'/':`/?metro=${m.id}`} aria-current={m.id===metroInfo.id?'page':undefined} className={m.id===metroInfo.id?'is-active':undefined}>{m.name}</a>)}</nav>}
       </div>
       <form key={filterKey} ref={form} onSubmit={submit} role="search" className="directory-filters">
         <CompanySearch companies={searchCompanies} initialQuery={filters.q} filterCount={[filters.sector,...advanced].filter(Boolean).length} onOpenFilters={()=>filterDialog.current?.showModal()} onChoose={name=>{if(form.current)search(form.current,name);}}/>
@@ -128,7 +139,7 @@ export default function CompanyExplorer({indiaPins,companies,total,filters,optio
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14"/><path className="search-toggle-arrow" d="m16 9-3 3 3 3"/>
       </svg>
-    </button>{mapData?<StartupMap panelInset={panelInset} coverage={{metro:metroInfo.name,metroPins:metros?.find(m=>m.id===metroInfo.id)?.offices??mapData.offices.length,indiaPins:indiaPins??mapData.offices.length}} visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(officeLookup.get(company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
+    </button>{mapData?<StartupMap metros={metros} directoryCities={directoryCities} onChooseMetro={chooseMetro} panelInset={panelInset} coverage={{metro:metroInfo.name,metroPins:metros?.find(m=>m.id===metroInfo.id)?.offices??mapData.offices.length,indiaPins:indiaPins??mapData.offices.length}} visible={active} areaReset={areaReset} filters={filters} onAreaSummary={setAreaSummary} data={mapData} selectedCompany={selected} onSelectCompany={company=>selectCompany(officeLookup.get(company.slug)??company)} onCloseCompany={()=>selectCompany(null)}/>:<div className="map-boot"><Icon name="globe" size={40}/><h2>Map unavailable</h2><p>The company map is unavailable. The selected repository remains available in the directory.</p></div>}</section>
   </main>
   <NewsTicker items={headlines}/>
   </>;

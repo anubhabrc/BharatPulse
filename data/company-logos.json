@@ -34126,11 +34126,11 @@
       "width": 256,
       "height": 256,
       "source_url": "https://classplusapp.com/",
-      "asset_url": "data:image/png;len=7577",
+      "asset_url": null,
       "source_sha256": "880fe52360450502042b672827e25b4f47b8a9199c208ce35de015d6379cdafe",
       "sha256": "791f82ad722168da1ed8362b42eac9d7e99de166d3262499e80258a059760377",
       "checked_on": "2026-12-19",
-      "review_note": "Mark from the company's own site header (Hydrogen HG2), visually approved by Codex (15 Dec) and eye-checked again by Claude on the normalised 256px contact sheet (19 Dec, #108). Brand use is identificatory, not endorsement."
+      "review_note": "Mark from the company's own site header (Hydrogen HG2), visually approved by Codex (15 Dec) and eye-checked again by Claude on the normalised 256px contact sheet (19 Dec, #108). Brand use is identificatory, not endorsement. The site embeds the mark inline (data URI), so there is no separate asset URL; source_sha256 is the decoded image."
     },
     {
       "company_slug": "climes",
