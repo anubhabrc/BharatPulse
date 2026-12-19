@@ -1,8 +1,110 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:27:25.006Z",
+  "updated_at": "2026-12-19T12:30:08.541Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "3fc201a92322dfc9d28a3942",
+      "title": "‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants",
+      "url": "https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/",
+      "published_at": "2026-12-19T10:30:53.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "4f04f3c71e9a92b693593102",
+      "title": "IPO-Bound Battery Smart Reports 50.5% Employee Attrition In FY26",
+      "url": "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26/",
+      "published_at": "2026-12-19T09:30:52.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "c46ec4036049a4b25be819ec",
+      "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19]",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+      "published_at": "2026-12-19T07:26:03.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [],
+      "tags": [
+        "funding",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0c7cbff8c68d646530181957",
+      "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
+      "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+      "published_at": "2026-12-19T07:07:11.000Z",
+      "source_id": "entrackr",
+      "source_name": "Entrackr",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "funding",
+        "ipo"
+      ]
+    },
+    {
+      "id": "b3b4568e4725d19d36f9f3c7",
+      "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+      "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+      "published_at": "2026-12-19T06:12:06.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "cce0de1598a275af1ae854d6",
+      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
+      "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo",
+      "published_at": "2026-12-19T05:57:57.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
+    {
+      "id": "6ca21c5ff5c2208a94e4715d",
+      "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw",
+      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+      "published_at": "2026-12-19T05:45:24.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "d882b5527f2f972da1b25f1e",
+      "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+      "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+      "published_at": "2026-12-19T05:40:04.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "battery-smart"
+      ],
+      "tags": [
+        "ipo"
+      ]
+    },
     {
       "id": "20e25faa7729d5dc8d64f141",
       "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
@@ -8902,9 +9004,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-19T05:27:25.006Z",
-      "last_success_at": "2026-12-19T05:27:25.006Z",
-      "latest_entry_at": "2026-12-19T03:30:39.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T11:12:39.000Z",
       "item_count": 24,
       "error": null
     },
@@ -8913,9 +9015,9 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-19T05:27:25.006Z",
-      "last_success_at": "2026-12-19T05:27:25.006Z",
-      "latest_entry_at": "2026-12-18T09:23:12.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T07:26:03.000Z",
       "item_count": 50,
       "error": null
     },
@@ -8924,9 +9026,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-19T05:27:25.006Z",
-      "last_success_at": "2026-12-19T05:27:25.006Z",
-      "latest_entry_at": "2026-12-19T03:30:00.000Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
+      "latest_entry_at": "2026-12-19T11:02:35.000Z",
       "item_count": 20,
       "error": null
     },
@@ -8935,7 +9037,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-19T05:27:25.006Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -8946,8 +9048,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-19T05:27:25.006Z",
-      "last_success_at": "2026-12-19T05:27:25.006Z",
+      "checked_at": "2026-12-19T12:30:08.541Z",
+      "last_success_at": "2026-12-19T12:30:08.541Z",
       "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
