@@ -13162,8 +13162,11 @@
         "source_url": "https://blacksoil.co.in/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-13"
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://blacksoil.co.in/our-story"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "showroom-b2b",
@@ -13232,8 +13235,11 @@
         "source_url": "https://seedsfincap.com/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-13"
+      "founded_year": {
+        "value": 2019,
+        "source_url": "https://www.seedsfincap.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "groyyo",
@@ -13341,9 +13347,14 @@
         "text": "Rents sanitised toys and books to families with young children through an online subscription that allows regular swaps.",
         "source_url": "https://www.theelefant.ai/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Sourabh Jain",
+          "source_url": "https://www.theelefant.ai/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "fifth-sense",
@@ -13371,9 +13382,17 @@
         "text": "Offers a no-code AI analytics tool that explains why business metrics change and sends alerts.",
         "source_url": "https://fireai.in/"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-13"
+      "founders": [
+        {
+          "name": "Vipul Prakash",
+          "source_url": "https://fireai.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://fireai.in/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "opigo",
@@ -13842,8 +13861,11 @@
         "source_url": "https://batterysmart.in/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2019,
+        "source_url": "https://www.batterysmart.in/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "batx-energies",
@@ -13962,8 +13984,11 @@
         "source_url": "https://bharatpe.com/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2018,
+        "source_url": "https://bharatpe.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "bharatsure",
@@ -14161,9 +14186,17 @@
         "text": "Runs boutique hotels and resorts in heritage and scenic locations across India.",
         "source_url": "https://www.brijhotels.com"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founders": [
+        {
+          "name": "Udit Kumar",
+          "source_url": "https://www.brijhotels.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2021,
+        "source_url": "https://www.brijhotels.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "burger-singh",
@@ -14721,9 +14754,26 @@
         "text": "Supplies packaging materials such as boxes and bubble wrap to businesses, with custom packaging design.",
         "source_url": "https://www.dcgpac.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Suresh Bansal",
+          "source_url": "https://www.dcgpac.com/"
+        },
+        {
+          "name": "Seema Bansal",
+          "source_url": "https://www.dcgpac.com/"
+        },
+        {
+          "name": "Sahil Bansal",
+          "source_url": "https://www.dcgpac.com/"
+        },
+        {
+          "name": "Subhasish Chakraborty",
+          "source_url": "https://www.dcgpac.com/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "decortwist",
@@ -15281,9 +15331,22 @@
         "text": "Runs a lending marketplace that matches borrowers with loans and investment products.",
         "source_url": "https://www.finfinity.co.in/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Pradeep Chauhan",
+          "source_url": "https://finfinity.co.in/"
+        },
+        {
+          "name": "Vijay Kadam",
+          "source_url": "https://finfinity.co.in/"
+        },
+        {
+          "name": "Mohit Jain",
+          "source_url": "https://finfinity.co.in/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "finqy",
@@ -15331,9 +15394,17 @@
         "text": "Provides no-code AI business intelligence that explains why company metrics change.",
         "source_url": "https://fireai.in/"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founders": [
+        {
+          "name": "Vipul Prakash",
+          "source_url": "https://fireai.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://fireai.in/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "firefly-diamonds",
@@ -15711,9 +15782,17 @@
         "text": "Lets families pay school and college fees in monthly instalments without interest.",
         "source_url": "https://grayquest.com/"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founders": [
+        {
+          "name": "Rishab Mehta",
+          "source_url": "https://www.grayquest.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2017,
+        "source_url": "https://www.grayquest.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "greengrahi",
@@ -15881,9 +15960,18 @@
         "text": "Lets investors buy fractional stakes in commercial real estate through regulated small investment trusts.",
         "source_url": "https://hbits.co/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Shiv Parekh",
+          "source_url": "https://hbits.co/"
+        },
+        {
+          "name": "Samir Bhandari",
+          "source_url": "https://hbits.co/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "heatronics",
@@ -16721,9 +16809,18 @@
         "text": "Provides AI legal research, due diligence and case management tools for law firms and companies.",
         "source_url": "https://www.legitquest.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Karan Kalia",
+          "source_url": "https://www.legitquest.com/about"
+        },
+        {
+          "name": "Himanshu Puri",
+          "source_url": "https://www.legitquest.com/about"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "lehlah",
@@ -16961,9 +17058,29 @@
         "text": "Runs a platform that matches empty shipping containers with new loads to avoid empty trips.",
         "source_url": "https://matchlog.delivery/"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founders": [
+        {
+          "name": "Dhruv Taneja",
+          "source_url": "https://matchlog.delivery/"
+        },
+        {
+          "name": "Harsh Vardhan Gupta",
+          "source_url": "https://matchlog.delivery/"
+        },
+        {
+          "name": "Manish Singh",
+          "source_url": "https://matchlog.delivery/"
+        },
+        {
+          "name": "Abhishek Baheti",
+          "source_url": "https://matchlog.delivery/"
+        }
+      ],
+      "founded_year": {
+        "value": 2020,
+        "source_url": "https://matchlog.delivery/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "maxvolt-energy",
@@ -17161,9 +17278,14 @@
         "text": "Provides card machines, soundboxes and payment gateways that let businesses accept digital payments.",
         "source_url": "https://mswipe.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Ketan Patel",
+          "source_url": "https://www.mswipe.com/about-us"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "mufin-green",
@@ -17232,8 +17354,11 @@
         "source_url": "https://nashermiles.com/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2017,
+        "source_url": "https://nashermiles.com/pages/llm-info"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "navadhan-capital",
@@ -17821,9 +17946,14 @@
         "text": "Makes bras, shapewear and breast accessories for women.",
         "source_url": "https://pinqpolka.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Manveen Sharma",
+          "source_url": "https://pinqpolka.com/pages/about-us"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "piper-serica",
@@ -17972,8 +18102,11 @@
         "source_url": "https://www.pristyncare.com:443/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2018,
+        "source_url": "https://www.pristyncare.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "probus",
@@ -18221,9 +18354,18 @@
         "text": "Sells refurbished and second-hand phones with a warranty.",
         "source_url": "https://refitglobal.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Avneet Singh",
+          "source_url": "https://refitglobal.com/"
+        },
+        {
+          "name": "Saket Saurav",
+          "source_url": "https://refitglobal.com/pages/about-us-refit-global"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "regrip",
@@ -18392,8 +18534,11 @@
         "source_url": "https://sammmm.com/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://sammmm.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "savesage",
@@ -18561,9 +18706,18 @@
         "text": "Cuts energy use in large commercial and industrial buildings by upgrading and running their cooling systems.",
         "source_url": "https://smartjoules.co.in/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Arjun P Gupta",
+          "source_url": "https://www.smartjoules.co.in/"
+        },
+        {
+          "name": "Ujjal Majumdar",
+          "source_url": "https://www.smartjoules.co.in/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "smartworks",
@@ -18591,9 +18745,22 @@
         "text": "Lets shoppers buy products on monthly instalments without a credit card.",
         "source_url": "https://snapmint.com/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Nalin Agrawal",
+          "source_url": "https://snapmint.com/about-us"
+        },
+        {
+          "name": "Anil Gelra",
+          "source_url": "https://snapmint.com/about-us"
+        },
+        {
+          "name": "Abhineet Sawa",
+          "source_url": "https://snapmint.com/about-us"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "snooplay",
@@ -18732,8 +18899,11 @@
         "source_url": "https://stupasports.ai/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2020,
+        "source_url": "https://stupasports.ai/about"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "subko-coffee",
@@ -18891,9 +19061,14 @@
         "text": "Rents toys and books to families through a subscription toy library.",
         "source_url": "https://www.theelefant.ai/"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Sourabh Jain",
+          "source_url": "https://www.theelefant.ai/"
+        }
+      ],
       "founded_year": null,
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "the-fresh-press",
@@ -19232,8 +19407,11 @@
         "source_url": "https://www.tyreplex.com/"
       },
       "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founded_year": {
+        "value": 2020,
+        "source_url": "https://www.tyreplex.com/about-us"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "ukhi",
@@ -19561,9 +19739,17 @@
         "text": "Advises wealthy families on investments, succession planning and family office matters.",
         "source_url": "https://waterfieldadvisors.com/"
       },
-      "founders": [],
-      "founded_year": null,
-      "checked_on": "2026-12-11"
+      "founders": [
+        {
+          "name": "Soumya Rajan",
+          "source_url": "https://waterfieldadvisors.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2011,
+        "source_url": "https://waterfieldadvisors.com/"
+      },
+      "checked_on": "2026-12-19"
     },
     {
       "slug": "weaver-services",
@@ -20164,7 +20350,866 @@
       "founders": [],
       "founded_year": null,
       "checked_on": "2026-12-13"
+    },
+    {
+      "slug": "aamra-seniors-club",
+      "description": {
+        "text": "Runs doctor-led senior day care centres in Gurgaon offering daily health check-ins, exercise, cognitive activities, and social engagement.",
+        "source_url": "https://www.aamra.life/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "astranova-mobility",
+      "description": {
+        "text": "Provides electric vehicle asset management and leasing services to help commercial fleet operators electrify their fleets.",
+        "source_url": "https://astranovamobility.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "bharat-semi",
+      "description": {
+        "text": "Builds programmable AI-enabled smart image sensors that combine sensing and processing on the device for machines and robotics.",
+        "source_url": "https://bharatsemi.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "bloom",
+      "description": {
+        "text": "Operates a chain of hotels across major Indian cities for business and leisure travellers.",
+        "source_url": "https://staybloom.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "bluewheelz",
+      "description": {
+        "text": "Operates electric commercial fleets as a monthly service for enterprise first-mile and mid-mile logistics, covering vehicles, drivers, and charging.",
+        "source_url": "https://bluwheelz.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "bumboo",
+      "description": {
+        "text": "Supplies sustainable food-service packaging, carry bags, tableware, and glass bottles for cloud kitchens, hotels, restaurants, and caterers.",
+        "source_url": "https://www.getbumboo.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "cropcoin",
+      "description": {
+        "text": "Develops organic fertilizers using seaweed science under the Pehle Jaisa brand to improve soil health for Indian farmers.",
+        "source_url": "https://pehlejaisa.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2022,
+        "source_url": "https://pehlejaisa.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "cumin-co-601e94840b62",
+      "description": {
+        "text": "Makes and sells enamel cast-iron cookware, kitchenware sets, and utensils designed for Indian cooking.",
+        "source_url": "https://www.cuminco.com/"
+      },
+      "founders": [
+        {
+          "name": "Niharika Joshi",
+          "source_url": "https://www.cuminco.com/"
+        },
+        {
+          "name": "Udit Lekhi",
+          "source_url": "https://www.cuminco.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://www.cuminco.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "dcdc-kidney-care",
+      "description": {
+        "text": "Operates a chain of kidney dialysis centres offering hemodialysis, home hemodialysis, peritoneal dialysis, and transplant support.",
+        "source_url": "https://dcdc.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "dweepi",
+      "description": {
+        "text": "Develops railway technology solutions using IoT, robotics, and AI and machine learning.",
+        "source_url": "https://www.dweepi.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2018,
+        "source_url": "https://www.dweepi.com/about-us"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "electrifi-mobility",
+      "description": {
+        "text": "Provides electric vehicle asset management and leasing services to help commercial fleets electrify, now operating under Astranova Mobility.",
+        "source_url": "https://astranovamobility.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "elixiir-foods",
+      "description": {
+        "text": "Operates an omnichannel grocery platform selling farm-sourced produce, organic dairy, meats, and gourmet foods.",
+        "source_url": "https://elixiirfoods.com/"
+      },
+      "founders": [
+        {
+          "name": "Arvind Mediratta",
+          "source_url": "https://elixiirfoods.com/founders"
+        },
+        {
+          "name": "Ambuj Narayan",
+          "source_url": "https://elixiirfoods.com/founders"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "euler-motors",
+      "description": {
+        "text": "Manufactures electric commercial cargo vehicles, including three-wheelers and four-wheelers, for businesses in India.",
+        "source_url": "https://www.eulermotors.com/en/"
+      },
+      "founders": [
+        {
+          "name": "Saurav Kumar",
+          "source_url": "https://www.eulermotors.com/en/"
+        }
+      ],
+      "founded_year": {
+        "value": 2018,
+        "source_url": "https://www.eulermotors.com/en/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "foxy",
+      "description": {
+        "text": "Runs an online retail platform selling beauty, grooming, and cosmetics products from third-party brands in India.",
+        "source_url": "https://www.foxy.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "gooat",
+      "description": {
+        "text": "Makes and sells high-protein overnight oats in multiple flavours without refined sugar under the GOAT Life brand.",
+        "source_url": "https://goatlife.co.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "harajuku-tokyo",
+      "description": {
+        "text": "Operates Japanese-style cafes, bakehouses, and food products in India under Craftpac Hospitality.",
+        "source_url": "https://harajukutokyocafe.jp/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "houseeazy",
+      "description": {
+        "text": "Runs a full-stack proptech platform for buying and selling ready-to-move resale homes in Noida, Ghaziabad, and Gurgaon.",
+        "source_url": "https://www.houseeazy.com/"
+      },
+      "founders": [
+        {
+          "name": "Deepak Bhatia",
+          "source_url": "https://www.houseeazy.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2021,
+        "source_url": "https://www.houseeazy.com/about-us"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "hyeglo-beauty",
+      "description": {
+        "text": "Makes and sells skincare-infused makeup products, including tinted moisturisers and lip oil stains, formulated for Indian skin.",
+        "source_url": "https://hyeglobeauty.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "irasmus",
+      "description": {
+        "text": "Develops AI-powered battery analytics software for electric mobility, stationary energy storage, charging, and battery manufacturing sectors.",
+        "source_url": "https://irasus.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "krieya",
+      "description": {
+        "text": "Makes and sells clinical-grade haircare serums and routines under the Days Ahead consumer brand.",
+        "source_url": "https://daysahead.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "mufin-green-finance",
+      "description": {
+        "text": "Provides financing solutions across electric mobility, solar, mediclaim, government-employee loans, and corporate lending.",
+        "source_url": "https://mufingreenfinance.com/about-us/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "mushin-innovative-labs",
+      "description": {
+        "text": "Builds manufacturing execution, quality control, traceability, and supplier governance software for factory operations.",
+        "source_url": "https://www.mushinlabs.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "naptapgo",
+      "description": {
+        "text": "Operates pod hotels with controlled sleeping pods and online reservations across Indian cities including Noida, Amritsar, Katra, and Hyderabad.",
+        "source_url": "https://www.naptapgo.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "pandas-box",
+      "description": {
+        "text": "Makes and sells mantra-chanting plush toys, musical books, and cultural learning gifts for children.",
+        "source_url": "https://pandasbox.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "pehle-jaisa",
+      "description": {
+        "text": "Develops organic fertilizers using seaweed science under Cropcoin Technologies to improve soil health for Indian farmers.",
+        "source_url": "https://pehlejaisa.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2022,
+        "source_url": "https://pehlejaisa.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "rotoris",
+      "description": {
+        "text": "Designs and sells mechanical and quartz watches directly to consumers.",
+        "source_url": "https://www.rotoris.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2025,
+        "source_url": "https://www.rotoris.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "savesage-club",
+      "description": {
+        "text": "Runs an app for managing multiple credit cards, tracking loyalty rewards, bill payments, and points redemption consultations.",
+        "source_url": "https://savesage.club/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "shoppin-5b3364234238",
+      "description": {
+        "text": "Runs an AI fashion discovery platform with visual search, virtual try-on, and custom hand-stitched made-to-measure outfits.",
+        "source_url": "https://shoppin.app/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "sugmya-finance",
+      "description": {
+        "text": "Provides secured and unsecured business loans and green climate finance products for micro and MSME entrepreneurs.",
+        "source_url": "https://www.sufinn.com/"
+      },
+      "founders": [
+        {
+          "name": "Brajmohan Singh",
+          "source_url": "https://www.sufinn.com/"
+        },
+        {
+          "name": "Vikas Singh",
+          "source_url": "https://www.sufinn.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2019,
+        "source_url": "https://www.sufinn.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "svastek",
+      "description": {
+        "text": "Develops respiratory and critical-care medical devices, including patented ALLTIP technology for simultaneous ventilation and enteral feeding.",
+        "source_url": "https://www.svastek.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "travclan",
+      "description": {
+        "text": "Runs a B2B travel platform enabling travel agents to book flights, hotels, and holiday packages.",
+        "source_url": "https://www.travclan.com/home"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "vidyasea",
+      "description": {
+        "text": "Provides AI-assisted overseas education counselling, university discovery, application support, test prep, visa assistance, and loan guidance for students.",
+        "source_url": "https://www.vidysea.com/"
+      },
+      "founders": [
+        {
+          "name": "Karunn Kandoi",
+          "source_url": "https://www.vidysea.com/"
+        },
+        {
+          "name": "Sameer Upadhyay",
+          "source_url": "https://www.vidysea.com/"
+        },
+        {
+          "name": "Navyata Goenka",
+          "source_url": "https://www.vidysea.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2023,
+        "source_url": "https://www.vidysea.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "vituscare",
+      "description": {
+        "text": "Operates dialysis centres providing hemodialysis, CRRT, plasmapheresis, and renal care services across India.",
+        "source_url": "https://www.vituscare.com/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "yu",
+      "description": {
+        "text": "Makes and sells packaged ready-to-eat foods and beverages, including noodles, soups, and pasta, without preservatives.",
+        "source_url": "https://www.yufoods.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "zavya",
+      "description": {
+        "text": "Designs and sells 925 sterling silver jewellery, including rings, necklaces, bracelets, and anklets, directly to consumers.",
+        "source_url": "https://www.zavya.co/"
+      },
+      "founders": [
+        {
+          "name": "Poem Kabra",
+          "source_url": "https://www.zavya.co/pages/about-us"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "acs-energy",
+      "description": {
+        "text": "Develops and manufactures power systems, industrial process controls, and UPI-enabled EV charging equipment under Ayka Control Systems.",
+        "source_url": "https://www.aykacontrolsystems.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "advance-mobility",
+      "description": {
+        "text": "Operates electric and commercial vehicle fleets for ride-sharing on the Uber platform.",
+        "source_url": "https://www.advancemobility.io/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "aerem-solutions",
+      "description": {
+        "text": "Runs a rooftop solar platform providing financing through its NBFC, equipment procurement, monitoring, and battery storage for homes, businesses, and EPCs.",
+        "source_url": "https://www.aerem.co/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2018,
+        "source_url": "https://www.aerem.co/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "albatross-energetics",
+      "description": {
+        "text": "Designs liquid desiccant air-conditioning and dehumidification systems for energy-efficient temperature and humidity control.",
+        "source_url": "https://www.albatross-energetics.in/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2021,
+        "source_url": "https://www.albatross-energetics.in/about-us"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "alimento-agro-foods",
+      "description": {
+        "text": "Makes and sells packaged snacks, roasted makhana, trail mixes, and instant meals under the Meal of the Moment brand.",
+        "source_url": "https://mealofthemoment.com/"
+      },
+      "founders": [
+        {
+          "name": "Prateek Bhagchandka",
+          "source_url": "https://mealofthemoment.com/pages/our-story-1"
+        },
+        {
+          "name": "Mugdha Bhagchandka",
+          "source_url": "https://mealofthemoment.com/pages/our-story-1"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "blacksoil-capital",
+      "description": {
+        "text": "Provides alternative credit and debt financing solutions to SMEs and new-economy enterprises as an RBI-registered NBFC.",
+        "source_url": "https://blacksoil.co.in/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://blacksoil.co.in/our-story"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "blacksoil-nbfc",
+      "description": {
+        "text": "Provides alternative credit and debt financing solutions to SMEs and new-economy enterprises as an RBI-registered NBFC.",
+        "source_url": "https://blacksoil.co.in/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://blacksoil.co.in/our-story"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "clayco-cosmetics",
+      "description": {
+        "text": "Makes and sells skincare and lip-care products inspired by traditional beauty rituals from around the world.",
+        "source_url": "https://clayco.in/pages/about"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "emiza-supply-chain-services",
+      "description": {
+        "text": "Provides third-party logistics, warehousing, fulfilment, and last-mile delivery services for consumer and e-commerce brands in India.",
+        "source_url": "https://www.emizainc.com/"
+      },
+      "founders": [
+        {
+          "name": "Jitendra Kumar",
+          "source_url": "https://www.emizainc.com/about-us/"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "freakins",
+      "description": {
+        "text": "Designs and sells women's and men's denim and casual apparel directly to consumers online.",
+        "source_url": "https://freakins.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "fullife-healthcare",
+      "description": {
+        "text": "Makes and sells effervescent vitamins, hydration, protein, and sports nutrition supplements under the Fast&Up brand.",
+        "source_url": "https://in.fastandup.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2015,
+        "source_url": "https://in.fastandup.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "hundo-pizza",
+      "description": {
+        "text": "Operates delivery-first gourmet pizza kitchens serving hand-tossed pizzas and pasta across Mumbai.",
+        "source_url": "https://www.hundopizza.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "infinity-fincorp",
+      "description": {
+        "text": "Operates an NBFC providing secured MSME loans, primarily loan against property, across Tier 2 and Tier 3 Indian cities.",
+        "source_url": "https://www.infinityfincorp.com/company-overview"
+      },
+      "founders": [
+        {
+          "name": "Shrikant Ravalkar",
+          "source_url": "https://www.infinityfincorp.com/company-overview"
+        }
+      ],
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://www.infinityfincorp.com/"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "kathy-s-beverages",
+      "description": {
+        "text": "Operates the Bobakat beverage brand selling bubble tea, boba drinks, matcha, shakes, ramen, and waffles across India.",
+        "source_url": "https://thebobakat.com/"
+      },
+      "founders": [
+        {
+          "name": "Dr. Rupali Ambegaokar",
+          "source_url": "https://thebobakat.com/our-story/"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "kisankonnect",
+      "description": {
+        "text": "Sources fresh farm produce and daily essentials directly from farmers for home delivery and farm stores.",
+        "source_url": "https://www.kisankonnect.in/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "klassroom",
+      "description": {
+        "text": "Provides hybrid online and classroom tutoring for school board students across offline centres and digital learning.",
+        "source_url": "https://www.klassroom.in/"
+      },
+      "founders": [
+        {
+          "name": "Alka Javeri",
+          "source_url": "https://www.klassroom.in/about"
+        },
+        {
+          "name": "Dhruv Javeri",
+          "source_url": "https://www.klassroom.in/about"
+        },
+        {
+          "name": "Dhumil Javeri",
+          "source_url": "https://www.klassroom.in/about"
+        }
+      ],
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://www.klassroom.in/about"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "lemonpeel",
+      "description": {
+        "text": "Builds an AI workspace for video, image, and audio production pipelines for creative teams and enterprises.",
+        "source_url": "https://www.lemonpeel.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "medront",
+      "description": {
+        "text": "Provides marketing attribution, server-side tracking, conversion APIs, and profitability analytics software for D2C and Shopify brands.",
+        "source_url": "https://booleanmaths.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "medront-datalabs",
+      "description": {
+        "text": "Provides marketing attribution, server-side tracking, conversion APIs, and profitability analytics software for D2C and Shopify brands.",
+        "source_url": "https://booleanmaths.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "mintifi",
+      "description": {
+        "text": "Provides supply chain and inventory financing solutions for SMEs and enterprise distribution networks.",
+        "source_url": "https://www.mintifi.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "neo-group",
+      "description": {
+        "text": "Provides wealth management and private-markets asset management services across credit, equities, and real assets.",
+        "source_url": "https://www.neo.group/"
+      },
+      "founders": [
+        {
+          "name": "Varun Bajpai",
+          "source_url": "https://www.neo.group/our-people"
+        },
+        {
+          "name": "Hemant Daga",
+          "source_url": "https://www.neo.group/our-people"
+        },
+        {
+          "name": "Puneet Jain",
+          "source_url": "https://www.neo.group/our-people"
+        },
+        {
+          "name": "Shajikumar Devakar",
+          "source_url": "https://www.neo.group/our-people"
+        },
+        {
+          "name": "AV Srikanth",
+          "source_url": "https://www.neo.group/our-people"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "neysa-ai",
+      "description": {
+        "text": "Offers GPU-based AI cloud infrastructure and managed services for training, inference, and production AI governance.",
+        "source_url": "https://neysa.ai/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "nobel-hygiene",
+      "description": {
+        "text": "Manufactures adult and household absorbent hygiene products in India.",
+        "source_url": "https://www.nobelhygiene.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "prosparity",
+      "description": {
+        "text": "Provides financing, servicing, resale, and refinancing for electric two-wheelers and three-wheelers across Tier 2 and Tier 3 Indian cities.",
+        "source_url": "https://prosparity.in/en"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "qubehealth-pay",
+      "description": {
+        "text": "Provides employer-sponsored healthcare payment infrastructure and interest-free medical credit lines for employees.",
+        "source_url": "https://www.qubehealth.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "rebel-foods",
+      "description": {
+        "text": "Operates a chain of internet restaurants and cloud-kitchen food brands powered by its own kitchen operating system.",
+        "source_url": "https://www.rebelfoods.com/"
+      },
+      "founders": [],
+      "founded_year": {
+        "value": 2011,
+        "source_url": "https://www.rebelfoods.com/who-we-are"
+      },
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "ring",
+      "description": {
+        "text": "Offers digital personal and business loans and insurance through the Kissht/RING mobile lending app.",
+        "source_url": "https://www.kissht.com/paywithring"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "saarathi-finance",
+      "description": {
+        "text": "Operates an NBFC providing business loans and credit solutions for MSMEs in India.",
+        "source_url": "https://www.saarathifinance.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "style-union",
+      "description": {
+        "text": "Designs and sells affordable everyday apparel for men, women, and kids through retail stores and online.",
+        "source_url": "https://styleunion.in/pages/new-about-us"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "the-baker-s-dozen",
+      "description": {
+        "text": "Bakes and sells sourdough bread, cakes, and packaged baked goods across Indian cities.",
+        "source_url": "https://www.thebakersdozen.in/about-us/"
+      },
+      "founders": [
+        {
+          "name": "Aditi Handa",
+          "source_url": "https://www.thebakersdozen.in/about-us/"
+        },
+        {
+          "name": "Sneh Jain",
+          "source_url": "https://www.thebakersdozen.in/about-us/"
+        }
+      ],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "the-croffle-guys",
+      "description": {
+        "text": "Operates dessert cafes in Mumbai serving croffles and specialty beverages.",
+        "source_url": "https://www.thecroffleguys.com/"
+      },
+      "founders": [],
+      "founded_year": null,
+      "checked_on": "2026-12-19"
+    },
+    {
+      "slug": "truboard-partners",
+      "description": {
+        "text": "Builds data and AI asset performance management software for lenders, equity investors, and real and financial asset owners.",
+        "source_url": "https://truboardpartners.com/"
+      },
+      "founders": [
+        {
+          "name": "Srickant Rajagopal",
+          "source_url": "https://truboardpartners.com/"
+        },
+        {
+          "name": "Vipul Thakore",
+          "source_url": "https://truboardpartners.com/"
+        },
+        {
+          "name": "Nandkumar Surti",
+          "source_url": "https://truboardpartners.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2020,
+        "source_url": "https://truboardpartners.com/our-journey.html"
+      },
+      "checked_on": "2026-12-19"
     }
   ],
-  "checked_on": "2026-12-11"
+  "checked_on": "2026-12-19"
 }

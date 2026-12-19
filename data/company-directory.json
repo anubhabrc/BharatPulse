@@ -39940,7 +39940,16 @@
         "note": "The company's own site gives an address in Gurugram."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Nishant Behl",
+          "source_url": "https://us.emb.global/"
+        },
+        {
+          "name": "Rohan Raj Barua",
+          "source_url": "https://us.emb.global/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -42624,7 +42633,16 @@
         "note": "The company's own site gives an address in Delhi."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Akash Singh",
+          "source_url": "https://unbubble.co/"
+        },
+        {
+          "name": "Adesh Ghisare",
+          "source_url": "https://unbubble.co/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -43005,7 +43023,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2015,
+        "source_url": "https://www.awfis.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -44487,7 +44508,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2022,
+        "source_url": "https://moldocbiotech.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -45576,7 +45600,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2015,
+        "source_url": "https://cityfurnish.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -51300,7 +51327,12 @@
         "note": "The company's own site gives an address in Gurugram."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Max Kushnir",
+          "source_url": "https://www.sova.health/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -52663,8 +52695,20 @@
         "note": "The company's own site gives an address in Mumbai."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Gagan Maini",
+          "source_url": "https://www.oneassist.in/"
+        },
+        {
+          "name": "Subrat Pani",
+          "source_url": "https://www.oneassist.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2011,
+        "source_url": "https://oneassist.in/aboutus/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -52856,7 +52900,16 @@
         "note": "The company's own site gives an address in Mumbai."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Sudhir Bania",
+          "source_url": "https://transpact.in/management-team/"
+        },
+        {
+          "name": "Anis Choudhary",
+          "source_url": "https://transpact.in/management-team/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -52955,7 +53008,16 @@
         "note": "The company's own site gives an address in Mumbai."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Prof. Amartya Mukhopadhyay",
+          "source_url": "https://vaultionixenergy.com/"
+        },
+        {
+          "name": "Akash Yaduvanshi",
+          "source_url": "https://vaultionixenergy.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -56403,8 +56465,20 @@
         "note": "The company's own site gives an address: SINE Office, 7th Floor RBTIC Building A. S. Marg Mumbai Mumbai Maharashtra India 400076"
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Prof. Dipankar Saha",
+          "source_url": "https://www.matterwave.in/"
+        },
+        {
+          "name": "Prof. Swaroop Ganguly",
+          "source_url": "https://www.matterwave.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://www.matterwave.in/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -57401,7 +57475,16 @@
         "note": "The company's own site gives an address: 1st Floor, C-112, Sector-2, Noida, Uttar pradesh, 201301"
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Anurag Garg",
+          "source_url": "https://nivesh.com/"
+        },
+        {
+          "name": "Sridhar Srinivasan",
+          "source_url": "https://nivesh.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -58396,7 +58479,12 @@
         "note": "The company's own site gives an address: Mumbai - 400051"
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Redickaa Subrammanian",
+          "source_url": "https://www.resulticks.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -58805,8 +58893,16 @@
         "note": "The company's own site gives an address: 22nd Floor, Ireo Grand View Tower, Sector 58, Gurugram, Haryana, 122002"
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Shumita Kakkar",
+          "source_url": "https://www.unitedwecare.com/in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2019,
+        "source_url": "https://www.unitedwecare.com/in/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -59210,7 +59306,16 @@
         "note": "The company's own site gives an address: Gurgaon - 122001"
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Utkarsh Khandelwal",
+          "source_url": "https://www.infloso.ai/"
+        },
+        {
+          "name": "Bharat Kishnani",
+          "source_url": "https://www.infloso.ai/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -59500,7 +59605,16 @@
         "note": "Reviewed company location evidence for Mumbai."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Aakrit Vaish",
+          "source_url": "https://www.haptik.ai/"
+        },
+        {
+          "name": "Swapan Rajdev",
+          "source_url": "https://www.haptik.ai/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -59640,7 +59754,24 @@
         "note": "Reviewed company location evidence for Gurugram."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Mandeep Manocha",
+          "source_url": "https://www.cashify.in/about-us"
+        },
+        {
+          "name": "Amit Sethi",
+          "source_url": "https://www.cashify.in/about-us"
+        },
+        {
+          "name": "Nakul Kumar",
+          "source_url": "https://www.cashify.in/about-us"
+        },
+        {
+          "name": "Siddhant Dhingra",
+          "source_url": "https://www.cashify.in/about-us"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -59686,7 +59817,20 @@
         "note": "Reviewed company location evidence for Mumbai, Gurugram."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Sachin Agrawal",
+          "source_url": "https://www.bizongo.com/about-us"
+        },
+        {
+          "name": "Ankit Tomar",
+          "source_url": "https://www.bizongo.com/about-us"
+        },
+        {
+          "name": "Aniket Deb",
+          "source_url": "https://www.bizongo.com/about-us"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -59781,7 +59925,16 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Aseem Trivedi",
+          "source_url": "https://www.novasensa.com/"
+        },
+        {
+          "name": "Vanessa Lacayo",
+          "source_url": "https://www.novasensa.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -59879,7 +60032,12 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Ravi Kaushik",
+          "source_url": "https://airth.in/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -60076,7 +60234,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2016,
+        "source_url": "https://callerdesk.io/company/about-us/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -60225,7 +60386,16 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Vandana Jain",
+          "source_url": "https://www.diagnomitra.com/about"
+        },
+        {
+          "name": "Ankit Sharma",
+          "source_url": "https://www.diagnomitra.com/about"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -60422,7 +60592,12 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Abhiraj Singh",
+          "source_url": "https://www.grootin.in/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -60472,7 +60647,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2019,
+        "source_url": "https://livingthings.ai/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -60667,8 +60845,24 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Prof. Swatantra Pratap Singh",
+          "source_url": "https://nervaiu.com/"
+        },
+        {
+          "name": "Pawan Kumar",
+          "source_url": "https://nervaiu.com/"
+        },
+        {
+          "name": "Neha Singh",
+          "source_url": "https://nervaiu.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2025,
+        "source_url": "https://nervaiu.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -61011,7 +61205,20 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Kapil Kapoor",
+          "source_url": "https://vayuguard.com/"
+        },
+        {
+          "name": "Avinash Kumar Goyal",
+          "source_url": "https://vayuguard.com/"
+        },
+        {
+          "name": "Parvinder Kaur",
+          "source_url": "https://vayuguard.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -61110,7 +61317,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://litlamps.in/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -61357,7 +61567,16 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Raj Jadhav",
+          "source_url": "https://tutor-swan.com/about"
+        },
+        {
+          "name": "Vicky Kosambiya",
+          "source_url": "https://tutor-swan.com/about"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -61407,7 +61626,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2023,
+        "source_url": "https://www.spectronrobotics.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -61544,7 +61766,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 1987,
+        "source_url": "https://cordscable.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -61691,7 +61916,16 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Shantanu Pathak",
+          "source_url": "https://caremother.in/"
+        },
+        {
+          "name": "Nikesh Ingle",
+          "source_url": "https://caremother.in/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -61888,8 +62122,20 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Rishabh Patel",
+          "source_url": "https://www.dumpinbin.com/"
+        },
+        {
+          "name": "Nitin Yadav",
+          "source_url": "https://www.dumpinbin.com/"
+        }
+      ],
+      "founded_year": {
+        "value": 2017,
+        "source_url": "https://www.dumpinbin.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -62905,7 +63151,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://silsha.com/about"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -63096,7 +63345,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2015,
+        "source_url": "https://shipwaves.com/about-us"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -63144,7 +63396,12 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Akshay Ghorpade",
+          "source_url": "https://prevalentautomotive.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -63242,7 +63499,12 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Dhananjay Jha",
+          "source_url": "https://naikroop.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -63340,7 +63602,20 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Ajay Maurya",
+          "source_url": "https://gprobo.com/"
+        },
+        {
+          "name": "Abdul Rehman Shah",
+          "source_url": "https://gprobo.com/"
+        },
+        {
+          "name": "Vandan Chauhan",
+          "source_url": "https://gprobo.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -64002,7 +64277,20 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Rajeev Singh",
+          "source_url": "https://scooton.app/about/"
+        },
+        {
+          "name": "Swarnim Muwar",
+          "source_url": "https://scooton.app/about/"
+        },
+        {
+          "name": "Lalit Sagar",
+          "source_url": "https://scooton.app/about/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -64046,7 +64334,12 @@
         "note": "City presence checked against the company’s own location evidence."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Nazneen Hamid",
+          "source_url": "https://techinvention.com/about"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -64285,7 +64578,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2009,
+        "source_url": "https://www.e2enetworks.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -64380,7 +64676,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2023,
+        "source_url": "https://onsiteteams.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -64725,8 +65024,24 @@
         "note": "The company contact describes its Gurugram and Panchkula footprint. Preserve Panchkula as the source location."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Dr Ashvini Jakhar",
+          "source_url": "https://www.prozo.com/"
+        },
+        {
+          "name": "Neehar Modi",
+          "source_url": "https://www.prozo.com/about-us/our-clients/"
+        },
+        {
+          "name": "Sai Gole",
+          "source_url": "https://www.prozo.com/about-us/our-clients/"
+        }
+      ],
+      "founded_year": {
+        "value": 2015,
+        "source_url": "https://www.prozo.com/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
@@ -64827,7 +65142,20 @@
         "country": "India",
         "source_url": "https://credgenics.com/contact-us"
       },
-      "founders": [],
+      "founders": [
+        {
+          "name": "Anand Agrawal",
+          "source_url": "https://credgenics.com/"
+        },
+        {
+          "name": "Rishabh Goel",
+          "source_url": "https://credgenics.com/"
+        },
+        {
+          "name": "Mayank Khera",
+          "source_url": "https://credgenics.com/"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -64879,8 +65207,16 @@
         "note": "The company gives a Mumbai business contact. Its insurance site separately labels a registered office. The first-party sources support Mumbai presence without resolving an office pin."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Varun Gera",
+          "source_url": "https://www.healthassure.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2011,
+        "source_url": "https://www.healthassure.in/"
+      },
       "careers": null,
       "tags": [],
       "registry_check": "pending",
@@ -65036,7 +65372,20 @@
         "note": "The company lists clinical operations across these cities. The locations are treatment facilities."
       },
       "headquarters": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Jatin Kothari",
+          "source_url": "https://www.apexkidneycare.com/about/our-story"
+        },
+        {
+          "name": "Rajesh Kumar",
+          "source_url": "https://www.apexkidneycare.com/about/our-story"
+        },
+        {
+          "name": "Viswanath Billa",
+          "source_url": "https://www.apexkidneycare.com/about/our-story"
+        }
+      ],
       "founded_year": null,
       "careers": null,
       "tags": [],
@@ -65144,7 +65493,10 @@
       },
       "headquarters": null,
       "founders": [],
-      "founded_year": null,
+      "founded_year": {
+        "value": 2024,
+        "source_url": "https://www.hify.club/"
+      },
       "careers": {
         "url": "https://www.hify.club/careers",
         "source_url": "https://www.hify.club/careers"
@@ -65357,8 +65709,16 @@
         "note": "The company expressly identifies its Gurugram corporate office and a separate New Delhi registered office."
       },
       "headquarters": null,
-      "founders": [],
-      "founded_year": null,
+      "founders": [
+        {
+          "name": "Viraj Bahl",
+          "source_url": "https://veeba.in/"
+        }
+      ],
+      "founded_year": {
+        "value": 2013,
+        "source_url": "https://veeba.in/"
+      },
       "careers": null,
       "tags": [],
       "evidence": [
