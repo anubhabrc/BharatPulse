@@ -4,7 +4,8 @@ import {sumUsd,type ArchiveSnapshot} from './notion-archive';
 
 const slug=z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 export const companyMerges=z.array(z.object({
-  from:slug,to:slug,alias:z.string().min(2),website:z.url().nullable(),registration:z.string().min(2),
+  from:slug,to:slug,alias:z.string().min(2),website:z.url().nullable(),registration:z.string().min(2).nullable(),
+  basis:z.string().min(10).optional(),
 })).parse(data);
 
 const targets=new Map(companyMerges.map(merge=>[merge.from,merge.to]));
@@ -13,6 +14,23 @@ if(targets.size!==companyMerges.length||companyMerges.some(({to})=>targets.has(t
 
 export function canonicalCompanySlug(slug:string):string {
   return targets.get(slug)??slug;
+}
+
+/** Slugs merged into the given canonical slug (empty for most companies). */
+export function mergedAliasSlugs(slug:string):string[] {
+  return companyMerges.filter(merge=>merge.to===slug).map(merge=>merge.from);
+}
+
+/** Keep one record per canonical key, preferring the canonical company's own record over a merged duplicate's. */
+export function preferCanonical<T>(rows:T[],slugOf:(row:T)=>string,keyOf:(row:T,canonical:string)=>string):T[] {
+  const own=(row:T)=>canonicalCompanySlug(slugOf(row))===slugOf(row);
+  const seen=new Set<string>(),out:T[]=[];
+  for(const row of [...rows.filter(own),...rows.filter(row=>!own(row))]){
+    const key=keyOf(row,canonicalCompanySlug(slugOf(row)));
+    if(seen.has(key))continue;
+    seen.add(key);out.push(row);
+  }
+  return rows.filter(row=>out.includes(row));
 }
 
 /** Project reviewed identities without modifying individual source rounds or their citations. */

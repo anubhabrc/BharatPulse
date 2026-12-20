@@ -12,13 +12,17 @@ import logoManifest from '../../data/company-logos.json';
 import {bengaluruPeriphery} from '@/domain/bengaluru-geo-scope';
 import {companyLifecycle} from '@/domain/company-lifecycle';
 import {publishedCompanyLogo} from '@/domain/company-logo';
+import {canonicalCompanySlug} from '@/domain/company-merges';
 import {buildCompanyFacts,summarizeRows} from '@/domain/company-facts';
 import {companyFiltersSchema,filterArchiveRows} from '@/domain/archive-queries';
 import type {CompanySource} from '@/domain/notion-archive';
 
 const infoBySlug=new Map(companyInfo.map(info=>[info.slug,info]));
 const officeBySlug=new Map<string,typeof offices[number]>();for(const office of offices)if(!officeBySlug.has(office.company_slug))officeBySlug.set(office.company_slug,office);
-const logoBySlug=new Map(logoManifest.logos.filter(logo=>publishedCompanyLogo(logo.company_slug)).map(logo=>[logo.company_slug,logo]));
+const logoBySlug=new Map<string,typeof logoManifest.logos[number]>();
+// Own logo first; a merged duplicate's logo stands in only when the canonical company has none (#114).
+for(const logo of logoManifest.logos.filter(logo=>publishedCompanyLogo(logo.company_slug)).sort((a,b)=>Number(canonicalCompanySlug(a.company_slug)!==a.company_slug)-Number(canonicalCompanySlug(b.company_slug)!==b.company_slug)))
+  if(!logoBySlug.has(canonicalCompanySlug(logo.company_slug)))logoBySlug.set(canonicalCompanySlug(logo.company_slug),logo);
 const edgeOfCity=bengaluruPeriphery(identities.companies,geography);
 const operatingHistory=companyLifecycle(identities.companies,lifecycle);
 const outsideBengaluru=new Set(cityExclusions.records.map(record=>record.company_slug));

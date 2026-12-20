@@ -5,7 +5,7 @@ import directoryData from '../data/company-directory.json';
 import officeData from '../data/bengaluru-offices.json';
 import identityData from '../data/company-identity-review.json';
 import {composeCatalog} from '../src/domain/catalog';
-import {canonicalCompanySlug,companyMerges,mergeCompanyRecords} from '../src/domain/company-merges';
+import {canonicalCompanySlug,companyMerges,mergeCompanyRecords,preferCanonical} from '../src/domain/company-merges';
 import {applyIdentityReviews} from '../src/domain/company-identity';
 import {parseDirectoryEntries} from '../src/domain/directory-profile';
 import {parseOffices} from '../src/domain/offices';
@@ -41,9 +41,12 @@ test('reviewed aliases preserve original funding rounds and the Lumio office coo
       assert.deepEqual(canonical.rounds.find(item=>item.id===round.id),round);
   }
   assert.equal(companies.get('indkal')?.rounds.length,2);
-  const offices=parseOffices(officeData.offices.map(office=>({...office,company_slug:canonicalCompanySlug(office.company_slug)})));
+  // A merged duplicate's office stands in only when the canonical company has none in that city (#114).
+  const kept=preferCanonical(officeData.offices as typeof officeData.offices,office=>office.company_slug,(office,canonical)=>canonical+'|'+office.city);
+  const offices=parseOffices(kept.map(office=>({...office,company_slug:canonicalCompanySlug(office.company_slug)})));
   const old=officeData.offices.find(office=>office.company_slug==='circuit-house-technologies')!;
   assert.deepEqual(offices.find(office=>office.company_slug==='lumio'),{...old,company_slug:'lumio'});
-  assert.equal(offices.length,officeData.offices.length);
+  assert.equal(offices.length,kept.length);
+  assert.equal(offices.filter(office=>office.company_slug==='ultraviolette').length,1);
   assert.equal(catalog.companies.reduce((total,company)=>total+company.rounds.length,0),source.coverage.event_count);
 });

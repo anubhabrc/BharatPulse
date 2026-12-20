@@ -2,9 +2,9 @@ import 'server-only';
 import info from '../../data/company-info.json';
 import {parseCompanyInfo} from '@/domain/company-info';
 import {catalog,directoryEntries} from './catalog';
-import {canonicalCompanySlug} from '@/domain/company-merges';
+import {canonicalCompanySlug,preferCanonical} from '@/domain/company-merges';
 const known=new Set(catalog.companies.map(company=>company.slug));
-const previous=info.companies.filter(profile=>known.has(canonicalCompanySlug(profile.slug)));
+const previous=preferCanonical(info.companies.filter(profile=>known.has(canonicalCompanySlug(profile.slug))),profile=>profile.slug,(_,canonical)=>canonical);
 const profiles=new Map(previous.map(profile=>[canonicalCompanySlug(profile.slug),{...profile,slug:canonicalCompanySlug(profile.slug)}]));
 for(const entry of directoryEntries){
   const old=profiles.get(entry.slug),description=entry.description??old?.description;
