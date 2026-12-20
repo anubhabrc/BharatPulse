@@ -69008,6 +69008,1077 @@
         "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
         "checked_on": "2026-12-20"
       }
+    },
+    {
+      "slug": "zomato",
+      "brand_name": "Zomato",
+      "aliases": [
+        "Eternal",
+        "Eternal Limited",
+        "Zomato Limited"
+      ],
+      "website_url": "https://www.zomato.com/",
+      "description": {
+        "text": "Food delivery and restaurant discovery app; its listed parent Eternal also runs Blinkit, District and Hyperpure.",
+        "source_url": "https://www.zomato.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://www.zomato.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Zomato",
+        "note": "Wikipedia gives Gurugram as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-innovaccer-to-zomato-440-mn-raised-by-indian-startups-february-22-27/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zomato.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Zomato",
+          "note": "Wikipedia gives Gurugram as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "paytm",
+      "brand_name": "Paytm",
+      "aliases": [
+        "One97 Communications",
+        "One97"
+      ],
+      "website_url": "https://paytm.com/",
+      "description": {
+        "text": "Payments app and merchant platform offering UPI, QR and card devices, plus credit and wealth products; listed as One97 Communications.",
+        "source_url": "https://paytm.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://paytm.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://paytm.com/about-us",
+        "note": "The company's own page gives its Noida office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://elevationcapital.com/",
+          "note": "Investor portfolio page lists the company (Elevation Capital)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://paytm.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://paytm.com/about-us",
+          "note": "The company's own page gives its Noida office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "makemytrip",
+      "brand_name": "MakeMyTrip",
+      "aliases": [
+        "MMT",
+        "MakeMyTrip Limited"
+      ],
+      "website_url": "https://www.makemytrip.com/",
+      "description": {
+        "text": "Online travel booking platform for flights, hotels, holidays, trains and buses; Nasdaq-listed.",
+        "source_url": "https://www.makemytrip.com/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://www.makemytrip.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/MakeMyTrip",
+        "note": "Wikipedia gives Gurugram as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://elevationcapital.com/",
+          "note": "Investor portfolio page lists the company (Elevation Capital)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.makemytrip.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/MakeMyTrip",
+          "note": "Wikipedia gives Gurugram as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "nykaa",
+      "brand_name": "Nykaa",
+      "aliases": [
+        "FSN E-Commerce Ventures",
+        "FSN E-Commerce"
+      ],
+      "website_url": "https://www.nykaa.com/",
+      "description": {
+        "text": "Online and offline retailer of beauty, personal care and fashion products, with its own house brands.",
+        "source_url": "https://www.nykaa.com/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://www.nykaa.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Nykaa",
+        "note": "Wikipedia gives Mumbai as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.nseindia.com/get-quotes/equity?symbol=NYKAA",
+          "note": "Listed on the National Stock Exchange of India (symbol NYKAA)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.nykaa.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Nykaa",
+          "note": "Wikipedia gives Mumbai as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "tata-1mg",
+      "brand_name": "Tata 1mg",
+      "aliases": [
+        "1mg",
+        "Tata 1MG Healthcare Solutions"
+      ],
+      "website_url": "https://www.1mg.com/",
+      "description": {
+        "text": "Online pharmacy and health platform for medicines, lab tests and doctor consultations, owned by Tata Digital.",
+        "source_url": "https://www.1mg.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.1mg.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.1mg.com/contactus",
+        "note": "The company's own contact page gives its Gurugram address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-tata-1mg-to-zippmat-225-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.1mg.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.1mg.com/contactus",
+          "note": "The company's own contact page gives its Gurugram address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "games24x7",
+      "brand_name": "Games24x7",
+      "aliases": [
+        "RummyCircle",
+        "My11Circle"
+      ],
+      "website_url": "https://www.games24x7.com/",
+      "description": {
+        "text": "Online games company behind RummyCircle, My11Circle and casual titles under U Games.",
+        "source_url": "https://www.games24x7.com/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://www.games24x7.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://business-standard.com/amp/article/companies/games24x7-raises-75-mn-from-tiger-global-others-at-2-5-bn-valuation-122033001144_1.html",
+        "note": "Business Standard describes it as Mumbai-headquartered."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://yourstory.com/2022/03/funding-games24x7-startup-malabar-investment-tiger-global-gaming",
+          "note": "Funding report on its 2022 round led by Malabar Investment with Tiger Global."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.games24x7.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://business-standard.com/amp/article/companies/games24x7-raises-75-mn-from-tiger-global-others-at-2-5-bn-valuation-122033001144_1.html",
+          "note": "Business Standard describes it as Mumbai-headquartered."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "winzo",
+      "brand_name": "WinZO",
+      "aliases": [
+        "WinZO Games"
+      ],
+      "website_url": "https://www.winzogames.com/",
+      "description": {
+        "text": "Mobile gaming platform with skill-based multiplayer games in Indian languages.",
+        "source_url": "https://www.winzogames.com/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://www.winzogames.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/buzz/gaming-platform-winzo-announces-game-developer-fund-of-5-mn",
+        "note": "Inc42 describes it as Delhi-based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://yourstory.com/2020/09/funding-startup-vernacular-gaming-winzo-series-b-makers-fund",
+          "note": "Funding report on its Series B led by Makers Fund and Courtside Ventures."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.winzogames.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/buzz/gaming-platform-winzo-announces-game-developer-fund-of-5-mn",
+          "note": "Inc42 describes it as Delhi-based."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "healthians",
+      "brand_name": "Healthians",
+      "aliases": [
+        "Expedient Healthcare Marketing"
+      ],
+      "website_url": "https://www.healthians.com/",
+      "description": {
+        "text": "At-home diagnostics service that books blood tests and health checkups with sample collection from home.",
+        "source_url": "https://www.healthians.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.healthians.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.healthians.com/contact-us",
+        "note": "The company's own contact page gives its Gurugram address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-3-bn-raised-by-indian-startups-this-week-3/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthians.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthians.com/contact-us",
+          "note": "The company's own contact page gives its Gurugram address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "mcaffeine",
+      "brand_name": "mCaffeine",
+      "aliases": [
+        "Pep Technologies"
+      ],
+      "website_url": "https://www.mcaffeine.com/",
+      "description": {
+        "text": "Caffeine-based skin, hair and body care brand sold online and in stores.",
+        "source_url": "https://www.mcaffeine.com/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://www.mcaffeine.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.mcaffeine.com/pages/contact-us",
+        "note": "The company's own contact page gives its Mumbai address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.blacksoil.co.in/",
+          "note": "Investor portfolio page lists the company (BlackSoil)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.mcaffeine.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.mcaffeine.com/pages/contact-us",
+          "note": "The company's own contact page gives its Mumbai address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "pepperfry",
+      "brand_name": "Pepperfry",
+      "aliases": [
+        "Trendsutra Platform Services"
+      ],
+      "website_url": "https://www.pepperfry.com/",
+      "description": {
+        "text": "Furniture and home goods marketplace with an online store and studios across Indian cities.",
+        "source_url": "https://www.pepperfry.com/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://www.pepperfry.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Pepperfry",
+        "note": "Wikipedia gives Mumbai as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-8-bn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.pepperfry.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Pepperfry",
+          "note": "Wikipedia gives Mumbai as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "bewakoof",
+      "brand_name": "Bewakoof",
+      "aliases": [
+        "Bewakoof Brands",
+        "Bewakoof.com"
+      ],
+      "website_url": "https://www.bewakoof.com/",
+      "description": {
+        "text": "Online casual-wear brand selling T-shirts, joggers and licensed merchandise; majority-owned by Aditya Birla Fashion's TMRW since 2022.",
+        "source_url": "https://www.bewakoof.com/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://www.bewakoof.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/buzz/d2c-fashion-brand-bewakoof-raises-inr-60-cr-from-investcorp-others",
+        "note": "Inc42 describes it as Mumbai-based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-table-space-to-dehaat-558-mn-raised-by-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.bewakoof.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/buzz/d2c-fashion-brand-bewakoof-raises-inr-60-cr-from-investcorp-others",
+          "note": "Inc42 describes it as Mumbai-based."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "snapdeal",
+      "brand_name": "Snapdeal",
+      "aliases": [
+        "AceVector",
+        "Jasper Infotech"
+      ],
+      "website_url": "https://www.snapdeal.com/",
+      "description": {
+        "text": "Value-focused online marketplace for fashion, home and everyday goods; part of the AceVector group.",
+        "source_url": "https://www.snapdeal.com/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://www.snapdeal.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Snapdeal",
+        "note": "Wikipedia gives New Delhi as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://nexusvp.com/",
+          "note": "Investor portfolio page lists the company (Nexus Venture Partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.snapdeal.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Snapdeal",
+          "note": "Wikipedia gives New Delhi as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "gupshup",
+      "brand_name": "Gupshup",
+      "aliases": [
+        "Webaroo"
+      ],
+      "website_url": "https://www.gupshup.ai/",
+      "description": {
+        "text": "Conversational messaging platform that lets businesses run marketing, sales and support over WhatsApp, SMS and chat; headquartered in San Francisco.",
+        "source_url": "https://www.gupshup.ai/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://www.gupshup.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://india.entrepreneur.com/en-in/finance/gupshup-turns-unicorn-after-raising-100-mn-from-tiger/368945",
+        "note": "Entrepreneur India describes its operations in Mumbai and the US."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://india.entrepreneur.com/en-in/finance/gupshup-turns-unicorn-after-raising-100-mn-from-tiger/368945",
+          "note": "Funding report on its $100M round from Tiger Global."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.gupshup.ai/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://india.entrepreneur.com/en-in/finance/gupshup-turns-unicorn-after-raising-100-mn-from-tiger/368945",
+          "note": "Entrepreneur India describes its operations in Mumbai and the US."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "dream-sports",
+      "brand_name": "Dream Sports",
+      "aliases": [
+        "Dream11",
+        "FanCode",
+        "DreamSetGo"
+      ],
+      "website_url": "https://www.dreamsports.group/",
+      "description": {
+        "text": "Sports technology group behind Dream11, FanCode and DreamSetGo.",
+        "source_url": "https://www.dreamsports.group/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://www.dreamsports.group/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Dream_Sports",
+        "note": "Wikipedia gives Mumbai as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://kalaari.com/portfolio/dream11",
+          "note": "Investor portfolio page lists the company (Kalaari Capital)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dreamsports.group/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Dream_Sports",
+          "note": "Wikipedia gives Mumbai as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "netcore-cloud",
+      "brand_name": "Netcore Cloud",
+      "aliases": [
+        "Netcore",
+        "Netcore Solutions"
+      ],
+      "website_url": "https://netcorecloud.com/",
+      "description": {
+        "text": "Customer engagement and email delivery platform used by brands for personalised messaging across channels.",
+        "source_url": "https://netcorecloud.com/"
+      },
+      "sector": {
+        "text": "Marketing Tech",
+        "source_url": "https://netcorecloud.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Netcore_Cloud",
+        "note": "Wikipedia gives Mumbai as the headquarters."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://netcorecloud.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Netcore_Cloud",
+          "note": "Wikipedia gives Mumbai as the headquarters."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Large, largely bootstrapped Mumbai marketing-technology company with no investor portfolio or funding-report listing; established by its live site and independent coverage (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "drip-capital",
+      "brand_name": "Drip Capital",
+      "aliases": [],
+      "website_url": "https://www.dripcapital.com/",
+      "description": {
+        "text": "Trade finance lender that funds invoices and working capital for small exporters and importers; headquartered in Palo Alto with its India office in Mumbai.",
+        "source_url": "https://www.dripcapital.com/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://www.dripcapital.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Drip_Capital",
+        "note": "Wikipedia records its Mumbai operations."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/",
+          "note": "Investor portfolio page lists the company (Peak XV Partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dripcapital.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://en.wikipedia.org/wiki/Drip_Capital",
+          "note": "Wikipedia records its Mumbai operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "jiraaf",
+      "brand_name": "Jiraaf",
+      "aliases": [],
+      "website_url": "https://www.jiraaf.com/",
+      "description": {
+        "text": "Online platform for investing in bonds and other fixed-income products.",
+        "source_url": "https://www.jiraaf.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.jiraaf.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.jiraaf.com/contact-us",
+        "note": "The company's own contact page gives its Bengaluru address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-557-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.jiraaf.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.jiraaf.com/contact-us",
+          "note": "The company's own contact page gives its Bengaluru address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "sensibull",
+      "brand_name": "Sensibull",
+      "aliases": [
+        "Riskilla Technologies"
+      ],
+      "website_url": "https://sensibull.com/",
+      "description": {
+        "text": "Options trading platform with strategy building, analytics and practice tools, connected to several brokers.",
+        "source_url": "https://sensibull.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://sensibull.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.cbinsights.com/company/sensibull",
+        "note": "CB Insights gives a Bengaluru headquarters address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://rainmatter.com/portfolio/",
+          "note": "Investor portfolio page lists the company (Rainmatter)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sensibull.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.cbinsights.com/company/sensibull",
+          "note": "CB Insights gives a Bengaluru headquarters address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, funding report or stock-exchange listing and established by its own live site; notable company checked by Claude in the round-2 sweep with sources Claude found itself (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "tally-solutions",
+      "brand_name": "Tally Solutions",
+      "aliases": [
+        "Tally",
+        "TallyPrime"
+      ],
+      "website_url": "https://tallysolutions.com/",
+      "description": {
+        "text": "Business management software for accounting, inventory, GST and payroll, used by millions of small businesses.",
+        "source_url": "https://tallysolutions.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://tallysolutions.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://tallysolutions.com/contact-us/",
+        "note": "The company's own contact page gives its Bengaluru head office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://tallysolutions.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tallysolutions.com/contact-us/",
+          "note": "The company's own contact page gives its Bengaluru head office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Bootstrapped Bengaluru software company with no investor portfolio or funding-report listing; widely used business software, established by its own live site (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "addverb",
+      "brand_name": "Addverb",
+      "aliases": [
+        "Addverb Technologies"
+      ],
+      "website_url": "https://addverb.com/",
+      "description": {
+        "text": "Warehouse automation and robotics maker building sorters, shuttles, AMRs and software for distribution centres; majority-owned by Reliance.",
+        "source_url": "https://addverb.com/"
+      },
+      "sector": {
+        "text": "Robotics",
+        "source_url": "https://addverb.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://addverb.com/contact-us/",
+        "note": "The company's own contact page lists its Noida corporate office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-17-jan-22-jan/",
+          "note": "Entrackr weekly funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://addverb.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://addverb.com/contact-us/",
+          "note": "The company's own contact page lists its Noida corporate office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report Claude read and established by its own live site; found in the Helium HN2 funding sweep (#116).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "omega-seiki-mobility",
+      "brand_name": "Omega Seiki Mobility",
+      "aliases": [
+        "OSM",
+        "Omega Seiki"
+      ],
+      "website_url": "https://omegaseikimobility.com/",
+      "description": {
+        "text": "Electric commercial vehicle maker building cargo three-wheelers and light trucks for last-mile delivery.",
+        "source_url": "https://omegaseikimobility.com/"
+      },
+      "sector": {
+        "text": "EV",
+        "source_url": "https://omegaseikimobility.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://omegaseikimobility.com/about-us1/",
+        "note": "The company's own about page says it is based in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-july-27-aug-01-12217797",
+          "note": "Entrackr weekly funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://omegaseikimobility.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://omegaseikimobility.com/about-us1/",
+          "note": "The company's own about page says it is based in New Delhi."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report Claude read and established by its own live site; found in the Helium HN2 funding sweep (#116).",
+        "checked_on": "2026-12-20"
+      }
     }
   ]
 }
