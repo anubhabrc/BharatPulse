@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-19",
+  "checked_on": "2026-12-20",
   "companies": [
     {
       "slug": "razorpay",
@@ -65812,6 +65812,3147 @@
         "checked_on": "2026-12-14"
       },
       "legal_name": "Veefin Solutions Limited"
+    },
+    {
+      "slug": "blinkit",
+      "brand_name": "Blinkit",
+      "aliases": [
+        "Blink Commerce",
+        "Grofers"
+      ],
+      "website_url": "https://blinkit.com/",
+      "description": {
+        "text": "Runs a quick-commerce app that delivers groceries and household products from local dark stores within minutes.",
+        "source_url": "https://blinkit.com/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://blinkit.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://blinkit.com/contact",
+        "note": "The company's own page gives its Gurugram address or office. Part of Eternal (formerly Zomato) since 2022."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/",
+          "note": "Investor portfolio page lists the company (peak-xv-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://blinkit.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://blinkit.com/contact",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "policybazaar",
+      "brand_name": "Policybazaar",
+      "aliases": [
+        "PB Fintech",
+        "Paisabazaar",
+        "Policybazaar Insurance Brokers"
+      ],
+      "website_url": "https://www.policybazaar.com/",
+      "description": {
+        "text": "Runs online marketplaces where people compare and buy insurance policies, loans and credit cards from Indian providers.",
+        "source_url": "https://www.policybazaar.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.policybazaar.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.policybazaar.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.atheravp.com/portfolio",
+          "note": "Investor portfolio page lists the company (athera-venture-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.policybazaar.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "medikabazaar",
+      "brand_name": "Medikabazaar",
+      "aliases": [
+        "Medikabazaar"
+      ],
+      "website_url": "https://www.medikabazaar.com/",
+      "description": {
+        "text": "Runs a B2B marketplace supplying medical equipment, surgical tools and consumables to hospitals and clinics.",
+        "source_url": "https://www.medikabazaar.com/shop"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.medikabazaar.com/shop"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.medikabazaar.com/shop",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-rapido-to-medikabazaar-over-532-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.medikabazaar.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.medikabazaar.com/shop",
+          "note": "The company's own page gives its New Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "mapmyindia",
+      "brand_name": "MapmyIndia",
+      "aliases": [
+        "C.E. Info Systems",
+        "Mappls"
+      ],
+      "website_url": "https://mapmyindia.com/",
+      "description": {
+        "text": "Builds digital maps, navigation, location data and vehicle-tracking products for consumers, businesses and government.",
+        "source_url": "https://mapmyindia.com/"
+      },
+      "sector": {
+        "text": "Geospatial",
+        "source_url": "https://mapmyindia.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://mapmyindia.com/",
+        "note": "The company's own page gives its Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.qualcommventures.com/portfolio/?sector=automotive",
+          "note": "Investor portfolio page lists the company (qualcomm-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mapmyindia.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "chaayos",
+      "brand_name": "Chaayos",
+      "aliases": [
+        "Sunshine Teahouse"
+      ],
+      "website_url": "https://chaayos.com/",
+      "description": {
+        "text": "Runs a chain of tea cafés and sells packaged tea, snacks and gifts online.",
+        "source_url": "https://chaayos.com/"
+      },
+      "sector": {
+        "text": "Food and beverages",
+        "source_url": "https://chaayos.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://chaayos.com/pages/terms",
+        "note": "The company terms give its Ghitorni, New Delhi address."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-844-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://chaayos.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://chaayos.com/pages/terms",
+          "note": "The company terms give its Ghitorni, New Delhi address."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "wingify",
+      "brand_name": "Wingify",
+      "aliases": [
+        "VWO"
+      ],
+      "website_url": "https://wingify.com/",
+      "description": {
+        "text": "Builds VWO, software for A/B testing, personalisation and behaviour analytics on websites and apps.",
+        "source_url": "https://wingify.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://wingify.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://wingify.com/company/offices/",
+        "note": "The company's own page gives its Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://wingify.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://wingify.com/company/offices/",
+          "note": "The company's own page gives its Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "indifi",
+      "brand_name": "Indifi",
+      "aliases": [
+        "Indifi Technologies"
+      ],
+      "website_url": "https://www.indifi.com/",
+      "description": {
+        "text": "Provides collateral-free business loans and credit lines to small businesses through a digital lending platform.",
+        "source_url": "https://www.indifi.com/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://www.indifi.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.indifi.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report/funding-and-acquisitions-in-indian-startup-this-week-mar-30-apr-4-11452029",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.indifi.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "progcap",
+      "brand_name": "Progcap",
+      "aliases": [
+        "Desiderata Impact Ventures"
+      ],
+      "website_url": "https://progcap.com/",
+      "description": {
+        "text": "Provides supply-chain finance and digital credit to small retailers and distributors linked to consumer brands.",
+        "source_url": "https://progcap.com/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://progcap.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://progcap.com/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-byjus-to-dehaat-503-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://progcap.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "adda247",
+      "brand_name": "Adda247",
+      "aliases": [
+        "Metis Eduventures"
+      ],
+      "website_url": "https://www.adda247.com/",
+      "description": {
+        "text": "Runs an online learning platform with live classes, mock tests and books for Indian government job exams.",
+        "source_url": "https://www.adda247.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://www.adda247.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.adda247.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-over-535-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.adda247.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "leverage-edu",
+      "brand_name": "Leverage Edu",
+      "aliases": [
+        "Leverage Edu"
+      ],
+      "website_url": "https://leverageedu.com/",
+      "description": {
+        "text": "Helps students plan study abroad, with university shortlisting, application support, education loans and visa help.",
+        "source_url": "https://leverageedu.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://leverageedu.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://leverageedu.com/",
+        "note": "The company's own page gives its Noida address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-indian-startup-funding-of-the-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://leverageedu.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "coding-ninjas",
+      "brand_name": "Coding Ninjas",
+      "aliases": [
+        "Coding Ninjas"
+      ],
+      "website_url": "https://www.codingninjas.com/",
+      "description": {
+        "text": "Runs online programming and data courses with mentor support for students and working professionals.",
+        "source_url": "https://www.codingninjas.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://www.codingninjas.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.codingninjas.com/",
+        "note": "The company's own page gives its Gurugram address or office. Info Edge holds a majority stake."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.codingninjas.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.codingninjas.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "procol",
+      "brand_name": "Procol",
+      "aliases": [
+        "Procol"
+      ],
+      "website_url": "https://www.procol.ai/",
+      "description": {
+        "text": "Builds procurement software whose AI agents handle sourcing, purchasing, supplier risk and payables for large companies.",
+        "source_url": "https://www.procol.ai/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://www.procol.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.procol.ai/about/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-yulu-to-91squarefeet-208-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.procol.ai/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.procol.ai/about/",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "locofast",
+      "brand_name": "Locofast",
+      "aliases": [
+        "Locofast Online Services"
+      ],
+      "website_url": "https://locofast.com/",
+      "description": {
+        "text": "Runs a fabric-sourcing platform that connects fashion brands and garment makers with Indian textile mills.",
+        "source_url": "https://locofast.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://locofast.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://locofast.com/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.axilor.com/portfolio",
+          "note": "Investor portfolio page lists the company (axilor-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://locofast.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "exicom",
+      "brand_name": "Exicom",
+      "aliases": [
+        "Exicom Tele-Systems"
+      ],
+      "website_url": "https://www.exicom.com/",
+      "description": {
+        "text": "Makes electric-vehicle chargers and power systems for telecom networks, homes and businesses.",
+        "source_url": "https://www.exicom.com/"
+      },
+      "sector": {
+        "text": "EV",
+        "source_url": "https://www.exicom.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.exicom.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.exicom.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.exicom.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "coverfox",
+      "brand_name": "Coverfox",
+      "aliases": [
+        "Coverfox Insurance Broking"
+      ],
+      "website_url": "https://www.coverfox.com/",
+      "description": {
+        "text": "Runs an online insurance brokerage for comparing and buying motor, health and business insurance.",
+        "source_url": "https://www.coverfox.com/"
+      },
+      "sector": {
+        "text": "Insurtech",
+        "source_url": "https://www.coverfox.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.coverfox.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.coverfox.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coverfox.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "housing-com",
+      "brand_name": "Housing.com",
+      "aliases": [
+        "Housing"
+      ],
+      "website_url": "https://housing.com/",
+      "description": {
+        "text": "Runs an online property portal for buying, selling and renting homes, with locality and price research tools.",
+        "source_url": "https://housing.com/"
+      },
+      "sector": {
+        "text": "Proptech",
+        "source_url": "https://housing.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://housing.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://housing.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://housing.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "magicbricks",
+      "brand_name": "Magicbricks",
+      "aliases": [
+        "Magicbricks Realty Services"
+      ],
+      "website_url": "https://www.magicbricks.com/",
+      "description": {
+        "text": "Runs an online real-estate portal for buying, selling and renting residential and commercial property.",
+        "source_url": "https://www.magicbricks.com/"
+      },
+      "sector": {
+        "text": "Proptech",
+        "source_url": "https://www.magicbricks.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.magicbricks.com/",
+        "note": "The company's own page gives its Noida address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.magicbricks.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.magicbricks.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "fabhotels",
+      "brand_name": "FabHotels",
+      "aliases": [
+        "Casa2 Stays"
+      ],
+      "website_url": "https://www.fabhotels.com/",
+      "description": {
+        "text": "Runs a chain of budget hotels in Indian cities, booked through its own app and website.",
+        "source_url": "https://www.fabhotels.com/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://www.fabhotels.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.fabhotels.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.qualcommventures.com/portfolio/?sector=consumer",
+          "note": "Investor portfolio page lists the company (qualcomm-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.fabhotels.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "plum-goodness",
+      "brand_name": "Plum",
+      "aliases": [
+        "Plum Goodness",
+        "Pureplay Skin Sciences"
+      ],
+      "website_url": "https://plumgoodness.com/",
+      "description": {
+        "text": "Makes vegan skincare, haircare, bodycare and makeup products sold online and through retail stores.",
+        "source_url": "https://plumgoodness.com/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://plumgoodness.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Thane"
+        ],
+        "source_url": "https://plumgoodness.com/pages/contact-us",
+        "note": "The company's own page gives its Thane address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/news/plum-insurance-raises-205-mn-in-series-b-round-led-by-peak-xv-11264489",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://plumgoodness.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://plumgoodness.com/pages/contact-us",
+          "note": "The company's own page gives its Thane address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "sleepy-owl",
+      "brand_name": "Sleepy Owl",
+      "aliases": [
+        "Sleepy Owl Coffee"
+      ],
+      "website_url": "https://sleepyowl.co/",
+      "description": {
+        "text": "Makes coffee products, including cold-brew packs, instant coffee and ready-to-drink cans, sold online and in stores.",
+        "source_url": "https://sleepyowl.co/"
+      },
+      "sector": {
+        "text": "Food and beverages",
+        "source_url": "https://sleepyowl.co/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://sleepyowl.co/pages/contact",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://sleepyowl.co/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sleepyowl.co/pages/contact",
+          "note": "The company's own page gives its New Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "the-souled-store",
+      "brand_name": "The Souled Store",
+      "aliases": [
+        "Souled Store"
+      ],
+      "website_url": "https://www.thesouledstore.com/",
+      "description": {
+        "text": "Sells pop-culture themed clothing and accessories through its website, app and stores.",
+        "source_url": "https://www.thesouledstore.com/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://www.thesouledstore.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.thesouledstore.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-upgrad-to-the-souled-store-indian-startups-raised-102-mn-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thesouledstore.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "shopclues",
+      "brand_name": "ShopClues",
+      "aliases": [
+        "Clues Network"
+      ],
+      "website_url": "https://www.shopclues.com/",
+      "description": {
+        "text": "Runs an online marketplace selling value-priced products from small merchants across many categories.",
+        "source_url": "https://www.shopclues.com/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://www.shopclues.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.shopclues.com/contact-us.html",
+        "note": "The company's own page gives its Gurugram address or office. Acquired by Qoo10 in 2019."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.shopclues.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.shopclues.com/contact-us.html",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "leegality",
+      "brand_name": "Leegality",
+      "aliases": [
+        "Grey Swift"
+      ],
+      "website_url": "https://www.leegality.com/",
+      "description": {
+        "text": "Builds document-workflow software for eSigning, digital stamping and automating agreements for Indian businesses.",
+        "source_url": "https://www.leegality.com/"
+      },
+      "sector": {
+        "text": "Legal Tech",
+        "source_url": "https://www.leegality.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.leegality.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-byjus-to-dehaat-503-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.leegality.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "payu-india",
+      "brand_name": "PayU",
+      "aliases": [
+        "PayU India",
+        "PaySense"
+      ],
+      "website_url": "https://payu.in/",
+      "description": {
+        "text": "Provides online payment processing for merchants and credit products for consumers in India.",
+        "source_url": "https://payu.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://payu.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://payu.in/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://payu.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://payu.in/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "angel-one",
+      "brand_name": "Angel One",
+      "aliases": [
+        "Angel Broking"
+      ],
+      "website_url": "https://www.angelone.in/",
+      "description": {
+        "text": "Runs a stockbroking and investment app for trading equities, derivatives, commodities and mutual funds.",
+        "source_url": "https://www.angelone.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.angelone.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.angelone.in/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.angelone.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.angelone.in/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "upstox",
+      "brand_name": "Upstox",
+      "aliases": [
+        "RKSV Securities"
+      ],
+      "website_url": "https://upstox.com/",
+      "description": {
+        "text": "Runs an investment and trading app for stocks, derivatives, IPOs and mutual funds.",
+        "source_url": "https://upstox.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://upstox.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://upstox.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-8-bn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://upstox.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "indmoney",
+      "brand_name": "INDmoney",
+      "aliases": [
+        "Finzoom Investment Advisors"
+      ],
+      "website_url": "https://www.indmoney.com/",
+      "description": {
+        "text": "Runs an investment app for Indian and US stocks and mutual funds, with tracking of personal net worth.",
+        "source_url": "https://www.indmoney.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.indmoney.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.indmoney.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-519-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.indmoney.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "et-money",
+      "brand_name": "ET Money",
+      "aliases": [
+        "ETMoney"
+      ],
+      "website_url": "https://www.etmoney.com/",
+      "description": {
+        "text": "Runs an investment app for mutual funds, retirement savings, bonds and fixed deposits.",
+        "source_url": "https://www.etmoney.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.etmoney.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.etmoney.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.etmoney.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.etmoney.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "lemonn",
+      "brand_name": "Lemonn",
+      "aliases": [
+        "Lemonn"
+      ],
+      "website_url": "https://lemonn.co.in/",
+      "description": {
+        "text": "Runs a trading app for stocks, futures and options, IPOs and mutual funds.",
+        "source_url": "https://lemonn.co.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://lemonn.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://lemonn.co.in/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://lemonn.co.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://lemonn.co.in/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "nazara-technologies",
+      "brand_name": "Nazara Technologies",
+      "aliases": [
+        "Nazara"
+      ],
+      "website_url": "https://nazara.com/",
+      "description": {
+        "text": "Develops and publishes mobile games and runs esports and gaming media businesses.",
+        "source_url": "https://nazara.com/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://nazara.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://nazara.com/contact",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-3-bn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://nazara.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://nazara.com/contact",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "cartrade",
+      "brand_name": "CarTrade",
+      "aliases": [
+        "CarTrade Tech",
+        "CarWale",
+        "BikeWale"
+      ],
+      "website_url": "https://www.cartrade.com/",
+      "description": {
+        "text": "Runs online platforms and auctions for buying and selling new and used vehicles.",
+        "source_url": "https://www.cartrade.com/"
+      },
+      "sector": {
+        "text": "Automotive",
+        "source_url": "https://www.cartrade.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Navi Mumbai"
+        ],
+        "source_url": "https://www.cartrade.com/company/contactus/",
+        "note": "The company's own page gives its Navi Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.cartrade.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.cartrade.com/company/contactus/",
+          "note": "The company's own page gives its Navi Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "bookmyshow",
+      "brand_name": "BookMyShow",
+      "aliases": [
+        "Big Tree Entertainment",
+        "Bigtree"
+      ],
+      "website_url": "https://in.bookmyshow.com/",
+      "description": {
+        "text": "Runs a ticketing platform for movies, concerts, live events and sports.",
+        "source_url": "https://in.bookmyshow.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://in.bookmyshow.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://in.bookmyshow.com/contactus",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://elevationcapital.com/",
+          "note": "Investor portfolio page lists the company (elevation-capital)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://in.bookmyshow.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://in.bookmyshow.com/contactus",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "the-man-company",
+      "brand_name": "The Man Company",
+      "aliases": [
+        "Helios Lifestyle"
+      ],
+      "website_url": "https://www.themancompany.com/",
+      "description": {
+        "text": "Makes grooming and personal care products for men, including fragrances, beard care and skincare.",
+        "source_url": "https://www.themancompany.com/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://www.themancompany.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.themancompany.com/pages/contact-us",
+        "note": "The company's own page gives its Gurugram address or office. Emami holds a majority stake."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.themancompany.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.themancompany.com/pages/contact-us",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "yocket",
+      "brand_name": "Yocket",
+      "aliases": [
+        "Yocket"
+      ],
+      "website_url": "https://yocket.com/",
+      "description": {
+        "text": "Runs a study-abroad platform that helps students shortlist universities and manage their applications.",
+        "source_url": "https://yocket.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://yocket.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://yocket.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://yocket.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://yocket.com/#about",
+          "note": "Company page used for the description."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "clovia",
+      "brand_name": "Clovia",
+      "aliases": [
+        "Purple Panda Fashions"
+      ],
+      "website_url": "https://www.clovia.com/",
+      "description": {
+        "text": "Sells lingerie, sleepwear and activewear for women through its website and stores.",
+        "source_url": "https://www.clovia.com/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://www.clovia.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.clovia.com/",
+        "note": "The company's own page gives its Noida address or office. Reliance Retail holds a majority stake."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.ivycapventures.com/portfolio",
+          "note": "Investor portfolio page lists the company (ivycap-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.clovia.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "junio",
+      "brand_name": "Junio",
+      "aliases": [
+        "Junio Payments"
+      ],
+      "website_url": "https://junio.in/",
+      "description": {
+        "text": "Runs a payments app that gives children and teenagers their own UPI handle, with parental controls.",
+        "source_url": "https://junio.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://junio.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://junio.in/contact",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-saveo-to-bombay-shaving-company-37-mn-raised-by-indian-startups-january-25-30/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://junio.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://junio.in/contact",
+          "note": "The company's own page gives its New Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "incred",
+      "brand_name": "InCred",
+      "aliases": [
+        "InCred Finance",
+        "InCred Financial Services"
+      ],
+      "website_url": "https://incred.com/",
+      "description": {
+        "text": "Runs a technology-led lender offering personal, education and business loans.",
+        "source_url": "https://incred.com/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://incred.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://incred.com/contact-us/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://incred.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://incred.com/contact-us/",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "tradeindia",
+      "brand_name": "Tradeindia",
+      "aliases": [
+        "Infocom Network"
+      ],
+      "website_url": "https://www.tradeindia.com/",
+      "description": {
+        "text": "Runs a B2B marketplace connecting Indian manufacturers, suppliers and exporters with business buyers.",
+        "source_url": "https://www.tradeindia.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://www.tradeindia.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.tradeindia.com/about-us/contact-us/",
+        "note": "The company's own page gives its Noida address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.tradeindia.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.tradeindia.com/about-us/contact-us/",
+          "note": "The company's own page gives its Noida address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "route-mobile",
+      "brand_name": "Route Mobile",
+      "aliases": [
+        "Route Mobile"
+      ],
+      "website_url": "https://routemobile.com/",
+      "description": {
+        "text": "Provides cloud communication services that let businesses reach customers by SMS, WhatsApp, voice and email.",
+        "source_url": "https://routemobile.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://routemobile.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://routemobile.com/contact/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://routemobile.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://routemobile.com/contact/",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "editorial_exception",
+        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "invideo",
+      "brand_name": "InVideo",
+      "aliases": [
+        "invideo"
+      ],
+      "website_url": "https://invideo.io/",
+      "description": {
+        "text": "Builds AI video creation and editing software for creators and businesses.",
+        "source_url": "https://invideo.io/"
+      },
+      "sector": {
+        "text": "AI",
+        "source_url": "https://invideo.io/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://invideo.io/terms-of-service/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/",
+          "note": "Investor portfolio page lists the company (peak-xv-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://invideo.io/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://invideo.io/terms-of-service/",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "rooter",
+      "brand_name": "Rooter",
+      "aliases": [
+        "Rooter Sports Technologies"
+      ],
+      "website_url": "https://www.rooter.gg/",
+      "description": {
+        "text": "Runs a live game-streaming platform for Indian gamers and creators.",
+        "source_url": "https://www.rooter.gg/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://www.rooter.gg/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.rooter.gg/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-10-jan-15-jan/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.rooter.gg/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "zupee",
+      "brand_name": "Zupee",
+      "aliases": [
+        "Cubic Gaming"
+      ],
+      "website_url": "https://www.zupee.com/",
+      "description": {
+        "text": "Runs a casual-gaming app with Ludo, Snakes and Ladders and other board games.",
+        "source_url": "https://www.zupee.com/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://www.zupee.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.zupee.com/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-postman-to-zetwerk-over-743-mn-raised-by-indian-startups-august-third-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zupee.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "magicpin",
+      "brand_name": "magicpin",
+      "aliases": [
+        "Samast Technologies"
+      ],
+      "website_url": "https://magicpin.in/",
+      "description": {
+        "text": "Runs an app for discovering local restaurants and shops, with offers, rewards and food delivery.",
+        "source_url": "https://magicpin.in/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://magicpin.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://magicpin.in/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/11/funding-and-acquisitions-in-indian-startups-08-nov-13-nov/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://magicpin.in/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "odwen",
+      "brand_name": "ODWEN",
+      "aliases": [
+        "ODWEN"
+      ],
+      "website_url": "https://odwen.co.in/",
+      "description": {
+        "text": "Runs an online marketplace for booking warehouse space on demand.",
+        "source_url": "https://odwen.co.in/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://odwen.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://odwen.co.in/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-august-31-september-5/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://odwen.co.in/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "novatr",
+      "brand_name": "Novatr",
+      "aliases": [
+        "Oneistox"
+      ],
+      "website_url": "https://www.novatr.com/",
+      "description": {
+        "text": "Runs online courses in BIM, computational design and architecture technology for building professionals.",
+        "source_url": "https://www.novatr.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://www.novatr.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.novatr.com/contact-us",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-phonepe-to-mpls-mayhem-studios-indian-startups-raised-216-mn-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.novatr.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.novatr.com/contact-us",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "absolute-bio",
+      "brand_name": "Absolute",
+      "aliases": [
+        "Absolute"
+      ],
+      "website_url": "https://absolute.bio/",
+      "description": {
+        "text": "Combines AI and biology to develop products for crops, nutrition and health.",
+        "source_url": "https://absolute.bio/"
+      },
+      "sector": {
+        "text": "Biotech",
+        "source_url": "https://absolute.bio/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://absolute.bio/contact",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.peakxv.com/",
+          "note": "Investor portfolio page lists the company (peak-xv-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://absolute.bio/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://absolute.bio/contact",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "convosight",
+      "brand_name": "Convosight",
+      "aliases": [
+        "Convosight Analytics",
+        "ConvoTrack"
+      ],
+      "website_url": "https://www.convosight.com/",
+      "description": {
+        "text": "Builds social-listening software that analyses online video and community conversations for consumer brands.",
+        "source_url": "https://www.convosight.com/"
+      },
+      "sector": {
+        "text": "Marketing Tech",
+        "source_url": "https://www.convosight.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://www.convosight.com/policies/privacy",
+        "note": "The company's own page gives its Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-contentstack-to-lenskart-344-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.convosight.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.convosight.com/policies/privacy",
+          "note": "The company's own page gives its Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "india-shelter",
+      "brand_name": "India Shelter",
+      "aliases": [
+        "India Shelter Finance Corporation"
+      ],
+      "website_url": "https://www.indiashelter.in/",
+      "description": {
+        "text": "Provides home loans to low- and middle-income families, mainly in smaller Indian towns.",
+        "source_url": "https://www.indiashelter.in/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://www.indiashelter.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.indiashelter.in/",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://nexusvp.com/",
+          "note": "Investor portfolio page lists the company (nexus-venture-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.indiashelter.in/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "myupchar",
+      "brand_name": "myUpchar",
+      "aliases": [
+        "myUpchar"
+      ],
+      "website_url": "https://www.myupchar.com/",
+      "description": {
+        "text": "Runs a Hindi health platform with medical information, online doctor consultations and medicine delivery.",
+        "source_url": "https://www.myupchar.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.myupchar.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.myupchar.com/home/myupchar_privacy",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://nexusvp.com/",
+          "note": "Investor portfolio page lists the company (nexus-venture-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.myupchar.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.myupchar.com/home/myupchar_privacy",
+          "note": "The company's own page gives its New Delhi address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "queuebuster",
+      "brand_name": "QueueBuster",
+      "aliases": [
+        "QueueBuster"
+      ],
+      "website_url": "https://queuebuster.co/",
+      "description": {
+        "text": "Builds point-of-sale billing, inventory and loyalty software for retail stores and restaurants.",
+        "source_url": "https://queuebuster.co/in-en"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://queuebuster.co/in-en"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://queuebuster.co/in-en",
+        "note": "The company's own page gives its Noida address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-844-mn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://queuebuster.co/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://queuebuster.co/in-en",
+          "note": "The company's own page gives its Noida address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "kaagaz",
+      "brand_name": "Kaagaz",
+      "aliases": [
+        "Kaagaz Scanner"
+      ],
+      "website_url": "https://kaagaz.app/",
+      "description": {
+        "text": "Makes a document-scanner and PDF app for smartphones.",
+        "source_url": "https://kaagaz.app/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://kaagaz.app/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://kaagaz.app/support-contact",
+        "note": "The company's own page gives its Gurugram address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.axilor.com/portfolio",
+          "note": "Investor portfolio page lists the company (axilor-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kaagaz.app/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kaagaz.app/support-contact",
+          "note": "The company's own page gives its Gurugram address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "entitled",
+      "brand_name": "entitled",
+      "aliases": [
+        "Entitled Solutions"
+      ],
+      "website_url": "https://www.entitled.co.in/",
+      "description": {
+        "text": "Provides loans, insurance and health benefits to frontline and blue-collar workers through their employers.",
+        "source_url": "https://www.entitled.co.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.entitled.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.entitled.co.in/terms/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.iimaventures.com/",
+          "note": "Investor portfolio page lists the company (iima-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.entitled.co.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.entitled.co.in/terms/",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "nimbbl",
+      "brand_name": "Nimbbl",
+      "aliases": [
+        "Nimbbl"
+      ],
+      "website_url": "https://nimbbl.biz/",
+      "description": {
+        "text": "Builds payment-orchestration and checkout software connecting online stores to many payment gateways.",
+        "source_url": "https://nimbbl.biz/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://nimbbl.biz/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://nimbbl.biz/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-upgrad-to-the-souled-store-indian-startups-raised-102-mn-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://nimbbl.biz/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "tijoree",
+      "brand_name": "Tijoree",
+      "aliases": [
+        "Tijoree"
+      ],
+      "website_url": "https://www.tijoree.money/",
+      "description": {
+        "text": "Builds software for corporate credit cards, vendor payments and expense management for businesses.",
+        "source_url": "https://www.tijoree.money/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.tijoree.money/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.tijoree.money/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://nexusvp.com/",
+          "note": "Investor portfolio page lists the company (nexus-venture-partners)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.tijoree.money/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "solar-ladder",
+      "brand_name": "Solar Ladder",
+      "aliases": [
+        "Solar Ladder"
+      ],
+      "website_url": "https://solarladder.com/",
+      "description": {
+        "text": "Builds business-management software for solar installers, covering sales, projects and finances.",
+        "source_url": "https://solarladder.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://solarladder.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://solarladder.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.axilor.com/portfolio",
+          "note": "Investor portfolio page lists the company (axilor-ventures)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://solarladder.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "skillmatics",
+      "brand_name": "Skillmatics",
+      "aliases": [
+        "Skillmatics"
+      ],
+      "website_url": "https://www.skillmatics.in/",
+      "description": {
+        "text": "Makes educational games and activity products for children, sold online and in stores.",
+        "source_url": "https://www.skillmatics.in/"
+      },
+      "sector": {
+        "text": "Consumer Products",
+        "source_url": "https://www.skillmatics.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.skillmatics.in/pages/privacy-and-security",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.skillmatics.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.skillmatics.in/pages/privacy-and-security",
+          "note": "The company's own page gives its Mumbai address or office."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "mooofarm",
+      "brand_name": "MoooFarm",
+      "aliases": [
+        "MoooFarm"
+      ],
+      "website_url": "https://mooofarm.com/",
+      "description": {
+        "text": "Provides dairy farmers with digital tools, training and services to raise cattle productivity.",
+        "source_url": "https://mooofarm.com/"
+      },
+      "sector": {
+        "text": "Agritech",
+        "source_url": "https://mooofarm.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-9-bn-raised-by-indian-startups-this-week/",
+        "note": "The funding report (Inc42, 2022-01-29) names it as a Gurugram-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-over-1-9-bn-raised-by-indian-startups-this-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mooofarm.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "probus-insurance",
+      "brand_name": "Probus Insurance",
+      "aliases": [
+        "Probus Insurance Broker"
+      ],
+      "website_url": "https://www.probusinsurance.com/",
+      "description": {
+        "text": "Runs an online insurance brokerage for comparing and buying motor, health, life and travel cover.",
+        "source_url": "https://www.probusinsurance.com/"
+      },
+      "sector": {
+        "text": "Insurtech",
+        "source_url": "https://www.probusinsurance.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai",
+          "New Delhi"
+        ],
+        "source_url": "https://www.probusinsurance.com/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/12/funding-and-acquisitions-in-indian-startups-this-week-06-dec-11-dec/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.probusinsurance.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "charcoal-eats",
+      "brand_name": "Charcoal Eats",
+      "aliases": [
+        "Charcoal Eats"
+      ],
+      "website_url": "https://www.charcoaleats.com/",
+      "description": {
+        "text": "Runs a delivery-led biryani and kebab restaurant brand from cloud kitchens.",
+        "source_url": "https://www.charcoaleats.com/"
+      },
+      "sector": {
+        "text": "Food and beverages",
+        "source_url": "https://www.charcoaleats.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.charcoaleats.com/",
+        "note": "The company's own page gives its Mumbai address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-postman-to-zetwerk-over-743-mn-raised-by-indian-startups-august-third-week/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.charcoaleats.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "gonuts",
+      "brand_name": "Gonuts",
+      "aliases": [
+        "Go Nuts"
+      ],
+      "website_url": "https://gonuts.in/",
+      "description": {
+        "text": "Sells nuts, trail mixes and healthy snack hampers online.",
+        "source_url": "https://gonuts.in/"
+      },
+      "sector": {
+        "text": "Food Brand",
+        "source_url": "https://gonuts.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-november-9-14/",
+        "note": "The funding report (Inc42, 2020-11-14) names it as a Mumbai-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-november-9-14/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://gonuts.in/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "ajnalens",
+      "brand_name": "AjnaLens",
+      "aliases": [
+        "AjnaLens"
+      ],
+      "website_url": "https://www.ajnalens.com/",
+      "description": {
+        "text": "Makes AI smart glasses and mixed-reality headsets for industrial training, defence and skilling.",
+        "source_url": "https://www.ajnalens.com/"
+      },
+      "sector": {
+        "text": "Deeptech",
+        "source_url": "https://www.ajnalens.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-november-2-7/",
+        "note": "The funding report (Inc42, 2020-11-07) names it as a Mumbai-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-november-2-7/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.ajnalens.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "origo",
+      "brand_name": "Origo",
+      "aliases": [
+        "Origo Commodities"
+      ],
+      "website_url": "https://origoindia.com/",
+      "description": {
+        "text": "Provides warehousing, collateral management and storage services for agricultural commodities.",
+        "source_url": "https://origoindia.com/"
+      },
+      "sector": {
+        "text": "Agritech",
+        "source_url": "https://origoindia.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi",
+          "Gurugram"
+        ],
+        "source_url": "https://origoindia.com/",
+        "note": "The company's own page gives its New Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-october-26-30/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://origoindia.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "soolegal",
+      "brand_name": "SoOLEGAL",
+      "aliases": [
+        "SoOLEGAL"
+      ],
+      "website_url": "https://www.soolegal.com/",
+      "description": {
+        "text": "Runs an online legal directory that connects people with lawyers and law firms.",
+        "source_url": "https://www.soolegal.com/"
+      },
+      "sector": {
+        "text": "Legal Tech",
+        "source_url": "https://www.soolegal.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-october-19-24/",
+        "note": "The funding report (Inc42, 2020-10-24) names it as a New Delhi-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-october-19-24/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.soolegal.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "shipskart",
+      "brand_name": "ShipsKart",
+      "aliases": [
+        "ShipsKart"
+      ],
+      "website_url": "https://www.shipskart.com/",
+      "description": {
+        "text": "Runs a procurement platform for ship operators, ship suppliers and caterers.",
+        "source_url": "https://www.shipskart.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://www.shipskart.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-september-28-october-3/",
+        "note": "The funding report (Inc42, 2020-10-03) names it as a Delhi-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-indian-startup-funding-of-the-week-september-28-october-3/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.shipskart.com/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "clanconnect",
+      "brand_name": "ClanConnect",
+      "aliases": [
+        "ClanConnect.ai",
+        "Clan Connect"
+      ],
+      "website_url": "https://www.clanconnect.ai/",
+      "description": {
+        "text": "Runs an influencer-marketing platform that connects brands with social-media creators.",
+        "source_url": "https://www.clanconnect.ai/"
+      },
+      "sector": {
+        "text": "Marketing Tech",
+        "source_url": "https://www.clanconnect.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi",
+          "Bengaluru"
+        ],
+        "source_url": "https://www.clanconnect.ai/",
+        "note": "The company's own page gives its Delhi address or office."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/infocus/funding-galore/funding-galore-indian-startup-funding-of-the-week-september-21-26/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.clanconnect.ai/",
+          "note": "The company site describes its products and current operations."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "intelligence-node",
+      "brand_name": "Intelligence Node",
+      "aliases": [
+        "IntelligenceNode Consulting"
+      ],
+      "website_url": "https://www.intelligencenode.com/",
+      "description": {
+        "text": "Provides retail price-intelligence software that tracks competitor prices across online retailers.",
+        "source_url": "https://www.intelligencenode.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://www.intelligencenode.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/buzz/top-indian-startup-funding-galore-112-july/",
+        "note": "The funding report (Inc42, 2019-07-13) names it as a Mumbai-based company."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-56/",
+          "note": "Startup funding report lists the company and its round."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.intelligencenode.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/buzz/top-indian-startup-funding-galore-112-july/",
+          "note": "The funding report (Inc42, 2019-07-13) names it as a Mumbai-based company."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by an investor portfolio, accelerator or funding report and established by its own live site; reviewed by Claude in the 20 Dec 2026 Helium sweep (#113).",
+        "checked_on": "2026-12-20"
+      }
     }
   ]
 }
