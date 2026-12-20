@@ -39630,6 +39630,58 @@
       "sha256": "c22b25b034de870ccc9c3155d7807c1281ac63cd607a1e638a2f02562aed535c",
       "checked_on": "2026-12-20",
       "review_note": "Mark from the company's own site (Helium HK1/HN1), normalised to 256px PNG and eye-checked on a contact sheet by Claude; wrong candidates dropped (#113). Brand use is identificatory, not endorsement."
+    },
+    {
+      "company_slug": "chaayos",
+      "src": "/company-logos/2026-12-20-fix/chaayos-5e7430107ea3.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://chaayos.com/",
+      "asset_url": "https://chaayos.com/cdn/shop/files/favicon-32x32_180x180.png?v=1679060649",
+      "source_sha256": "3b6ad74d58cbae1ec38132db540b5bad8538bd6d0339d19e875104bc255c32c9",
+      "sha256": "5e7430107ea3eb90e0fa9971030894f0026b1808ec4ece39ec420d5c724a5b86",
+      "checked_on": "2026-12-20",
+      "review_note": "Mark from the company's own site header or icon, normalised to 256px PNG and eye-checked by Claude (#115). Brand use is identificatory, not endorsement."
+    },
+    {
+      "company_slug": "payu-india",
+      "src": "/company-logos/2026-12-20-fix/payu-india-6d11426f1e1f.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://payu.in/",
+      "asset_url": "https://payu.in/assets/header/logo-light.svg",
+      "source_sha256": "6eb3ee2c572caab76d45d17e7ba34c367a81d7ea10c1f7aa766dfe746461c394",
+      "sha256": "6d11426f1e1f926a397e564a82ad5076e64b4b67f8399d60382c54166d2018d2",
+      "checked_on": "2026-12-20",
+      "review_note": "Mark from the company's own site header or icon, normalised to 256px PNG and eye-checked by Claude (#115). Brand use is identificatory, not endorsement."
+    },
+    {
+      "company_slug": "exicom",
+      "src": "/company-logos/2026-12-20-fix/exicom-b722c8631377.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.exicom.in/",
+      "asset_url": "https://cdn.prod.website-files.com/68187b38d432b3fdc3704ead/6927038bbc7f6ffb63babfc2_256X256.png",
+      "source_sha256": "aa81c4c36a964974614b7ce2ec67a8bcdc60e41d8062ca0fe2932516834ff814",
+      "sha256": "b722c8631377897a98b309d224bbbfd00b5f0d9dc1130d7bdeb173a95292aeec",
+      "checked_on": "2026-12-20",
+      "review_note": "Mark from the company's own site header or icon, normalised to 256px PNG and eye-checked by Claude (#115). Brand use is identificatory, not endorsement."
+    },
+    {
+      "company_slug": "nimbbl",
+      "src": "/company-logos/2026-12-20-fix/nimbbl-b7bd6979e74e.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://nimbbl.biz/",
+      "asset_url": "https://framerusercontent.com/images/EqcBehI9TgMq0XHwkTYuCybU.png",
+      "source_sha256": "0b6c1e05b3f9590fe53cc50923beda0c32777894056a505e611ccb1fbb5cdc95",
+      "sha256": "b7bd6979e74ef9015ffa85c76042fa2e0a6924dd000d317a543aa5f3974c4fb8",
+      "checked_on": "2026-12-20",
+      "review_note": "Mark from the company's own site header or icon, normalised to 256px PNG and eye-checked by Claude (#115). Brand use is identificatory, not endorsement."
     }
   ]
 }

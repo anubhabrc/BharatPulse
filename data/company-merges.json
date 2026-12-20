@@ -365,5 +365,53 @@
     "website": null,
     "registration": null,
     "basis": "Same company under a group or product name; merged by Claude, 20 Dec 2026 (#114)"
+  },
+  {
+    "from": "cropcoin",
+    "to": "pehle-jaisa",
+    "alias": "Cropcoin",
+    "website": "https://www.pehlejaisa.com/",
+    "registration": null,
+    "basis": "Cropcoin Technologies operates as Pehle Jaisa (same website; funding reports name both, e.g. Entrackr Mar 2026); merged by Claude, 20 Dec 2026 (#115)"
+  },
+  {
+    "from": "the-elefant",
+    "to": "elefant",
+    "alias": "The EleFant",
+    "website": "https://www.theelefant.ai/",
+    "registration": null,
+    "basis": "Same Mumbai toy-library company (founder Sourabh Jain) under two domains, theelefant.com and theelefant.ai; merged by Claude, 20 Dec 2026 (#115)"
+  },
+  {
+    "from": "deep-algorithms-solutions",
+    "to": "deep-algorithm",
+    "alias": "Deep Algorithms Solutions",
+    "website": "https://deepalgorithms.io/",
+    "registration": null,
+    "basis": "deepalgorithms.in redirects to deepalgorithms.io: one Hyderabad company; merged by Claude, 20 Dec 2026 (#115)"
+  },
+  {
+    "from": "harajuku-tokyo-cafe",
+    "to": "harajuku-tokyo",
+    "alias": "Harajuku Tokyo Cafe",
+    "website": null,
+    "registration": null,
+    "basis": "Same Delhi cafe brand recorded with and without \"Cafe\"; merged by Claude, 20 Dec 2026 (#115)"
+  },
+  {
+    "from": "hyeglo-beauty",
+    "to": "hyeglo",
+    "alias": "Hyeglo Beauty",
+    "website": "https://hyeglobeauty.com/",
+    "registration": null,
+    "basis": "Same Delhi beauty brand; the record without a website is the company at hyeglobeauty.com; merged by Claude, 20 Dec 2026 (#115)"
+  },
+  {
+    "from": "rotoris",
+    "to": "rotoris-watches",
+    "alias": "Rotoris",
+    "website": null,
+    "registration": null,
+    "basis": "Same Gurugram watch brand recorded with and without \"Watches\"; merged by Claude, 20 Dec 2026 (#115)"
   }
 ]

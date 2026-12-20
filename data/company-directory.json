@@ -42142,11 +42142,11 @@
       "website_url": "https://www.phonon.io/",
       "description": {
         "text": "Provides contact centre software for inbound and outbound customer calls and messaging.",
-        "source_url": "https://phonon.io/\u0000aboutus?s=cd1bb113f7df03e92e80b6fd2d79d57b3f058747#aboutus"
+        "source_url": "https://phonon.io/aboutus"
       },
       "sector": {
         "text": "SaaS",
-        "source_url": "https://phonon.io/\u0000aboutus?s=cd1bb113f7df03e92e80b6fd2d79d57b3f058747#aboutus"
+        "source_url": "https://phonon.io/aboutus"
       },
       "india_presence": {
         "cities": [
@@ -42163,7 +42163,7 @@
       "evidence": [
         {
           "kind": "establishment",
-          "url": "https://phonon.io/\u0000aboutus?s=cd1bb113f7df03e92e80b6fd2d79d57b3f058747#aboutus",
+          "url": "https://phonon.io/aboutus",
           "note": "Company's own site describes the product or service: Provides contact centre software for inbound and outbound customer calls and messaging."
         },
         {
@@ -66104,7 +66104,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable bootstrapped software company (no outside funding to cite); found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -66321,6 +66321,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/coding-ninjas-bags-5-2-mn-from-info-edge-to-expand-operations/",
+          "note": "Funding report: Series A from Info Edge (Feb 2020)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.codingninjas.com/",
           "note": "The company site describes its products and current operations."
@@ -66333,8 +66338,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -66464,6 +66469,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://www.nseindia.com/get-quotes/equity?symbol=EXICOM",
+          "note": "Listed on the National Stock Exchange (EXICOM)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.exicom.com/",
           "note": "The company site describes its products and current operations."
@@ -66476,8 +66486,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -66510,6 +66520,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://inc42.com/?p=121639",
+          "note": "Funding report: Series C led by IFC and Transamerica (2018)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.coverfox.com/",
           "note": "The company site describes its products and current operations."
@@ -66522,8 +66537,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -66569,7 +66584,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable property portal owned by REA Group; found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -66615,7 +66630,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable property portal of the Times group; found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -66746,6 +66761,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/11/sleepy-owl-raises-6-5-mn-in-series-a-funding",
+          "note": "Funding report: Series A led by Rukam Capital and DSG Consumer Partners (Nov 2021)."
+        },
+        {
           "kind": "establishment",
           "url": "https://sleepyowl.co/",
           "note": "The company site describes its products and current operations."
@@ -66758,8 +66778,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -66838,6 +66858,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://yourstory.com/2019/10/gurugram-ecommerce-shopclues-merger-singapore-qoo10",
+          "note": "Report of the Qoo10 merger of the VC-backed marketplace (Oct 2019)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.shopclues.com/",
           "note": "The company site describes its products and current operations."
@@ -66850,8 +66875,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -66944,7 +66969,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable payments company, Indian arm of Prosus-owned PayU; found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -66977,6 +67002,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://www.nseindia.com/get-quotes/equity?symbol=ANGELONE",
+          "note": "Listed on the National Stock Exchange (ANGELONE)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.angelone.in/",
           "note": "The company site describes its products and current operations."
@@ -66989,8 +67019,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -67128,7 +67158,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable investment app of the Times group; found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -67174,7 +67204,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable trading app with a large user base; found missing in the 19 Dec 2026 market check (#112). Funding link to be added. Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -67260,6 +67290,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://www.nseindia.com/get-quotes/equity?symbol=CARTRADE",
+          "note": "Listed on the National Stock Exchange (CARTRADE)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.cartrade.com/",
           "note": "The company site describes its products and current operations."
@@ -67272,8 +67307,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -67358,6 +67393,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/06/exclusive-d2c-brand-the-man-company-raises-rs-50-cr-from-emami/",
+          "note": "Funding report: Emami investment (Jun 2021)."
+        },
+        {
           "kind": "establishment",
           "url": "https://www.themancompany.com/",
           "note": "The company site describes its products and current operations."
@@ -67370,8 +67410,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -67404,6 +67444,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://www.owlvc.com/content-hub/leap-attracts-usd-65-million-investment-led-by-uk-based-apis-partners-funds-to-broaden-access-to-global-education-da8be",
+          "note": "Investor (Owl Ventures) release naming Yocket as part of Leap."
+        },
+        {
           "kind": "establishment",
           "url": "https://yocket.com/",
           "note": "The company site describes its products and current operations."
@@ -67416,8 +67461,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -67548,6 +67593,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://yourstory.com/2023/12/increds-turns-unicorn-after-raising-60mn-series",
+          "note": "Funding report: Series D (Dec 2023)."
+        },
+        {
           "kind": "establishment",
           "url": "https://incred.com/",
           "note": "The company site describes its products and current operations."
@@ -67560,8 +67610,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
@@ -67607,7 +67657,7 @@
       "admission": {
         "status": "accepted",
         "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "reason": "Notable B2B marketplace operating since 1996; found missing in the 19 Dec 2026 market check (#112). Established by its own live site.",
         "checked_on": "2026-12-20"
       }
     },
@@ -67640,6 +67690,11 @@
       "tags": [],
       "evidence": [
         {
+          "kind": "curation",
+          "url": "https://www.nseindia.com/get-quotes/equity?symbol=ROUTE",
+          "note": "Listed on the National Stock Exchange (ROUTE)."
+        },
+        {
           "kind": "establishment",
           "url": "https://routemobile.com/",
           "note": "The company site describes its products and current operations."
@@ -67652,8 +67707,8 @@
       ],
       "admission": {
         "status": "accepted",
-        "basis": "editorial_exception",
-        "reason": "Notable company found missing in the 19 Dec 2026 Delhi NCR and Mumbai market check (#112); established by its own live site. Curation source to be added in the pre-launch pass.",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report, investor release or stock-exchange listing and established by its own live site; curation link added by Claude on 20 Dec 2026 (#115).",
         "checked_on": "2026-12-20"
       }
     },
