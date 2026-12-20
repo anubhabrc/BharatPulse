@@ -1,8 +1,55 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:16:28.567Z",
+  "updated_at": "2026-12-20T12:36:14.563Z",
   "retention_days": 90,
   "items": [
+    {
+      "id": "83add8183afd22a3977418b6",
+      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+      "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+      "published_at": "2026-12-20T12:00:37.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [],
+      "tags": []
+    },
+    {
+      "id": "e6e7ed11f4eb7b3ee3ff22f0",
+      "title": "Lenskart, Zoho, OYO founders join India's National Startup Advisory Council",
+      "url": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026",
+      "published_at": "2026-12-20T09:11:18.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "lenskart",
+        "zoho"
+      ],
+      "tags": []
+    },
+    {
+      "id": "556f63e1eb45ffaa55fad55c",
+      "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+      "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+      "published_at": "2026-12-20T05:30:35.000Z",
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "company_slugs": [
+        "atomberg"
+      ],
+      "tags": []
+    },
+    {
+      "id": "b971de14923f5df214c20985",
+      "title": "Delhivery opens new facility in Maharashtra to expand operations in central India",
+      "url": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
+      "published_at": "2026-12-20T05:20:00.000Z",
+      "source_id": "yourstory",
+      "source_name": "YourStory",
+      "company_slugs": [
+        "delhivery"
+      ],
+      "tags": []
+    },
     {
       "id": "f9db6ff197a151805b769e2c",
       "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
@@ -9165,9 +9212,9 @@
       "source_name": "Inc42",
       "url": "https://inc42.com/feed/",
       "status": "ok",
-      "checked_at": "2026-12-20T05:16:28.567Z",
-      "last_success_at": "2026-12-20T05:16:28.567Z",
-      "latest_entry_at": "2026-12-20T03:30:37.000Z",
+      "checked_at": "2026-12-20T12:36:14.563Z",
+      "last_success_at": "2026-12-20T12:36:14.563Z",
+      "latest_entry_at": "2026-12-20T05:30:35.000Z",
       "item_count": 24,
       "error": null
     },
@@ -9176,8 +9223,8 @@
       "source_name": "Entrackr",
       "url": "https://entrackr.com/rss",
       "status": "ok",
-      "checked_at": "2026-12-20T05:16:28.567Z",
-      "last_success_at": "2026-12-20T05:16:28.567Z",
+      "checked_at": "2026-12-20T12:36:14.563Z",
+      "last_success_at": "2026-12-20T12:36:14.563Z",
       "latest_entry_at": "2026-12-19T07:26:03.000Z",
       "item_count": 50,
       "error": null
@@ -9187,9 +9234,9 @@
       "source_name": "YourStory",
       "url": "https://yourstory.com/feed",
       "status": "ok",
-      "checked_at": "2026-12-20T05:16:28.567Z",
-      "last_success_at": "2026-12-20T05:16:28.567Z",
-      "latest_entry_at": "2026-12-20T05:13:22.000Z",
+      "checked_at": "2026-12-20T12:36:14.563Z",
+      "last_success_at": "2026-12-20T12:36:14.563Z",
+      "latest_entry_at": "2026-12-20T12:00:37.000Z",
       "item_count": 20,
       "error": null
     },
@@ -9198,7 +9245,7 @@
       "source_name": "The Ken",
       "url": "https://the-ken.com/feed/",
       "status": "error",
-      "checked_at": "2026-12-20T05:16:28.567Z",
+      "checked_at": "2026-12-20T12:36:14.563Z",
       "last_success_at": "2026-12-10T23:04:41.125Z",
       "latest_entry_at": "2026-12-10T02:30:10.000Z",
       "item_count": 10,
@@ -9209,8 +9256,8 @@
       "source_name": "The Arc",
       "url": "https://www.thearcweb.com/rss.xml",
       "status": "ok",
-      "checked_at": "2026-12-20T05:16:28.567Z",
-      "last_success_at": "2026-12-20T05:16:28.567Z",
+      "checked_at": "2026-12-20T12:36:14.563Z",
+      "last_success_at": "2026-12-20T12:36:14.563Z",
       "latest_entry_at": "2026-12-18T17:26:00.000Z",
       "item_count": 50,
       "error": null
