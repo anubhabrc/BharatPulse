@@ -71964,6 +71964,2300 @@
         "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
         "checked_on": "2026-12-21"
       }
+    },
+    {
+      "slug": "91springboard",
+      "brand_name": "91springboard",
+      "aliases": [
+        "91 Springboard"
+      ],
+      "website_url": "https://www.91springboard.com/",
+      "description": {
+        "text": "Coworking space operator running shared offices and startup community spaces across Indian cities.",
+        "source_url": "https://inc42.com/company/91springboard/"
+      },
+      "sector": {
+        "text": "Proptech",
+        "source_url": "https://inc42.com/company/91springboard/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/91springboard/",
+        "note": "Where is 91Springboard headquartered? 91Springboard is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/91springboard/",
+          "note": "Inc42 funding-database profile records $16.15 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.91springboard.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/91springboard/",
+          "note": "Where is 91Springboard headquartered? 91Springboard is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "anarock",
+      "brand_name": "ANAROCK",
+      "aliases": [
+        "Anarock Property Consultants"
+      ],
+      "website_url": "https://www.anarock.com/",
+      "description": {
+        "text": "Real estate services firm covering home sales, land, investment advisory, research and flexible workspace.",
+        "source_url": "https://inc42.com/company/anarock/"
+      },
+      "sector": {
+        "text": "Proptech",
+        "source_url": "https://inc42.com/company/anarock/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/anarock/",
+        "note": "Where is Anarock headquartered? Anarock is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/anarock/",
+          "note": "Inc42 funding-database profile records $24.09 Mn+ in disclosed funding (Private Equity); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.anarock.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/anarock/",
+          "note": "Where is Anarock headquartered? Anarock is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "airpay",
+      "brand_name": "Airpay",
+      "aliases": [
+        "Airpay Payment Services"
+      ],
+      "website_url": "https://www.airpay.co.in/",
+      "description": {
+        "text": "Payment processing company offering online gateways, POS and payout services for businesses.",
+        "source_url": "https://inc42.com/company/airpay/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://inc42.com/company/airpay/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/airpay/",
+        "note": "Where is Airpay headquartered? Airpay is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/airpay/",
+          "note": "Inc42 funding-database profile records $3.60 Mn+ in disclosed funding (Series A); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.airpay.co.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/airpay/",
+          "note": "Where is Airpay headquartered? Airpay is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "bacca-bucci",
+      "brand_name": "Bacca Bucci",
+      "aliases": [],
+      "website_url": "https://baccabucci.com/",
+      "description": {
+        "text": "Footwear and accessories brand selling sneakers, sports shoes and casual footwear online.",
+        "source_url": "https://inc42.com/company/bacca-bucci/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://inc42.com/company/bacca-bucci/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/bacca-bucci/",
+        "note": "Where is Bacca Bucci headquartered? Bacca Bucci is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/bacca-bucci/",
+          "note": "Inc42 funding-database profile records $2.50 Mn+ in disclosed funding (Series A); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://baccabucci.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/bacca-bucci/",
+          "note": "Where is Bacca Bucci headquartered? Bacca Bucci is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "botlab-dynamics",
+      "brand_name": "Botlab Dynamics",
+      "aliases": [],
+      "website_url": "https://www.botlabdynamics.com/",
+      "description": {
+        "text": "Maker of drone swarm systems, known for large drone light shows and autonomous aerial tech.",
+        "source_url": "https://inc42.com/company/botlab-dynamics/"
+      },
+      "sector": {
+        "text": "Drone",
+        "source_url": "https://inc42.com/company/botlab-dynamics/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/botlab-dynamics/",
+        "note": "Where is BotLab Dynamics headquartered? BotLab Dynamics is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/botlab-dynamics/",
+          "note": "Inc42 funding-database profile records $2.43 Mn+ in disclosed funding (Venture Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.botlabdynamics.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/botlab-dynamics/",
+          "note": "Where is BotLab Dynamics headquartered? BotLab Dynamics is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "carmesi",
+      "brand_name": "Carmesi",
+      "aliases": [
+        "Elize Lifestyle"
+      ],
+      "website_url": "https://mycarmesi.com/",
+      "description": {
+        "text": "Menstrual and intimate care brand selling natural sanitary pads, pantyliners and related products.",
+        "source_url": "https://inc42.com/company/carmesi/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://inc42.com/company/carmesi/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/carmesi/",
+        "note": "Where is CARMESI headquartered? CARMESI is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/carmesi/",
+          "note": "Inc42 funding-database profile records $615.04K+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mycarmesi.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/carmesi/",
+          "note": "Where is CARMESI headquartered? CARMESI is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "clix-capital",
+      "brand_name": "Clix Capital",
+      "aliases": [],
+      "website_url": "https://www.clix.capital/",
+      "description": {
+        "text": "Lender offering business loans, healthcare equipment finance, school finance and loans against property.",
+        "source_url": "https://inc42.com/company/clix-capital/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://inc42.com/company/clix-capital/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/clix-capital/",
+        "note": "Where is Clix Capital headquartered? Clix Capital is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/clix-capital/",
+          "note": "Inc42 funding-database profile records $212.20 Mn+ in disclosed funding (Private Equity); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.clix.capital/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/clix-capital/",
+          "note": "Where is Clix Capital headquartered? Clix Capital is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "clove-dental",
+      "brand_name": "Clove Dental",
+      "aliases": [
+        "Star Dental Centre"
+      ],
+      "website_url": "https://clovedental.in/",
+      "description": {
+        "text": "Chain of dental clinics across Indian cities offering general and specialist dental care.",
+        "source_url": "https://inc42.com/company/clove-dental/"
+      },
+      "sector": {
+        "text": "Healthcare",
+        "source_url": "https://inc42.com/company/clove-dental/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/clove-dental/",
+        "note": "Where is Clove Dental headquartered? Clove Dental is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/clove-dental/",
+          "note": "Inc42 funding-database profile records $117.00 Mn+ in disclosed funding (Series E); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://clovedental.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/clove-dental/",
+          "note": "Where is Clove Dental headquartered? Clove Dental is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "credihealth",
+      "brand_name": "Credihealth",
+      "aliases": [],
+      "website_url": "https://credihealth.com/",
+      "description": {
+        "text": "Platform that helps patients choose hospitals and doctors and book treatment and consultations.",
+        "source_url": "https://inc42.com/company/credihealth/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://inc42.com/company/credihealth/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/credihealth/",
+        "note": "Where is Credihealth headquartered? Credihealth is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/credihealth/",
+          "note": "Inc42 funding-database profile records $1.50 Mn+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://credihealth.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/credihealth/",
+          "note": "Where is Credihealth headquartered? Credihealth is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "droom",
+      "brand_name": "Droom",
+      "aliases": [
+        "Droom Technology"
+      ],
+      "website_url": "https://droom.in/",
+      "description": {
+        "text": "Online marketplace for buying and selling new and used cars, bikes and other vehicles, with inspection and finance tools.",
+        "source_url": "https://inc42.com/company/droom/"
+      },
+      "sector": {
+        "text": "Automotive",
+        "source_url": "https://inc42.com/company/droom/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/droom/",
+        "note": "Where is Droom headquartered? Droom is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/droom/",
+          "note": "Inc42 funding-database profile records $299.00 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://droom.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/droom/",
+          "note": "Where is Droom headquartered? Droom is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "easemytrip",
+      "brand_name": "EaseMyTrip",
+      "aliases": [
+        "Easy Trip Planners"
+      ],
+      "website_url": "https://www.easemytrip.com/",
+      "description": {
+        "text": "Online travel agency for flights, hotels, trains, buses and holiday packages; listed on NSE and BSE.",
+        "source_url": "https://inc42.com/company/easemytrip/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/easemytrip/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/easemytrip/",
+        "note": "Where is EaseMyTrip headquartered? EaseMyTrip is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/easemytrip/",
+          "note": "Inc42 funding-database profile records $2.19 Mn+ in disclosed funding (Post-IPO); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.easemytrip.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/easemytrip/",
+          "note": "Where is EaseMyTrip headquartered? EaseMyTrip is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "firstcry",
+      "brand_name": "FirstCry",
+      "aliases": [
+        "Brainbees Solutions"
+      ],
+      "website_url": "https://www.firstcry.com/",
+      "description": {
+        "text": "Baby and kids products retailer selling online and through stores; listed as Brainbees Solutions.",
+        "source_url": "https://inc42.com/company/firstcry/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://inc42.com/company/firstcry/"
+      },
+      "india_presence": {
+        "cities": [
+          "Pune"
+        ],
+        "source_url": "https://inc42.com/company/firstcry/",
+        "note": "Where is FirstCry headquartered? FirstCry is headquartered in Pune, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/firstcry/",
+          "note": "Inc42 funding-database profile records $1.13 Bn+ in disclosed funding (Secondary Market); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.firstcry.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/firstcry/",
+          "note": "Where is FirstCry headquartered? FirstCry is headquartered in Pune, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "freyr-energy",
+      "brand_name": "Freyr Energy",
+      "aliases": [],
+      "website_url": "https://freyrenergy.com/",
+      "description": {
+        "text": "Rooftop solar company that designs, finances and installs solar systems for homes and businesses.",
+        "source_url": "https://inc42.com/company/freyr-energy/"
+      },
+      "sector": {
+        "text": "Energy",
+        "source_url": "https://inc42.com/company/freyr-energy/"
+      },
+      "india_presence": {
+        "cities": [
+          "Hyderabad"
+        ],
+        "source_url": "https://inc42.com/company/freyr-energy/",
+        "note": "Where is Freyr Energy headquartered? Freyr Energy is headquartered in Hyderabad, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/freyr-energy/",
+          "note": "Inc42 funding-database profile records $10.87 Mn+ in disclosed funding (Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://freyrenergy.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/freyr-energy/",
+          "note": "Where is Freyr Energy headquartered? Freyr Energy is headquartered in Hyderabad, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "greyorange",
+      "brand_name": "GreyOrange",
+      "aliases": [],
+      "website_url": "https://www.greyorange.com/",
+      "description": {
+        "text": "Warehouse robotics and fulfilment software company building mobile robots and orchestration software.",
+        "source_url": "https://inc42.com/company/greyorange/"
+      },
+      "sector": {
+        "text": "Robotics",
+        "source_url": "https://inc42.com/company/greyorange/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/greyorange/",
+        "note": "Where is GreyOrange headquartered? GreyOrange is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/greyorange/",
+          "note": "Inc42 funding-database profile records $437.02 Mn+ in disclosed funding (Series D); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.greyorange.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/greyorange/",
+          "note": "Where is GreyOrange headquartered? GreyOrange is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "holidify",
+      "brand_name": "Holidify",
+      "aliases": [],
+      "website_url": "https://www.holidify.com/",
+      "description": {
+        "text": "Travel guide and holiday package platform with destination information and trip bookings.",
+        "source_url": "https://inc42.com/company/holidify/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/holidify/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://inc42.com/company/holidify/",
+        "note": "Where is Holidify headquartered? Holidify is headquartered in Bengaluru, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/holidify/",
+          "note": "Inc42 funding-database profile records $100.00K+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.holidify.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/holidify/",
+          "note": "Where is Holidify headquartered? Holidify is headquartered in Bengaluru, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "hopscotch",
+      "brand_name": "Hopscotch",
+      "aliases": [
+        "Little Runways"
+      ],
+      "website_url": "https://www.hopscotch.in/",
+      "description": {
+        "text": "Kidswear and accessories brand selling trend-led children's fashion online.",
+        "source_url": "https://inc42.com/company/hopscotch/"
+      },
+      "sector": {
+        "text": "E-Commerce",
+        "source_url": "https://inc42.com/company/hopscotch/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/hopscotch/",
+        "note": "Where is Hopscotch headquartered? Hopscotch is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/hopscotch/",
+          "note": "Inc42 funding-database profile records $71.00 Mn+ in disclosed funding (Series E); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.hopscotch.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/hopscotch/",
+          "note": "Where is Hopscotch headquartered? Hopscotch is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "isprava",
+      "brand_name": "Isprava",
+      "aliases": [],
+      "website_url": "https://www.isprava.com/",
+      "description": {
+        "text": "Developer of luxury holiday villas and second homes, with rentals through its sister brand Lohono Stays.",
+        "source_url": "https://inc42.com/company/isprava/"
+      },
+      "sector": {
+        "text": "Proptech",
+        "source_url": "https://inc42.com/company/isprava/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/isprava/",
+        "note": "Where is Isprava headquartered? Isprava is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/isprava/",
+          "note": "Inc42 funding-database profile records $130.00 Mn+ in disclosed funding (Venture Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.isprava.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/isprava/",
+          "note": "Where is Isprava headquartered? Isprava is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "jetsynthesys",
+      "brand_name": "JetSynthesys",
+      "aliases": [],
+      "website_url": "https://jetsynthesys.com/",
+      "description": {
+        "text": "Digital entertainment and gaming company behind cricket and other mobile games and fan platforms.",
+        "source_url": "https://inc42.com/company/jetsynthesys/"
+      },
+      "sector": {
+        "text": "Gaming",
+        "source_url": "https://inc42.com/company/jetsynthesys/"
+      },
+      "india_presence": {
+        "cities": [
+          "Pune"
+        ],
+        "source_url": "https://inc42.com/company/jetsynthesys/",
+        "note": "Where is JetSynthesys headquartered? JetSynthesys is headquartered in Pune, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/jetsynthesys/",
+          "note": "Inc42 funding-database profile records $42.03 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://jetsynthesys.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/jetsynthesys/",
+          "note": "Where is JetSynthesys headquartered? JetSynthesys is headquartered in Pune, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "juicy-chemistry",
+      "brand_name": "Juicy Chemistry",
+      "aliases": [],
+      "website_url": "https://juicychemistry.com/",
+      "description": {
+        "text": "Certified organic skin and hair care brand.",
+        "source_url": "https://inc42.com/company/juicy-chemistry/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://inc42.com/company/juicy-chemistry/"
+      },
+      "india_presence": {
+        "cities": [
+          "Coimbatore"
+        ],
+        "source_url": "https://inc42.com/company/juicy-chemistry/",
+        "note": "Where is Juicy Chemistry headquartered? Juicy Chemistry is headquartered in Coimbatore, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/juicy-chemistry/",
+          "note": "Inc42 funding-database profile records $6.95 Mn+ in disclosed funding (Series A); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://juicychemistry.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/juicy-chemistry/",
+          "note": "Where is Juicy Chemistry headquartered? Juicy Chemistry is headquartered in Coimbatore, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "kisan-network",
+      "brand_name": "Kisan Network",
+      "aliases": [],
+      "website_url": "https://kisannetwork.com/",
+      "description": {
+        "text": "Agri-trading platform that lets farmers sell produce directly to institutional buyers.",
+        "source_url": "https://inc42.com/company/kisan-network/"
+      },
+      "sector": {
+        "text": "Agritech",
+        "source_url": "https://inc42.com/company/kisan-network/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/kisan-network/",
+        "note": "Where is Kisan Network headquartered? Kisan Network is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/kisan-network/",
+          "note": "Inc42 funding-database profile records $3.00 Mn+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kisannetwork.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/kisan-network/",
+          "note": "Where is Kisan Network headquartered? Kisan Network is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "loginext",
+      "brand_name": "LogiNext",
+      "aliases": [
+        "LogiNext Solutions"
+      ],
+      "website_url": "https://www.loginextsolutions.com/",
+      "description": {
+        "text": "Logistics software for delivery route planning, real-time tracking and field workforce management.",
+        "source_url": "https://inc42.com/company/loginext/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://inc42.com/company/loginext/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/loginext/",
+        "note": "Where is LogiNext headquartered? LogiNext is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/loginext/",
+          "note": "Inc42 funding-database profile records $49.60 Mn+ in disclosed funding (Venture Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.loginextsolutions.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/loginext/",
+          "note": "Where is LogiNext headquartered? LogiNext is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "loom-solar",
+      "brand_name": "Loom Solar",
+      "aliases": [],
+      "website_url": "https://loomsolar.com/",
+      "description": {
+        "text": "Solar panel, inverter and lithium battery brand for homes, businesses and farms.",
+        "source_url": "https://inc42.com/company/loom-solar/"
+      },
+      "sector": {
+        "text": "Energy",
+        "source_url": "https://inc42.com/company/loom-solar/"
+      },
+      "india_presence": {
+        "cities": [
+          "Faridabad"
+        ],
+        "source_url": "https://inc42.com/company/loom-solar/",
+        "note": "Where is Loom Solar headquartered? Loom Solar is headquartered in Faridabad, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/loom-solar/",
+          "note": "Inc42 funding-database profile records $2.00 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://loomsolar.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/loom-solar/",
+          "note": "Where is Loom Solar headquartered? Loom Solar is headquartered in Faridabad, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "loop-health",
+      "brand_name": "Loop Health",
+      "aliases": [],
+      "website_url": "https://www.loophealth.com/",
+      "description": {
+        "text": "Employee health benefits company combining group health insurance with doctor and claims support.",
+        "source_url": "https://inc42.com/company/loop-health/"
+      },
+      "sector": {
+        "text": "Insurtech",
+        "source_url": "https://inc42.com/company/loop-health/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/loop-health/",
+        "note": "Where is Loop Health headquartered? Loop Health is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/loop-health/",
+          "note": "Inc42 funding-database profile records $39.30 Mn+ in disclosed funding (Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.loophealth.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/loop-health/",
+          "note": "Where is Loop Health headquartered? Loop Health is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "magenta-mobility",
+      "brand_name": "Magenta Mobility",
+      "aliases": [
+        "Magenta EV"
+      ],
+      "website_url": "https://magentamobility.com/",
+      "description": {
+        "text": "Electric vehicle logistics company running EV fleets and charging for last-mile and B2B deliveries.",
+        "source_url": "https://inc42.com/company/magenta-mobility/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://inc42.com/company/magenta-mobility/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://inc42.com/company/magenta-mobility/",
+        "note": "Where is Magenta Mobility headquartered? Magenta Mobility is headquartered in Bengaluru, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/magenta-mobility/",
+          "note": "Inc42 funding-database profile records $88.50 Mn+ in disclosed funding (Pre-Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://magentamobility.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/magenta-mobility/",
+          "note": "Where is Magenta Mobility headquartered? Magenta Mobility is headquartered in Bengaluru, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "mindpeers",
+      "brand_name": "MindPeers",
+      "aliases": [],
+      "website_url": "https://www.mindpeers.co/",
+      "description": {
+        "text": "Mental health platform offering therapy sessions, assessments and self-care tools.",
+        "source_url": "https://inc42.com/company/mindpeers/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://inc42.com/company/mindpeers/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/mindpeers/",
+        "note": "Where is MindPeers headquartered? MindPeers is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/mindpeers/",
+          "note": "Inc42 funding-database profile records $285.02K+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.mindpeers.co/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/mindpeers/",
+          "note": "Where is MindPeers headquartered? MindPeers is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "mother-sparsh",
+      "brand_name": "Mother Sparsh",
+      "aliases": [],
+      "website_url": "https://mothersparsh.com/",
+      "description": {
+        "text": "Baby and mother care brand known for plant-based wipes and Ayurvedic skin care.",
+        "source_url": "https://inc42.com/company/mother-sparsh/"
+      },
+      "sector": {
+        "text": "Personal Care",
+        "source_url": "https://inc42.com/company/mother-sparsh/"
+      },
+      "india_presence": {
+        "cities": [
+          "Panchkula"
+        ],
+        "source_url": "https://inc42.com/company/mother-sparsh/",
+        "note": "Where is Mother Sparsh headquartered? Mother Sparsh is headquartered in Panchkula, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/mother-sparsh/",
+          "note": "Inc42 funding-database profile records $4.23 Mn+ in disclosed funding (Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mothersparsh.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/mother-sparsh/",
+          "note": "Where is Mother Sparsh headquartered? Mother Sparsh is headquartered in Panchkula, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "mylo",
+      "brand_name": "Mylo",
+      "aliases": [
+        "Blupin Technologies"
+      ],
+      "website_url": "https://mylofamily.com/",
+      "description": {
+        "text": "Pregnancy and parenting app with a community, expert content and its own baby and mother products.",
+        "source_url": "https://inc42.com/company/mylo/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://inc42.com/company/mylo/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/mylo/",
+        "note": "Where is Mylo headquartered? Mylo is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/mylo/",
+          "note": "Inc42 funding-database profile records $24.25 Mn+ in disclosed funding (Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mylofamily.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/mylo/",
+          "note": "Where is Mylo headquartered? Mylo is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "oorjan",
+      "brand_name": "Oorjan",
+      "aliases": [
+        "Oorjan Cleantech"
+      ],
+      "website_url": "https://www.oorjan.com/",
+      "description": {
+        "text": "Rooftop solar company helping homes and businesses finance and install solar systems.",
+        "source_url": "https://inc42.com/company/oorjan/"
+      },
+      "sector": {
+        "text": "Energy",
+        "source_url": "https://inc42.com/company/oorjan/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/oorjan/",
+        "note": "Where is Oorjan headquartered? Oorjan is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/oorjan/",
+          "note": "Inc42 funding-database profile records $450.00K+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.oorjan.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/oorjan/",
+          "note": "Where is Oorjan headquartered? Oorjan is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "pathkind-labs",
+      "brand_name": "Pathkind Labs",
+      "aliases": [],
+      "website_url": "https://www.pathkindlabs.com/",
+      "description": {
+        "text": "Diagnostics lab chain offering pathology tests with home sample collection across India.",
+        "source_url": "https://inc42.com/company/pathkind-labs/"
+      },
+      "sector": {
+        "text": "Healthcare",
+        "source_url": "https://inc42.com/company/pathkind-labs/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/pathkind-labs/",
+        "note": "Where is Pathkind Labs headquartered? Pathkind Labs is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/pathkind-labs/",
+          "note": "Inc42 funding-database profile records $24.98 Mn+ in disclosed funding (Private Equity); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.pathkindlabs.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/pathkind-labs/",
+          "note": "Where is Pathkind Labs headquartered? Pathkind Labs is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "paynearby",
+      "brand_name": "PayNearby",
+      "aliases": [
+        "Nearby Technologies"
+      ],
+      "website_url": "https://paynearby.in/",
+      "description": {
+        "text": "Branchless banking network that lets neighbourhood shops offer cash withdrawal, payments and other financial services.",
+        "source_url": "https://inc42.com/company/paynearby/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://inc42.com/company/paynearby/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/paynearby/",
+        "note": "Where is PayNearby headquartered? PayNearby is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/paynearby/",
+          "note": "Inc42 funding-database profile records $2.50 Mn+ in disclosed funding (Angel Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://paynearby.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/paynearby/",
+          "note": "Where is PayNearby headquartered? PayNearby is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "phool",
+      "brand_name": "Phool",
+      "aliases": [
+        "Kanpur Flowercycling"
+      ],
+      "website_url": "https://phool.co/",
+      "description": {
+        "text": "Turns temple flower waste into incense and other products, and develops a plant-based leather alternative.",
+        "source_url": "https://inc42.com/company/phool/"
+      },
+      "sector": {
+        "text": "Climate Tech",
+        "source_url": "https://inc42.com/company/phool/"
+      },
+      "india_presence": {
+        "cities": [
+          "Kanpur"
+        ],
+        "source_url": "https://inc42.com/company/phool/",
+        "note": "Where is Phool headquartered? Phool is headquartered in Kanpur, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/phool/",
+          "note": "Inc42 funding-database profile records $9.42 Mn+ in disclosed funding (Grant); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://phool.co/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/phool/",
+          "note": "Where is Phool headquartered? Phool is headquartered in Kanpur, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "pickyourtrail",
+      "brand_name": "Pickyourtrail",
+      "aliases": [],
+      "website_url": "https://pickyourtrail.com/",
+      "description": {
+        "text": "Online platform for planning and booking customised international holidays.",
+        "source_url": "https://inc42.com/company/pickyourtrail/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/pickyourtrail/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chennai"
+        ],
+        "source_url": "https://inc42.com/company/pickyourtrail/",
+        "note": "Where is Pickyourtrail headquartered? Pickyourtrail is headquartered in Chennai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/pickyourtrail/",
+          "note": "Inc42 funding-database profile records $3.00 Mn+ in disclosed funding (Venture Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://pickyourtrail.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/pickyourtrail/",
+          "note": "Where is Pickyourtrail headquartered? Pickyourtrail is headquartered in Chennai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "rage-coffee",
+      "brand_name": "Rage Coffee",
+      "aliases": [],
+      "website_url": "https://ragecoffee.com/",
+      "description": {
+        "text": "Coffee brand selling instant coffee blends and ready-to-brew products.",
+        "source_url": "https://inc42.com/company/rage-coffee/"
+      },
+      "sector": {
+        "text": "Food Brand",
+        "source_url": "https://inc42.com/company/rage-coffee/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/rage-coffee/",
+        "note": "Where is Rage Coffee headquartered? Rage Coffee is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/rage-coffee/",
+          "note": "Inc42 funding-database profile records $5.00 Mn+ in disclosed funding (Corporate Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://ragecoffee.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/rage-coffee/",
+          "note": "Where is Rage Coffee headquartered? Rage Coffee is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "renewbuy",
+      "brand_name": "RenewBuy",
+      "aliases": [
+        "D2C Consulting Services"
+      ],
+      "website_url": "https://renewbuy.com/",
+      "description": {
+        "text": "Insurance distribution platform that lets agents sell motor, health, life and travel insurance digitally.",
+        "source_url": "https://inc42.com/company/renewbuy/"
+      },
+      "sector": {
+        "text": "Insurtech",
+        "source_url": "https://inc42.com/company/renewbuy/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/renewbuy/",
+        "note": "Where is RenewBuy headquartered? RenewBuy is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/renewbuy/",
+          "note": "Inc42 funding-database profile records $143.10 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://renewbuy.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/renewbuy/",
+          "note": "Where is RenewBuy headquartered? RenewBuy is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "sarva",
+      "brand_name": "Sarva",
+      "aliases": [],
+      "website_url": "https://sarva.com/",
+      "description": {
+        "text": "Yoga and wellness company running studios and a digital yoga and meditation app.",
+        "source_url": "https://inc42.com/company/sarva/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://inc42.com/company/sarva/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chennai"
+        ],
+        "source_url": "https://inc42.com/company/sarva/",
+        "note": "Where is Sarva headquartered? Sarva is headquartered in Chennai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/sarva/",
+          "note": "Inc42 funding-database profile records $8.80 Mn+ in disclosed funding (Corporate Round); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sarva.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/sarva/",
+          "note": "Where is Sarva headquartered? Sarva is headquartered in Chennai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "sleepycat",
+      "brand_name": "SleepyCat",
+      "aliases": [
+        "Sleep Management Products"
+      ],
+      "website_url": "https://sleepycat.in/",
+      "description": {
+        "text": "Online mattress and sleep products brand.",
+        "source_url": "https://inc42.com/company/sleepycat/"
+      },
+      "sector": {
+        "text": "D2C Brand",
+        "source_url": "https://inc42.com/company/sleepycat/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/sleepycat/",
+        "note": "Where is SleepyCat headquartered? SleepyCat is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/sleepycat/",
+          "note": "Inc42 funding-database profile records $5.33 Mn+ in disclosed funding (Series A); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sleepycat.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/sleepycat/",
+          "note": "Where is SleepyCat headquartered? SleepyCat is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "statiq",
+      "brand_name": "Statiq",
+      "aliases": [],
+      "website_url": "https://www.statiq.in/",
+      "description": {
+        "text": "EV charging network operator with an app to find, book and pay for public chargers.",
+        "source_url": "https://inc42.com/company/statiq/"
+      },
+      "sector": {
+        "text": "EV",
+        "source_url": "https://inc42.com/company/statiq/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/statiq/",
+        "note": "Where is Statiq headquartered? Statiq is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/statiq/",
+          "note": "Inc42 funding-database profile records $43.70 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.statiq.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/statiq/",
+          "note": "Where is Statiq headquartered? Statiq is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "the-kabadiwala",
+      "brand_name": "The Kabadiwala",
+      "aliases": [],
+      "website_url": "https://www.thekabadiwala.com/",
+      "description": {
+        "text": "Scrap and recyclables collection service with app-based pickups for homes and businesses.",
+        "source_url": "https://inc42.com/company/the-kabadiwala/"
+      },
+      "sector": {
+        "text": "Climate Tech",
+        "source_url": "https://inc42.com/company/the-kabadiwala/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bhopal"
+        ],
+        "source_url": "https://inc42.com/company/the-kabadiwala/",
+        "note": "Where is The Kabadiwala headquartered? The Kabadiwala is headquartered in Bhopal, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/the-kabadiwala/",
+          "note": "Inc42 funding-database profile records $2.55 Mn+ in disclosed funding (Seed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thekabadiwala.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/the-kabadiwala/",
+          "note": "Where is The Kabadiwala headquartered? The Kabadiwala is headquartered in Bhopal, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "traveltriangle",
+      "brand_name": "TravelTriangle",
+      "aliases": [],
+      "website_url": "https://traveltriangle.com/",
+      "description": {
+        "text": "Holiday marketplace that connects travellers with local agents for customised trip packages.",
+        "source_url": "https://inc42.com/company/traveltriangle/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/traveltriangle/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/traveltriangle/",
+        "note": "Where is TravelTriangle headquartered? TravelTriangle is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/traveltriangle/",
+          "note": "Inc42 funding-database profile records $47.70 Mn+ in disclosed funding (Series D); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://traveltriangle.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/traveltriangle/",
+          "note": "Where is TravelTriangle headquartered? TravelTriangle is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "tripoto",
+      "brand_name": "Tripoto",
+      "aliases": [],
+      "website_url": "https://tripoto.com/",
+      "description": {
+        "text": "Travel community and platform with user-written itineraries and bookable trips.",
+        "source_url": "https://inc42.com/company/tripoto/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/tripoto/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://inc42.com/company/tripoto/",
+        "note": "Where is Tripoto headquartered? Tripoto is headquartered in New Delhi, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/tripoto/",
+          "note": "Inc42 funding-database profile records $7.50 Mn+ in disclosed funding (Series B); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tripoto.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/tripoto/",
+          "note": "Where is Tripoto headquartered? Tripoto is headquartered in New Delhi, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "ufaber",
+      "brand_name": "uFaber",
+      "aliases": [
+        "uFaber Edutech"
+      ],
+      "website_url": "https://ufaber.com/",
+      "description": {
+        "text": "Online learning company offering live courses in languages, exam preparation and other subjects.",
+        "source_url": "https://inc42.com/company/ufaber/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://inc42.com/company/ufaber/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://inc42.com/company/ufaber/",
+        "note": "Where is uFaber headquartered? uFaber is headquartered in Mumbai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/ufaber/",
+          "note": "Inc42 funding-database profile records $3.08 Mn+ in disclosed funding (Series A); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://ufaber.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/ufaber/",
+          "note": "Where is uFaber headquartered? uFaber is headquartered in Mumbai, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "voylla",
+      "brand_name": "Voylla",
+      "aliases": [],
+      "website_url": "https://www.voylla.com/",
+      "description": {
+        "text": "Fashion jewellery brand selling online and through its own stores.",
+        "source_url": "https://inc42.com/company/voylla/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://inc42.com/company/voylla/"
+      },
+      "india_presence": {
+        "cities": [
+          "Jaipur"
+        ],
+        "source_url": "https://inc42.com/company/voylla/",
+        "note": "Where is Voylla headquartered? Voylla is headquartered in Jaipur, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/voylla/",
+          "note": "Inc42 funding-database profile records $15.47 Mn+ in disclosed funding (Private Equity); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.voylla.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/voylla/",
+          "note": "Where is Voylla headquartered? Voylla is headquartered in Jaipur, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "yatra",
+      "brand_name": "Yatra",
+      "aliases": [
+        "Yatra Online"
+      ],
+      "website_url": "https://yatra.com/",
+      "description": {
+        "text": "Online travel company for flights, hotels, holidays and corporate travel; listed in India and on Nasdaq.",
+        "source_url": "https://inc42.com/company/yatra/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/yatra/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/yatra/",
+        "note": "Where is Yatra headquartered? Yatra is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/yatra/",
+          "note": "Inc42 funding-database profile records $151.56 Mn+ in disclosed funding (Post-IPO); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://yatra.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/yatra/",
+          "note": "Where is Yatra headquartered? Yatra is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "zostel",
+      "brand_name": "Zostel",
+      "aliases": [],
+      "website_url": "https://zostel.com/",
+      "description": {
+        "text": "Backpacker hostel and homestay chain across India and Nepal.",
+        "source_url": "https://inc42.com/company/zostel/"
+      },
+      "sector": {
+        "text": "Travel",
+        "source_url": "https://inc42.com/company/zostel/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://inc42.com/company/zostel/",
+        "note": "Where is Zostel headquartered? Zostel is headquartered in Gurugram, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/zostel/",
+          "note": "Inc42 funding-database profile records $1.00 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://zostel.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/zostel/",
+          "note": "Where is Zostel headquartered? Zostel is headquartered in Gurugram, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "attero",
+      "brand_name": "Attero",
+      "aliases": [
+        "Attero Recycling"
+      ],
+      "website_url": "https://www.attero.in/",
+      "description": {
+        "text": "E-waste and lithium-ion battery recycler that recovers metals for reuse.",
+        "source_url": "https://inc42.com/company/attero/"
+      },
+      "sector": {
+        "text": "Climate Tech",
+        "source_url": "https://inc42.com/company/attero/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://inc42.com/company/attero/",
+        "note": "Where is Attero headquartered? Attero is headquartered in Noida, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/attero/",
+          "note": "Inc42 funding-database profile records $31.10 Mn+ in disclosed funding (Series C); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.attero.in/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/attero/",
+          "note": "Where is Attero headquartered? Attero is headquartered in Noida, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "dawaa-dost",
+      "brand_name": "Dawaa Dost",
+      "aliases": [],
+      "website_url": "https://www.dawaadost.com/",
+      "description": {
+        "text": "Affordable medicine and diagnostics provider selling generic medicines online and in stores.",
+        "source_url": "https://inc42.com/company/dawaa-dost/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://inc42.com/company/dawaa-dost/"
+      },
+      "india_presence": {
+        "cities": [
+          "Jaipur"
+        ],
+        "source_url": "https://inc42.com/company/dawaa-dost/",
+        "note": "Where is Dawaa Dost headquartered? Dawaa Dost is headquartered in Jaipur, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/company/dawaa-dost/",
+          "note": "Inc42 funding-database profile records $4.00 Mn+ in disclosed funding (Undisclosed); not marked acquired or shut."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dawaadost.com/",
+          "note": "The company site is live and describes its current products or services."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/company/dawaa-dost/",
+          "note": "Where is Dawaa Dost headquartered? Dawaa Dost is headquartered in Jaipur, India."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Notable company found missing in Claude's top-down check of well-known Delhi NCR and Mumbai names; funding and headquarters from its Inc42 funding-database profile, live own site (#118).",
+        "checked_on": "2026-12-21"
+      }
     }
   ]
 }
