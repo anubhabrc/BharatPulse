@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-21",
   "companies": [
     {
       "slug": "razorpay",
@@ -70078,6 +70078,1685 @@
         "basis": "curated_and_established",
         "reason": "Curated by a funding report Claude read and established by its own live site; found in the Helium HN2 funding sweep (#116).",
         "checked_on": "2026-12-20"
+      }
+    },
+    {
+      "slug": "vidyakul",
+      "brand_name": "Vidyakul",
+      "aliases": [
+        "Vidyakul Learning Space"
+      ],
+      "website_url": "https://vidyakul.com/",
+      "description": {
+        "text": "Online tutoring app for Hindi-medium and state-board school students preparing for board exams.",
+        "source_url": "https://vidyakul.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://vidyakul.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://vidyakul.com/contact",
+        "note": "Head Office Vidyakul Learning Space Pvt. Ltd. Grovy Optiva, Block A, Sector 68 Noida, Uttar Pradesh, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/09/funding-in-indian-startups-this-week-06-sep-11-sep/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vidyakul.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vidyakul.com/contact",
+          "note": "The company's own page gives its Noida address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "ls-digital",
+      "brand_name": "LS Digital",
+      "aliases": [
+        "Logicserve Digital",
+        "Logicserve"
+      ],
+      "website_url": "https://www.lsdigital.com/",
+      "description": {
+        "text": "Digital marketing agency combining media, performance marketing, data and AI tools for large brands; formerly Logicserve Digital.",
+        "source_url": "https://www.lsdigital.com/"
+      },
+      "sector": {
+        "text": "Marketing Tech",
+        "source_url": "https://www.lsdigital.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.lsdigital.com/contact-us/",
+        "note": "LS Digital Headquarters, Andheri West, Mumbai, Maharashtra 400053"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/funding/digital-marketing-agency-logicserve-raises-rs-80-crore-from-florintree-advisors/articleshow/93228038.cms?from=mdr",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.lsdigital.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.lsdigital.com/contact-us/",
+          "note": "The company's own page gives its Mumbai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "roadcast",
+      "brand_name": "Roadcast",
+      "aliases": [],
+      "website_url": "https://roadcast.in/",
+      "description": {
+        "text": "Fleet management software with GPS tracking, video telematics, fuel monitoring and delivery dispatch for enterprises.",
+        "source_url": "https://roadcast.in/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://roadcast.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://roadcast.in/contact-us/",
+        "note": "Delhi - Head Office Address"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/07/roadcast-raises-2-mn-from-jubilant-foodworks/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://roadcast.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://roadcast.in/contact-us/",
+          "note": "The company's own page gives its Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "lal10",
+      "brand_name": "Lal10",
+      "aliases": [
+        "The Manufacturing House"
+      ],
+      "website_url": "https://lal10.com/",
+      "description": {
+        "text": "Sourcing platform that connects fashion brands with Indian garment factories and artisans, with small minimum orders and fast sampling.",
+        "source_url": "https://lal10.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://lal10.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://lal10.com/contact.html",
+        "note": "Head office Noida, Uttar Pradesh, India (Delhi NCR)"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/funding/exclusive-msme-focussed-startup-lal10-raises-5-5-million-in-funding-led-by-yuj-ventures-others/articleshow/92959055.cms?from=mdr",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://lal10.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://lal10.com/contact.html",
+          "note": "The company's own page gives its Noida address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "excitel",
+      "brand_name": "Excitel",
+      "aliases": [
+        "Excitel Broadband"
+      ],
+      "website_url": "https://www.excitel.com/",
+      "description": {
+        "text": "Home fibre broadband provider selling unlimited-data internet plans across Indian cities.",
+        "source_url": "https://www.excitel.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://www.excitel.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.excitel.com/contact-us/",
+        "note": "Office address 1st Floor, Tower-B GLOBAL BUSINESS PARK Sikanderpur, Sector 26 Gurugram, Haryana – 122002"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.startupsdekho.com/index.php/excitel-raised-115m-equity-from-existing-and-new-eu-investors",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.excitel.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.excitel.com/contact-us/",
+          "note": "The company's own page gives its Gurugram address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "falcon-autotech",
+      "brand_name": "Falcon Autotech",
+      "aliases": [],
+      "website_url": "https://falconautotech.com/",
+      "description": {
+        "text": "Warehouse automation maker of sorters, conveyors, storage robots and control software for e-commerce and logistics hubs.",
+        "source_url": "https://falconautotech.com/"
+      },
+      "sector": {
+        "text": "Robotics",
+        "source_url": "https://falconautotech.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://falconautotech.com/contact/",
+        "note": "Corporate Office: Tower D, Third Floor, Bhutani Techno Park, Sector – 127, Noida, Uttar Pradesh, 201313, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.businesstoday.in/latest/corporate/story/delhivery-invests-in-logistics-automation-platform-falcon-autotech-317956-2022-01-05",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://falconautotech.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://falconautotech.com/contact/",
+          "note": "The company's own page gives its Noida address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "zenzebra",
+      "brand_name": "ZenZebra",
+      "aliases": [],
+      "website_url": "https://www.zenzebra.in/",
+      "description": {
+        "text": "Try-before-you-buy lifestyle product stands placed inside offices, gyms and cafes.",
+        "source_url": "https://www.zenzebra.in/"
+      },
+      "sector": {
+        "text": "D2C Brand",
+        "source_url": "https://www.zenzebra.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.zenzebra.in/contact",
+        "note": "HEAD OFFICE A-11, 2nd Floor, Okhla Phase I, New Delhi 110020"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.marcamoney.com/zenzebra-raises-pre-seed-funding-led-by-rukam-capital/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zenzebra.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zenzebra.in/contact",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "ixambee",
+      "brand_name": "ixamBee",
+      "aliases": [],
+      "website_url": "https://www.ixambee.com/",
+      "description": {
+        "text": "Exam preparation platform with mock tests, courses and study material for banking, SSC, railway and other government jobs.",
+        "source_url": "https://www.ixambee.com/"
+      },
+      "sector": {
+        "text": "Edtech",
+        "source_url": "https://www.ixambee.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.ixambee.com/aboutus",
+        "note": "Registered Office: I-47, First Floor, South City 2, Gurgaon- 122018 CIN: U74999HR2016PTC066633 Contact: [email protected] Ph: 92055 24028"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/05/edtech-startup-ixambee-raises-rs-11-cr-in-pre-series-a-round/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.ixambee.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.ixambee.com/aboutus",
+          "note": "The company's own page gives its Gurugram address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "finnovate",
+      "brand_name": "Finnovate",
+      "aliases": [],
+      "website_url": "https://www.finnovate.in/",
+      "description": {
+        "text": "SEBI-registered, fee-based financial planning and wealth management service covering goals, tax, insurance and investing.",
+        "source_url": "https://www.finnovate.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.finnovate.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.finnovate.in/contact-us",
+        "note": "Mumbai HO The Summit Business Park, 7th Floor, Unit No. 703, Andheri - Kurla Rd, Andheri East, Mumbai - 400093"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/news/wealthtech-startup-finnovate-raises-about-1-million-in-pre-series-a-funding-11663756969308.html",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the quoted sentence."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.finnovate.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.finnovate.in/contact-us",
+          "note": "The company's own page gives its Mumbai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "raaho",
+      "brand_name": "Raaho",
+      "aliases": [],
+      "website_url": "https://raaho.in/",
+      "description": {
+        "text": "Online full-truckload booking marketplace with lane pricing, verified trucks and live trip tracking.",
+        "source_url": "https://raaho.in/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://raaho.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://raaho.in/contact",
+        "note": "Registered office Quick Digital Technologies (P) Ltd Near Park Inn Radisson Hotel, NH-8, Bilaspur Chowk, Gurugram, Haryana 122413"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2021/12/funding-and-acquisitions-in-indian-startups-this-week-06-dec-11-dec/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://raaho.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://raaho.in/contact",
+          "note": "The company's own page gives its Gurugram address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "dmi-finance",
+      "brand_name": "DMI Finance",
+      "aliases": [],
+      "website_url": "https://www.dmifinance.in/",
+      "description": {
+        "text": "Digital lender offering personal, consumer and MSME loans, often through partner apps and platforms.",
+        "source_url": "https://www.dmifinance.in/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://www.dmifinance.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.dmifinance.in/contact-us/",
+        "note": "Registered office address DMI Finance Pvt Ltd. Express Building,Third Floor, 9-10, Bahadur Shah Zafar Marg, New Delhi - 110002, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-dmi-finance-to-aviom-housing-finance-indian-startups-raised-564-mn-this-week/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dmifinance.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dmifinance.in/contact-us/",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "enlight-metals",
+      "brand_name": "Enlight Metals",
+      "aliases": [],
+      "website_url": "https://enlightmetals.com/",
+      "description": {
+        "text": "Steel procurement platform where buyers compare coils, TMT bars and structural steel from verified suppliers and request quotes.",
+        "source_url": "https://enlightmetals.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://enlightmetals.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Pune"
+        ],
+        "source_url": "https://enlightmetals.com/about",
+        "note": "Registered Office 606, Clover Hills Plaza, NIBM Road, Pune, Maharashtra – 411048"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-sep-14-sep-19-12551215",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://enlightmetals.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://enlightmetals.com/about",
+          "note": "The company's own page gives its Pune address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "kepler-aerospace",
+      "brand_name": "Kepler Aerospace",
+      "aliases": [],
+      "website_url": "https://kepleraero.com/",
+      "description": {
+        "text": "Space infrastructure company building satellite subsystems and running ground-station networks.",
+        "source_url": "https://kepleraero.com/"
+      },
+      "sector": {
+        "text": "Aerospace",
+        "source_url": "https://kepleraero.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://kepleraero.com/contact.html",
+        "note": "Headquarters Bengaluru, Karnataka, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-aug-31-sep-05-12495074",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kepleraero.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kepleraero.com/contact.html",
+          "note": "The company's own page gives its Bengaluru address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "hubhopper",
+      "brand_name": "Hubhopper",
+      "aliases": [],
+      "website_url": "https://hubhopper.com/",
+      "description": {
+        "text": "Podcast hosting, creation and distribution platform with monetisation tools for creators and publishers.",
+        "source_url": "https://hubhopper.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://hubhopper.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://hubhopper.com/",
+        "note": "Company Registered Address: M-77, 2ND FLOOR, M BLOCK MARKET, GREATER KAILASH PART-II, NEW DELHI - 110048"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-innovaccer-to-zomato-440-mn-raised-by-indian-startups-february-22-27/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hubhopper.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hubhopper.com/",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "quali55care",
+      "brand_name": "Quali55Care",
+      "aliases": [],
+      "website_url": "https://quali55care.com/",
+      "description": {
+        "text": "Home healthcare service providing nursing care, ICU setups at home and medical equipment rental.",
+        "source_url": "https://quali55care.com/"
+      },
+      "sector": {
+        "text": "Healthcare",
+        "source_url": "https://quali55care.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://quali55care.com/contactUs",
+        "note": "Mumbai Corporate Office 415 Reena Complex, Vidyavihar West, Opp. Neelkanth Business Park, Mumbai - 400086"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/funding-galore-from-saveo-to-bombay-shaving-company-37-mn-raised-by-indian-startups-january-25-30/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://quali55care.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://quali55care.com/contactUs",
+          "note": "The company's own page gives its Mumbai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "xolopak",
+      "brand_name": "Xolopak",
+      "aliases": [],
+      "website_url": "https://xolopak.com/",
+      "description": {
+        "text": "Supplier of sustainable packaging and food-service products for brands.",
+        "source_url": "https://xolopak.com/"
+      },
+      "sector": {
+        "text": "Packaging",
+        "source_url": "https://xolopak.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Pune"
+        ],
+        "source_url": "https://xolopak.com/contact-us/",
+        "note": "Registered Office: Office No. 202, 2nd Floor, Seven Business Square, City Survey No. 1108/7, Plot No. 487, Bhamburda, Shivajinagar, Pune, Maharashtra, India – 411005."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2024/09/funding-and-acquisitions-in-indian-startup-this-week-02-07-sep/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://xolopak.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://xolopak.com/contact-us/",
+          "note": "The company's own page gives its Pune address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "solara",
+      "brand_name": "SOLARA",
+      "aliases": [
+        "Solara Home"
+      ],
+      "website_url": "https://www.solara.in/",
+      "description": {
+        "text": "Kitchen appliance and cookware brand selling air fryer ovens, cold-press juicers, cast iron and triply cookware online.",
+        "source_url": "https://www.solara.in/"
+      },
+      "sector": {
+        "text": "D2C Brand",
+        "source_url": "https://www.solara.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Hyderabad"
+        ],
+        "source_url": "https://www.solara.in/pages/contact-us",
+        "note": "Registered office: 16-11-477/6/4/302, Venu Castle, Flat 302, Moosarambagh, Hyderabad, Telangana 500036"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.solara.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.solara.in/pages/contact-us",
+          "note": "The company's own page gives its Hyderabad address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "tbx",
+      "brand_name": "TBX",
+      "aliases": [
+        "TransBnk"
+      ],
+      "website_url": "https://www.tbx.co.in/",
+      "description": {
+        "text": "Corporate banking infrastructure for banks and enterprises covering treasury, payments, collections, reconciliation and banking APIs; formerly TransBnk.",
+        "source_url": "https://www.tbx.co.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.tbx.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.tbx.co.in/contact-us",
+        "note": "Regd. Office: 163/F, W-2 Western Avenue, Sainik Farms, New Delhi - 110062"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.tbx.co.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.tbx.co.in/contact-us",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "pepagora",
+      "brand_name": "Pepagora",
+      "aliases": [],
+      "website_url": "https://www.pepagora.com/",
+      "description": {
+        "text": "B2B discovery marketplace that helps small manufacturers and suppliers show their capabilities and find buyers.",
+        "source_url": "https://www.pepagora.com/"
+      },
+      "sector": {
+        "text": "B2B Commerce",
+        "source_url": "https://www.pepagora.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Coimbatore"
+        ],
+        "source_url": "https://www.pepagora.com:443/aboutus",
+        "note": "With its global headquarters in Dubai, UAE, registered office in Singapore and global operations hub in Coimbatore, India, Pepagora is building an international foundation to support cross-border business discovery, market expansion and business growth."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.pepagora.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.pepagora.com:443/aboutus",
+          "note": "The company's own page gives its Coimbatore address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "vitonnix",
+      "brand_name": "Vitonnix",
+      "aliases": [],
+      "website_url": "https://vitonnix.in/",
+      "description": {
+        "text": "Health supplement brand selling vitamins and nutrients as sublingual sprays.",
+        "source_url": "https://vitonnix.in/"
+      },
+      "sector": {
+        "text": "Nutrition",
+        "source_url": "https://vitonnix.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://vitonnix.in/pages/contact",
+        "note": "Head Office : Vitonnix Ltd 124, Livery Street Central Birmingham United Kingdom Indian Offices : 504, Earth Vintage Senapati Bapat Marg Dadar (W) Mumbai 400028 Veeshan Health 49, Sector 4 Chandigarh (Panchkula)"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/from-boldfit-to-origin-indian-startups-raised-about-236-mn-this-week/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vitonnix.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vitonnix.in/pages/contact",
+          "note": "The company's own page gives its Mumbai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "zomint",
+      "brand_name": "Zomint",
+      "aliases": [],
+      "website_url": "https://www.zomint.com/",
+      "description": {
+        "text": "Mutual fund distribution and wealth management service with dedicated managers and goal-based portfolios.",
+        "source_url": "https://www.zomint.com/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.zomint.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chandigarh"
+        ],
+        "source_url": "https://www.zomint.com/zomint-contact",
+        "note": "Registered Office Workyard Coworking Spaces, Plot No. 337, Business & Industrial Park, Phase 2, Chandigarh, 160002"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-oct-5-oct-10-12662210",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zomint.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zomint.com/zomint-contact",
+          "note": "The company's own page gives its Chandigarh address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "protein-pantry",
+      "brand_name": "Protein Pantry",
+      "aliases": [],
+      "website_url": "https://proteinpantry.in/",
+      "description": {
+        "text": "High-protein, low-calorie frozen food brand making ready-to-cook soya chaap, tikkis and cutlets.",
+        "source_url": "https://proteinpantry.in/"
+      },
+      "sector": {
+        "text": "Food Brand",
+        "source_url": "https://proteinpantry.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://proteinpantry.in/pages/contact",
+        "note": "Business Address: While we currently operate online, our main office is located in Delhi. For official correspondence or in-person meetings (by appointment only), please contact us in advance."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-sep-21-sep-26-12577542",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://proteinpantry.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://proteinpantry.in/pages/contact",
+          "note": "The company's own page gives its Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "voc-automotive",
+      "brand_name": "VOC Automotive",
+      "aliases": [],
+      "website_url": "https://vocautomotive.com/",
+      "description": {
+        "text": "Two-wheeler servicing network for riders and channel partners.",
+        "source_url": "https://vocautomotive.com/"
+      },
+      "sector": {
+        "text": "Automotive",
+        "source_url": "https://vocautomotive.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://vocautomotive.com/contact",
+        "note": "VOC HEADOFFICE #136/1, Kowdenahalli Village KR Puram Hobli, East, Kalkere Main Rd, Bengaluru, Karnataka 560016"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2024/07/funding-and-acquisitions-in-indian-startup-this-week-22-27-july/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vocautomotive.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vocautomotive.com/contact",
+          "note": "The company's own page gives its Bengaluru address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "annapurna-finance",
+      "brand_name": "Annapurna Finance",
+      "aliases": [],
+      "website_url": "https://annapurnafinance.in/",
+      "description": {
+        "text": "Microfinance lender giving small loans to low-income households and small businesses, largely in eastern India.",
+        "source_url": "https://annapurnafinance.in/"
+      },
+      "sector": {
+        "text": "Fintech - Lending",
+        "source_url": "https://annapurnafinance.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bhubaneswar"
+        ],
+        "source_url": "https://annapurnafinance.in/complaints/pno-gro-contact-details",
+        "note": "Corporate Office 1215/1401, Khandagiri Bari, Opposite Jayadev Vatika, Khandagiri,Bhubaneswar – 751030"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2024/05/funding-and-acquisitions-in-indian-startups-this-week-13-18-may/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://annapurnafinance.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://annapurnafinance.in/complaints/pno-gro-contact-details",
+          "note": "The company's own page gives its Bhubaneswar address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "vgenomics",
+      "brand_name": "Vgenomics",
+      "aliases": [],
+      "website_url": "https://vgenomics.in/",
+      "description": {
+        "text": "Genomics company building diagnostics and solutions for rare genetic diseases.",
+        "source_url": "https://vgenomics.in/"
+      },
+      "sector": {
+        "text": "Biotech",
+        "source_url": "https://vgenomics.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://vgenomics.in/company/",
+        "note": "Corporate Office E-10, Sector 3, Noida Uttar Pradesh, India – 201301"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2024/01/funding-and-acquisitions-in-indian-startups-this-week-15-20-jan/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vgenomics.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://vgenomics.in/company/",
+          "note": "The company's own page gives its Noida address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "simyog",
+      "brand_name": "SimYog",
+      "aliases": [],
+      "website_url": "https://www.simyog.com/",
+      "description": {
+        "text": "EMI/EMC simulation software that lets hardware teams find compliance issues before lab testing.",
+        "source_url": "https://www.simyog.com/"
+      },
+      "sector": {
+        "text": "Industrial Software",
+        "source_url": "https://www.simyog.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.simyog.com/contact-us",
+        "note": "CAE Profile Solution Mumbai (Head Office): Office No. 1606, Friends Business Bay, L.T. Road, Near Veer Savarkar Garden, Borivali (W), Mumbai 400092 Bengaluru: Tower-B, Brigade Tech Park, Pattandur Agrahara, Whitefield, Bengaluru 560066 Tel: +91-9136219737 Email: Sales@caesolutions.in"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/12/funding-and-acquisitions-in-indian-startups-this-week-11-16-dec/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.simyog.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.simyog.com/contact-us",
+          "note": "The company's own page gives its Mumbai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "shipglobal",
+      "brand_name": "ShipGlobal",
+      "aliases": [],
+      "website_url": "https://shipglobal.in/",
+      "description": {
+        "text": "Cross-border shipping and e-commerce logistics platform for Indian sellers exporting to buyers abroad.",
+        "source_url": "https://shipglobal.in/"
+      },
+      "sector": {
+        "text": "Logistics",
+        "source_url": "https://shipglobal.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://shipglobal.in/contact/",
+        "note": "Head Office A-60, opp. Aerocity, Block B, Mahipalpur, New Delhi 110037, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/12/funding-and-acquisitions-in-indian-startups-this-week-27-nov-02-dec/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://shipglobal.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://shipglobal.in/contact/",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "interviewdesk",
+      "brand_name": "InterviewDesk",
+      "aliases": [],
+      "website_url": "https://interviewdesk.ai/",
+      "description": {
+        "text": "Interview-as-a-service platform using expert interviewers and an AI interview bot for technical hiring.",
+        "source_url": "https://interviewdesk.ai/"
+      },
+      "sector": {
+        "text": "HR Tech",
+        "source_url": "https://interviewdesk.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chennai"
+        ],
+        "source_url": "https://interviewdesk.ai/about-interviewdesk/",
+        "note": "Founded by an ex Amazonian, InterviewDesk is headquartered in Chennai, Tamil Nadu, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/08/funding-and-acquisitions-in-indian-startups-this-week-01-aug-06-aug/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://interviewdesk.ai/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://interviewdesk.ai/about-interviewdesk/",
+          "note": "The company's own page gives its Chennai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "arista-vault",
+      "brand_name": "Arista Vault",
+      "aliases": [],
+      "website_url": "https://aristavault.com/",
+      "description": {
+        "text": "Smart luggage and travel accessories brand selling trolley bags, GPS wallets and anti-theft products.",
+        "source_url": "https://aristavault.com/"
+      },
+      "sector": {
+        "text": "D2C Brand",
+        "source_url": "https://aristavault.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://aristavault.com/pages/contact-new",
+        "note": "Registered Office: 76 D, Udyog Vihar Phase 5, Gurugram 122001"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/08/funding-and-acquisitions-in-indian-startups-this-week-01-aug-06-aug/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://aristavault.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://aristavault.com/pages/contact-new",
+          "note": "The company's own page gives its Gurugram address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "agrograde",
+      "brand_name": "Agrograde",
+      "aliases": [],
+      "website_url": "https://agrograde.com/",
+      "description": {
+        "text": "Maker of AI-based sorting and grading machines for fruits, vegetables and other fresh produce.",
+        "source_url": "https://agrograde.com/"
+      },
+      "sector": {
+        "text": "Agritech",
+        "source_url": "https://agrograde.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Pune"
+        ],
+        "source_url": "https://agrograde.com/contact/",
+        "note": "Headquarters Pune, Maharashtra, India"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/07/funding-and-acquisitions-in-indian-startups-this-week-04-july-09-july/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://agrograde.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://agrograde.com/contact/",
+          "note": "The company's own page gives its Pune address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "securden",
+      "brand_name": "Securden",
+      "aliases": [],
+      "website_url": "https://www.securden.com/",
+      "description": {
+        "text": "Identity security software covering privileged access, endpoint privilege and identity governance.",
+        "source_url": "https://www.securden.com/"
+      },
+      "sector": {
+        "text": "Cybersecurity",
+        "source_url": "https://www.securden.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chennai"
+        ],
+        "source_url": "https://www.securden.com/about.html",
+        "note": "Securden is headquartered in Newark, Delaware and has an office at Chennai, India."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/04/funding-and-acquisitions-in-indian-startups-this-week-11-apr-16-apr/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.securden.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.securden.com/about.html",
+          "note": "The company's own page gives its Chennai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "paysprint",
+      "brand_name": "PaySprint",
+      "aliases": [],
+      "website_url": "https://www.paysprint.in/",
+      "description": {
+        "text": "Fintech API platform for banking, payments and KYC verification used by businesses and agent networks.",
+        "source_url": "https://www.paysprint.in/"
+      },
+      "sector": {
+        "text": "Fintech",
+        "source_url": "https://www.paysprint.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.paysprint.in/contactus.html",
+        "note": "Call Us For Business : 011-45508644 Email Us: For Business : business@paysprint.in For Query : info@paysprint.in Corporate Office Address: First Floor, 101, Plot no. 42, DLE Industrial Area, Kirti Nagar, New Delhi, Delhi 110015"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/04/funding-and-acquisitions-in-indian-startups-this-week-11-apr-16-apr/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.paysprint.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.paysprint.in/contactus.html",
+          "note": "The company's own page gives its New Delhi address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "newsreach",
+      "brand_name": "NewsReach",
+      "aliases": [],
+      "website_url": "https://newsreach.in/",
+      "description": {
+        "text": "Press release distribution service that places brand announcements with news outlets.",
+        "source_url": "https://newsreach.in/"
+      },
+      "sector": {
+        "text": "Marketing Tech",
+        "source_url": "https://newsreach.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Ahmedabad"
+        ],
+        "source_url": "https://newsreach.in/contact-us/",
+        "note": "A2 – 1207 to 1212, 12th Floor, Palladium Corporate Office, Makarba Corporate Road, Makarba, Ahmedabad – 380051"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-17-jan-22-jan/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://newsreach.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://newsreach.in/contact-us/",
+          "note": "The company's own page gives its Ahmedabad address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "zorgers",
+      "brand_name": "Zorgers",
+      "aliases": [],
+      "website_url": "https://www.zorgers.com/",
+      "description": {
+        "text": "Home care service for elderly and patient care, plus rental of hospital beds and medical equipment.",
+        "source_url": "https://www.zorgers.com/"
+      },
+      "sector": {
+        "text": "Healthcare",
+        "source_url": "https://www.zorgers.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mohali"
+        ],
+        "source_url": "https://www.zorgers.com/contact-us",
+        "note": "Corporate Office - Mohali Zorgers Home Health Care, Charu Tower, 1st floor, near Ajit Samachar, Phase 8B (Sector 74) Industrial Area, Sahibzada Ajit Singh Nagar, Mohali Punjab 160071"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-27-dec-1-jan/",
+          "note": "Funding report names the company and its round; Claude re-opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zorgers.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zorgers.com/contact-us",
+          "note": "The company's own page gives its Mohali address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
       }
     }
   ]
