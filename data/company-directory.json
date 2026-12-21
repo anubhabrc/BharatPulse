@@ -71758,6 +71758,212 @@
         "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
         "checked_on": "2026-12-21"
       }
+    },
+    {
+      "slug": "box8",
+      "brand_name": "Box8",
+      "aliases": [
+        "EatClub Brands",
+        "EatClub",
+        "Poncho Hospitality"
+      ],
+      "website_url": "https://box8.in/",
+      "description": {
+        "text": "Cloud kitchen meal brand delivering bowls and meals; run by EatClub Brands, which also owns Mojo Pizza.",
+        "source_url": "https://box8.in/"
+      },
+      "sector": {
+        "text": "Food Brand",
+        "source_url": "https://box8.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://box8.in/contact",
+        "note": "Registered Address: 117, 27th Main Rd, Sector 2, HSR Layout, Bangalore, Karnataka - 560102"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://inc42.com/buzz/exclusive-foodtech-startup-box8-to-raise-15-mn-in-series-c-funding-round",
+          "note": "Inc42 report on its Series C round led by eWTP Ecosystem Fund. Claude opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://box8.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://box8.in/contact",
+          "note": "The company's own page gives its Bengaluru address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "indiafilings",
+      "brand_name": "IndiaFilings",
+      "aliases": [
+        "Verve Financial Services"
+      ],
+      "website_url": "https://www.indiafilings.com/",
+      "description": {
+        "text": "Online platform for business registration, GST, income tax and company law compliance for small businesses.",
+        "source_url": "https://www.indiafilings.com/"
+      },
+      "sector": {
+        "text": "Legal Tech",
+        "source_url": "https://www.indiafilings.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Chennai"
+        ],
+        "source_url": "https://www.indiafilings.com/contact-us",
+        "note": "Registered Office First Floor, RR Tower 3, Water Works Road, SIDCO / Thiru Vi Ka Industrial Estate, Guindy, Chennai, Tamil Nadu 600032"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.businesstoday.in/markets/company-stock/story/exclusive-compliance-tech-platform-indiafilings-raises-43-mn-319103-2022-01-14",
+          "note": "Business Today report on its $4.3M round from BEENEXT and Udtara Ventures. Claude opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.indiafilings.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.indiafilings.com/contact-us",
+          "note": "The company's own page gives its Chennai address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "cashkaro",
+      "brand_name": "CashKaro",
+      "aliases": [
+        "Pouring Pounds India"
+      ],
+      "website_url": "https://cashkaro.com/",
+      "description": {
+        "text": "Cashback and coupon site that pays shoppers back for purchases made through partner online stores.",
+        "source_url": "https://cashkaro.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://cashkaro.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://cashkaro.com/about-us",
+        "note": "Raised Rs 25 crores as Series A funding from Kalaari Capital Partnered with Alibaba Wholesale becoming India's 1st site to offer Cashback on orders Established new headquarters in Sector 44, Gurgaon"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://kalaari.com/portfolio/cashkaro",
+          "note": "Investor portfolio page lists the company (Kalaari Capital). Claude opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://cashkaro.com/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://cashkaro.com/about-us",
+          "note": "The company's own page gives its Gurugram address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
+    },
+    {
+      "slug": "bummer",
+      "brand_name": "Bummer",
+      "aliases": [
+        "Ballr Apparels"
+      ],
+      "website_url": "https://bummer.in/",
+      "description": {
+        "text": "Printed underwear and loungewear brand for men and women sold online.",
+        "source_url": "https://bummer.in/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://bummer.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Ahmedabad"
+        ],
+        "source_url": "https://bummer.in/pages/contact-us",
+        "note": "Registered Address: Ballr Apparels Pvt. Ltd, 201, Dwarkesh, Nr Hotel Classic, SP Nagar Road, Navrangpura, Ahmedabad - 380009"
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-27-dec-1-jan/",
+          "note": "Entrackr weekly report names the company and its Shark Tank India round. Claude opened the page and found the company named."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://bummer.in/",
+          "note": "The company site describes its products and current operations."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://bummer.in/pages/contact-us",
+          "note": "The company's own page gives its Ahmedabad address; the quoted line was found word for word by Claude."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a funding report and established by its own live site; city from its own page. Found by Helium HK3; every citation re-opened and matched by Claude (#117).",
+        "checked_on": "2026-12-21"
+      }
     }
   ]
 }
