@@ -59063,7 +59063,9 @@
     {
       "slug": "big-jobs",
       "brand_name": "Big.Jobs",
-      "aliases": [],
+      "aliases": [
+        "Origa"
+      ],
       "website_url": "https://www.big.jobs/",
       "description": {
         "text": "Offers a free applicant tracking system and on-demand recruiting for startup hiring.",
@@ -59095,6 +59097,11 @@
           "kind": "curation",
           "url": "https://www.upekkha.io/portfolio",
           "note": "Upekkha portfolio page lists this company; investment terms are not inferred."
+        },
+        {
+          "kind": "curation",
+          "url": "https://www.antler.co/portfolio",
+          "note": "Antler portfolio lists the company as \"Origa (formerly Big.Jobs)\"; the Big.Jobs product site is still live (checked 22 Dec 2026)."
         }
       ],
       "admission": {
@@ -74290,7 +74297,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74339,7 +74346,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74388,7 +74395,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74437,7 +74444,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74486,7 +74493,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74537,7 +74544,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -74586,7 +74593,7 @@
         {
           "kind": "curation",
           "url": "https://www.indiaquotient.in/portfolio",
-          "note": "India Quotient portfolio page lists the company."
+          "note": "India Quotient portfolio page lists the company: its card links to the company's own site and names the founder (re-checked 22 Dec 2026)."
         },
         {
           "kind": "establishment",
@@ -75203,58 +75210,6 @@
         {
           "kind": "establishment",
           "url": "https://numrcxm.com/about",
-          "note": "The company's own page gives its address; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Curated by an investor portfolio or Y Combinator page and established by its live own site; city from its own address page or YC profile. Found by Helium HQ1 or Claude's address extraction; every source re-opened by Claude (#120).",
-        "checked_on": "2026-12-21"
-      }
-    },
-    {
-      "slug": "origa",
-      "brand_name": "Origa",
-      "aliases": [
-        "Big.Jobs",
-        "Anson Careers"
-      ],
-      "website_url": "https://origa.io/",
-      "description": {
-        "text": "AI concierge that remembers buyers across voice, chat and WhatsApp for high-value sales teams.",
-        "source_url": "https://origa.io/"
-      },
-      "sector": {
-        "text": "AI",
-        "source_url": "https://origa.io/"
-      },
-      "india_presence": {
-        "cities": [
-          "Thane"
-        ],
-        "source_url": "https://origa.io/terms",
-        "note": "iga's dispatch of such email will nonetheless constitute effective notice. You may give notice to Origa at the following address: Anson Careers Private Limited, 504, Lavinia B, Hiranandani Estate, Thane West, MH, India 400607. Not"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.antler.co/portfolio",
-          "note": "Antler portfolio page lists the company (formerly Big.Jobs)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://origa.io/",
-          "note": "The company site is live and describes its current products or services (checked 21 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://origa.io/terms",
           "note": "The company's own page gives its address; the quoted line was read by Claude."
         }
       ],

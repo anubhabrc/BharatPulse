@@ -8655,6 +8655,25 @@
       "checked_on": "2026-12-21",
       "review_status": "accepted",
       "review_note": "Own Google Maps listing \"(Zupee) Cashgrail Private Limited\" (Corporate office); website domain matches the company; marker read from !3d/!4d; office role checked by Claude (Helium HP11, #120)."
+    },
+    {
+      "id": "bonushub-ncr-gmaps-e10433",
+      "company_slug": "bonushub",
+      "city": "Delhi NCR",
+      "entity_name": "BonusHub",
+      "kind": "business_office",
+      "address": "B 152, B Block, Sector 6, Noida, Uttar Pradesh 201301",
+      "place_name": "BonusHub Digital Solutions Pvt Ltd.",
+      "precision": "building",
+      "longitude": 77.3179162,
+      "latitude": 28.5903981,
+      "address_source_url": "https://www.google.com/maps/place/BonusHub+Digital+Solutions+Pvt+Ltd./@28.5903981,77.3179162,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce4f6fea3611f:0xe25d08342d765ae4!8m2!3d28.5903981!4d77.3179162!16s%2Fg%2F11ggs8b5f7",
+      "coordinate_source_url": "https://www.google.com/maps/place/BonusHub+Digital+Solutions+Pvt+Ltd./@28.5903981,77.3179162,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce4f6fea3611f:0xe25d08342d765ae4!8m2!3d28.5903981!4d77.3179162!16s%2Fg%2F11ggs8b5f7",
+      "filter_tags": [],
+      "coordinate_method": "google_maps_marker",
+      "checked_on": "2026-12-22",
+      "review_status": "accepted",
+      "review_note": "Own Google Maps listing \"BonusHub Digital Solutions Pvt Ltd.\" (Corporate office); website domain matches the company; marker read from !3d/!4d; office role checked by Claude: Noida Sector 6 commercial block (Helium HP12, #128)."
     }
   ]
 }
