@@ -76488,55 +76488,6 @@
       }
     },
     {
-      "slug": "biggies-burger",
-      "brand_name": "Biggies Burger",
-      "aliases": [],
-      "website_url": "https://www.biggiesburger.com/",
-      "description": {
-        "text": "Runs a chain of grilled-burger restaurants across Indian cities, with dine-in, takeaway and delivery.",
-        "source_url": "https://www.biggiesburger.com/"
-      },
-      "sector": {
-        "text": "Food and restaurants",
-        "source_url": "https://www.biggiesburger.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Bengaluru"
-        ],
-        "source_url": "https://www.biggiesburger.com/",
-        "note": "in! Big up to Biggies! Rahul Tamhankar AWARDS AND ACHIEVEMENTS FOLLOW US @biggiesburger REG. ADDRESS #48, 2nd Cross St, Shanthi Pura, Phase 2, Electronic City, Bengaluru, Karnataka 560100 © 2023 All Rights Res"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://lvxventures.com/portfolio",
-          "note": "lvxventures.com portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.biggiesburger.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.biggiesburger.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Re-verified without Inc42 (#130): curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "bright-money",
       "brand_name": "Bright Money",
       "aliases": [],
@@ -76701,7 +76652,7 @@
           "Bengaluru"
         ],
         "source_url": "https://www.google.com/maps/place/GeoIQ/@12.9707049,77.6278993,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae153f7a98ecfd:0x5482be6590004379!8m2!3d12.9707049!4d77.6278993!16s%2Fg%2F11g4b91232",
-        "note": "Cambridge Rd, Halasuru, Cambridge Layout, Bengaluru, Karnataka 560008"
+        "note": "The company's own Google Maps listing (website matches) places it in Halasuru, Bengaluru (street address not repeated here)."
       },
       "headquarters": null,
       "founders": [],
@@ -76749,8 +76700,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://www.herkey.com/terms-and-condition",
-        "note": "orHer Restart Portal Private Limited, a company incorporated under the Companies Act, 2013, and having its registered office at 11, Kemwell House, Tumkur Road, Bengaluru – 560022 (hereinafter referred to as “"
+        "source_url": "https://www.herkey.com/contact-us",
+        "note": "Own contact page: Level 4, Queens Square, Jasma Bhavan Road, Vasanth Nagar, Bengaluru, Karnataka 560052."
       },
       "headquarters": null,
       "founders": [],
@@ -76770,8 +76721,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.herkey.com/terms-and-condition",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.herkey.com/contact-us",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -76918,55 +76869,6 @@
         {
           "kind": "establishment",
           "url": "https://www.okuloaerospace.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Re-verified without Inc42 (#130): curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "premagic",
-      "brand_name": "Premagic",
-      "aliases": [],
-      "website_url": "https://premagic.com/",
-      "description": {
-        "text": "AI event-marketing software that turns attendee photos and social posts into tracked promotion for conferences and trade shows.",
-        "source_url": "https://premagic.com/"
-      },
-      "sector": {
-        "text": "Event tech",
-        "source_url": "https://premagic.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Bengaluru"
-        ],
-        "source_url": "https://premagic.com/about-us/",
-        "note": "nsors as a marketing channel in its own right, planned and measured like paid or email. Premagic exists to make that channel easy to run. We started in 2018 in Bengaluru, India, and today we work out of Kochi"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/2021/12/funding-and-acquisitions-in-indian-startups-this-week-29-nov-04-dec/",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://premagic.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://premagic.com/about-us/",
           "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
         }
       ],
@@ -77386,8 +77288,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://zippmat.com/contact.html",
-        "note": "ucts EkoBlend GGBS EkoBar GFRP TarShakti Brochures Careers Contact Contact Home Contact Our Address 333, 14 Main Road, 6 A Cross, RMV Extension, Sadashivnagar, Bangalore - 560080, India Email Us contact@zippma"
+        "source_url": "https://zippmat.com/",
+        "note": "Own contact page gives its address in Sadashivanagar, Bangalore (street address not repeated here)."
       },
       "headquarters": null,
       "founders": [],
@@ -77407,57 +77309,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://zippmat.com/contact.html",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Re-verified without Inc42 (#130): curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "bold-finance",
-      "brand_name": "Bold Finance",
-      "aliases": [],
-      "website_url": "https://www.boldfinance.in/",
-      "description": {
-        "text": "Helps local partners start a gold-loan business, providing the lending, technology and support behind them.",
-        "source_url": "https://www.boldfinance.in/"
-      },
-      "sector": {
-        "text": "Fintech",
-        "source_url": "https://www.boldfinance.in/"
-      },
-      "india_presence": {
-        "cities": [
-          "Bengaluru"
-        ],
-        "source_url": "https://www.boldfinance.in/about-us.html",
-        "note": "founders can come from anywhere with any background, we have offices in 25 cities across six continents, including austin, new york, london, berlin, stockholm, bangalore, jakarta, singapore, seoul, tokyo, and"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-24-jan-29-jan/",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.boldfinance.in/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.boldfinance.in/about-us.html",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://zippmat.com/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -77617,55 +77470,6 @@
       }
     },
     {
-      "slug": "growfitter",
-      "brand_name": "Growfitter",
-      "aliases": [],
-      "website_url": "https://www.growfitter.com/",
-      "description": {
-        "text": "Fitness app that rewards walking, running, gym and other workouts with points and offers, and lists fitness studios.",
-        "source_url": "https://www.growfitter.com/"
-      },
-      "sector": {
-        "text": "Health and fitness",
-        "source_url": "https://www.growfitter.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Mumbai"
-        ],
-        "source_url": "https://www.growfitter.com/about-us",
-        "note": "Growfitter | About Us Toggle navigation Home Offers Request Callback Login Pick a City To find best fitness centers around you Use My Location Top Cities Mumbai Bangalore Delhi Pune Hyderabad Chennai"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.venturecatalysts.in/portfolio",
-          "note": "venturecatalysts.in portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.growfitter.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.growfitter.com/about-us",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Re-verified without Inc42 (#130): curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "healthysure",
       "brand_name": "HealthySure",
       "aliases": [],
@@ -77731,8 +77535,8 @@
         "cities": [
           "Mumbai"
         ],
-        "source_url": "https://www.kodo.com/",
-        "note": "flexibility and control. ')\"> Raj Singh XX/XX xxxx xxxx xxx 2432 Corporate cards Control expenses on-the-go with real-time limits and insights. R Team Lunch in Mumbai 06 Jan, 25 · 3 Receipts ₹ 4,231 .00 ')\""
+        "source_url": "https://www.kodo.com/contact",
+        "note": "Own contact page, headquarters: 11th Floor, One Lodha Place, Senapati Bapat Marg, Lower Parel, Mumbai 400013."
       },
       "headquarters": null,
       "founders": [],
@@ -77752,8 +77556,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.kodo.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.kodo.com/contact",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -77927,8 +77731,8 @@
         "cities": [
           "Delhi"
         ],
-        "source_url": "https://www.google.com/maps/place/AlgoTest/@28.5733536,77.2326497,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce3374696d4eb:0x9579a3abec6876ac!8m2!3d28.5733536!4d77.2326497!16s%2Fg%2F11k9mx58t8",
-        "note": "Block C, Defence Colony, New Delhi, Delhi 110024"
+        "source_url": "https://www.ycombinator.com/companies/algotest",
+        "note": "Y Combinator company page gives its location as Delhi, India."
       },
       "headquarters": null,
       "founders": [],
@@ -77948,8 +77752,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.google.com/maps/place/AlgoTest/@28.5733536,77.2326497,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce3374696d4eb:0x9579a3abec6876ac!8m2!3d28.5733536!4d77.2326497!16s%2Fg%2F11k9mx58t8",
-          "note": "The company's own Google Maps listing (website matches) gives its address."
+          "url": "https://www.ycombinator.com/companies/algotest",
+          "note": "Y Combinator company page gives its location (re-checked by Claude, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -78074,8 +77878,8 @@
         "cities": [
           "Gurugram"
         ],
-        "source_url": "https://www.bakingo.com/",
-        "note": "et Cakes Kit Kat Cakes Oreo Cakes Delivery Cities Cakes to Bangalore Cakes to Delhi Cakes to Hyderabad Cakes to Mumbai Cakes to Noida Cakes to Chennai Cakes to Gurgaon Cakes to Pune Cakes to Jaipur Cakes to"
+        "source_url": "https://www.bakingo.com/privacy-policy",
+        "note": "Own privacy policy gives its contact address in Sector 14, Gurgaon, Haryana (street address not repeated here)."
       },
       "headquarters": null,
       "founders": [],
@@ -78100,8 +77904,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.bakingo.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.bakingo.com/privacy-policy",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -78224,10 +78028,10 @@
       },
       "india_presence": {
         "cities": [
-          "Mumbai"
+          "Gurugram"
         ],
-        "source_url": "https://constl.com/contact",
-        "note": "rk Fibre Private Line Spectrum Krypton TM News & Media Resources Careers Investors Space World Digital Solutions Pvt. Ltd. P2P Networks Pvt. Ltd. P2P Networks (Mumbai) Pvt. Ltd. Contact Main Menu Home About"
+        "source_url": "https://constl.com/",
+        "note": "Own site, Reach Us: DLF Square, 18th Floor, Jacaranda Marg, DLF Phase-2, Sector-25, Gurugram, Haryana-122002."
       },
       "headquarters": null,
       "founders": [],
@@ -78247,8 +78051,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://constl.com/contact",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://constl.com/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -78455,55 +78259,6 @@
       }
     },
     {
-      "slug": "heltar",
-      "brand_name": "Heltar",
-      "aliases": [],
-      "website_url": "https://www.heltar.com/",
-      "description": {
-        "text": "WhatsApp marketing and support software: broadcast campaigns, no-code bots, a shared inbox and multilingual AI agents.",
-        "source_url": "https://www.heltar.com/"
-      },
-      "sector": {
-        "text": "Marketing tech",
-        "source_url": "https://www.heltar.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Faridabad"
-        ],
-        "source_url": "https://www.heltar.com/customer-support.html",
-        "note": "s customer engagement, campaign automation, and personalized app integrations through our Marketplace. Registered Office: House No. 81, Shiv colony, Sector-22, Faridabad - 121005, Haryana CIN: U62091HR2023PTC1"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.antler.co/portfolio",
-          "note": "antler.co portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.heltar.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.heltar.com/customer-support.html",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "Re-verified without Inc42 (#130): curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "herby-angel",
       "brand_name": "Herby Angel",
       "aliases": [],
@@ -78570,7 +78325,7 @@
           "Bengaluru"
         ],
         "source_url": "https://www.hono.ai/contact-us",
-        "note": "ads ERP, infrastructure and regional IT strategy. Flip back Our global office directory Connect directly with our local expert advisory teams. India Offices IN Bengaluru South India Branch +91 98251 00781 IN D"
+        "note": "Own office directory lists an India office in Bengaluru."
       },
       "headquarters": null,
       "founders": [],
@@ -78591,7 +78346,7 @@
         {
           "kind": "establishment",
           "url": "https://www.hono.ai/contact-us",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -78966,8 +78721,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://kim.cc/careers/",
-        "note": "e heavy lifting, humans owning the judgment calls. All Departments All Departments Growth Marketing Engineering All locations All locations United States India Bengaluru Clear all filters Growth Partnerships &"
+        "source_url": "https://kim.cc/terms-of-service/",
+        "note": "Own terms name Kimcc Services Private Limited, No. 78/9, Outer Ring Road, Bellandur, Bangalore."
       },
       "headquarters": null,
       "founders": [],
@@ -78987,106 +78742,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://kim.cc/careers/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "zappchess",
-      "brand_name": "ZappChess",
-      "aliases": [],
-      "website_url": "https://zappchess.com/",
-      "description": {
-        "text": "Mobile chess app where each quick game begins from a middlegame position.",
-        "source_url": "https://zappchess.com/"
-      },
-      "sector": {
-        "text": "Gaming",
-        "source_url": "https://zappchess.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Bengaluru"
-        ],
-        "source_url": "https://zappchess.com/",
-        "note": "h it, then go again. Also on mobile Play anywhere. 9:41 Anna 1326 2:45 Your move. 3 minutes. One winner. Play Now The Tech Mahindra Global Chess League runs in Bengaluru from 5 to 13 September 2026 — the sched"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.indiaquotient.in/portfolio",
-          "note": "indiaquotient.in portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://zappchess.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://zappchess.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "sookti-ai",
-      "brand_name": "Sookti AI",
-      "aliases": [],
-      "website_url": "https://sookti.ai/",
-      "description": {
-        "text": "AI agents that help companies implement, migrate and run SAP systems.",
-        "source_url": "https://sookti.ai/"
-      },
-      "sector": {
-        "text": "Enterprise AI",
-        "source_url": "https://sookti.ai/"
-      },
-      "india_presence": {
-        "cities": [
-          "Gurugram"
-        ],
-        "source_url": "https://sookti.ai/contact-us",
-        "note": "urs. Book a call Schedule a 30-minute conversation with our Founders to discuss your SAP landscape. View Calendar Availability CONTACT hello@sookti.ai LOCATION Gurgaon, India B-710, Sushant Lok 1 Email hello"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://titancapital.vc/portfolio/sookti-ai",
-          "note": "titancapital.vc portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://sookti.ai/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://sookti.ai/contact-us",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://kim.cc/terms-of-service/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -79114,7 +78771,7 @@
           "Mumbai"
         ],
         "source_url": "https://springstreet.in/about",
-        "note": "llo@springstreet.in Phone +91 97733 29822 Registered office VIOS Tower, Wadala, Mumbai 400037, India Send us a message. Tell us where you are in the journey and we’ll route you to the right"
+        "note": "Own site office address: 4th Floor, Vios Tower, Eastern Express Highway, Mumbai 400037 (read in a browser, 22 Dec 2026)."
       },
       "headquarters": null,
       "founders": [],
@@ -79135,7 +78792,7 @@
         {
           "kind": "establishment",
           "url": "https://springstreet.in/about",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -79160,10 +78817,10 @@
       },
       "india_presence": {
         "cities": [
-          "Gurugram"
+          "Bengaluru"
         ],
         "source_url": "https://wearlafoli.com/",
-        "note": "y well designed. The tiny hanging charm is the cutest. I ended up gifting this to a friend for her birthday as well, she loves it too! NEHA JOSHI CONTENT LEAD, GURGAON \"HOLDS MY ENTIRE LIFE together!\" Laptop"
+        "note": "Own site, REACH US: Unit 101, Oxford Towers, HAL Old Airport Road, Bangalore, Karnataka - 560008."
       },
       "headquarters": null,
       "founders": [],
@@ -79184,7 +78841,7 @@
         {
           "kind": "establishment",
           "url": "https://wearlafoli.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -79244,55 +78901,6 @@
       }
     },
     {
-      "slug": "xportel",
-      "brand_name": "Xportel",
-      "aliases": [],
-      "website_url": "https://www.xportel.com/",
-      "description": {
-        "text": "Exports platform for shipping internationally from India, with carrier comparison, booking and export paperwork.",
-        "source_url": "https://www.xportel.com/"
-      },
-      "sector": {
-        "text": "Logistics",
-        "source_url": "https://www.xportel.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Delhi"
-        ],
-        "source_url": "https://www.xportel.com/contact",
-        "note": "k. The invoice, the shipping bill, and the tracking stay with the order. A named manager sits on the account. Start shipping Contact us Available rates Example Delhi → United States 0.5 kg Door to door CSB"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.venturecatalysts.in/portfolio",
-          "note": "venturecatalysts.in portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.xportel.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.xportel.com/contact",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "vaani-ai",
       "brand_name": "Vaani AI",
       "aliases": [],
@@ -79307,10 +78915,10 @@
       },
       "india_presence": {
         "cities": [
-          "Mumbai"
+          "Bengaluru"
         ],
         "source_url": "https://vaanivoice.ai/",
-        "note": "you in? Join our Beta Program & provide Feedback See how it works 450ms P-90 latency 98.7% response accuracy vaani · live session Listening ▶ \"Book a flight to Mumbai for next Friday, window seat if availab"
+        "note": "Own site lists its offices: Bangalore, India and San Francisco, US (read by Claude in a rendering fetch, 22 Dec 2026)."
       },
       "headquarters": null,
       "founders": [],
@@ -79331,7 +78939,7 @@
         {
           "kind": "establishment",
           "url": "https://vaanivoice.ai/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -79380,55 +78988,6 @@
         {
           "kind": "establishment",
           "url": "https://www.pickmywork.com/pickmywork-contact-us/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "onnbikes",
-      "brand_name": "OnnBikes",
-      "aliases": [],
-      "website_url": "https://www.onnbikes.com/",
-      "description": {
-        "text": "Hourly, daily and monthly bike and scooter rentals.",
-        "source_url": "https://www.onnbikes.com/"
-      },
-      "sector": {
-        "text": "Mobility",
-        "source_url": "https://www.onnbikes.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Bengaluru"
-        ],
-        "source_url": "https://www.onnbikes.com/contact-us",
-        "note": "areers FAQs Offers Partner With Us Contact Us Terms of Use Privacy Policy Pricing Policy Insurance Policy Delivery T&C WhatsApp Data Privacy Policy Bike Rental Bangalore Bike Rental Hyderabad Bike Rental Pune"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.venturecatalysts.in/portfolio",
-          "note": "venturecatalysts.in portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.onnbikes.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.onnbikes.com/contact-us",
           "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
         }
       ],
@@ -79489,55 +79048,6 @@
       }
     },
     {
-      "slug": "elixir",
-      "brand_name": "Elixir",
-      "aliases": [],
-      "website_url": "https://www.elixir.cards/",
-      "description": {
-        "text": "Payment card with rewards on everyday spending that can earn back the full cost of a gym membership.",
-        "source_url": "https://www.elixir.cards/"
-      },
-      "sector": {
-        "text": "Fintech",
-        "source_url": "https://www.elixir.cards/"
-      },
-      "india_presence": {
-        "cities": [
-          "Delhi"
-        ],
-        "source_url": "https://www.elixir.cards/privacy",
-        "note": "a company incorporated under the Companies Act, 2013, having its registered office at M-26, First Floor, Sham Nagar, Near Shitla Mandir, Tilak Nagar East, New Delhi - 110018. This Privacy Policy explains"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.antler.co/portfolio",
-          "note": "antler.co portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.elixir.cards/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.elixir.cards/privacy",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "indiap2p",
       "brand_name": "IndiaP2P",
       "aliases": [],
@@ -79552,10 +79062,10 @@
       },
       "india_presence": {
         "cities": [
-          "Mumbai"
+          "Navi Mumbai"
         ],
-        "source_url": "https://www.indiap2p.com/about",
-        "note": "operating in high yield retail loans segment covering a wide range of organisations and credit product types. Founding Members Roopank C. Roopank is a CCO at a Mumbai-based management consulting firm with 2"
+        "source_url": "https://www.indiap2p.com/",
+        "note": "Own site footer address: 804, Lakhanis Galaxy, Sector-15, CBD Belapur, Thane (Navi Mumbai), Maharashtra 400614 (read in a browser, 22 Dec 2026)."
       },
       "headquarters": null,
       "founders": [],
@@ -79575,57 +79085,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.indiap2p.com/about",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "introbot",
-      "brand_name": "Introbot",
-      "aliases": [],
-      "website_url": "https://introbot.co/",
-      "description": {
-        "text": "Service that introduces users to relevant founders, investors or hires based on what they are looking for.",
-        "source_url": "https://introbot.co/"
-      },
-      "sector": {
-        "text": "Networking",
-        "source_url": "https://introbot.co/"
-      },
-      "india_presence": {
-        "cities": [
-          "Mumbai"
-        ],
-        "source_url": "https://introbot.co/contact",
-        "note": "SPARK CKM 360 Connect REFCOLD India 2026 Approved IndiaJoy Global Summit YourStory Connect Cement Expo 2026 1 Cement Expo 2026 Anuga Select India iMedia Retail Mumbai SEMICON India alpha Cement Expo 2026 Du"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.antler.co/portfolio",
-          "note": "antler.co portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://introbot.co/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://introbot.co/contact",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.indiap2p.com/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -79674,57 +79135,6 @@
         {
           "kind": "establishment",
           "url": "https://onecap.in/about",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "turbotork",
-      "brand_name": "Turbotork",
-      "aliases": [
-        "TT Xpress"
-      ],
-      "website_url": "https://www.ttxpress.in/",
-      "description": {
-        "text": "TT Xpress: on-the-spot repair and maintenance for commercial truck and bus fleets of all major brands.",
-        "source_url": "https://www.ttxpress.in/"
-      },
-      "sector": {
-        "text": "Mobility services",
-        "source_url": "https://www.ttxpress.in/"
-      },
-      "india_presence": {
-        "cities": [
-          "Gurugram"
-        ],
-        "source_url": "https://www.ttxpress.in/",
-        "note": "Brand Support Ashok Leyland Tata Motors Eicher Mahindra SML Isuzu BharatBenz Get in touch Name Phone Email Company Initiate Request Service Areas Operating in Gurugram, Haryana Join Us! If you’re built diffe"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://www.antler.co/portfolio",
-          "note": "antler.co portfolio page lists the company (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.ttxpress.in/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.ttxpress.in/",
           "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
         }
       ],
@@ -79860,8 +79270,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://clickpe.ai/support",
-        "note": "gulated RBI-registered NBFCs and Banks. Registered Office Address NEOFIRST TECHNOLOGIES INDIA PRIVATE LIMITED, NO 806 B2 ALPINE ECO APT DODDANEKUNDI MARATHALLI BANGALORE-560037 Contact & Support Details Suppor"
+        "source_url": "https://www.ycombinator.com/companies/clickpe",
+        "note": "Y Combinator page lists ClickPe jobs based in Bengaluru, Karnataka (company-authored job posts in the city)."
       },
       "headquarters": null,
       "founders": [],
@@ -79886,8 +79296,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://clickpe.ai/support",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.ycombinator.com/companies/clickpe",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80012,8 +79422,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://mystifly.com/privacy-policy/",
-        "note": ", Brainton Avenue, Feltham, Middlesex, TW14 OAY, United Kingdom Mystifly Consulting (India) Private Limited, Azygos’, No. 885, 1st Stage 4th Block, HBR Layout, Bangalore – 56https://mystifly.com/contact-us-new"
+        "source_url": "https://mystifly.com/contact-us-new",
+        "note": "Own contact page lists its India entity, Mystifly Consulting (India) Private Limited, in HBR Layout, Bangalore; Wikipedia records it was founded in Bangalore."
       },
       "headquarters": null,
       "founders": [],
@@ -80033,8 +79443,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://mystifly.com/privacy-policy/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://mystifly.com/contact-us-new",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80192,104 +79602,6 @@
       }
     },
     {
-      "slug": "motozite",
-      "brand_name": "Motozite",
-      "aliases": [],
-      "website_url": "https://motozite.com/",
-      "description": {
-        "text": "Marketplace for buying and selling new, demo and used luxury cars.",
-        "source_url": "https://motozite.com/"
-      },
-      "sector": {
-        "text": "Automotive",
-        "source_url": "https://motozite.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Mumbai"
-        ],
-        "source_url": "https://motozite.com/",
-        "note": "pare ₹1.95 Cr* View details BMW i5 LWB Electric Compare ₹79.60 L* View details BMW X6 Petrol Compare ₹1.78 Cr* View details View All Testimonials Nitin Kaushal Mumbai Great experience with Motozite! Their t"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/2022/01/funding-and-acquisitions-in-indian-startups-this-week-27-dec-1-jan/",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://motozite.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://motozite.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "naario",
-      "brand_name": "Naario",
-      "aliases": [],
-      "website_url": "https://www.naario.com/",
-      "description": {
-        "text": "Millet-based snacks, cereals and flour mixes, sold partly through a network of women resellers.",
-        "source_url": "https://www.naario.com/"
-      },
-      "sector": {
-        "text": "Food and nutrition",
-        "source_url": "https://www.naario.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Delhi"
-        ],
-        "source_url": "https://www.naario.com/",
-        "note": "ith regular wheat flour and the rotis come out well. I've been ordering it consistently. It's the one product I don't experiment with anymore.\" Suresh, Rohini, Delhi ★★★★★ \"I was looking for a healthy snac"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/2021/12/funding-and-acquisitions-in-indian-startups-this-week-06-dec-11-dec/",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.naario.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://www.naario.com/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "qween",
       "brand_name": "QWEEN",
       "aliases": [],
@@ -80355,8 +79667,8 @@
         "cities": [
           "Bengaluru"
         ],
-        "source_url": "https://www.financebuddha.com/contact-us/",
-        "note": "s Partner With Us LEGAL + Terms and conditions Privacy policy Grievance redressal Digital lending guidelines Revoke Consent LOAN BY LOCATION + Personal Loan in Bangalore Personal Loan in Mumbai Personal Loan i"
+        "source_url": "https://www.financebuddha.com/",
+        "note": "Own site contact block: Finbud Financial Services Limited, 1st floor, HAL 3rd Stage, Jeevan Bima Nagar, Bengaluru, Karnataka 560075."
       },
       "headquarters": null,
       "founders": [],
@@ -80376,57 +79688,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.financebuddha.com/contact-us/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
-      "slug": "surprisingly",
-      "brand_name": "Surprisingly",
-      "aliases": [],
-      "website_url": "https://surprisingly.in/",
-      "description": {
-        "text": "Gift-finding service that suggests presents through a short personalised questionnaire.",
-        "source_url": "https://surprisingly.in/"
-      },
-      "sector": {
-        "text": "Consumer tech",
-        "source_url": "https://surprisingly.in/"
-      },
-      "india_presence": {
-        "cities": [
-          "Noida"
-        ],
-        "source_url": "https://surprisingly.in/contact",
-        "note": "ons Create your surprise Gift circles Budgets Gift Ideas Gift Ideas Birthday Gifts Anniversary Gifts Gifts for Her Gifts for Him Gift Delivery Gift Delivery in Noida Gift Delivery in Ghaziabad Gift Deliver"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/2023/10/funding-and-acquisitions-in-indian-startups-this-week-09-14-oct/",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://surprisingly.in/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://surprisingly.in/contact",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.financebuddha.com/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80535,57 +79798,6 @@
       }
     },
     {
-      "slug": "c2fo-india",
-      "brand_name": "C2FO India",
-      "aliases": [
-        "C2FO"
-      ],
-      "website_url": "https://c2fo.com/",
-      "description": {
-        "text": "C2FO's India arm: working-capital platform where suppliers get invoices paid early by large buyers.",
-        "source_url": "https://c2fo.com/"
-      },
-      "sector": {
-        "text": "Fintech",
-        "source_url": "https://c2fo.com/"
-      },
-      "india_presence": {
-        "cities": [
-          "Noida"
-        ],
-        "source_url": "https://c2fo.com/contact-us/",
-        "note": "3 706 Kazakhstan: +7 800 080 20 05 Denmark: +45 80 83 00 49 UAE: +971 800 03110101 Luxembourg: +352 800 24 135 Norway: +47 800 19 436 India — [email protected] Noida: +91 7035 703593 WhatsApp: +91 73038 67"
-      },
-      "headquarters": null,
-      "founders": [],
-      "founded_year": null,
-      "careers": null,
-      "tags": [],
-      "evidence": [
-        {
-          "kind": "curation",
-          "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-29-july-04-12132613",
-          "note": "Entrackr funding report names the company and its funding round (re-opened by Claude, 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://c2fo.com/",
-          "note": "The company site is live and describes its current products or services (checked 22 Dec 2026)."
-        },
-        {
-          "kind": "establishment",
-          "url": "https://c2fo.com/contact-us/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
-        }
-      ],
-      "admission": {
-        "status": "accepted",
-        "basis": "curated_and_established",
-        "reason": "curated by a funding report, investor portfolio, Y Combinator or a Wikipedia article and established by its live own site, with the city from its own page or own map listing; found and researched by Gemini (HS1), every source re-opened by Claude (#130).",
-        "checked_on": "2026-12-22"
-      }
-    },
-    {
       "slug": "niyogin",
       "brand_name": "Niyogin",
       "aliases": [],
@@ -80602,8 +79814,8 @@
         "cities": [
           "Mumbai"
         ],
-        "source_url": "https://www.niyogin.com/terms-conditions",
-        "note": "cial company registered under the laws of India with its registered office situated at Neelkanth Corporate IT Park, 311/312, 3rd Floor, Kirol Road, Vidyavihar, Mumbai – 400086 India (hereafter referred to a"
+        "source_url": "https://www.niyogin.com/",
+        "note": "Own site footer: Niyogin Fintech Limited, Neelkanth Corporate IT Park, 3rd Floor, Kirol Road, Vidyavihar (W), Mumbai 400086."
       },
       "headquarters": null,
       "founders": [],
@@ -80623,8 +79835,8 @@
         },
         {
           "kind": "establishment",
-          "url": "https://www.niyogin.com/terms-conditions",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "url": "https://www.niyogin.com/",
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80701,7 +79913,7 @@
           "Delhi"
         ],
         "source_url": "https://www.hcah.in/",
-        "note": "r-Dementia Care Senior Care Home Home Care Caregiver Attendant Nursing ICU at Home Pain Relief Pain Management Physical Medicine and Rehabilitation Our Centers Delhi-NCR Bangalore Hyderabad Kolkata Mumbai"
+        "note": "Own site lists its recovery centres in Delhi NCR (Patel Nagar and Sector 51) among other cities."
       },
       "headquarters": null,
       "founders": [],
@@ -80722,7 +79934,7 @@
         {
           "kind": "establishment",
           "url": "https://www.hcah.in/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80946,7 +80158,7 @@
           "Bengaluru"
         ],
         "source_url": "https://oceanfrogs.com/search-by-company/",
-        "note": "ica JPMorgan Chase KPMG Dell Search By Intent --> Contact us USA : # 1254, Monte Dr Milpitas California 95035 India: #D505, Salarpuria Sanctity, Sarjapur Road, Bangalore, 560035 Email : [email protected]"
+        "note": "Own site lists an India contact address in Sarjapur Road, Bangalore (street address not repeated here)."
       },
       "headquarters": null,
       "founders": [],
@@ -80967,7 +80179,7 @@
         {
           "kind": "establishment",
           "url": "https://oceanfrogs.com/search-by-company/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
@@ -80995,7 +80207,7 @@
           "Gurugram"
         ],
         "source_url": "https://scrubsy.co.in/",
-        "note": "on Amazon Help Shipping policy Refund policy Privacy policy Terms of service Contact information BoldChem Science Pvt Ltd GSTIN 06AANCB8319D1ZO 188, Sector 14, Gurgaon, Haryana 122001, India Support: Mon–Sat"
+        "note": "Own site contact information gives BoldChem Science Pvt Ltd in Sector 14, Gurgaon, Haryana (street address not repeated here)."
       },
       "headquarters": null,
       "founders": [],
@@ -81016,7 +80228,7 @@
         {
           "kind": "establishment",
           "url": "https://scrubsy.co.in/",
-          "note": "The company's own page or own map listing gives its address or city; the quoted line was read by Claude."
+          "note": "The company's own page states its office or city (re-checked by Claude after review, 22 Dec 2026, #131)."
         }
       ],
       "admission": {
