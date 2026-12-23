@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-23",
   "logos": [
     {
       "company_slug": "meesho",
@@ -41944,6 +41944,45 @@
       "sha256": "561d29c558dbdcee20f2ea03a067e897e7bd7fb5aabcb73b378471790d140f09",
       "checked_on": "2026-12-22",
       "review_note": "Mark from the company's own site (Gemini HS1), normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude; product photos and banners dropped (#132)."
+    },
+    {
+      "company_slug": "heart-up-my-sleeves",
+      "src": "/company-logos/2026-12-23-hs1b/heart-up-my-sleeves-863693dc026a.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://heartupmysleeves.com/",
+      "asset_url": null,
+      "source_sha256": "5ea61f75be74c53d734a5b56c70d4cdcdf006eb476cc9b477f6d5abac0f375a3",
+      "sha256": "863693dc026a1af544458f4b42c0f066e354ea2d057a691748ccf97c68cacbdb",
+      "checked_on": "2026-12-23",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#133)."
+    },
+    {
+      "company_slug": "daily-dump",
+      "src": "/company-logos/2026-12-23-hs1b/daily-dump-2ba3cefef3e8.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.dailydump.org/",
+      "asset_url": null,
+      "source_sha256": "67c59b52492f34cfd3276c48e49b8b1216ff3578a9f957a23cc2e19a215f7a32",
+      "sha256": "2ba3cefef3e877b1a013249b588023269ccfbc2ae0260d25249bef0d5fdbd494",
+      "checked_on": "2026-12-23",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#133)."
+    },
+    {
+      "company_slug": "nema-ai",
+      "src": "/company-logos/2026-12-23-hs1b/nema-ai-4024849f4879.png",
+      "surface": "dark",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://nemaai.com/",
+      "asset_url": "https://nemaai.com/favicon.svg",
+      "source_sha256": "66de24c2bbc084125e5fed31ca760d779e21c2e41eda0adf8de8f75cee0a544b",
+      "sha256": "4024849f48796358bc390e78ad11dbfb3abe8dcabf2ac3056554f87e5c46216e",
+      "checked_on": "2026-12-23",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#133)."
     }
   ]
 }

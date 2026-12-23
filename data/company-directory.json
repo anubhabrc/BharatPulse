@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-22",
+  "checked_on": "2026-12-23",
   "companies": [
     {
       "slug": "razorpay",
@@ -80922,6 +80922,185 @@
         "basis": "curated_and_established",
         "reason": "Curated by a deal made on Shark Tank India (owner ruling #132: a confirmed deal counts, an appearance does not) and established by its live own site, with the city from its own office address or own map listing; found by Gemini (HS1), every source re-opened by Claude (#132).",
         "checked_on": "2026-12-22"
+      }
+    },
+    {
+      "slug": "heart-up-my-sleeves",
+      "brand_name": "Heart Up My Sleeves",
+      "aliases": [
+        "Heart Up My Sleeves Private Limited"
+      ],
+      "website_url": "https://heartupmysleeves.com/",
+      "description": {
+        "text": "Fashion label selling detachable statement sleeves, capes, cuffs and brooches that restyle clothes people already own.",
+        "source_url": "https://heartupmysleeves.com/"
+      },
+      "sector": {
+        "text": "Fashion",
+        "source_url": "https://heartupmysleeves.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://heartupmysleeves.com/pages/contact",
+        "note": "Own contact page gives its address in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Riya Khattar",
+          "source_url": "https://elle.in/meet-detachable-sleeves-the-newest-fashion-fad-in-town/"
+        },
+        {
+          "name": "Chandni Khattar",
+          "source_url": "https://elle.in/meet-detachable-sleeves-the-newest-fashion-fad-in-town/"
+        }
+      ],
+      "founded_year": {
+        "value": 2020,
+        "source_url": "https://elle.in/meet-detachable-sleeves-the-newest-fashion-fad-in-town-2/"
+      },
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://en.wikipedia.org/wiki/Shark_Tank_India_season_1",
+          "note": "Wikipedia episode table for Shark Tank India season 1 records a deal for the company on the show (deal as listed: ₹25 lakhs for 30% equity); opened by Claude, 23 Dec 2026 (#133)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://heartupmysleeves.com/",
+          "note": "The company site is live and describes its current products or services (checked 23 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://heartupmysleeves.com/pages/contact",
+          "note": "The company's own page states its office (checked by Claude, 23 Dec 2026, #133)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a deal made on Shark Tank India (owner ruling #132: a confirmed deal counts, an appearance does not) and established by its live own site, with the city from its own office address; lead from Gemini (HS1), every source opened by Claude (#133).",
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "slug": "daily-dump",
+      "brand_name": "Daily Dump",
+      "aliases": [
+        "PBK Waste Solutions Pvt Ltd"
+      ],
+      "website_url": "https://www.dailydump.org/",
+      "description": {
+        "text": "Terracotta composters and accessories that turn kitchen waste into compost at home or across a housing community.",
+        "source_url": "https://www.dailydump.org/"
+      },
+      "sector": {
+        "text": "Waste management",
+        "source_url": "https://www.dailydump.org/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.dailydump.org/",
+        "note": "Own site lists a visiting address in Nayandahalli, Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Poonam Bir Kasturi",
+          "source_url": "https://yourstory.com/2020/03/daily-dump-home-composter-waste-management"
+        }
+      ],
+      "founded_year": {
+        "value": 2006,
+        "source_url": "https://thebetterindia.com/174395/bengaluru-daily-dump-waste-composting-poonam-kasturi"
+      },
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://en.wikipedia.org/wiki/Shark_Tank_India_season_2",
+          "note": "Wikipedia episode table for Shark Tank India season 2 records a deal for the company on the show (deal as listed: ₹30 lakh for 4% equity plus a ₹50 lakh loan); opened by Claude, 23 Dec 2026 (#133)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dailydump.org/",
+          "note": "The company site is live and describes its current products or services (checked 23 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.dailydump.org/",
+          "note": "The company's own page states its office (checked by Claude, 23 Dec 2026, #133)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a deal made on Shark Tank India (owner ruling #132: a confirmed deal counts, an appearance does not) and established by its live own site, with the city from its own office address; lead from Gemini (HS1), every source opened by Claude (#133).",
+        "checked_on": "2026-12-23"
+      }
+    },
+    {
+      "slug": "nema-ai",
+      "brand_name": "NEMA AI",
+      "aliases": [
+        "NEMA Artificial Intelligence Pvt Ltd",
+        "CognEEG"
+      ],
+      "website_url": "https://nemaai.com/",
+      "description": {
+        "text": "Software for hospitals that analyses EEG brain recordings to screen for early signs of cognitive decline.",
+        "source_url": "https://nemaai.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://nemaai.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Delhi"
+        ],
+        "source_url": "https://nemaai.com/about-us",
+        "note": "Own page lists its location in Kalkaji Extension, New Delhi, with visiting hours."
+      },
+      "headquarters": null,
+      "founders": [
+        {
+          "name": "Nidhi",
+          "source_url": "https://nemaai.com/about-us"
+        }
+      ],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://en.wikipedia.org/wiki/Shark_Tank_India_season_3",
+          "note": "Wikipedia episode table for Shark Tank India season 3 records a deal for the company on the show (deal as listed: ₹40 lakhs for 8% equity plus a ₹40 lakh loan); opened by Claude, 23 Dec 2026 (#133)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://nemaai.com/",
+          "note": "The company site is live and describes its current products or services (checked 23 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://nemaai.com/about-us",
+          "note": "The company's own page states its office (checked by Claude, 23 Dec 2026, #133)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Curated by a deal made on Shark Tank India (owner ruling #132: a confirmed deal counts, an appearance does not) and established by its live own site, with the city from its own office address; lead from Gemini (HS1), every source opened by Claude (#133).",
+        "checked_on": "2026-12-23"
       }
     }
   ]
