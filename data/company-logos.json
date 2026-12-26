@@ -44388,6 +44388,97 @@
       "sha256": "91f3cf658842505067fdb76a1babee85ead2d6c5a53a1e2780cc73dc37449f41",
       "checked_on": "2026-12-27",
       "review_note": "Mark from the company's own site (Gemini W1), normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude; wrong, seasonal and very small marks dropped (#144)."
+    },
+    {
+      "company_slug": "ubreathe",
+      "src": "/company-logos/2026-12-27-w1b/ubreathe-0517bbcb827c.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.ubreathe.in/",
+      "asset_url": null,
+      "source_sha256": "3d1eefa28355e85c1394ed79d61c5fad1a9ca34e088ee7936c2ebb617df90e95",
+      "sha256": "0517bbcb827c0d1e957121c92b3b724913fd2ce57f11ac879ce41a9b2ce37f0b",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "thevasa",
+      "src": "/company-logos/2026-12-27-w1b/thevasa-a26139f563ca.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://thevasa.in/",
+      "asset_url": null,
+      "source_sha256": "038fc6dff2355fae9fde0eb01b63a42285ccd61ea0b3c3d3bfbd30853dad1847",
+      "sha256": "a26139f563caaa23cbf4920541b2f57918bca324303b48af4fdfcbf26f1a3023",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "the-womans-company",
+      "src": "/company-logos/2026-12-27-w1b/the-womans-company-d0eb301d0316.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.thewomanscompany.co.in/",
+      "asset_url": null,
+      "source_sha256": "c912956656b65dc680cf47d099f8684313500ff9f8f258b8d67572ef5c6f9cf9",
+      "sha256": "d0eb301d0316f39f88e1b4104e2734aadb99570a0475939e9795e2443c391a58",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "india-fish-co",
+      "src": "/company-logos/2026-12-27-w1b/india-fish-co-1efbe4c8e37f.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://indiafishcompany.com/",
+      "asset_url": null,
+      "source_sha256": "7293527b4147d1970e43978cf79d36d9c6919a1a253ca7f62177c968c8750df5",
+      "sha256": "1efbe4c8e37fab9e6355f55376a2607f24dffe5daaf85430573087f4c1e62486",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "bownbee",
+      "src": "/company-logos/2026-12-27-w1b/bownbee-db89dd3d734f.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.bownbee.com/",
+      "asset_url": null,
+      "source_sha256": "ae3b8391e47207557355050966eda9e4d93ea9d8c7b0b22d1f5b73674b2c98b2",
+      "sha256": "db89dd3d734f0820120624101ebc77db04c9e480ac78b2041dd3fa3a9808bc23",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "powersutra",
+      "src": "/company-logos/2026-12-27-w1b/powersutra-00aa964beff1.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.powersutra.co/",
+      "asset_url": null,
+      "source_sha256": "f70ee5202fbaa3a7ca5d2fa1b17911c80562ac1ae9201d4eda56f5382716dde4",
+      "sha256": "00aa964beff19a1047f8597d0f125a663d8bb280c6a60a9216744bc61a3102bd",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
+    },
+    {
+      "company_slug": "augmen",
+      "src": "/company-logos/2026-12-27-w1b/augmen-b68582ac047a.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://augmen.io/",
+      "asset_url": null,
+      "source_sha256": "eb01e4be77871fb9bfaa39c97d64e58ed92c222dcf6ab4cdba4fd05b5cce02eb",
+      "sha256": "b68582ac047aa29a24175abbe9027447a28304fa91304857cef5a0a37596a03f",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#146)."
     }
   ]
 }

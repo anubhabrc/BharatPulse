@@ -92952,6 +92952,357 @@
         "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
         "checked_on": "2026-12-27"
       }
+    },
+    {
+      "slug": "ubreathe",
+      "brand_name": "uBreathe",
+      "aliases": [],
+      "website_url": "https://www.ubreathe.in/",
+      "description": {
+        "text": "Plant-based air purifiers that take dust, smoke and harmful gases out of indoor air.",
+        "source_url": "https://www.ubreathe.in/"
+      },
+      "sector": {
+        "text": "Clean energy & climate",
+        "source_url": "https://www.ubreathe.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.ubreathe.in/terms",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.ptinews.com/story/business/biotech-startup-ubreathe-looks-to-raise-rs-24-cr-to-boost-air-purifier-biz-growth/1916053",
+          "note": "ptinews.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.ubreathe.in/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.ubreathe.in/terms",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "thevasa",
+      "brand_name": "Thevasa",
+      "aliases": [],
+      "website_url": "https://thevasa.in/",
+      "description": {
+        "text": "Ethnic and everyday clothing made by hand, along with decor and tableware.",
+        "source_url": "https://thevasa.in/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://thevasa.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://thevasa.in/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.imagesbof.in/fashion-brand-icon-himanshu-wardhan-founder-and-ceo-thevasa/",
+          "note": "imagesbof.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://thevasa.in/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://thevasa.in/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "the-womans-company",
+      "brand_name": "The Woman's Company",
+      "aliases": [
+        "Womans Company"
+      ],
+      "website_url": "https://www.thewomanscompany.co.in/",
+      "description": {
+        "text": "Biodegradable sanitary pads, panty liners and other period care for women.",
+        "source_url": "https://www.thewomanscompany.co.in/"
+      },
+      "sector": {
+        "text": "Beauty & personal care",
+        "source_url": "https://www.thewomanscompany.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.thewomanscompany.co.in/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://openthemagazine.com/business/untold-60-40-the-anika-parashar-story",
+          "note": "openthemagazine.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thewomanscompany.co.in/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thewomanscompany.co.in/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "india-fish-co",
+      "brand_name": "India Fish Co.",
+      "aliases": [
+        "India Fish Company"
+      ],
+      "website_url": "https://indiafishcompany.com/",
+      "description": {
+        "text": "Online seafood brand bringing fish, prawns and Japanese speciality cuts to homes in Delhi, Noida and Gurugram.",
+        "source_url": "https://indiafishcompany.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://indiafishcompany.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://indiafishcompany.com/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.womenentrepreneursreview.com/leader/shrutika-shridhar-pioneering-leader-striving-to-bridge-existing-gap-in-sea-food-industry-vid-2598.html",
+          "note": "womenentrepreneursreview.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://indiafishcompany.com/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://indiafishcompany.com/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "bownbee",
+      "brand_name": "BownBee",
+      "aliases": [],
+      "website_url": "https://www.bownbee.com/",
+      "description": {
+        "text": "Festive and everyday Indian clothing for babies and children, sold online.",
+        "source_url": "https://www.bownbee.com/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://www.bownbee.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://yourstory.com/herstory/2019/07/women-entrepreneur-monika-chaudhary-startup-bownbee",
+        "note": "yourstory.com describes the company as based in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://yourstory.com/herstory/2019/07/women-entrepreneur-monika-chaudhary-startup-bownbee",
+          "note": "yourstory.com covers the company (found and read by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.bownbee.com/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://yourstory.com/herstory/2019/07/women-entrepreneur-monika-chaudhary-startup-bownbee",
+          "note": "yourstory.com describes the company as based in Gurugram (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "powersutra",
+      "brand_name": "PowerSutra",
+      "aliases": [
+        "Power Sutra"
+      ],
+      "website_url": "https://www.powersutra.co/",
+      "description": {
+        "text": "Blazers, trouser suits and formal dresses for working women, in many sizes.",
+        "source_url": "https://www.powersutra.co/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://www.powersutra.co/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.powersutra.co/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indianstartuptimes.com/?p=21782",
+          "note": "indianstartuptimes.com covers the company (found and read by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.powersutra.co/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.powersutra.co/",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "augmen",
+      "brand_name": "Augmen",
+      "aliases": [
+        "Paaw Innovations"
+      ],
+      "website_url": "https://augmen.io/",
+      "description": {
+        "text": "Voice assistants that let people apply for small loans by speaking in their own Indian language.",
+        "source_url": "https://augmen.io/"
+      },
+      "sector": {
+        "text": "Fintech & finance tools",
+        "source_url": "https://augmen.io/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://augmen.io/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://cxotoday.com/expert-opinion/five-ai-startups-making-life-easier-for-bfsi-companies/",
+          "note": "cxotoday.com covers the company (found and read by Claude, 27 Dec 2026, #146)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://augmen.io/",
+          "note": "The company site is live and shows its current products or services (opened by Claude, 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://augmen.io/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #146)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#146).",
+        "checked_on": "2026-12-27"
+      }
     }
   ]
 }
