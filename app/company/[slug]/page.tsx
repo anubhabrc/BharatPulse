@@ -7,6 +7,8 @@ import {publishedCompanyLogo} from '@/domain/company-logo';
 import Link from 'next/link';
 import NewsList from '../../components/news-list';
 import CompanyJobs from '../../components/company-jobs';
+import PeerGroupPanel from '../../components/peer-group';
+import {peersForCompany} from '@/lib/peers';
 import {officesFor} from '@/lib/offices';
 import {metroByName} from '@/domain/metros';
 // Each accepted office opens its own metro's map (#108); Bengaluru is the home view.
@@ -34,7 +36,6 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
   if(dataMode()!=='archive')notFound();
   const company=findArchiveCompany(catalog,slug);if(!company)notFound();
   const profile=company.directory_profile,research=researchForCompany(slug);
-  const relatedQuery=new URLSearchParams({city:'',rules:JSON.stringify({mode:'all',rules:[{field:'sector_groups',op:'any_of',value:company.facts?.sector_groups??[]}]})});
   const brandAsset=publishedCompanyLogo(slug)?logoAssets.logos.find(asset=>asset.company_slug===slug):undefined;
   const identityReview=identityReviews.find(review=>review.status==='accepted'&&review.canonical_slug===slug);
   const info=findCompanyInfo(slug),articles=companyNews(slug),companyOffices=officesFor(slug);
@@ -69,7 +70,7 @@ export default async function CompanyPage({params}:{params:Promise<{slug:string}
     {companyOffices.map(office=><section key={office.id} className="repository company-office"><div className="section-head"><h2>{office.city} office</h2><span>Source checked {day(office.checked_on)}</span></div><span className="office-badge">{officeKindLabel[office.kind]} · {officePrecisionLabel[office.precision]}</span><h3>{office.place_name}</h3><p>{office.address}</p><p className="muted">Source identifies {office.entity_name}. {officeAccuracyLabel(office)} Address and coordinate evidence are linked below.</p><details className="office-review-notes"><summary>Location review notes</summary><p>{office.review_note}</p></details><div className="evidence-links"><a href={office.address_source_url} target="_blank" rel="noreferrer">Address source</a><a href={office.coordinate_source_url} target="_blank" rel="noreferrer">{office.coordinate_method&&officeCoordinateSource[office.coordinate_method]}</a><Link href={`${metroHome(office.city)}#company=${slug}`}>Show this office on map</Link></div><small>{office.coordinate_method&&officeCoordinateCredit[office.coordinate_method]}</small></section>)}
     {brandAsset&&<p className="logo-provenance">Brand mark · <a href={brandAsset.source_url} target="_blank" rel="noreferrer">Asset source</a> · checked {day(brandAsset.checked_on)}</p>}
     <CompanyJobs slug={slug}/>
-    {!!company.facts?.sector_groups.length&&<section className="repository"><h2>Related companies</h2><p>Explore companies with similar recorded sector labels. This does not establish a competitive relationship.</p><Link href={"/directory?"+relatedQuery}>Explore {company.facts.sector_groups.join(" / ")} →</Link></section>}
+    <PeerGroupPanel key={slug} name={company.brand_name} peers={peersForCompany(slug)}/>
     {!!research.length&&<section className="repository"><h2>Additional research</h2><p>{research.length} incoming source {research.length===1?"observation is":"observations are"} linked to this identity. Extra team, investor, social and location claims are kept with their flags and decisions; they do not change the published totals above.</p><ul>{research.map(row=><li key={row.id}><Link href={"/research/"+encodeURIComponent(row.id)}>Source evidence & field decisions · {row.issues.length} flags</Link></li>)}</ul></section>}
     {!!backers.length&&<section className="repository company-backers"><div className="section-head"><h2>Investors & programmes</h2><Link href="/vcs">All investors</Link></div><p className="muted">From investor portfolio pages and investors named in funding headlines. Not a complete cap table.</p><ul className="backer-list">{backers.map(b=><li key={b.investor}><Link href={`/vcs/${b.investor}`}>{b.name}</Link><span className="muted">{KIND_LABELS[b.kind]}</span><span>{[b.bases.has('headline_lead')&&'Led a reported round',b.bases.has('headline_participant')&&'Named in a round',b.bases.has('portfolio')&&'Lists it in its portfolio'].filter(Boolean).join(' · ')}{b.latest?` · ${day(b.latest)}`:''}</span>{b.articles.slice(0,2).map((u,n)=><a key={u} href={u} target="_blank" rel="noreferrer">Source{b.articles.length>1?` ${n+1}`:''}</a>)}</li>)}</ul></section>}
     <section className="repository"><div className="section-head"><h2>Funding timeline</h2><a href={archive.source_url} target="_blank" rel="noreferrer">BWM Notion archive</a></div>

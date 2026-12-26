@@ -1,3 +1,4 @@
+import {categorize,categoryById,type CategoryBasis} from './categories';
 import type {ArchiveCompany} from './notion-archive';
 import type {CompanyInfo} from './company-info';
 import type {OfficeLocation} from './offices';
@@ -8,6 +9,8 @@ import {sumUsd} from './notion-archive';
 export interface CompanyFacts {
   name:string;aliases:string[];description:string|null;founders:string[];founded_year:number|null;
   cities:string[];hq_city:string|null;hq_country:string|null;sector:string|null;sector_groups:string[];
+  /** Fixed category for peer groups, worked out from the label and description (src/domain/categories.ts). */
+  category:string|null;category_basis:CategoryBasis|null;
   stages:string[];funding_usd:string|null;funding_events:number;transaction_types:string[];last_funding:string|null;
   has_profile:boolean;has_office:boolean;has_logo:boolean;legal_identity:boolean;has_funding:boolean;
   office_precision:string|null;office_kind:string|null;areas:string[];
@@ -24,11 +27,12 @@ export const ADDRESS_AREAS=[
 ] as const;
 const GROUPS:[string,RegExp][]=[['AI & data',/\bai\b|artificial intelligence|machine learning|data|analytics/i],['Financial services',/fintech|financial|lending|payments|bank|wealth|insurance|credit/i],['Health & life sciences',/health|medtech|biotech|pharma|therapeut|drug|diagnostic/i],['Software & business tools',/saas|software|enterprise|developer|cloud|procurement|cyber|hrtech/i],['Climate & energy',/climate|energy|clean|solar|sustainab|carbon|recycl|water/i],['Mobility & logistics',/mobility|logistics|\bev\b|electric vehicle|transport|automotive|delivery/i],['Consumer & commerce',/consumer|commerce|retail|d2c|brand|apparel|food|beauty|fashion|jewellery/i],['Education & work',/edtech|education|learning|recruit|gig work|job|workforce/i],['Industry & deep tech',/deeptech|deep tech|robot|manufactur|semiconductor|aerospace|space|industrial|hardware/i],['Agriculture',/agri|agricult|dairy/i]];
 export const sectorGroups=(sector:string|null)=>sector?GROUPS.filter(([,pattern])=>pattern.test(sector)).map(([name])=>name):[];
-export function buildCompanyFacts(company:ArchiveCompany,info:CompanyInfo|undefined,office:OfficeLocation|undefined,signals:{jobs?:{stale:boolean;india:number|null;bengaluru:number|null;items:{title:string;workplace:string}[]}|null;newsCount?:number;hasLogo?:boolean}={}):CompanyFacts{
+export function buildCompanyFacts(company:ArchiveCompany,info:CompanyInfo|undefined,office:OfficeLocation|undefined,signals:{jobs?:{stale:boolean;india:number|null;bengaluru:number|null;items:{title:string;workplace:string}[]}|null;newsCount?:number;hasLogo?:boolean;reviewedCategory?:string}={}):CompanyFacts{
   const profile=company.directory_profile,job=signals.jobs&&!signals.jobs.stale?signals.jobs:null;
   const hasProfile=Boolean(info||profile?.legal_name||profile?.incorporated||profile?.founded_year||profile?.founders.length);
-  return {name:company.brand_name,aliases:company.reported_names,description:info?.description.text??profile?.description?.text??null,founders:info?.founders.map(f=>f.name)??profile?.founders.map(f=>f.name)??[],founded_year:info?.founded_year?.value??profile?.founded_year?.value??null,
-    cities:[...new Set([company.city,...profile?.india_presence.cities??[],office?.city].map(cityLabel).filter((c):c is string=>!!c))],hq_city:profile?.headquarters?.city??null,hq_country:profile?.headquarters?.country??null,sector:company.sector,sector_groups:sectorGroups(company.sector),
+  const description=info?.description.text??profile?.description?.text??null,category=categorize({sector:company.sector,description},signals.reviewedCategory);
+  return {name:company.brand_name,aliases:company.reported_names,description,founders:info?.founders.map(f=>f.name)??profile?.founders.map(f=>f.name)??[],founded_year:info?.founded_year?.value??profile?.founded_year?.value??null,
+    cities:[...new Set([company.city,...profile?.india_presence.cities??[],office?.city].map(cityLabel).filter((c):c is string=>!!c))],hq_city:profile?.headquarters?.city??null,hq_country:profile?.headquarters?.country??null,sector:company.sector,sector_groups:sectorGroups(company.sector),category:categoryById(category?.id)?.name??null,category_basis:category?.basis??null,
     stages:[...new Set(company.rounds.flatMap(r=>r.stage?[r.stage]:[]))],funding_usd:company.tracked_amount_usd,funding_events:company.rounds.length,transaction_types:[...new Set(company.rounds.map(r=>r.transaction_type))],last_funding:company.latest_announced_on,
     has_profile:hasProfile,has_office:!!office,has_logo:!!signals.hasLogo,
     legal_identity:!!(profile?.legal_name||profile?.incorporated||profile?.bengaluru_proof?.registration),has_funding:company.rounds.length>0,office_precision:office?.precision??null,office_kind:office?.kind??null,areas:office?ADDRESS_AREAS.filter(area=>area.match.test(office.address)).map(area=>area.name):[],

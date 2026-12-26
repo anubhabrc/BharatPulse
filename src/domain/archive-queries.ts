@@ -67,7 +67,7 @@ export function companySearchFields(company:ArchiveCompany):SearchField[] {
     {text:profile?.legal_name,weight:WEIGHT.legal,label:profile?.legal_name??undefined},
     {text:host(profile?.website_url??(company as {website_url?:string|null}).website_url),weight:WEIGHT.domain},
     ...(facts?.founders??profile?.founders.map(founder=>founder.name)??[]).map(name=>({text:name,weight:WEIGHT.founder})),
-    {text:company.sector,weight:WEIGHT.sector},...(facts?.sector_groups??[]).map(group=>({text:group,weight:WEIGHT.sector})),
+    {text:company.sector,weight:WEIGHT.sector},{text:facts?.category,weight:WEIGHT.sector},...(facts?.sector_groups??[]).map(group=>({text:group,weight:WEIGHT.sector})),
     ...(company.reported_sectors??[]).map(sector=>({text:sector,weight:WEIGHT.sector})),
     ...(facts?.tags??profile?.tags.map(tag=>tag.label)??[]).map(tag=>({text:tag,weight:WEIGHT.tag})),
     {text:facts?.description??profile?.description?.text,weight:WEIGHT.description},

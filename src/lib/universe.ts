@@ -9,6 +9,7 @@ import cityExclusions from '../../data/bengaluru-scope-exclusions.json';
 import geography from '../../data/bengaluru-geo-scope.json';
 import lifecycle from '../../data/company-lifecycle.json';
 import logoManifest from '../../data/company-logos.json';
+import reviewedCategories from '../../data/company-categories.json';
 import {bengaluruPeriphery} from '@/domain/bengaluru-geo-scope';
 import {companyLifecycle} from '@/domain/company-lifecycle';
 import {publishedCompanyLogo} from '@/domain/company-logo';
@@ -54,7 +55,7 @@ const master=identities.companies.map(company=>{
 const newsCounts=new Map<string,number>();
 for(const item of news.items)for(const slug of item.company_slugs)newsCounts.set(slug,(newsCounts.get(slug)??0)+1);
 const companiesAt=freshnessCache(jobFreshnessBoundaries(jobs),(now:Date)=>master.map(({record,info,office,hasLogo})=>({
-  ...record,facts:buildCompanyFacts(record,info,office,{hasLogo,jobs:companyJobs(record.slug,now),newsCount:newsCounts.get(record.slug)??0}),
+  ...record,facts:buildCompanyFacts(record,info,office,{hasLogo,reviewedCategory:(reviewedCategories.categories as Record<string,string>)[record.slug],jobs:companyJobs(record.slug,now),newsCount:newsCounts.get(record.slug)??0}),
 })));
 export const catalog={...identities,get companies(){return companiesAt();}};
 export const factsForCompany=(slug:string)=>catalog.companies.find(company=>company.slug===slug)?.facts;

@@ -6,7 +6,7 @@ export interface FilterField {key:keyof CompanyFacts;label:string;kind:'text'|'c
 export const FILTER_FIELDS:FilterField[]=[
  {key:'name',label:'Company name',kind:'text',category:'Company'}, {key:'aliases',label:'Reported / alternate name',kind:'text',category:'Company'},
  {key:'description',label:'Product description',kind:'text',category:'Company'},{key:'founders',label:'Founder name',kind:'text',category:'Company'},
- {key:'founded_year',label:'Founding year',kind:'number',category:'Company'}, {key:'sector_groups',label:'Sector group',kind:'choice',category:'Sector'},
+ {key:'founded_year',label:'Founding year',kind:'number',category:'Company'}, {key:'category',label:'Company category',kind:'choice',category:'Sector',help:'Fixed categories, sorted from the recorded sector label and description.'},{key:'sector_groups',label:'Sector group',kind:'choice',category:'Sector'},
  {key:'sector',label:'Original sector label',kind:'choice',category:'Sector'},{key:'tags',label:'Sourced company tag',kind:'choice',category:'Sector'},
  {key:'cities',label:'Reported / reviewed presence city',kind:'choice',category:'Location'}, {key:'hq_city',label:'Reviewed global HQ city',kind:'choice',category:'Location'},
  {key:'hq_country',label:'Reviewed global HQ country',kind:'choice',category:'Location'},{key:'areas',label:'Office address neighbourhood',kind:'choice',category:'Location'},
