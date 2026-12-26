@@ -2,6 +2,7 @@ import {z} from 'zod';
 
 const sourceUrl=z.url().refine(value=>{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password;},'Use a public HTTPS source');
 const fact=z.object({text:z.string().min(2).max(600),source_url:sourceUrl}).strict();
+const METRO_PRODUCT_CITIES=new Set(['Delhi','New Delhi','Gurugram','Noida','Greater Noida','Ghaziabad','Faridabad','Mumbai','Navi Mumbai','Thane']);
 export const directoryEntrySchema=z.object({
   slug:z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),brand_name:z.string().min(2),aliases:z.array(z.string().min(2)).max(15),website_url:sourceUrl,
   description:fact.nullable(),sector:fact.nullable(),
@@ -12,7 +13,7 @@ export const directoryEntrySchema=z.object({
   careers:z.object({url:sourceUrl,source_url:sourceUrl}).strict().nullable(),
   tags:z.array(z.object({label:z.string().min(2).max(45),source_url:sourceUrl,observed_on:z.iso.date()}).strict()).max(4),
   evidence:z.array(z.object({kind:z.enum(['curation','establishment','independent_coverage']),url:sourceUrl,note:z.string().min(10)}).strict()).min(1),
-  admission:z.object({status:z.literal('accepted'),basis:z.enum(['curated_and_established','established_product','editorial_exception','bengaluru_discovery_verified','bengaluru_independent_sources','bengaluru_registered_office']),reason:z.string().min(30),checked_on:z.iso.date()}).strict(),
+  admission:z.object({status:z.literal('accepted'),basis:z.enum(['curated_and_established','established_product','editorial_exception','bengaluru_discovery_verified','bengaluru_independent_sources','bengaluru_registered_office','metro_product_in_use']),reason:z.string().min(30),checked_on:z.iso.date()}).strict(),
   legal_name:z.string().min(2).nullable().optional(),
   incorporated:z.object({date:z.iso.date(),year:z.number().int(),id:z.string().min(2),id_type:z.enum(['CIN','LLPIN']),registry:z.string().min(2),legal_status:z.string().nullable()}).strict().optional(),
   registry_check:z.literal('pending').optional(),
@@ -37,6 +38,9 @@ export const directoryEntrySchema=z.object({
     ctx.addIssue({code:'custom',message:'Bengaluru discovery needs establishment evidence'});
   if(entry.admission.basis==='curated_and_established'&&(!kinds.has('curation')||!kinds.has('establishment')))
     ctx.addIssue({code:'custom',message:'Curated admission needs both discovery and establishment evidence'});
+  // Owner rule #137: Delhi NCR and Mumbai products need their own metro address and one public sign of real use.
+  if(basis==='metro_product_in_use'&&(!entry.india_presence.cities.every(c=>METRO_PRODUCT_CITIES.has(c))||!entry.evidence.some(e=>e.url===entry.india_presence.source_url)||!entry.evidence.some(e=>e.kind==='establishment'&&e.note.startsWith('Public sign of real use:'))))
+    ctx.addIssue({code:'custom',message:'Metro product admission needs a Delhi NCR or Mumbai address source and a public sign of real use'});
   if((basis==='established_product'||basis==='bengaluru_independent_sources')&&new Set(entry.evidence.filter(e=>e.kind==='independent_coverage').map(e=>new URL(e.url).hostname)).size<2)
     ctx.addIssue({code:'custom',message:'Established product admission needs two independent publisher domains'});
 });

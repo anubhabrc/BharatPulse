@@ -6355,6 +6355,25 @@
       "checked_on": "2026-12-26",
       "review_status": "accepted",
       "review_note": "Own Google Maps listing collected by Gemini (HP12); marker read from !3d/!4d; address names the city, is not residential and does not conflict with the company's own site (checked by Claude, #135)."
+    },
+    {
+      "id": "khelomore-mmr-gmaps-e19ad1",
+      "company_slug": "khelomore",
+      "city": "Mumbai",
+      "entity_name": "KheloMore",
+      "kind": "business_office",
+      "address": "2nd Floor, KHIL House, Nehru Rd, adjoining Orchid Hotel, Navpada, Vile Parle East, Andheri East, Mumbai, Maharashtra 400099",
+      "place_name": "Khelomore | Book sports venues, coaches and academies",
+      "precision": "building",
+      "longitude": 72.8543847,
+      "latitude": 19.0970541,
+      "address_source_url": "https://www.google.com/maps/place/Khelomore+%7C+Book+sports+venues,+coaches+and+academies/@19.0970541,72.8543847,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7ced7e5a19ad1:0xecf7bcfb75412e4f!8m2!3d19.0970541!4d72.8543847!16s%2Fg%2F11dxbkx0qn",
+      "coordinate_source_url": "https://www.google.com/maps/place/Khelomore+%7C+Book+sports+venues,+coaches+and+academies/@19.0970541,72.8543847,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7ced7e5a19ad1:0xecf7bcfb75412e4f!8m2!3d19.0970541!4d72.8543847!16s%2Fg%2F11dxbkx0qn",
+      "filter_tags": [],
+      "coordinate_method": "google_maps_marker",
+      "checked_on": "2026-12-26",
+      "review_status": "accepted",
+      "review_note": "Own Google Maps listing collected by Gemini (HP12); marker read from !3d/!4d; same building as the address on the company's own site (checked by Claude, #138)."
     }
   ]
 }
