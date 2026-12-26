@@ -497,6 +497,33 @@
       "source_url": "https://en.wikipedia.org/wiki/Fynd",
       "confidence": "filing_or_news",
       "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "OZiva",
+        "slug": "oziva"
+      },
+      "acquirer": {
+        "name": "Hindustan Unilever"
+      },
+      "kind": "acquisition",
+      "date": "2026-02",
+      "source_url": "https://www.nutraingredients.com/Article/2026/02/16/hindustan-unilever-to-fully-acquire-oziva-for-us90m/",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-27"
+    },
+    {
+      "company": {
+        "name": "The Moms Co.",
+        "slug": "the-moms-co"
+      },
+      "acquirer": {
+        "name": "Good Glamm Group"
+      },
+      "kind": "acquisition",
+      "date": "2024-11",
+      "source_url": "https://entrackr.com/snippets/the-good-glamm-group-completes-100-acquisition-of-the-moms-co-7589863",
+      "confidence": "filing_or_news"
     }
   ],
   "closures": [

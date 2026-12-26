@@ -90933,6 +90933,2025 @@
         "reason": "Owned by Reliance Retail and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
         "checked_on": "2026-12-26"
       }
+    },
+    {
+      "slug": "bombay-sweet-shop",
+      "brand_name": "Bombay Sweet Shop",
+      "aliases": [],
+      "website_url": "https://bombaysweetshop.com/",
+      "description": {
+        "text": "Modern Indian sweets and gift hampers, sold online and from its own shops.",
+        "source_url": "https://bombaysweetshop.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://bombaysweetshop.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://bombaysweetshop.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/lighthousefunds-dsg-co-lead-24-mn-round-in-the-bombay-canteen-operator",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://bombaysweetshop.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://bombaysweetshop.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "flo-mattress",
+      "brand_name": "Flo Mattress",
+      "aliases": [
+        "Flo"
+      ],
+      "website_url": "https://www.flomattress.com/",
+      "description": {
+        "text": "Sells foam and orthopaedic mattresses, pillows and bedding directly to customers online.",
+        "source_url": "https://www.flomattress.com/"
+      },
+      "sector": {
+        "text": "Home & furniture",
+        "source_url": "https://www.flomattress.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.flomattress.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://mistryventures.com/ventures",
+          "note": "mistryventures.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.flomattress.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.flomattress.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "the-moms-co",
+      "brand_name": "The Moms Co.",
+      "aliases": [],
+      "website_url": "https://themomsco.com/",
+      "description": {
+        "text": "Skincare and care products for mothers and babies made without harsh chemicals.",
+        "source_url": "https://themomsco.com/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://themomsco.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://themomsco.com/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/startups/good-glamm-group-completes-acquisition-of-the-moms-co/articleshow/115417774.cms?from=mdr",
+          "note": "economictimes.indiatimes.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://themomsco.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://themomsco.com/",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "oziva",
+      "brand_name": "OZiva",
+      "aliases": [],
+      "website_url": "https://www.oziva.in/",
+      "description": {
+        "text": "Plant-based protein, vitamins and beauty supplements for adults.",
+        "source_url": "https://www.oziva.in/"
+      },
+      "sector": {
+        "text": "Nutrition & fitness",
+        "source_url": "https://www.oziva.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.oziva.in/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.nutraingredients.com/Article/2026/02/16/hindustan-unilever-to-fully-acquire-oziva-for-us90m/",
+          "note": "nutraingredients.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.oziva.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.oziva.in/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "dmoksha-homes",
+      "brand_name": "D'Moksha Homes",
+      "aliases": [],
+      "website_url": "https://dmoksha.com/",
+      "description": {
+        "text": "Curtains and table linen made from linen, hemp and similar natural fabrics.",
+        "source_url": "https://dmoksha.com/"
+      },
+      "sector": {
+        "text": "Home & furniture",
+        "source_url": "https://dmoksha.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://dmoksha.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/curtain-startups-d-moksha-india-home-furnishing-market-11752648176152.html",
+          "note": "livemint.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://dmoksha.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://dmoksha.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "open-secret",
+      "brand_name": "Open Secret",
+      "aliases": [],
+      "website_url": "https://opensecret.in/",
+      "description": {
+        "text": "Cookies, nuts and snacks made without refined flour or palm oil.",
+        "source_url": "https://opensecret.in/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://opensecret.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://opensecret.in/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.businessoffood.in/open-secret-secures-fresh-funding-as-healthy-snacking-continues-to-gain-ground/",
+          "note": "businessoffood.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://opensecret.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://opensecret.in/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "sugar-watchers",
+      "brand_name": "Sugar Watchers",
+      "aliases": [],
+      "website_url": "https://sugarwatchers.in/",
+      "description": {
+        "text": "Low glycaemic index rice, flour and noodles for people managing their blood sugar.",
+        "source_url": "https://sugarwatchers.in/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://sugarwatchers.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Thane"
+        ],
+        "source_url": "https://sugarwatchers.in/",
+        "note": "Company's own site gives its office in Thane."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://ahventures.in/mailers/funding/sugarwatchers",
+          "note": "ahventures.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sugarwatchers.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sugarwatchers.in/",
+          "note": "Company's own site gives its office in Thane (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "tyke",
+      "brand_name": "Tyke",
+      "aliases": [],
+      "website_url": "https://tykeinvest.com/",
+      "description": {
+        "text": "Online platform through which individuals put small amounts into startups and other private deals.",
+        "source_url": "https://tykeinvest.com/"
+      },
+      "sector": {
+        "text": "Wealth & investing",
+        "source_url": "https://tykeinvest.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://tykeinvest.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/funding/fintech-startup-tyke-gets-1-5-million-funding-from-9unicorns-others/articleshow/88431107.cms?from=mdr",
+          "note": "economictimes.indiatimes.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tykeinvest.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tykeinvest.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "verandah",
+      "brand_name": "Verandah",
+      "aliases": [],
+      "website_url": "https://www.studioverandah.com/",
+      "description": {
+        "text": "Resort wear and swimwear label that works with original hand-drawn prints.",
+        "source_url": "https://www.studioverandah.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://www.studioverandah.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.studioverandah.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/luxury-brand-verandah-performance-booking-platform-starclinch-raise-seed-funding",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.studioverandah.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.studioverandah.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "wonderchef",
+      "brand_name": "Wonderchef",
+      "aliases": [],
+      "website_url": "https://www.wonderchef.com/",
+      "description": {
+        "text": "Cookware, mixers and other small kitchen appliances for Indian homes.",
+        "source_url": "https://www.wonderchef.com/"
+      },
+      "sector": {
+        "text": "Home & furniture",
+        "source_url": "https://www.wonderchef.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.wonderchef.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/fintrackr/wonderchef-posts-421-cr-revenue-and-rs-4-cr-profit-in-fy25-10867025",
+          "note": "entrackr.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wonderchef.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wonderchef.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "better-beauty",
+      "brand_name": "Better Beauty",
+      "aliases": [],
+      "website_url": "https://thebetterbeauty.com/",
+      "description": {
+        "text": "Cruelty-free make-up and skincare designed around Indian skin tones.",
+        "source_url": "https://thebetterbeauty.com/"
+      },
+      "sector": {
+        "text": "Beauty & personal care",
+        "source_url": "https://thebetterbeauty.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://thebetterbeauty.com/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/news/lotus-herbals-invests-in-better-beauty-11665738947992.html",
+          "note": "livemint.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://thebetterbeauty.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://thebetterbeauty.com/",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "boingg",
+      "brand_name": "Boingg",
+      "aliases": [],
+      "website_url": "https://boingg.in/",
+      "description": {
+        "text": "Made-to-order beds, study tables and storage for children's rooms.",
+        "source_url": "https://boingg.in/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://boingg.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://boingg.in/policies/terms-of-service",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://india.entrepreneur.com/news-and-trends/boingg-raises-inr-2-cr-in-pre-series-a-led-by-ipv/442697",
+          "note": "india.entrepreneur.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://boingg.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://boingg.in/policies/terms-of-service",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "furrmate",
+      "brand_name": "FURRMATE",
+      "aliases": [],
+      "website_url": "https://furrmate.com/",
+      "description": {
+        "text": "Plant-based meals, treats and supplements made for dogs.",
+        "source_url": "https://furrmate.com/"
+      },
+      "sector": {
+        "text": "Pets",
+        "source_url": "https://furrmate.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://furrmate.com/policies/privacy-policy",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://pulse.d2cinsider.com/furrmate-raises-%E2%82%B91-crore-in-pre-seed-funding-to-expand-plant-based-pet-nutrition-business/",
+          "note": "pulse.d2cinsider.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://furrmate.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://furrmate.com/policies/privacy-policy",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "healthtrip",
+      "brand_name": "HealthTrip",
+      "aliases": [
+        "Hospals"
+      ],
+      "website_url": "https://www.healthtrip.com/",
+      "description": {
+        "text": "Helps patients plan treatment abroad, from choosing a hospital to travel and aftercare.",
+        "source_url": "https://www.healthtrip.com/"
+      },
+      "sector": {
+        "text": "Healthcare & healthtech",
+        "source_url": "https://www.healthtrip.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.healthtrip.com/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.business-standard.com/article/companies/health-and-travel-platform-hospals-raises-3-5-mn-in-pre-series-a-round-122012401016_1.html",
+          "note": "business-standard.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthtrip.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.healthtrip.com/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "jade-forest",
+      "brand_name": "Jade Forest",
+      "aliases": [],
+      "website_url": "https://www.jadeforest.in/",
+      "description": {
+        "text": "Low-sugar tonic waters, ginger ales and iced teas.",
+        "source_url": "https://www.jadeforest.in/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://www.jadeforest.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://indianstartupnews.com/news/beverage-brand-jade-forest-raises-1m-in-funding-from-mumbai-angels-network/",
+        "note": "indianstartupnews.com describes the company as based in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://indianstartupnews.com/news/beverage-brand-jade-forest-raises-1m-in-funding-from-mumbai-angels-network/",
+          "note": "indianstartupnews.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.jadeforest.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://indianstartupnews.com/news/beverage-brand-jade-forest-raises-1m-in-funding-from-mumbai-angels-network/",
+          "note": "indianstartupnews.com describes the company as based in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "jimmys-cocktails",
+      "brand_name": "Jimmy's Cocktails",
+      "aliases": [],
+      "website_url": "https://drinkjimmys.com/",
+      "description": {
+        "text": "Non-alcoholic mixers for making cocktails at home.",
+        "source_url": "https://drinkjimmys.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://drinkjimmys.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://drinkjimmys.com/policies/privacy-policy",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/start-ups/jimmys-cocktails-raises-rs-14-crore-in-pre-series-a-round-11649311147864.html",
+          "note": "livemint.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://drinkjimmys.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://drinkjimmys.com/policies/privacy-policy",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "qua",
+      "brand_name": "Qua",
+      "aliases": [],
+      "website_url": "https://www.qua.clothing/",
+      "description": {
+        "text": "Workwear and occasion clothing for women, sold through its own site.",
+        "source_url": "https://www.qua.clothing/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://www.qua.clothing/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.qua.clothing/policies/privacy-policy",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indiaretailing.com/qua-raises-7-crore-in-first-external-funding-round-led-by-spotlight-strategic-partners",
+          "note": "indiaretailing.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.qua.clothing/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.qua.clothing/policies/privacy-policy",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "redbasil",
+      "brand_name": "Redbasil",
+      "aliases": [],
+      "website_url": "https://redbasil.in/",
+      "description": {
+        "text": "Wholesale marketplace where restaurants and commercial kitchens buy ingredients.",
+        "source_url": "https://redbasil.in/"
+      },
+      "sector": {
+        "text": "B2B marketplaces & sourcing",
+        "source_url": "https://redbasil.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://redbasil.in/policies/privacy-policy",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupstorymedia.com/insights-redbasil-seed-funding/",
+          "note": "startupstorymedia.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://redbasil.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://redbasil.in/policies/privacy-policy",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "sanfe",
+      "brand_name": "Sanfe",
+      "aliases": [],
+      "website_url": "https://sanfe.in/",
+      "description": {
+        "text": "Feminine hygiene and body care products for women.",
+        "source_url": "https://sanfe.in/"
+      },
+      "sector": {
+        "text": "Beauty & personal care",
+        "source_url": "https://sanfe.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://sanfe.in/pages/contact-us",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/snapdeal-founders-others-bet-on-women-hygiene-startup-sanfe",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sanfe.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sanfe.in/pages/contact-us",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "wholeleaf",
+      "brand_name": "Wholeleaf",
+      "aliases": [],
+      "website_url": "https://www.wholeleaf.in/",
+      "description": {
+        "text": "Ayurvedic oils, balms and tinctures sold for pain relief.",
+        "source_url": "https://www.wholeleaf.in/"
+      },
+      "sector": {
+        "text": "Nutrition & fitness",
+        "source_url": "https://www.wholeleaf.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.wholeleaf.in/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=184499&sid=2",
+          "note": "pharmabiz.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wholeleaf.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wholeleaf.in/",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "watchout-wearables",
+      "brand_name": "Watchout Wearables",
+      "aliases": [],
+      "website_url": "https://www.watchoutwearables.com/",
+      "description": {
+        "text": "Smartwatches with location tracking and calling for children and older people.",
+        "source_url": "https://www.watchoutwearables.com/"
+      },
+      "sector": {
+        "text": "Semiconductors & electronics",
+        "source_url": "https://www.watchoutwearables.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.watchoutwearables.com/pages/contact-us",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/watchout-wearables",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.watchoutwearables.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.watchoutwearables.com/pages/contact-us",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "spice-story",
+      "brand_name": "Spice Story",
+      "aliases": [],
+      "website_url": "https://spicestoryworld.com/",
+      "description": {
+        "text": "Regional Indian chutneys and sauces in squeeze bottles.",
+        "source_url": "https://spicestoryworld.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://spicestoryworld.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://spicestoryworld.com/policies/privacy-policy",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/spice-story",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://spicestoryworld.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://spicestoryworld.com/policies/privacy-policy",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "subhag-healthtech",
+      "brand_name": "Subhag HealthTech",
+      "aliases": [
+        "Subhag"
+      ],
+      "website_url": "https://subhag.in/",
+      "description": {
+        "text": "Makes an automated device that prepares sperm samples for fertility treatment in small clinics.",
+        "source_url": "https://subhag.in/"
+      },
+      "sector": {
+        "text": "Medical devices & diagnostics",
+        "source_url": "https://subhag.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://subhag.in/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/subhag",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://subhag.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://subhag.in/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "blix",
+      "brand_name": "Blix",
+      "aliases": [],
+      "website_url": "https://blix.in/",
+      "description": {
+        "text": "Construction toys and robotics kits that teach children science and engineering.",
+        "source_url": "https://blix.in/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://blix.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://startupfunds.in/shark-tank-india/blix",
+        "note": "startupfunds.in describes the company as based in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/blix",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://blix.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://startupfunds.in/shark-tank-india/blix",
+          "note": "startupfunds.in describes the company as based in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "kalakaram",
+      "brand_name": "Kalakaram",
+      "aliases": [],
+      "website_url": "https://kalakaram.com/",
+      "description": {
+        "text": "Do-it-yourself art, craft and model-building kits.",
+        "source_url": "https://kalakaram.com/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://kalakaram.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://startupfunds.in/shark-tank-india/kalakaram",
+        "note": "startupfunds.in describes the company as based in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/kalakaram",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kalakaram.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://startupfunds.in/shark-tank-india/kalakaram",
+          "note": "startupfunds.in describes the company as based in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "smotect",
+      "brand_name": "Smotect",
+      "aliases": [],
+      "website_url": "https://www.smotect.com/",
+      "description": {
+        "text": "Nicotine-free Ayurvedic tablets and support programmes sold to people giving up tobacco.",
+        "source_url": "https://www.smotect.com/"
+      },
+      "sector": {
+        "text": "Nutrition & fitness",
+        "source_url": "https://www.smotect.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.smotect.com/policies/privacy-policy",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/smotect",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.smotect.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.smotect.com/policies/privacy-policy",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "lea-clothing-co",
+      "brand_name": "Lea Clothing Co",
+      "aliases": [],
+      "website_url": "https://leaclothingco.com/",
+      "description": {
+        "text": "Dresses, corsets and western wear for women in a wide range of sizes.",
+        "source_url": "https://leaclothingco.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://leaclothingco.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://leaclothingco.com/pages/privacy-policy",
+        "note": "Company's own site gives its office in Noida."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://startupfunds.in/shark-tank-india/lea-clothing",
+          "note": "startupfunds.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://leaclothingco.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://leaclothingco.com/pages/privacy-policy",
+          "note": "Company's own site gives its office in Noida (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "confect",
+      "brand_name": "Confect",
+      "aliases": [],
+      "website_url": "https://www.confect.in/",
+      "description": {
+        "text": "Fondant, sprinkles and cake decorations for home bakers and bakeries.",
+        "source_url": "https://www.confect.in/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://www.confect.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.confect.in/policies/privacy-policy",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.restaurantindia.in/article/chef-gauri-varma-and-namitathapar-join-hands-to-revolutionize-confectionery-in-india.12216",
+          "note": "restaurantindia.in covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.confect.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.confect.in/policies/privacy-policy",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "patch-up",
+      "brand_name": "Patch Up",
+      "aliases": [],
+      "website_url": "https://patchuphealth.com/",
+      "description": {
+        "text": "Stick-on patches sold as an alternative to vitamin tablets.",
+        "source_url": "https://patchuphealth.com/"
+      },
+      "sector": {
+        "text": "Nutrition & fitness",
+        "source_url": "https://patchuphealth.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://patchuphealth.com/policies/terms-of-service",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://indianexpress.com/article/lifestyle/health/brand-stick-on-supplements-funding-shark-tank-india-working-explained-9894826/",
+          "note": "indianexpress.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://patchuphealth.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://patchuphealth.com/policies/terms-of-service",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "aseem-shakti",
+      "brand_name": "Aseem Shakti",
+      "aliases": [],
+      "website_url": "https://www.aseemshakti.com/",
+      "description": {
+        "text": "Pre-stitched sarees with pockets that can be worn in seconds.",
+        "source_url": "https://www.aseemshakti.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://www.aseemshakti.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.businessremedies.com/the-journey-of-swati-singh-founder-of-aseem-shakti-creating-a-unique-identity-with-innovative-ready-to-wear-pocket-sarees-by-eliminating-draping-challenges/",
+        "note": "businessremedies.com describes the company as based in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.businessremedies.com/the-journey-of-swati-singh-founder-of-aseem-shakti-creating-a-unique-identity-with-innovative-ready-to-wear-pocket-sarees-by-eliminating-draping-challenges/",
+          "note": "businessremedies.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.aseemshakti.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.businessremedies.com/the-journey-of-swati-singh-founder-of-aseem-shakti-creating-a-unique-identity-with-innovative-ready-to-wear-pocket-sarees-by-eliminating-draping-challenges/",
+          "note": "businessremedies.com describes the company as based in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "rubys-organics",
+      "brand_name": "Ruby's Organics",
+      "aliases": [],
+      "website_url": "https://rubysorganics.in/",
+      "description": {
+        "text": "Make-up made from plant and mineral ingredients for Indian skin tones.",
+        "source_url": "https://rubysorganics.in/"
+      },
+      "sector": {
+        "text": "Beauty & personal care",
+        "source_url": "https://rubysorganics.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://startupfunds.in/shark-tank-india/rubys-organics",
+        "note": "startupfunds.in describes the company as based in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/rubys-organics-deep-dive/",
+          "note": "indianstartuptimes.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://rubysorganics.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://startupfunds.in/shark-tank-india/rubys-organics",
+          "note": "startupfunds.in describes the company as based in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "octro",
+      "brand_name": "Octro",
+      "aliases": [],
+      "website_url": "https://www.octro.com/",
+      "description": {
+        "text": "Develops mobile card games such as Teen Patti, rummy and poker.",
+        "source_url": "https://www.octro.com/"
+      },
+      "sector": {
+        "text": "Games & sports",
+        "source_url": "https://www.octro.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.indianstartuptimes.com/startup-deep-dive/octro-deep-dive/",
+        "note": "indianstartuptimes.com describes the company as based in Noida."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/delhi-based-mobile-gaming-company-octro-raises-15m-series-round-sequoia",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.octro.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/octro-deep-dive/",
+          "note": "indianstartuptimes.com describes the company as based in Noida (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "aquatein",
+      "brand_name": "Aquatein",
+      "aliases": [],
+      "website_url": "https://aquatein.com/",
+      "description": {
+        "text": "Bottled water with added protein, electrolytes or collagen.",
+        "source_url": "https://aquatein.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://aquatein.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Navi Mumbai"
+        ],
+        "source_url": "https://aquatein.com/",
+        "note": "Company's own site gives its office in Navi Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/news/aquatein-raises-seed-round-from-eaglewings-ventures-11634901292530.html",
+          "note": "livemint.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://aquatein.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://aquatein.com/",
+          "note": "Company's own site gives its office in Navi Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "sarafa-bazar-india",
+      "brand_name": "Sarafa Bazar India",
+      "aliases": [],
+      "website_url": "https://sarafabazar.in/",
+      "description": {
+        "text": "Online trade marketplace linking jewellery makers and wholesalers with retailers.",
+        "source_url": "https://sarafabazar.in/"
+      },
+      "sector": {
+        "text": "B2B marketplaces & sourcing",
+        "source_url": "https://sarafabazar.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://sarafabazar.in/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://news.ventureintelligence.com/private-equity/b2b-online-jewellery-marketplace-%C3%A2%E2%82%AC%CB%9Csarafa-bazar-india%C3%A2%E2%82%AC%E2%84%A2-raises-seed-funding",
+          "note": "news.ventureintelligence.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sarafabazar.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sarafabazar.in/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "dawntown",
+      "brand_name": "DawnTown",
+      "aliases": [],
+      "website_url": "https://dawntown.co.in/",
+      "description": {
+        "text": "Online shop reselling authenticated limited-edition sneakers and streetwear.",
+        "source_url": "https://dawntown.co.in/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://dawntown.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.vccircle.com/earlystage-startups-dawntown-blingg-raise-capital",
+        "note": "vccircle.com describes the company as based in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/earlystage-startups-dawntown-blingg-raise-capital",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://dawntown.co.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.vccircle.com/earlystage-startups-dawntown-blingg-raise-capital",
+          "note": "vccircle.com describes the company as based in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "sunday-design",
+      "brand_name": "Sunday Design",
+      "aliases": [],
+      "website_url": "https://sundaydesign.co.in/",
+      "description": {
+        "text": "Contemporary furniture and decor for homes and offices.",
+        "source_url": "https://sundaydesign.co.in/"
+      },
+      "sector": {
+        "text": "Home & furniture",
+        "source_url": "https://sundaydesign.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://sundaydesign.co.in/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.financialexpress.com/business/brandwagon-sunday-design-raises-rs-12-5-crore-in-pre-series-a-funding-2631852/",
+          "note": "financialexpress.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sundaydesign.co.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://sundaydesign.co.in/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "soulflower",
+      "brand_name": "Soulflower",
+      "aliases": [],
+      "website_url": "https://www.soulflower.in/",
+      "description": {
+        "text": "Makes hair oils, serums, soaps and essential oils for daily use.",
+        "source_url": "https://www.soulflower.in/"
+      },
+      "sector": {
+        "text": "Beauty & personal care",
+        "source_url": "https://www.soulflower.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.soulflower.in/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/soulflower-deep-dive/",
+          "note": "indianstartuptimes.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.soulflower.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.soulflower.in/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "green-soul",
+      "brand_name": "Green Soul",
+      "aliases": [
+        "GreenSoul"
+      ],
+      "website_url": "https://www.greensoul.online/",
+      "description": {
+        "text": "Ergonomic office chairs, gaming chairs and height-adjustable desks.",
+        "source_url": "https://www.greensoul.online/"
+      },
+      "sector": {
+        "text": "Home & furniture",
+        "source_url": "https://www.greensoul.online/"
+      },
+      "india_presence": {
+        "cities": [
+          "Thane"
+        ],
+        "source_url": "https://www.greensoul.online/",
+        "note": "Company's own site gives its office in Thane."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/gurugram-based-thrasio-style-startup-upscalio-invests-in-furniture-brand-green-soul",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.greensoul.online/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.greensoul.online/",
+          "note": "Company's own site gives its office in Thane (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "cold-love",
+      "brand_name": "Cold Love",
+      "aliases": [],
+      "website_url": "https://www.coldlove.in/",
+      "description": {
+        "text": "Small-batch ice cream sold through delivery and its own cafes.",
+        "source_url": "https://www.coldlove.in/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://www.coldlove.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.coldlove.in/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/cold-love-ice-cream-ibsfintech-sunfox-technologies-attentive-raise-funds",
+          "note": "vccircle.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coldlove.in/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coldlove.in/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "xebo-ai",
+      "brand_name": "XEBO.ai",
+      "aliases": [
+        "Survey2Connect"
+      ],
+      "website_url": "https://www.xebo.ai/",
+      "description": {
+        "text": "Software for collecting customer and employee feedback and acting on it, formerly called Survey2Connect.",
+        "source_url": "https://www.xebo.ai/"
+      },
+      "sector": {
+        "text": "Sales & marketing software",
+        "source_url": "https://www.xebo.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.xebo.ai/contact",
+        "note": "Company's own site gives its office in Noida."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://indianstartupnews.com/funding/xeboai-raises-105-million-in-funding-from-uae-sovereign-fund-targets-100-million-arr-in-five-years-12872049",
+          "note": "indianstartupnews.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.xebo.ai/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.xebo.ai/contact",
+          "note": "Company's own site gives its office in Noida (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
+    },
+    {
+      "slug": "zoop",
+      "brand_name": "Zoop",
+      "aliases": [],
+      "website_url": "https://www.zooplive.com/",
+      "description": {
+        "text": "App where sellers auction products to shoppers over live video.",
+        "source_url": "https://www.zooplive.com/"
+      },
+      "sector": {
+        "text": "Online retail & marketplaces",
+        "source_url": "https://www.zooplive.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.zooplive.com/contact",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://indianstartupnews.com/news/isn-exclusive-peak-xv-partners-to-fund-zoop-indias-first-interactive-video-bazaar-10063852",
+          "note": "indianstartupnews.com covers the company (found by Gemini, checked by Claude, 27 Dec 2026, #144)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zooplive.com/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.zooplive.com/contact",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 27 Dec 2026, #144)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#144).",
+        "checked_on": "2026-12-27"
+      }
     }
   ]
 }

@@ -19,6 +19,7 @@ const BUNDLES={
   '2026-12-23-hs1b':['data/hs1b-logos-2026-12-23.tar.gz'],
   '2026-12-26-hs1c':['data/hs1c-logos-2026-12-26.tar.gz'],
   '2026-12-26-hm7':['data/hm7-logos-2026-12-26.tar.gz'],
+  '2026-12-27-w1a':['data/w1a-logos-2026-12-27.tar.gz'],
 };
 
 export function prepareCompanyLogos(){
