@@ -18,6 +18,8 @@ const deal=z.object({
   company:party,acquirer:party,
   kind:z.enum(['acquisition','asset_acquisition','acqui_hire','majority_stake','merger']),
   date,source_url:source,confidence:z.enum(['site_stated','acquirer_stated','filing_or_news','two_independent_profiles','two_independent_sources','profile_only','inferred_from_redirect']),
+  /** Set only after checking that this party still owns the company. Without it the site says "Acquired", not "Owned by". */
+  owner_checked_on:z.iso.date().optional(),
 }).refine(row=>row.confidence!=='inferred_from_redirect'||row.kind==='merger','Redirect evidence supports a merger label only');
 const closure=z.object({company:party,kind:z.enum(['closure','inactive_listing']),date,source_url:source});
 const productClosure=z.object({company_slug:z.string().min(1),product:z.string().min(1),date,source_url:source});
@@ -30,6 +32,8 @@ export interface CompanyLifecycle {
   status:Exclude<OperatingStatus,'active'>|null;
   deals:CompanyDeal[];
   acquisitions:CompanyDeal[];
+  /** Checked current owner, e.g. "Owned by RattanIndia Enterprises". */
+  ownership?:string;
   closure?:CompanyClosure;
   product_closures?:z.infer<typeof productClosure>[];
 }
@@ -66,6 +70,8 @@ export function companyLifecycle(companies:ArchiveCompany[],input:unknown):Map<s
     if(!existing&&!legacy)continue;
     const row=existing??entry(company.slug);
     const statuses=row.deals.map(deal=>dealStatuses[deal.kind]);
+    const owner=row.deals.filter(deal=>deal.owner_checked_on&&(deal.kind==='acquisition'||deal.kind==='majority_stake')).sort((a,b)=>b.owner_checked_on!.localeCompare(a.owner_checked_on!))[0];
+    if(owner&&!row.closure)row.ownership=`${owner.kind==='majority_stake'?'Majority owned by':'Owned by'} ${owner.acquirer.name}`;
     row.status=row.closure?'shut_down':priority.find(kind=>statuses.includes(kind))??legacy?.kind??null;
   }
   return results;

@@ -46,3 +46,15 @@ test('the sourced PicSee shutdown appears in product history without marking Bil
   assert.equal(row?.product_closures?.[0].product,'PicSee');
   assert.equal(row?.product_closures?.[0].date,'2026-07');
 });
+
+test('the owner is named only when it was checked, and majority stakes say so',()=>{
+  const companies=[company('fynd'),company('nearbuy'),company('paytm'),company('lotuspay'),company('juspay')];
+  const history=companyLifecycle(companies,{deals:reviewed.deals.filter(row=>['fynd','nearbuy','lotuspay'].includes(row.company.slug??'')),closures:[]});
+  assert.equal(history.get('fynd')?.ownership,'Owned by Reliance Retail');
+  assert.equal(history.get('nearbuy')?.ownership,'Majority owned by Paytm');
+  assert.equal(history.get('lotuspay')?.status,'acquired');
+  assert.equal(history.get('lotuspay')?.ownership,undefined);
+  const snapshot={...archive,companies:companies.map(row=>({...row,lifecycle:history.get(row.slug)}))} as ArchiveSnapshot;
+  const rows=filterArchiveRows(snapshot,companyFiltersSchema.parse({city:'Bengaluru',status:'acquired'}));
+  assert.equal(rows.find(row=>row.slug==='fynd')?.ownership,'Owned by Reliance Retail');
+});

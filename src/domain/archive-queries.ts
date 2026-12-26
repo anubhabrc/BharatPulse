@@ -32,6 +32,8 @@ export interface CompanyRow {
   reported_city?:string;
   geo_scope?:BengaluruGeography['geo_scope'];
   operating_status?:Exclude<OperatingStatus,'active'>;
+  /** Checked current owner, shown instead of the plain "Acquired" badge. */
+  ownership?:string;
   latest_news?:{title:string;url:string;source_name:string;published_at:string};
   jobs?:{total:number;india:number;bengaluru:number;checked_at:string};
   /** The brand, alias or legal name the search matched when it is not the listed name (e.g. "Naukri" for Info Edge). */
@@ -129,6 +131,7 @@ export function filterArchiveRows(snapshot:ArchiveSnapshot,filters:CompanyFilter
       ...(reportedCity?{reported_city:reportedCity}:{}),
       ...(geoScope?{geo_scope:geoScope}:{}),
       ...(operatingStatus?{operating_status:operatingStatus}:{}),
+      ...(company.lifecycle?.ownership?{ownership:company.lifecycle.ownership}:{}),
       description,founders,
       ...(profile?{tags:profile.tags.map(t=>t.label),...(profile.careers?{careers_url:profile.careers.url}:{})}:{}),
       ...(hit?.label&&normalizeLabel(hit.label)!==normalizeLabel(company.brand_name)?{matched_name:hit.label}:{}),

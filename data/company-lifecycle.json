@@ -367,7 +367,8 @@
       "kind": "acquisition",
       "date": "2020-11",
       "source_url": "https://www.urbanladder.com/",
-      "confidence": "site_stated"
+      "confidence": "site_stated",
+      "owner_checked_on": "2026-12-26"
     },
     {
       "company": {
@@ -380,7 +381,122 @@
       "kind": "acquisition",
       "date": "2026-09",
       "source_url": "https://theprint.in/economy/itc-completes-100pc-acquisition-in-sproutlife-foods-for-rs-645-crore/3056184/",
-      "confidence": "filing_or_news"
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Revolt Motors",
+        "slug": "revolt-motors"
+      },
+      "acquirer": {
+        "name": "RattanIndia Enterprises"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.indianstartuptimes.com/startup-deep-dive/revolt-motors-deep-dive/",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Nearbuy",
+        "slug": "nearbuy"
+      },
+      "acquirer": {
+        "name": "Paytm",
+        "slug": "paytm"
+      },
+      "kind": "majority_stake",
+      "date": "2017-12",
+      "source_url": "https://www.livemint.com/Companies/KTsJ4Szt1ORbpRVMDHMCwL/Paytm-acquires-Nearbuy-and-Little-to-merge-both.html",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Revv",
+        "slug": "revv"
+      },
+      "acquirer": {
+        "name": "CarDekho",
+        "slug": "cardekho"
+      },
+      "kind": "majority_stake",
+      "date": "2023-12",
+      "source_url": "https://www.indianstartuptimes.com/startup-deep-dive/revv-deep-dive/",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Gaana",
+        "slug": "gaana"
+      },
+      "acquirer": {
+        "name": "Entertainment Network India"
+      },
+      "kind": "acquisition",
+      "date": "2023-12",
+      "source_url": "https://manifest-media.in/media-/110824/gaana-acquired-by-radio-mirchis-parent-company-enil-for-inr-25-lak.html",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Candere",
+        "slug": "candere"
+      },
+      "acquirer": {
+        "name": "Kalyan Jewellers"
+      },
+      "kind": "acquisition",
+      "date": "2024-06",
+      "source_url": "https://india.entrepreneur.com/news-and-trends/kalyan-jewellers-acquires-remaining-15-stake-in-candere/475094",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Wellthy Therapeutics",
+        "slug": "wellthy-therapeutics"
+      },
+      "acquirer": {
+        "name": "TruDoc Healthcare"
+      },
+      "kind": "acquisition",
+      "date": "2024-02",
+      "source_url": "https://www.prnewswire.com/in/news-releases/from-insight-to-impact-trudoc-acquires-wellthy-therapeutics-to-deliver-premier-digital-health-services-in-the-gcc-and-expand-to-india-302060283.html",
+      "confidence": "acquirer_stated",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Terribly Tiny Tales",
+        "slug": "terribly-tiny-tales"
+      },
+      "acquirer": {
+        "name": "Collective Artists Network"
+      },
+      "kind": "acquisition",
+      "date": "2024-07",
+      "source_url": "https://www.livemint.com/companies/collective-artists-network-acquires-flash-fiction-platform-terribly-tiny-tales-11719990764403.html",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
+    },
+    {
+      "company": {
+        "name": "Fynd",
+        "slug": "fynd"
+      },
+      "acquirer": {
+        "name": "Reliance Retail"
+      },
+      "kind": "acquisition",
+      "date": "2019-08",
+      "source_url": "https://en.wikipedia.org/wiki/Fynd",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-26"
     }
   ],
   "closures": [

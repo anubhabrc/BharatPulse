@@ -90533,6 +90533,406 @@
         "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#138).",
         "checked_on": "2026-12-26"
       }
+    },
+    {
+      "slug": "revolt-motors",
+      "brand_name": "Revolt Motors",
+      "aliases": [
+        "Revolt Intellicorp"
+      ],
+      "website_url": "https://www.revoltmotors.com/",
+      "description": {
+        "text": "Makes electric motorcycles sold through its own showrooms and online.",
+        "source_url": "https://www.revoltmotors.com/"
+      },
+      "sector": {
+        "text": "EV",
+        "source_url": "https://www.revoltmotors.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.indianstartuptimes.com/startup-deep-dive/revolt-motors-deep-dive/",
+        "note": "indianstartuptimes.com describes the company as based in the Gurugram and Manesar area."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/revolt-motors-deep-dive/",
+          "note": "indianstartuptimes.com names the company and its owner, RattanIndia Enterprises (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.revoltmotors.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/revolt-motors-deep-dive/",
+          "note": "indianstartuptimes.com describes the company as based in the Gurugram and Manesar area (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by RattanIndia Enterprises and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "nearbuy",
+      "brand_name": "Nearbuy",
+      "aliases": [
+        "Groupon India"
+      ],
+      "website_url": "https://www.nearbuy.com/",
+      "description": {
+        "text": "Deals platform for discounts at restaurants, spas, salons and events in Indian cities.",
+        "source_url": "https://www.nearbuy.com/"
+      },
+      "sector": {
+        "text": "Consumer Internet",
+        "source_url": "https://www.nearbuy.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.indianstartuptimes.com/startup-deep-dive/nearbuy-deep-dive/",
+        "note": "indianstartuptimes.com describes the company as Gurugram-based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/Companies/KTsJ4Szt1ORbpRVMDHMCwL/Paytm-acquires-Nearbuy-and-Little-to-merge-both.html",
+          "note": "livemint.com names the company and its owner, Paytm (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.nearbuy.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/nearbuy-deep-dive/",
+          "note": "indianstartuptimes.com describes the company as Gurugram-based (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by Paytm and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "revv",
+      "brand_name": "Revv",
+      "aliases": [],
+      "website_url": "https://www.revv.co.in/",
+      "description": {
+        "text": "Self-drive car rentals by the hour, day or month, with car subscriptions for longer use.",
+        "source_url": "https://www.revv.co.in/"
+      },
+      "sector": {
+        "text": "Mobility",
+        "source_url": "https://www.revv.co.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.revv.co.in/about-us",
+        "note": "The company's own about page describes it as Gurgaon based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/revv-deep-dive/",
+          "note": "indianstartuptimes.com names the company and its owner, CarDekho (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.revv.co.in/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.revv.co.in/about-us",
+          "note": "The company's own about page describes it as Gurgaon based (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by CarDekho and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "gaana",
+      "brand_name": "Gaana",
+      "aliases": [],
+      "website_url": "https://gaana.com/",
+      "description": {
+        "text": "Music streaming service with Indian film, regional and devotional songs.",
+        "source_url": "https://gaana.com/"
+      },
+      "sector": {
+        "text": "Media",
+        "source_url": "https://gaana.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://gaana.com/terms.html",
+        "note": "The company's own terms page gives its legal and grievance office in Noida."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://manifest-media.in/media-/110824/gaana-acquired-by-radio-mirchis-parent-company-enil-for-inr-25-lak.html",
+          "note": "manifest-media.in names the company and its owner, Entertainment Network India (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://gaana.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://gaana.com/terms.html",
+          "note": "The company's own terms page gives its legal and grievance office in Noida (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by Entertainment Network India and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "candere",
+      "brand_name": "Candere",
+      "aliases": [],
+      "website_url": "https://www.candere.com/",
+      "description": {
+        "text": "Online jewellery brand selling gold and diamond pieces, with its own stores.",
+        "source_url": "https://www.candere.com/"
+      },
+      "sector": {
+        "text": "Consumer Brands",
+        "source_url": "https://www.candere.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://india.entrepreneur.com/news-and-trends/kalyan-jewellers-acquires-remaining-15-stake-in-candere/475094",
+        "note": "india.entrepreneur.com describes the company as Mumbai-based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://india.entrepreneur.com/news-and-trends/kalyan-jewellers-acquires-remaining-15-stake-in-candere/475094",
+          "note": "india.entrepreneur.com names the company and its owner, Kalyan Jewellers (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.candere.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://india.entrepreneur.com/news-and-trends/kalyan-jewellers-acquires-remaining-15-stake-in-candere/475094",
+          "note": "india.entrepreneur.com describes the company as Mumbai-based (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by Kalyan Jewellers and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "wellthy-therapeutics",
+      "brand_name": "Wellthy Therapeutics",
+      "aliases": [],
+      "website_url": "https://www.wellthytherapeutics.com/",
+      "description": {
+        "text": "Digital care programmes that help patients manage long-term conditions, built for insurers and drug companies.",
+        "source_url": "https://www.wellthytherapeutics.com/"
+      },
+      "sector": {
+        "text": "Healthtech",
+        "source_url": "https://www.wellthytherapeutics.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.wellthytherapeutics.com/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.prnewswire.com/in/news-releases/from-insight-to-impact-trudoc-acquires-wellthy-therapeutics-to-deliver-premier-digital-health-services-in-the-gcc-and-expand-to-india-302060283.html",
+          "note": "prnewswire.com names the company and its owner, TruDoc Healthcare (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wellthytherapeutics.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.wellthytherapeutics.com/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by TruDoc Healthcare and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "terribly-tiny-tales",
+      "brand_name": "Terribly Tiny Tales",
+      "aliases": [
+        "TTT"
+      ],
+      "website_url": "https://terriblytinytales.com/",
+      "description": {
+        "text": "Storytelling studio known for very short fiction, short films and brand campaigns.",
+        "source_url": "https://terriblytinytales.com/"
+      },
+      "sector": {
+        "text": "Media",
+        "source_url": "https://terriblytinytales.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.indianstartuptimes.com/?p=28850",
+        "note": "indianstartuptimes.com describes the company as Mumbai-based."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/collective-artists-network-acquires-flash-fiction-platform-terribly-tiny-tales-11719990764403.html",
+          "note": "livemint.com names the company and its owner, Collective Artists Network (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://terriblytinytales.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.indianstartuptimes.com/?p=28850",
+          "note": "indianstartuptimes.com describes the company as Mumbai-based (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by Collective Artists Network and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
+    },
+    {
+      "slug": "fynd",
+      "brand_name": "Fynd",
+      "aliases": [
+        "Shopsense Retail Technologies"
+      ],
+      "website_url": "https://www.fynd.com/",
+      "description": {
+        "text": "Commerce software that helps retailers run online stores, marketplaces and shop billing together.",
+        "source_url": "https://www.fynd.com/"
+      },
+      "sector": {
+        "text": "SaaS",
+        "source_url": "https://www.fynd.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.fynd.com/privacy-policy",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://en.wikipedia.org/wiki/Fynd",
+          "note": "en.wikipedia.org names the company and its owner, Reliance Retail (found by Gemini, checked by Claude, 26 Dec 2026, #139)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.fynd.com/",
+          "note": "The company site is live under its own name (opened by Claude, 26 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.fynd.com/privacy-policy",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 26 Dec 2026, #139)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Owned by Reliance Retail and still running under its own name, so it is listed with its owner shown (owner decision, #139).",
+        "checked_on": "2026-12-26"
+      }
     }
   ]
 }

@@ -43907,6 +43907,84 @@
       "sha256": "84ea7e835c81926881aa2bfa37ded196642af27d41a64fd06865f1c0015a4729",
       "checked_on": "2026-12-26",
       "review_note": "Mark from the company's own site (Gemini HM7/HB1), normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude; low-resolution, product and banner images dropped (#138)."
+    },
+    {
+      "company_slug": "nearbuy",
+      "src": "/company-logos/2026-12-26-hm7/nearbuy-f386f10562a6.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.nearbuy.com/",
+      "asset_url": null,
+      "source_sha256": "4362baa3e7d0fe90e3f7849f871a03873ee7cf203dc9cbab1a28147b96bc0da6",
+      "sha256": "f386f10562a60c39a304c466286604e1baef50ddad0c2cd05d10e519ce692148",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
+    },
+    {
+      "company_slug": "revv",
+      "src": "/company-logos/2026-12-26-hm7/revv-803c6d2c2f30.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.revv.co.in/",
+      "asset_url": null,
+      "source_sha256": "46c8aefceefaa9db8fcf11ddab02c01e6ab97fc2fb678c75d638c3fe7ddbbac8",
+      "sha256": "803c6d2c2f30aab916a47e2c68870a054b080ba3b0b5e4f688bd66c06a641478",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
+    },
+    {
+      "company_slug": "gaana",
+      "src": "/company-logos/2026-12-26-hm7/gaana-6ff857ee9f2b.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://gaana.com/",
+      "asset_url": null,
+      "source_sha256": "e3f1f349037b8b2b21f6df3d4f74c4aa09dc8660946aaac8b25b89e7cb05876d",
+      "sha256": "6ff857ee9f2baca15b012d93ae70ccf4298933dfc1e34d3c5e30795f9d6e85e6",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
+    },
+    {
+      "company_slug": "wellthy-therapeutics",
+      "src": "/company-logos/2026-12-26-hm7/wellthy-therapeutics-16506df41d80.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.wellthytherapeutics.com/",
+      "asset_url": null,
+      "source_sha256": "095aa7c7af2d5b812530c21d4e2b7d24de87158b0e4fe3d80388022628cba24f",
+      "sha256": "16506df41d80242b19d36dd3b894c76605321b4c5c7ecde29d6c025a37232315",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
+    },
+    {
+      "company_slug": "terribly-tiny-tales",
+      "src": "/company-logos/2026-12-26-hm7/terribly-tiny-tales-b7f769dcad5b.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://terriblytinytales.com/",
+      "asset_url": null,
+      "source_sha256": "82f9302e074df1d2b40fa6e2dd94b0e84c15af555912e21da6d859e89a788d05",
+      "sha256": "b7f769dcad5bd6f3ad8e46f9df7639d9a49c0e8a920b16668dc2ea18ba18f3b9",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
+    },
+    {
+      "company_slug": "fynd",
+      "src": "/company-logos/2026-12-26-hm7/fynd-22e898a69c36.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.fynd.com/",
+      "asset_url": null,
+      "source_sha256": "4d94a53083783ae089835e63dbc4dc279d77f544ddadb6e1759ec8a8f1384dcc",
+      "sha256": "22e898a69c36badae40eccfd8dab77f53a8479d90df5eb9ced0a2824852ad470",
+      "checked_on": "2026-12-26",
+      "review_note": "Mark from the company's own site (Gemini HM7), normalised to 256px PNG and eye-checked on light and dark by Claude (#139)."
     }
   ]
 }
