@@ -552,6 +552,36 @@
       "source_url": "https://www.adgully.com/post/11226/pluxee-completes-the-acquisition-of-proeves",
       "confidence": "filing_or_news",
       "owner_checked_on": "2026-12-27"
+    },
+    {
+      "company": {
+        "name": "CreditMate",
+        "slug": "creditmate"
+      },
+      "acquirer": {
+        "name": "Paytm",
+        "slug": "paytm"
+      },
+      "kind": "acquisition",
+      "date": "2021-10",
+      "source_url": "https://www.ibef.org/news/ipobound-paytm-acquires-lending-startup-creditmate",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-27"
+    },
+    {
+      "company": {
+        "name": "ConfirmTkt",
+        "slug": "confirmtkt"
+      },
+      "acquirer": {
+        "name": "ixigo",
+        "slug": "ixigo"
+      },
+      "kind": "acquisition",
+      "date": "2021-02",
+      "source_url": "https://yourstory.com/2021/02/ixigo-acquires-train-booking-app-confirmtkt",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-27"
     }
   ],
   "closures": [
