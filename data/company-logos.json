@@ -45337,6 +45337,19 @@
       "sha256": "a57b064e4f2d5b4b4c04f298fdd2662488b0e2c151f6b5d6883f26105c472369",
       "checked_on": "2026-12-27",
       "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#147)."
+    },
+    {
+      "company_slug": "thrivia",
+      "src": "/company-logos/2026-12-27-w1d/thrivia-1b2b8553d9dd.png",
+      "surface": "light",
+      "width": 256,
+      "height": 256,
+      "source_url": "https://www.thrivia.io/",
+      "asset_url": null,
+      "source_sha256": "22234ebfac4a2f6652fa8eb071546dce9ec00374b97bfa28e4fee3e4555e9c7f",
+      "sha256": "1b2b8553d9ddd959a0ef15ca8b23868d666e5c306ddae6bee71bfae83bf6b945",
+      "checked_on": "2026-12-27",
+      "review_note": "Mark from the company's own site, normalised to 256px PNG and eye-checked on a light/dark contact sheet by Claude (#147)."
     }
   ]
 }

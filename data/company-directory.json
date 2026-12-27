@@ -97213,6 +97213,55 @@
         "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#147).",
         "checked_on": "2026-12-27"
       }
+    },
+    {
+      "slug": "thrivia",
+      "brand_name": "Thrivia",
+      "aliases": [],
+      "website_url": "https://www.thrivia.io/",
+      "description": {
+        "text": "Booking, payment and customer message tools for tour operators and trip organisers.",
+        "source_url": "https://www.thrivia.io/"
+      },
+      "sector": {
+        "text": "Travel & stays",
+        "source_url": "https://www.thrivia.io/"
+      },
+      "india_presence": {
+        "cities": [
+          "Noida"
+        ],
+        "source_url": "https://www.thrivia.io/support",
+        "note": "Company's own site gives its office in Noida."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://travel.economictimes.indiatimes.com/news/travel-agents/domestic-tourism/iit-bombay-incubated-thrivia-targets-indias-small-travel-operators-with-ai-booking-platform/136516040",
+          "note": "travel.economictimes.indiatimes.com covers the company (found and read by Claude, 27 Dec 2026, #147)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thrivia.io/",
+          "note": "The company site is live and shows its current products or services (checked 27 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.thrivia.io/support",
+          "note": "Company's own site gives its office in Noida (checked by Claude, 27 Dec 2026, #147)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#147).",
+        "checked_on": "2026-12-27"
+      }
     }
   ]
 }
