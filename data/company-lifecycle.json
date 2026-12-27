@@ -538,6 +538,20 @@
       "source_url": "https://courseplay.ai/",
       "confidence": "site_stated",
       "owner_checked_on": "2026-12-27"
+    },
+    {
+      "company": {
+        "name": "ProEves",
+        "slug": "proeves"
+      },
+      "acquirer": {
+        "name": "Pluxee"
+      },
+      "kind": "acquisition",
+      "date": "2025-12",
+      "source_url": "https://www.adgully.com/post/11226/pluxee-completes-the-acquisition-of-proeves",
+      "confidence": "filing_or_news",
+      "owner_checked_on": "2026-12-27"
     }
   ],
   "closures": [
