@@ -524,6 +524,20 @@
       "date": "2024-11",
       "source_url": "https://entrackr.com/snippets/the-good-glamm-group-completes-100-acquisition-of-the-moms-co-7589863",
       "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Courseplay",
+        "slug": "courseplay"
+      },
+      "acquirer": {
+        "name": "CIEL HR Services"
+      },
+      "kind": "acquisition",
+      "date": "2024-03",
+      "source_url": "https://courseplay.ai/",
+      "confidence": "site_stated",
+      "owner_checked_on": "2026-12-27"
     }
   ],
   "closures": [
