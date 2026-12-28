@@ -582,6 +582,74 @@
       "source_url": "https://yourstory.com/2021/02/ixigo-acquires-train-booking-app-confirmtkt",
       "confidence": "filing_or_news",
       "owner_checked_on": "2026-12-27"
+    },
+    {
+      "company": {
+        "name": "Numocity",
+        "slug": "numocity"
+      },
+      "acquirer": {
+        "name": "ABB E-mobility"
+      },
+      "kind": "majority_stake",
+      "date": "2022-05",
+      "source_url": "https://www.vccircle.com/abb-s-e-mobility-wing-buys-controlling-stake-in-ev-focused-firm-numocity",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Kiddopia",
+        "slug": "kiddopia"
+      },
+      "acquirer": {
+        "name": "Nazara Technologies",
+        "slug": "nazara-technologies"
+      },
+      "kind": "acquisition",
+      "date": "2024-07",
+      "source_url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/nazara-acquires-100-ownership-of-kiddopias-developer-paper-boat-apps-6265151",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Vitrana",
+        "slug": "vitrana"
+      },
+      "acquirer": {
+        "name": "Parexel"
+      },
+      "kind": "acquisition",
+      "date": null,
+      "source_url": "https://www.vitrana.com/",
+      "confidence": "site_stated",
+      "owner_checked_on": "2026-12-28"
+    },
+    {
+      "company": {
+        "name": "MyFitness",
+        "slug": "myfitness"
+      },
+      "acquirer": {
+        "name": "Mensa Brands",
+        "slug": "mensa-brands"
+      },
+      "kind": "acquisition",
+      "date": "2022-09",
+      "source_url": "https://www.livemint.com/companies/start-ups/mensa-brands-acquires-peanut-butter-brand-myfitness-11662975083411.html",
+      "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Edureka",
+        "slug": "edureka"
+      },
+      "acquirer": {
+        "name": "Veranda Learning Solutions"
+      },
+      "kind": "acquisition",
+      "date": "2021-09",
+      "source_url": "https://www.thehindu.com/business/veranda-buys-edureka-for-245-crore/article36639382.ece",
+      "confidence": "filing_or_news"
     }
   ],
   "closures": [
