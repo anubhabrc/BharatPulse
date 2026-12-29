@@ -650,6 +650,19 @@
       "date": "2021-09",
       "source_url": "https://www.thehindu.com/business/veranda-buys-edureka-for-245-crore/article36639382.ece",
       "confidence": "filing_or_news"
+    },
+    {
+      "company": {
+        "name": "Jaypore",
+        "slug": "jaypore"
+      },
+      "acquirer": {
+        "name": "Aditya Birla Fashion and Retail"
+      },
+      "kind": "acquisition",
+      "date": "2019-06",
+      "source_url": "https://www.livemint.com/companies/news/aditya-birla-fashion-and-retail-acquires-jaypore-1560186894864.html",
+      "confidence": "filing_or_news"
     }
   ],
   "closures": [
