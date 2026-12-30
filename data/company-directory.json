@@ -113370,6 +113370,1949 @@
         "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#152).",
         "checked_on": "2026-12-29"
       }
+    },
+    {
+      "slug": "spectatr-ai",
+      "brand_name": "Spectatr.ai",
+      "aliases": [
+        "Fanbuff",
+        "FanClash"
+      ],
+      "website_url": "https://www.spectatr.ai/",
+      "description": {
+        "text": "Cuts match highlights, writes commentary and tracks sponsor exposure for sports leagues and broadcasters using AI.",
+        "source_url": "https://www.spectatr.ai/"
+      },
+      "sector": {
+        "text": "Games & sports",
+        "source_url": "https://www.spectatr.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.vccircle.com/sequoia-falcon-edge-others-invest-40-mn-in-esports-firm-fanclash",
+        "note": "vccircle.com describes FanClash, the company behind Spectatr.ai, as based in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.financialexpress.com/business/brandwagon-spectatr-by-fanclash-partners-with-grid-esports-3225876/",
+          "note": "financialexpress.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.spectatr.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.vccircle.com/sequoia-falcon-edge-others-invest-40-mn-in-esports-firm-fanclash",
+          "note": "vccircle.com describes FanClash, the company behind Spectatr.ai, as based in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "apnacircle",
+      "brand_name": "ApnaCircle",
+      "aliases": [
+        "Baatein"
+      ],
+      "website_url": "https://apnacircle.ai/",
+      "description": {
+        "text": "Social app in Indian languages where people chat, play games and watch live content with real and AI friends.",
+        "source_url": "https://apnacircle.ai/"
+      },
+      "sector": {
+        "text": "Social & community apps",
+        "source_url": "https://apnacircle.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://apnacircle.ai/terms",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://play.google.com/store/apps/details?id=com.baatein.ai&hl=en_IN",
+          "note": "Public sign of real use: its app has more than 500,000 downloads on Google Play (checked by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://apnacircle.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://apnacircle.ai/terms",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "litestore",
+      "brand_name": "LiteStore",
+      "aliases": [],
+      "website_url": "https://www.litestore.in/",
+      "description": {
+        "text": "Finds, fits out and runs small ready-made shops so that brands can open offline stores quickly.",
+        "source_url": "https://www.litestore.in/"
+      },
+      "sector": {
+        "text": "Property & workspaces",
+        "source_url": "https://www.litestore.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://indianretailer.com/news/litestore-unveils-india-s-first-flexi-retail-store-at-orion-mall-at-brigade-gateway.n12043",
+        "note": "indianretailer.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://indianretailer.com/news/litestore-unveils-india-s-first-flexi-retail-store-at-orion-mall-at-brigade-gateway.n12043",
+          "note": "indianretailer.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.litestore.in/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://indianretailer.com/news/litestore-unveils-india-s-first-flexi-retail-store-at-orion-mall-at-brigade-gateway.n12043",
+          "note": "indianretailer.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "fieldez",
+      "brand_name": "FieldEZ",
+      "aliases": [],
+      "website_url": "https://www.fieldez.com/",
+      "description": {
+        "text": "Software for managing field technicians, equipment service, assets and sales visits in one place.",
+        "source_url": "https://www.fieldez.com/"
+      },
+      "sector": {
+        "text": "Business software",
+        "source_url": "https://www.fieldez.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.vccircle.com/workforce-apps-startup-fieldez-raises-series-funding-idg-ventures-and",
+        "note": "vccircle.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/workforce-apps-startup-fieldez-raises-series-funding-idg-ventures-and",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.fieldez.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.vccircle.com/workforce-apps-startup-fieldez-raises-series-funding-idg-ventures-and",
+          "note": "vccircle.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "xportel",
+      "brand_name": "Xportel",
+      "aliases": [],
+      "website_url": "https://xportel.com/",
+      "description": {
+        "text": "Export shipping account where Indian sellers compare carriers, prepare paperwork and track parcels sent abroad.",
+        "source_url": "https://xportel.com/"
+      },
+      "sector": {
+        "text": "Logistics & supply chain",
+        "source_url": "https://xportel.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://news.ventureintelligence.com/private-equity/export-enablement-platform-for-smes-xportel-raises-seed-funding-from-rukam-sitara,--flipkart-venture",
+        "note": "news.ventureintelligence.com describes the company as based in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/saswatfinance-xportel-darwix-ai-dugar-finance-secure-funding",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://xportel.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://news.ventureintelligence.com/private-equity/export-enablement-platform-for-smes-xportel-raises-seed-funding-from-rukam-sitara,--flipkart-venture",
+          "note": "news.ventureintelligence.com describes the company as based in New Delhi (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "foreignadmits",
+      "brand_name": "ForeignAdmits",
+      "aliases": [],
+      "website_url": "https://www.foreignadmits.com/",
+      "description": {
+        "text": "Software and services that help study-abroad consultants and students manage applications, loans and admissions.",
+        "source_url": "https://www.foreignadmits.com/"
+      },
+      "sector": {
+        "text": "Education & skills",
+        "source_url": "https://www.foreignadmits.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.vccircle.com/unicorn-india-ventures-makes-second-investment-in-edtech-firm-foreignadmits",
+        "note": "vccircle.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/snippets/student-mobility-platform-crizac-acquires-3741-stake-in-foreignadmits-12053445",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.foreignadmits.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.vccircle.com/unicorn-india-ventures-makes-second-investment-in-edtech-firm-foreignadmits",
+          "note": "vccircle.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "hyou-fine-jewelry",
+      "brand_name": "HYOU Fine Jewelry",
+      "aliases": [
+        "HYOU",
+        "Gofibo Jewelry"
+      ],
+      "website_url": "https://hyoufine.jewelry/",
+      "description": {
+        "text": "Everyday gold jewellery set with lab-grown diamonds, sold online and at a Mumbai store.",
+        "source_url": "https://hyoufine.jewelry/"
+      },
+      "sector": {
+        "text": "Jewellery & accessories",
+        "source_url": "https://hyoufine.jewelry/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://hyoufine.jewelry/pages/about_us",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://hyoufine.jewelry/",
+          "note": "Public sign of real use: its site shows a 4.8 rating from more than 2,000 reviews (checked by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hyoufine.jewelry/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hyoufine.jewelry/pages/about_us",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "midnight-angels-by-pc",
+      "brand_name": "Midnight Angels by PC",
+      "aliases": [
+        "Night Angels By PC"
+      ],
+      "website_url": "https://midnightangelsbypc.com/",
+      "description": {
+        "text": "Nightwear, loungewear and travel clothes for women, sold online.",
+        "source_url": "https://midnightangelsbypc.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://midnightangelsbypc.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://midnightangelsbypc.com/policies/contact-information",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.myntra.com/midnight-angels-by-pc",
+          "note": "Public sign of real use: Myntra sells the brand (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://midnightangelsbypc.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://midnightangelsbypc.com/policies/contact-information",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "myracle-io",
+      "brand_name": "Myracle.io",
+      "aliases": [
+        "Myracle",
+        "Cerebranium Tech"
+      ],
+      "website_url": "https://www.myracle.io/",
+      "description": {
+        "text": "Augmented and virtual reality science lessons for school students in classes seven to ten.",
+        "source_url": "https://www.myracle.io/"
+      },
+      "sector": {
+        "text": "Education & skills",
+        "source_url": "https://www.myracle.io/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.myracle.io/",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.myracle.io/",
+          "note": "Public sign of real use: its site names Punjab government schools as users (checked by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.myracle.io/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.myracle.io/",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "catwalk-botanics",
+      "brand_name": "Catwalk Botanics",
+      "aliases": [],
+      "website_url": "https://catwalkbotanics.com/",
+      "description": {
+        "text": "Alcohol-free spirits and ready-to-drink mixes for people who skip alcohol.",
+        "source_url": "https://catwalkbotanics.com/"
+      },
+      "sector": {
+        "text": "Food & drink brands",
+        "source_url": "https://catwalkbotanics.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://catwalkbotanics.com/policies/contact-information",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://catwalkbotanics.com/",
+          "note": "Public sign of real use: Blinkit lists its drinks, and its site shows coverage in Mint, Femina and Elle (checked by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://catwalkbotanics.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://catwalkbotanics.com/policies/contact-information",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "xl-cinema",
+      "brand_name": "XL Cinema",
+      "aliases": [
+        "Brajma Intelligent Systems"
+      ],
+      "website_url": "https://www.xlcinema.in/",
+      "description": {
+        "text": "Cinema app for blind viewers that narrates the action on screen, matched to the film as it plays.",
+        "source_url": "https://www.xlcinema.in/"
+      },
+      "sector": {
+        "text": "Media & entertainment",
+        "source_url": "https://www.xlcinema.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://play.google.com/store/apps/details?id=com.xlcinema.android&hl=en_IN",
+        "note": "The company's Google Play page gives its address in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://play.google.com/store/apps/details?id=com.xlcinema.android&hl=en_IN",
+          "note": "Public sign of real use: its app has more than 50,000 downloads and 747 reviews on Google Play (checked by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.xlcinema.in/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://play.google.com/store/apps/details?id=com.xlcinema.android&hl=en_IN",
+          "note": "The company's Google Play page gives its address in Gurugram (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "mera-rang",
+      "brand_name": "Mera Rang",
+      "aliases": [],
+      "website_url": "https://www.merarang.com/",
+      "description": {
+        "text": "Printed cotton kurtas, dresses and ethnic wear for women, children and men.",
+        "source_url": "https://www.merarang.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://www.merarang.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.merarang.com/policies/contact-information",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.myntra.com/mera-rang",
+          "note": "Public sign of real use: Myntra sells the brand (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.merarang.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.merarang.com/policies/contact-information",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "pyjama-party",
+      "brand_name": "Pyjama Party",
+      "aliases": [],
+      "website_url": "https://shoppyjamaparty.com/",
+      "description": {
+        "text": "Colourful pyjamas, nightdresses and maternity sleepwear for women.",
+        "source_url": "https://shoppyjamaparty.com/"
+      },
+      "sector": {
+        "text": "Fashion & footwear",
+        "source_url": "https://shoppyjamaparty.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://shoppyjamaparty.com/policies/contact-information",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "establishment",
+          "url": "https://www.myntra.com/pyjama-party",
+          "note": "Public sign of real use: Myntra sells the brand (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://shoppyjamaparty.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://shoppyjamaparty.com/policies/contact-information",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "metro_product_in_use",
+        "reason": "Delhi NCR and Mumbai rule (#137): its own product, its own metro address and a public sign of real use; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "curium",
+      "brand_name": "Curium",
+      "aliases": [],
+      "website_url": "https://curium.ai/",
+      "description": {
+        "text": "Creates and publishes content that gets brands recommended by AI assistants such as ChatGPT.",
+        "source_url": "https://curium.ai/"
+      },
+      "sector": {
+        "text": "Sales & marketing software",
+        "source_url": "https://curium.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+        "note": "inc42.com says most of the company's team works in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417",
+          "note": "entrackr.com covers the company (found and read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://curium.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+          "note": "inc42.com says most of the company's team works in Bengaluru (read by Claude in a search result, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "herspace",
+      "brand_name": "HerSpace",
+      "aliases": [],
+      "website_url": "https://www.herspace.co/",
+      "description": {
+        "text": "Builds and runs factory-made housing near industrial areas for women and other workers.",
+        "source_url": "https://www.herspace.co/"
+      },
+      "sector": {
+        "text": "Property & workspaces",
+        "source_url": "https://www.herspace.co/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.herspace.co/",
+        "note": "Company's own site gives its office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/news/herspace-secures-40-mn-from-existing-investor-gray-matters-capital-12502764",
+          "note": "entrackr.com covers the company (found and read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.herspace.co/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.herspace.co/",
+          "note": "Company's own site gives its office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "hakimo",
+      "brand_name": "Hakimo",
+      "aliases": [],
+      "website_url": "https://hakimo.ai/",
+      "description": {
+        "text": "AI that watches security cameras, spots intruders and warns them off in real time.",
+        "source_url": "https://hakimo.ai/"
+      },
+      "sector": {
+        "text": "Cybersecurity & identity",
+        "source_url": "https://hakimo.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://hakimo.ai/careers",
+        "note": "Company's own site lists its team or office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/news/physical-ai-startup-hakimo-raises-12-mn-12148341",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hakimo.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://hakimo.ai/careers",
+          "note": "Company's own site lists its team or office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "rekise-marine",
+      "brand_name": "Rekise Marine",
+      "aliases": [],
+      "website_url": "https://www.rekise.com/",
+      "description": {
+        "text": "Designs self-driving boats and underwater vehicles for defence and ocean surveys.",
+        "source_url": "https://www.rekise.com/"
+      },
+      "sector": {
+        "text": "Space, defence & drones",
+        "source_url": "https://www.rekise.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.rekise.com/contact",
+        "note": "Company's own site gives its office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/news/rekise-marine-raises-97-mn-seed-round-led-by-accel-and-nksquared-12029316",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.rekise.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.rekise.com/contact",
+          "note": "Company's own site gives its office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "tsavorite",
+      "brand_name": "Tsavorite",
+      "aliases": [],
+      "website_url": "https://tsavoritesi.com/",
+      "description": {
+        "text": "Chips and computer systems built to run AI models in data centres and smaller sites.",
+        "source_url": "https://tsavoritesi.com/"
+      },
+      "sector": {
+        "text": "Semiconductors & electronics",
+        "source_url": "https://tsavoritesi.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://tsavoritesi.com/contact-us/",
+        "note": "Company's own site gives its office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/snippets/ai-computing-solutions-provider-tsavorite-raises-5-mn-led-by-pavestone-11797773",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tsavoritesi.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://tsavoritesi.com/contact-us/",
+          "note": "Company's own site gives its office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "coreworks-ai",
+      "brand_name": "Coreworks.AI",
+      "aliases": [
+        "Legend"
+      ],
+      "website_url": "https://www.coreworks.ai/",
+      "description": {
+        "text": "Maker of Legend, an AI assistant that drafts follow-ups and meeting briefs for sales teams.",
+        "source_url": "https://www.coreworks.ai/"
+      },
+      "sector": {
+        "text": "AI assistants & models",
+        "source_url": "https://www.coreworks.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.angelone.in/news/unlisted-companies/coreworks-ai-secures-5-million-to-improve-automation-in-enterprise-reporting",
+        "note": "angelone.in describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.angelone.in/news/unlisted-companies/coreworks-ai-secures-5-million-to-improve-automation-in-enterprise-reporting",
+          "note": "angelone.in covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coreworks.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.angelone.in/news/unlisted-companies/coreworks-ai-secures-5-million-to-improve-automation-in-enterprise-reporting",
+          "note": "angelone.in describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "mayhem-studios",
+      "brand_name": "Mayhem Studios",
+      "aliases": [],
+      "website_url": "https://mayhem-studios.com/",
+      "description": {
+        "text": "Game studio behind Underworld Gang Wars, a battle royale mobile game set in India.",
+        "source_url": "https://mayhem-studios.com/"
+      },
+      "sector": {
+        "text": "Games & sports",
+        "source_url": "https://mayhem-studios.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.lokmattimes.com/business/indian-mobile-games-developer-mayhem-studios-raises-funds-from-lumikai/amp",
+        "note": "lokmattimes.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.lokmattimes.com/business/indian-mobile-games-developer-mayhem-studios-raises-funds-from-lumikai/amp",
+          "note": "lokmattimes.com covers the company (found and read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://mayhem-studios.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.lokmattimes.com/business/indian-mobile-games-developer-mayhem-studios-raises-funds-from-lumikai/amp",
+          "note": "lokmattimes.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "cometchat",
+      "brand_name": "CometChat",
+      "aliases": [],
+      "website_url": "https://www.cometchat.com/",
+      "description": {
+        "text": "Ready-made chat, voice and video calling that developers add to their own apps.",
+        "source_url": "https://www.cometchat.com/"
+      },
+      "sector": {
+        "text": "Developer & cloud tools",
+        "source_url": "https://www.cometchat.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://www.cometchat.com/legal-privacy-policy",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/snippets/cometchat-raises-65-mn-from-run-ventures-11223504",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.cometchat.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.cometchat.com/legal-privacy-policy",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "coffeee-io",
+      "brand_name": "Coffeee.io",
+      "aliases": [],
+      "website_url": "https://www.coffeee.io/",
+      "description": {
+        "text": "Tests and trains software developers, then matches them with employers in India and overseas.",
+        "source_url": "https://www.coffeee.io/"
+      },
+      "sector": {
+        "text": "HR & hiring",
+        "source_url": "https://www.coffeee.io/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.coffeee.io/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/05/recruitment-tech-company-coffeee-io-extends-to-cross-border-remote-hiring/",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coffeee.io/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.coffeee.io/",
+          "note": "Company's own site gives its office in Gurugram (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "clapjoy",
+      "brand_name": "ClapJoy",
+      "aliases": [
+        "Clap Joy",
+        "ClapJoy Innovations"
+      ],
+      "website_url": "https://www.clapjoy.com/",
+      "description": {
+        "text": "Wooden toys, board games and learning kits for young children.",
+        "source_url": "https://www.clapjoy.com/"
+      },
+      "sector": {
+        "text": "Baby & kids",
+        "source_url": "https://www.clapjoy.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://business-standard.com/article/companies/doms-acquires-30-stake-in-delhi-based-toy-maker-clap-joy-ncr-123030600755_1.html",
+        "note": "business-standard.com describes the company as based in Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.livemint.com/companies/news/doms-acquires-30-stake-in-toy-company-clapjoy-11677863913976.html",
+          "note": "livemint.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.clapjoy.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://business-standard.com/article/companies/doms-acquires-30-stake-in-delhi-based-toy-maker-clap-joy-ncr-123030600755_1.html",
+          "note": "business-standard.com describes the company as based in Delhi (read by Claude in a search result, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "cattle-guru",
+      "brand_name": "Cattle Guru",
+      "aliases": [],
+      "website_url": "https://cattleguru.in/",
+      "description": {
+        "text": "Delivers cattle feed such as oilseed cake to dairy farmers at home, with quality checks.",
+        "source_url": "https://cattleguru.in/"
+      },
+      "sector": {
+        "text": "Agriculture",
+        "source_url": "https://cattleguru.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://news.ventureintelligence.com/private-equity/farmer-focused-e-commerce-co-cattle-guru-raises-$240-k-from-antler",
+        "note": "news.ventureintelligence.com describes the company as based in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://news.ventureintelligence.com/private-equity/farmer-focused-e-commerce-co-cattle-guru-raises-$240-k-from-antler",
+          "note": "news.ventureintelligence.com covers the company (found and read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://cattleguru.in/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://news.ventureintelligence.com/private-equity/farmer-focused-e-commerce-co-cattle-guru-raises-$240-k-from-antler",
+          "note": "news.ventureintelligence.com describes the company as based in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "firecompass",
+      "brand_name": "FireCompass",
+      "aliases": [],
+      "website_url": "https://firecompass.com/",
+      "description": {
+        "text": "AI agents that attack a company's websites and systems like a hacker would, to find weak points.",
+        "source_url": "https://firecompass.com/"
+      },
+      "sector": {
+        "text": "Cybersecurity & identity",
+        "source_url": "https://firecompass.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://firecompass.com/contact-us/",
+        "note": "Company's own site gives its office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/02/firecompass-raises-7-mn-in-fresh-round/",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://firecompass.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://firecompass.com/contact-us/",
+          "note": "Company's own site gives its office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "amama",
+      "brand_name": "Amama",
+      "aliases": [],
+      "website_url": "https://www.amama.in/",
+      "description": {
+        "text": "Online store for handmade fashion jewellery from Indian designers and craftspeople.",
+        "source_url": "https://www.amama.in/"
+      },
+      "sector": {
+        "text": "Jewellery & accessories",
+        "source_url": "https://www.amama.in/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://www.amama.in/policies/terms-of-service",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2023/01/jewellery-marketplace-amama-raises-250000-seed-funding/",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.amama.in/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.amama.in/policies/terms-of-service",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "blox",
+      "brand_name": "Blox",
+      "aliases": [
+        "Blox.xyz"
+      ],
+      "website_url": "https://blox.xyz/",
+      "description": {
+        "text": "Home-buying website where people view new flats in Mumbai, take virtual tours and get an adviser.",
+        "source_url": "https://blox.xyz/"
+      },
+      "sector": {
+        "text": "Property & workspaces",
+        "source_url": "https://blox.xyz/"
+      },
+      "india_presence": {
+        "cities": [
+          "Mumbai"
+        ],
+        "source_url": "https://blox.xyz/privacy",
+        "note": "Company's own site gives its office in Mumbai."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/kunalshah-backed-blox-buys-into-real-estate-advisory-firm-guardians",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://blox.xyz/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://blox.xyz/privacy",
+          "note": "Company's own site gives its office in Mumbai (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "covvalent",
+      "brand_name": "Covvalent",
+      "aliases": [],
+      "website_url": "https://www.covvalent.com/",
+      "description": {
+        "text": "Develops and makes specialty chemicals for drug, crop protection and industrial companies.",
+        "source_url": "https://www.covvalent.com/"
+      },
+      "sector": {
+        "text": "Manufacturing & robotics",
+        "source_url": "https://www.covvalent.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.covvalent.com/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://entrackr.com/2022/11/nexus-leads-4-3-mn-seed-round-covvalent/",
+          "note": "entrackr.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.covvalent.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.covvalent.com/",
+          "note": "Company's own site gives its office in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "contentstack",
+      "brand_name": "Contentstack",
+      "aliases": [],
+      "website_url": "https://www.contentstack.com/",
+      "description": {
+        "text": "Content management system that large companies use to run and personalise their websites and apps.",
+        "source_url": "https://www.contentstack.com/"
+      },
+      "sector": {
+        "text": "Developer & cloud tools",
+        "source_url": "https://www.contentstack.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.contentstack.com/company/press/contentstack-expands-in-india-with-new-bangalore-office-doubling-down-on-innovation-and-talent",
+        "note": "Company's own site lists its team or office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.financialexpress.com/business/start-ups/we-are-doubling-down-on-india-specific-capabilities-says-neha-sampat/3942422/",
+          "note": "financialexpress.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.contentstack.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.contentstack.com/company/press/contentstack-expands-in-india-with-new-bangalore-office-doubling-down-on-innovation-and-talent",
+          "note": "Company's own site lists its team or office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "3daily",
+      "brand_name": "3Daily",
+      "aliases": [
+        "MY3DMeta"
+      ],
+      "website_url": "https://3daily.ai/en-in",
+      "description": {
+        "text": "Turns a photo into a 3D figurine, a short video or a virtual outfit try-on.",
+        "source_url": "https://3daily.ai/en-in"
+      },
+      "sector": {
+        "text": "AI assistants & models",
+        "source_url": "https://3daily.ai/en-in"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.thehindu.com/news/national/tamil-nadu/the-chennai-angels-invests-in-bengaluru-based-my3dmeta/article66119067.ece",
+        "note": "thehindu.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-chennai-angels-invests-in-bengaluru-based-my3dmeta/article66119067.ece",
+          "note": "thehindu.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://3daily.ai/en-in",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-chennai-angels-invests-in-bengaluru-based-my3dmeta/article66119067.ece",
+          "note": "thehindu.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "phyx44",
+      "brand_name": "Phyx44",
+      "aliases": [],
+      "website_url": "https://www.phyx44.com/",
+      "description": {
+        "text": "Makes dairy and other food proteins by fermentation, without using animals.",
+        "source_url": "https://www.phyx44.com/"
+      },
+      "sector": {
+        "text": "Biotech & pharma",
+        "source_url": "https://www.phyx44.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://nuffoodsspectrum.in/news/30/19557/phyx44-raises-1-2m-to-develop-animal-free-milk-proteins-and-fats.html",
+        "note": "nuffoodsspectrum.in describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://nuffoodsspectrum.in/news/30/19557/phyx44-raises-1-2m-to-develop-animal-free-milk-proteins-and-fats.html",
+          "note": "nuffoodsspectrum.in covers the company (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.phyx44.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://nuffoodsspectrum.in/news/30/19557/phyx44-raises-1-2m-to-develop-animal-free-milk-proteins-and-fats.html",
+          "note": "nuffoodsspectrum.in describes the company as based in Bengaluru (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "dhiway",
+      "brand_name": "Dhiway",
+      "aliases": [],
+      "website_url": "https://dhiway.com/",
+      "description": {
+        "text": "Tools for issuing and checking tamper-proof digital certificates, records and credentials.",
+        "source_url": "https://dhiway.com/"
+      },
+      "sector": {
+        "text": "Developer & cloud tools",
+        "source_url": "https://dhiway.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.vccircle.com/femcarestartup-sanfe-blockchain-firm-dhiway-raise-early-stage-funds",
+        "note": "vccircle.com describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/femcarestartup-sanfe-blockchain-firm-dhiway-raise-early-stage-funds",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://dhiway.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.vccircle.com/femcarestartup-sanfe-blockchain-firm-dhiway-raise-early-stage-funds",
+          "note": "vccircle.com describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "monsoon-credittech",
+      "brand_name": "Monsoon CreditTech",
+      "aliases": [
+        "Monsoon Fintech"
+      ],
+      "website_url": "https://www.monsoonfintech.com/",
+      "description": {
+        "text": "Machine learning models that help lenders approve loans, spot fraud and improve collections.",
+        "source_url": "https://www.monsoonfintech.com/"
+      },
+      "sector": {
+        "text": "Fintech & finance tools",
+        "source_url": "https://www.monsoonfintech.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://www.monsoonfintech.com/",
+        "note": "Company's own site gives its office in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/hdfccapital-invests-in-fintech-startup-monsoon-credittech",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.monsoonfintech.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.monsoonfintech.com/",
+          "note": "Company's own site gives its office in Gurugram (opened by Gemini; Claude read its saved copy, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "a5g-networks",
+      "brand_name": "A5G Networks",
+      "aliases": [],
+      "website_url": "https://www.a5gnet.com/",
+      "description": {
+        "text": "Core network software that lets telecom operators and companies run 4G, 5G and Wi-Fi together.",
+        "source_url": "https://www.a5gnet.com/"
+      },
+      "sector": {
+        "text": "Developer & cloud tools",
+        "source_url": "https://www.a5gnet.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.a5gnet.com/careers",
+        "note": "Company's own site lists its team or office in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.businesstoday.in/entrepreneurship/story/inflexor-ventures-invests-in-us-based-5g-software-start-up-351419-2022-11-01",
+          "note": "businesstoday.in covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.a5gnet.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.a5gnet.com/careers",
+          "note": "Company's own site lists its team or office in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "devtron",
+      "brand_name": "Devtron",
+      "aliases": [],
+      "website_url": "https://devtron.ai/",
+      "description": {
+        "text": "Dashboard that lets engineering teams deploy, watch and control apps running on Kubernetes.",
+        "source_url": "https://devtron.ai/"
+      },
+      "sector": {
+        "text": "Developer & cloud tools",
+        "source_url": "https://devtron.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Gurugram"
+        ],
+        "source_url": "https://economictimes.indiatimes.com/tech/funding/devops-startup-devtron-raises-12-million-in-funding-led-by-insight-partners/articleshow/95120954.cms?from=mdr",
+        "note": "economictimes.indiatimes.com describes the company as based in Gurugram."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/funding/devops-startup-devtron-raises-12-million-in-funding-led-by-insight-partners/articleshow/95120954.cms?from=mdr",
+          "note": "economictimes.indiatimes.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://devtron.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://economictimes.indiatimes.com/tech/funding/devops-startup-devtron-raises-12-million-in-funding-led-by-insight-partners/articleshow/95120954.cms?from=mdr",
+          "note": "economictimes.indiatimes.com describes the company as based in Gurugram (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "drivetrain",
+      "brand_name": "Drivetrain",
+      "aliases": [],
+      "website_url": "https://www.drivetrain.ai/",
+      "description": {
+        "text": "Budgeting and forecasting software for company finance teams, with AI that explains the numbers.",
+        "source_url": "https://www.drivetrain.ai/"
+      },
+      "sector": {
+        "text": "Fintech & finance tools",
+        "source_url": "https://www.drivetrain.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.businesstoday.in/latest/corporate/story/elevation-capital-leads-15-mn-funding-in-ex-partners-ai-saas-start-up-drivetrain-350311-2022-10-19",
+        "note": "businesstoday.in describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://economictimes.indiatimes.com/tech/funding/drivetrain-ai-raises-15-million-in-fresh-funding-round/articleshow/94947961.cms?from=mdr",
+          "note": "economictimes.indiatimes.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://www.drivetrain.ai/",
+          "note": "The company site is live and shows its current products or services (opened by Gemini 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.businesstoday.in/latest/corporate/story/elevation-capital-leads-15-mn-funding-in-ex-partners-ai-saas-start-up-drivetrain-350311-2022-10-19",
+          "note": "businesstoday.in describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "fanoz",
+      "brand_name": "Fanoz",
+      "aliases": [
+        "PlayCKC"
+      ],
+      "website_url": "https://fanoz.global/",
+      "description": {
+        "text": "Free cricket and sports games, contests and fan communities on one website.",
+        "source_url": "https://fanoz.global/"
+      },
+      "sector": {
+        "text": "Games & sports",
+        "source_url": "https://fanoz.global/"
+      },
+      "india_presence": {
+        "cities": [
+          "Thane"
+        ],
+        "source_url": "https://fanoz.global/",
+        "note": "Company's own site gives its office in Thane."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.financialexpress.com/business/brandwagon-playckc-raises-200000-in-seed-funding-led-by-freeflow-venture-builders-2713322/",
+          "note": "financialexpress.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://fanoz.global/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://fanoz.global/",
+          "note": "Company's own site gives its office in Thane (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "goofy-tails",
+      "brand_name": "Goofy Tails",
+      "aliases": [
+        "GoofyTails"
+      ],
+      "website_url": "https://goofytails.com/",
+      "description": {
+        "text": "Meals, chews, supplements, toys and accessories for dogs and cats.",
+        "source_url": "https://goofytails.com/"
+      },
+      "sector": {
+        "text": "Pets",
+        "source_url": "https://goofytails.com/"
+      },
+      "india_presence": {
+        "cities": [
+          "New Delhi"
+        ],
+        "source_url": "https://goofytails.com/",
+        "note": "Company's own site gives its office in New Delhi."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.vccircle.com/goofytails-kosmc-ai-secure-early-stage-funding",
+          "note": "vccircle.com covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://goofytails.com/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://goofytails.com/",
+          "note": "Company's own site gives its office in New Delhi (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
+    },
+    {
+      "slug": "kogo-ai",
+      "brand_name": "KOGO AI",
+      "aliases": [
+        "KOGO"
+      ],
+      "website_url": "https://kogo.ai/",
+      "description": {
+        "text": "Private workspace where businesses run AI agents for sales, support and other departments.",
+        "source_url": "https://kogo.ai/"
+      },
+      "sector": {
+        "text": "AI assistants & models",
+        "source_url": "https://kogo.ai/"
+      },
+      "india_presence": {
+        "cities": [
+          "Bengaluru"
+        ],
+        "source_url": "https://www.techcircle.in/2025/04/16/kogo-ai-teams-up-with-qualcomm-to-launch-private-ai-stack-for-enterprise/",
+        "note": "techcircle.in describes the company as based in Bengaluru."
+      },
+      "headquarters": null,
+      "founders": [],
+      "founded_year": null,
+      "careers": null,
+      "tags": [],
+      "evidence": [
+        {
+          "kind": "curation",
+          "url": "https://www.techcircle.in/2025/04/16/kogo-ai-teams-up-with-qualcomm-to-launch-private-ai-stack-for-enterprise/",
+          "note": "techcircle.in covers the company (lead from Gemini, read by Claude, 30 Dec 2026, #153)."
+        },
+        {
+          "kind": "establishment",
+          "url": "https://kogo.ai/",
+          "note": "The company site is live and shows its current products or services (checked 30 Dec 2026)."
+        },
+        {
+          "kind": "independent_coverage",
+          "url": "https://www.techcircle.in/2025/04/16/kogo-ai-teams-up-with-qualcomm-to-launch-private-ai-stack-for-enterprise/",
+          "note": "techcircle.in describes the company as based in Bengaluru (checked by Claude, 30 Dec 2026, #153)."
+        }
+      ],
+      "admission": {
+        "status": "accepted",
+        "basis": "curated_and_established",
+        "reason": "Named by an independent source and established by its live own site, with its city from its own site or independent coverage; researched by Gemini, checked by Claude (#153).",
+        "checked_on": "2026-12-30"
+      }
     }
   ]
 }

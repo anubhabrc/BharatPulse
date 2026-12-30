@@ -27,6 +27,7 @@ const BUNDLES={
   '2026-12-27-w1f':['data/w1f-logos-2026-12-27.tar.gz'],
   '2026-12-28-w1g':['data/w1g-logos-2026-12-28.tar.gz'],
   '2026-12-29-w1h':['data/w1h-logos-2026-12-29.tar.gz'],
+  '2026-12-30-w1i':['data/w1i-logos-2026-12-30.tar.gz'],
 };
 
 export function prepareCompanyLogos(){
